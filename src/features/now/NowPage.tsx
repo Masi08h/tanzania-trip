@@ -26,25 +26,28 @@ export function NowPage() {
   const dinner = today.find((event) => event.slot === 'dinner');
   const tomorrow = isBefore ? start : addDays(now.date, 1);
   const stop = stopOn(trip, isBefore ? start : now.date);
-  const later = eventsOn(trip, tomorrow);
+  const tomorrowsEvents = eventsOn(trip, tomorrow);
+  // What's next and tonight's dinner have their own cards, and what's over is over.
+  const later = today.filter((event) => event !== next && (!event.time || event.time >= now.time) && !(event === dinner && !dinner.meal));
+  const addPlan = () => actions.addPlan(isBefore ? start : now.date);
 
   const idea = trip.ideas.find((item) => item.id === next?.ideaId);
   const { lat, lng } = idea ?? {};
-  const directions = idea && (lat !== undefined && lng !== undefined ? directionsLink({ lat, lng }) : mapsLink(idea, stop));
+  const hasSpot = lat !== undefined && lng !== undefined;
+  const directions = idea && (hasSpot ? directionsLink({ lat, lng }) : mapsLink(idea, stop));
 
   return (
     <>
       <Screen
         title="Now"
         photo={photoForPlace(stop?.name) ?? photos.sunrise}
-        action={{ label: 'Add a plan', onClick: () => actions.addPlan(isBefore ? start : now.date) }}
+        action={directions ? { label: hasSpot ? 'Directions' : 'Find on Google Maps', href: directions } : { label: 'Add a plan', onClick: addPlan }}
       >
         <Card title={isBefore ? 'We leave tomorrow' : 'Next'} aside={stop && <span className="sub">{stop.name}</span>}>
           {next ? (
             <>
               <span className="big meal">{next.label ?? (next.time || 'Any time')}</span>
               <div className="lead"><EventTitle event={next} date={now.date} onOpenIdea={actions.openIdea} /></div>
-              {directions && <a className="btn on" href={directions} target="_blank" rel="noreferrer">{lat === undefined ? 'Find on Google Maps' : 'Directions'}</a>}
               <Coming eventId={next.id} />
             </>
           ) : <p>{isBefore ? `First destination: ${stop?.name ?? 'not set yet'}.` : 'Nothing else planned today.'}</p>}
@@ -54,14 +57,16 @@ export function NowPage() {
             <p className="sub">Nothing picked yet.</p>
           </Card>
         )}
-        {today.length > 0 && (
-          <Card title={`Today, ${longDate(now.date)}`}>
-            <DayTimeline date={now.date} events={today} nowTime={now.time} onOpen={(event) => actions.openEvent(now.date, event)} onOpenIdea={actions.openIdea} />
+        {!isBefore && (later.length > 0 || directions) && (
+          <Card title="Later today" aside={directions && <button className="btn" onClick={addPlan}>Add a plan</button>}>
+            {later.length
+              ? <DayTimeline date={now.date} events={later} nowTime={null} onOpen={(event) => actions.openEvent(now.date, event)} onOpenIdea={actions.openIdea} />
+              : <p className="sub">Nothing else yet.</p>}
           </Card>
         )}
-        {later.length > 0 && (
+        {tomorrowsEvents.length > 0 && (
           <Card title={`Tomorrow, ${longDate(tomorrow)}`}>
-            <DayTimeline date={tomorrow} events={later} nowTime={null} onOpen={(event) => actions.openEvent(tomorrow, event)} onOpenIdea={actions.openIdea} />
+            <DayTimeline date={tomorrow} events={tomorrowsEvents} nowTime={null} onOpen={(event) => actions.openEvent(tomorrow, event)} onOpenIdea={actions.openIdea} />
           </Card>
         )}
       </Screen>

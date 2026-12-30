@@ -2,17 +2,16 @@ import { useState, type FormEvent } from 'react';
 import { Dialog } from '../../components/Dialog';
 import { More } from '../../components/More';
 import type { Suggestion } from '../../data/suggestions';
-import type { Meal, MealSlot, Stop } from '../../data/types';
+import type { Meal, MealSlot } from '../../data/types';
 import { count, longDate } from '../../lib/dates';
 import { itemFor } from '../../lib/calendarFile';
-import { glutenFree } from '../../lib/gluten';
-import { ideaFrom, rankedIdeas } from '../../lib/ideas';
+import { ideaFrom, rankedIdeas, type RankedIdea } from '../../lib/ideas';
 import { newSuggestions } from '../../lib/suggestions';
 import { putIdeaOnMap } from '../../lib/locate';
 import { eventsOn, mealId, mealSlots, stopOn } from '../../lib/itinerary';
 import { useToast } from '../../state/ToastContext';
 import { useTrip, useTripStore } from '../../state/TripContext';
-import { GlutenFilter, useGlutenFilter } from '../gluten/GlutenFilter';
+import { FilteredFood } from '../gluten/GlutenFilter';
 import { GlutenLabel } from '../gluten/GlutenLabel';
 import { SuggestionRow } from '../ideas/SuggestionRow';
 import { useMe } from '../people/MeProvider';
@@ -38,11 +37,8 @@ export function MealDialog({ date, slot, onClose }: MealDialogProps) {
   const { label } = mealSlots.find((item) => item.slot === slot)!;
   const chosen = trip.meals.find((meal) => meal.id === id);
   const stop = stopOn(trip, date);
-  const [onlyGlutenFree] = useGlutenFilter();
-  const filter = <T extends { gluten?: Suggestion['gluten'] | Stop['gluten'] }>(places: T[]) => (onlyGlutenFree ? glutenFree(places) : places);
-  const all = stop ? rankedIdeas(trip, stop.id, 'food') : [];
-  const ideas = filter(all);
-  const suggestions = stop ? filter(newSuggestions(trip, stop, 'food')) : [];
+  const ideas = stop ? rankedIdeas(trip, stop.id, 'food') : [];
+  const suggestions = stop ? newSuggestions(trip, stop, 'food') : [];
   const event = chosen && eventsOn(trip, date).find((item) => item.meal?.id === id);
 
   function pick(title: string, from: Partial<Pick<Meal, 'ideaId' | 'atStay'>> = {}) {
@@ -70,17 +66,22 @@ export function MealDialog({ date, slot, onClose }: MealDialogProps) {
     pick(other.trim());
   }
 
-  return (
-    <Dialog title={`${label}, ${longDate(date)}`} onClose={onClose}>
-      {event && <Coming eventId={id} />}
-      {stop && <GlutenFilter />}
-      {ideas.map((idea) => (
+  const renderOptions = (shown: RankedIdea[]) => (
+    <div className="form">
+      {shown.map((idea) => (
         <button key={idea.id} className={`btn wide ${chosen?.ideaId === idea.id ? 'on' : ''}`} onClick={() => pick(idea.name, { ideaId: idea.id })}>
           <span className="meal-option">{idea.name}<GlutenLabel place={idea} /></span>
           <span>{count(idea.lovers.length + idea.happy.length, 'vote')}</span>
         </button>
       ))}
-      {!ideas.length && <p className="sub">{!stop ? 'No destination on this day.' : all.length ? 'None of our places are known to have gluten-free food.' : `No places to eat in ${stop.name} yet.`}</p>}
+    </div>
+  );
+
+  return (
+    <Dialog title={`${label}, ${longDate(date)}`} onClose={onClose}>
+      {event && <Coming eventId={id} />}
+      <FilteredFood places={ideas}>{renderOptions}</FilteredFood>
+      {!ideas.length && <p className="sub">{stop ? `No places to eat in ${stop.name} yet.` : 'No destination on this day.'}</p>}
       {stop && (
         <button className={`btn wide ${chosen?.atStay ? 'on' : ''}`} onClick={() => pick("Eat where we're staying", { atStay: true })}>
           <span className="meal-option">Eat where we're staying<GlutenLabel place={stop} /></span>

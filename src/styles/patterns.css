@@ -31,7 +31,9 @@
 .fold.open { grid-template-rows: 1fr; opacity: 1; }
 .fold > div { min-height: 0; overflow: clip; }
 
-/* Explore */
+/* Places */
+.idea-lists { display: flex; flex-direction: column; gap: 12px; }
+.map-tip { padding: 6px 10px; }
 .stop-picker { display: flex; flex-wrap: wrap; gap: 8px; }
 
 /* Ideas: a vote button, then the name and who voted */
@@ -39,6 +41,7 @@
 .card h3 + .rows { margin-top: 8px; }
 .idea { display: flex; align-items: center; gap: 12px; }
 .idea-text { flex: 1; min-width: 0; min-height: 44px; display: flex; flex-direction: column; justify-content: center; padding: 0; border: 0; border-radius: var(--r-control); background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.idea-text .pill { align-self: flex-start; margin-top: 4px; }
 .idea-name { font-weight: 600; overflow-wrap: anywhere; }
 .more summary { min-height: 44px; align-content: center; color: var(--muted); font-size: .875rem; cursor: pointer; }
 .more-body { display: flex; flex-direction: column; gap: 14px; }
@@ -68,7 +71,8 @@
 .event.next::after { top: 30px; }
 
 /* Voting */
-.quick-vote .vote-photo { display: grid; place-items: center; height: clamp(140px, 26vh, 240px); border-radius: var(--r-control); background: center/cover color-mix(in srgb, var(--accent) 14%, #fff); color: var(--accent); }
+.vote-picture { display: grid; place-items: center; height: 104px; border-radius: var(--r-control); background: var(--picked); color: var(--accent); }
+.vote-picture svg { width: 44px; height: 44px; }
 .vote-card { display: flex; flex-direction: column; gap: 10px; animation: next var(--medium) var(--settle) both; }
 .answers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .btn.answer { flex-direction: column; gap: 4px; min-height: 68px; }
@@ -82,6 +86,10 @@
 .meal-option { display: flex; flex-direction: column; gap: 2px; }
 .btn.on .gluten { color: inherit; }
 
+.ask-first { display: flex; flex-direction: column; gap: 6px; padding-top: 12px; border-top: 1px solid var(--line); }
+.ask-first h4 { margin: 0; font: 600 .9375rem var(--ui); }
+.stay { display: flex; flex-direction: column; }
+
 /* Calendar */
 .trip-grid { display: flex; flex-direction: column; gap: 6px; }
 .week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
@@ -92,15 +100,19 @@
 .cell.today .cell-date { background: var(--accent); color: #fff; }
 .band { width: 100%; height: 20px; background: var(--band); font: 600 .75rem/20px var(--ui); text-align: left; white-space: nowrap; }
 .band.start { position: relative; z-index: 1; text-indent: 6px; }
-/* A one-day stay can be narrower than its name. */
-.band.short { overflow: hidden; text-indent: 4px; font-size: .6875rem; text-overflow: ellipsis; }
 .cell-plans { display: flex; flex-direction: column; gap: 2px; width: 100%; padding: 0 4px; box-sizing: border-box; font-size: .75rem; line-height: 1.25; }
 .cell-plans > span { height: 5px; overflow: hidden; border-radius: 3px; background: var(--accent); color: transparent; }
 .cell-meals { display: inline-flex; gap: 4px; }
 .cell-meals > span { width: 8px; height: 8px; box-sizing: border-box; border: 1.5px solid var(--accent); border-radius: 50%; }
 .cell-meals > .full { background: var(--accent); }
-.meal-legend { margin-top: 6px; }
-.meal-legend .cell-meals ~ .cell-meals { margin-left: 12px; }
+/* The same marks as in the grid, each beside its meaning. */
+.key { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px; }
+.key li { display: flex; align-items: center; gap: 6px; }
+.key .band { width: 18px; height: 12px; border-radius: 3px; }
+.key .cell-plans { width: 18px; padding: 0; }
+.cell-meals svg { width: 13px; height: 13px; margin: -2px; color: #7c3000; stroke-width: 2.4; }
+.block-warning { display: flex; align-items: center; gap: 4px; }
+.block-warning svg { flex: none; width: 14px; height: 14px; }
 .day-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; text-align: center; }
 .day-head .sub { display: block; font-weight: 400; }
 .any-time { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
@@ -112,10 +124,9 @@
 .block.empty { border-style: dashed; background: rgba(255, 255, 255, .7); color: var(--text); }
 .block > span { font-weight: 400; }
 .hours .block { --area: calc(100% - 56px); position: absolute; top: calc(var(--start) * var(--row) + 2px); left: calc(56px + var(--lane) * var(--area) / var(--lanes)); width: calc(var(--area) / var(--lanes) - 4px); height: calc(var(--row) - 4px); }
-.wide-back { width: 100%; margin-top: 8px; }
 @media (min-width: 56em) and (min-height: 481px) {
   .cell { min-height: 112px; }
-  .cell-plans > span { display: -webkit-box; height: auto; padding: 2px 6px; -webkit-line-clamp: 2; -webkit-box-orient: vertical; color: #fff; }
+  .cell .cell-plans > span { display: -webkit-box; height: auto; padding: 2px 6px; -webkit-line-clamp: 2; -webkit-box-orient: vertical; color: #fff; }
 }
 
 /* Map */
@@ -130,6 +141,7 @@
 .town { position: absolute; transform: translate(-50%, -50%); color: rgba(0, 0, 0, .62); font: 400 .75rem var(--ui); white-space: nowrap; }
 .town.city { font-weight: 600; }
 .map .hide-towns .town:not(.city) { display: none; }
+.town.hidden-town { visibility: hidden; }
 .map .lake { fill: color-mix(in srgb, var(--accent) 18%, #fff); }
 .map .route-line { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 4 6; }
 .map .leaflet-control-attribution { font: 400 .75rem var(--ui); }

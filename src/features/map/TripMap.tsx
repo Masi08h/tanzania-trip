@@ -54,6 +54,8 @@ export function TripMap({ stops, ideas = NO_IDEAS, everyone, focus, onTap, picki
   const routeLayer = useRef<L.LayerGroup>(null);
   const peopleLayer = useRef<L.LayerGroup>(null);
   const ideaLayer = useRef<L.LayerGroup>(null);
+  /** What to look at when a hidden map is first shown. */
+  const whenShown = useRef<(() => void) | null>(null);
   const latestTap = useRef(onTap);
   useEffect(() => { latestTap.current = onTap; });
 
@@ -103,8 +105,21 @@ export function TripMap({ stops, ideas = NO_IDEAS, everyone, focus, onTap, picki
     view.on('zoomend', showIdeas);
     view.on('click', ({ latlng }) => latestTap.current(latlng.lat, latlng.wrap().lng));
     showIdeas();
+    view.on('zoomend resize', () => tidyTowns(view));
     map.current = view;
+
+    // The map can start hidden, or change size when a phone is turned.
+    const sizes = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(() => {
+      const wasHidden = !view.getSize().x;
+      view.invalidateSize({ animate: false });
+      if (!view.getSize().x || !wasHidden) return;
+      whenShown.current?.();
+      whenShown.current = null;
+      tidyTowns(view);
+    });
+    sizes?.observe(box.current!);
     return () => {
+      sizes?.disconnect();
       // Leaflet finishes a zoom on a timer, and fails if the map is gone by then. This tells it the zoom is over.
       (view as unknown as { _animatingZoom: boolean })._animatingZoom = false;
       view.remove();
@@ -118,8 +133,12 @@ export function TripMap({ stops, ideas = NO_IDEAS, everyone, focus, onTap, picki
     const line = placed.map(({ at }) => at);
     L.polyline(line, { className: 'route-line', interactive: false }).addTo(layer);
     placed.forEach(({ stop, at }) => L.marker(at, { icon: icon('stop-dot', '', stop.name), interactive: false, keyboard: false }).addTo(layer));
-    if (line.length > 1) map.current!.fitBounds(line, { padding: [48, 48], animate: false });
-    else if (line.length) map.current!.setView(line[0], 8, { animate: false });
+    const showRoute = () => {
+      if (line.length > 1) map.current!.fitBounds(line, { padding: [48, 48], animate: false });
+      else if (line.length) map.current!.setView(line[0], 8, { animate: false });
+    };
+    showRoute();
+    whenShown.current = showRoute;
   }, [stops]);
 
   // Town names on the plain map, except where a stop's own name already shows.
@@ -133,6 +152,7 @@ export function TripMap({ stops, ideas = NO_IDEAS, everyone, focus, onTap, picki
       label.textContent = name;
       L.marker([lat, lng], { pane: 'outlines', icon: L.divIcon({ html: label, className: '', iconSize: [0, 0] }), interactive: false, keyboard: false }).addTo(layer);
     });
+    tidyTowns(map.current!);
   }, [stops]);
 
   useEffect(() => {
@@ -155,8 +175,13 @@ export function TripMap({ stops, ideas = NO_IDEAS, everyone, focus, onTap, picki
 
   useEffect(() => {
     if (!focus) return;
-    showMap();
-    map.current!.flyTo(focus.at, focus.how === 'area' ? AREA : hasStreets.current ? CLOSE_UP : OUTLINE_CLOSE_UP, { duration: 0.8 });
+    const view = map.current!;
+    const zoom = focus.how === 'area' ? AREA : hasStreets.current ? CLOSE_UP : OUTLINE_CLOSE_UP;
+    const { x } = view.getSize();
+    // A hidden map can't fly, so it's already there when it's shown.
+    if (!x) return void (whenShown.current = () => view.setView(focus.at, zoom, { animate: false }));
+    if (focus.how === 'closeUp') showMap();
+    view.flyTo(focus.at, zoom, { duration: 0.8 });
   }, [focus]);
 
   useEffect(() => { if (picking) showMap(); }, [picking]);
@@ -173,6 +198,18 @@ export function TripMap({ stops, ideas = NO_IDEAS, everyone, focus, onTap, picki
       <div ref={box} />
     </div>
   );
+}
+
+/** Hides town names that would run into a destination's name or a bigger town's. */
+function tidyTowns(view: L.Map) {
+  const boxes = [...view.getContainer().querySelectorAll('.marker:has(.stop-dot) .marker-name')].map((name) => name.getBoundingClientRect());
+  const towns = [...view.getContainer().querySelectorAll<HTMLElement>('.town')];
+  towns.sort((a, b) => Number(b.classList.contains('city')) - Number(a.classList.contains('city'))).forEach((town) => {
+    const box = town.getBoundingClientRect();
+    const isHit = boxes.some((other) => box.left < other.right + 4 && box.right > other.left - 4 && box.top < other.bottom && box.bottom > other.top);
+    town.classList.toggle('hidden-town', isHit);
+    if (!isHit) boxes.push(box);
+  });
 }
 
 /** A round marker with a name under it. Names are added as text, never as HTML. */

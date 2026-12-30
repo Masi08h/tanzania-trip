@@ -55,6 +55,9 @@ ol, ul { list-style: none; }
   .screen > .primary { position: absolute; right: var(--gutter); bottom: -58px; width: calc(var(--inner) * .34); margin: 0; }
 }
 
+/* Phones and small tablets show one thing at a time where a computer has room for both. */
+@media (max-width: 55.99em), (max-height: 480px) { .screen .not-on-phone { display: none; } }
+
 /* Computer: tabs at the top, main button beside the title, panels in columns. */
 @media (min-width: 56em) and (min-height: 481px) {
   .app { --hero: clamp(170px, 26vh, 280px); --gutter: max(32px, calc(50% - 580px)); font-size: 1rem; }
@@ -72,5 +75,8 @@ ol, ul { list-style: none; }
   .panels > .full { grid-column: 1 / -1; }
   .card:not(.map-card) { padding: 24px; }
   .map-card { position: sticky; top: 0; }
+  .places-map { order: -1; }
+  .screen .phone-only { display: none; }
+  .screen .tools > .btn { flex: none; }
   .map { height: clamp(320px, calc(100vh - var(--hero) - 90px), 760px); }
 }

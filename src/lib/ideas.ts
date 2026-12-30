@@ -50,12 +50,12 @@ export function withVotes({ people, votes }: Trip, idea: Idea): RankedIdea {
   return { ...idea, lovers, happy, score: 2 * lovers.length + happy.length };
 }
 
-/** 'Ana and Ben love it. Cara is happy to.' */
+/** 'Ana and Ben love it. Cara is happy to go.' */
 export function voteSummary({ lovers, happy }: RankedIdea) {
   const names = (people: Person[]) => people.map((person) => person.name).join(people.length === 2 ? ' and ' : ', ');
   return [
     lovers.length && `${names(lovers)} ${lovers.length === 1 ? 'loves' : 'love'} it.`,
-    happy.length && `${names(happy)} ${happy.length === 1 ? 'is' : 'are'} happy to.`,
+    happy.length && `${names(happy)} ${happy.length === 1 ? 'is' : 'are'} happy to go.`,
   ].filter(Boolean).join(' ') || 'No votes yet';
 }
 

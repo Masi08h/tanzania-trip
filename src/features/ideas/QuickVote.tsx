@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Dialog } from '../../components/Dialog';
 import { Icon } from '../../components/Icon';
-import { photoForPlace } from '../../data/photos';
 import type { Idea, Person } from '../../data/types';
 import { count } from '../../lib/dates';
 import { choiceOf, choose, mapsLink, type Choice } from '../../lib/ideas';
@@ -35,7 +34,6 @@ export function QuickVote({ me, ideas, onClose }: QuickVoteProps) {
   }
 
   const stop = trip.stops.find((item) => item.id === idea.stopId);
-  const photo = photoForPlace(stop?.name);
   const mine = choiceOf(trip, idea.id, me.id);
 
   function answer(choice: Choice) {
@@ -46,9 +44,7 @@ export function QuickVote({ me, ideas, onClose }: QuickVoteProps) {
   return (
     <Dialog title={`Do you want to go? ${index + 1} of ${queue.length}`} className="quick-vote" onClose={onClose}>
       <div className="vote-card" key={idea.id}>
-        <div className="vote-photo" style={photo && { backgroundImage: `url(${photo.large})` }}>
-          {!photo && <Icon name={idea.kind === 'food' ? 'food' : 'mountain'} />}
-        </div>
+        <div className="vote-picture"><Icon name={idea.kind === 'food' ? 'food' : 'todo'} /></div>
         <p className="name">{idea.name}</p>
         <p className="sub">{[stop?.name, idea.price].filter(Boolean).join(' · ')}</p>
         {idea.note && <p>{idea.note}</p>}

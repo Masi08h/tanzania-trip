@@ -8,12 +8,13 @@
 .btn:active { transform: scale(.97); }
 @media (hover: hover) {
   .btn:hover { background: rgba(0, 0, 0, .1); transition-duration: .2s; }
-  .btn.primary:hover, .btn.on:hover, .nav [aria-current='page']:hover { background: color-mix(in srgb, var(--accent) 86%, #000); }
+  .btn.primary:hover { background: color-mix(in srgb, var(--accent) 86%, #000); }
 }
 :focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 .btn.primary { flex: none; min-height: 52px; border-color: var(--accent); background: var(--accent); box-shadow: none; color: #fff; font-size: .9375rem; }
 .btn.quiet { border-color: transparent; background: transparent; box-shadow: none; color: var(--muted); }
-.btn.on, .nav [aria-current='page'] { border-color: var(--accent); background: var(--accent); color: #fff; }
+/* Picked, as opposed to a button that does the main thing, which is solid. */
+.btn.on, .btn.on:hover, .nav [aria-current='page'], .nav [aria-current='page']:hover { border-color: var(--accent); background: var(--picked); box-shadow: none; color: var(--on-picked); }
 .btn.icon { flex: none; width: 44px; padding: 0; }
 .btn.vote { flex: none; gap: 4px; min-width: 60px; padding: 0 10px; font-variant-numeric: tabular-nums; }
 .btn.wide { justify-content: space-between; width: 100%; text-align: left; overflow-wrap: anywhere; }
@@ -28,3 +29,6 @@
 .tick-row { display: flex; align-items: flex-start; gap: 12px; min-height: 44px; cursor: pointer; }
 .tick-row.filter { align-items: center; }
 .tick-row input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--accent); }
+/* A row of ordinary buttons: shared width on a phone, natural width on a computer. */
+.tools { display: flex; flex-wrap: wrap; gap: 8px; }
+.tools > .btn { flex: 1 1 8.5rem; }

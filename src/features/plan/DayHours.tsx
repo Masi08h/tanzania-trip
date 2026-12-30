@@ -4,6 +4,7 @@ import { More } from '../../components/More';
 import { itemsOn } from '../../lib/calendarFile';
 import { inLanes, minutesOf } from '../../lib/calendarGrid';
 import { addDays, mediumDate } from '../../lib/dates';
+import { isUnconfirmed } from '../../lib/gluten';
 import { eventsOn, stopOn } from '../../lib/itinerary';
 import { useTrip } from '../../state/TripContext';
 import { AddToCalendar } from './AddToCalendar';
@@ -68,11 +69,12 @@ export function DayHours({ date, actions, onChangeDay, onBack }: DayHoursProps) 
             onClick={() => actions.openEvent(date, event)}
           >
             {event.label ?? event.time} <span>{event.title}</span>
+            {isUnconfirmed(trip, event, date) && <span className="block-warning"><Icon name="warn" />Kitchen not confirmed</span>}
           </button>
         ))}
       </div>
       {items.length > 0 && <More label="Add this day to calendar"><AddToCalendar items={items} name={`Tanzania ${date}`} /></More>}
-      <button className="btn wide-back" onClick={onBack}>Back to the whole trip</button>
+      <div className="tools"><button className="btn" onClick={onBack}>Back to the whole trip</button></div>
     </div>
   );
 }

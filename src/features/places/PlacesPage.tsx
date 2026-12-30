@@ -38,6 +38,8 @@ export function PlacesPage() {
   const stop = route.find((item) => item.id === stopId) ?? route[0];
 
   const unvoted = toVoteOn(trip, route, me?.id);
+  /** A phone shows the list or the map. A computer has room for both. */
+  const [showMap, setShowMap] = useState(false);
   const [voting, setVoting] = useState(false);
   const [detailsId, setDetailsId] = useState('');
   const [picking, setPicking] = useState<Picking | null>(null);
@@ -57,6 +59,7 @@ export function PlacesPage() {
 
   function startPicking(next: Picking) {
     setSpot(null);
+    setShowMap(true);
     setPicking(next);
   }
 
@@ -79,16 +82,6 @@ export function PlacesPage() {
         layout="split"
         action={stop ? { label: 'Suggest a place', onClick: addIdea } : { label: 'Plan the route', onClick: () => { window.location.hash = '#plan'; } }}
       >
-        <section className="glass card map-card">
-          <TripMap stops={route} ideas={placed} everyone={everyone} focus={focus} onTap={tapMap} picking={picking !== null} spot={spot} onOpenIdea={setDetailsId} />
-          {picking && <MapHint text={`Tap where ${picking.item.name} is`} onCancel={() => setPicking(null)} />}
-          {spot && stop && (
-            <MapHint onCancel={() => setSpot(null)}>
-              <button className="btn primary" onClick={() => addHere(spot)}>Add a place here</button>
-            </MapHint>
-          )}
-        </section>
-
         <Card>
           {stop ? (
             <>
@@ -97,27 +90,41 @@ export function PlacesPage() {
                   <button key={item.id} className={`btn ${item.id === stop.id ? 'on' : ''}`} aria-pressed={item.id === stop.id} onClick={() => chooseStop(item.id)}>{item.name}</button>
                 ))}
               </div>
-              {unvoted.length > 0 && <button className="btn on" onClick={() => asMe(() => setVoting(true))}>Vote on {count(unvoted.length, 'place')}</button>}
-              <p className="sub">Tap the map to add a place there.</p>
+              <div className="tools">
+                {unvoted.length > 0 && <button className="btn" onClick={() => asMe(() => setVoting(true))}>Vote on {count(unvoted.length, 'place')}</button>}
+                <button className="btn phone-only" onClick={() => { setSpot(null); setShowMap(!showMap); }}>{showMap ? 'Show list' : 'Show map'}</button>
+              </div>
               {!positionOf(stop) && (
                 <div className="section">
                   <p className="sub">{stop.name} isn't on the map yet.</p>
                   <button className="btn" onClick={() => startPicking({ collection: 'stops', item: stop })}>Put it on the map</button>
                 </div>
               )}
-              {ideaKinds.map(({ value }) => <IdeaList key={value} stop={stop} kind={value} onOpen={(idea) => setDetailsId(idea.id)} />)}
+              <div className={`idea-lists ${showMap ? 'not-on-phone' : ''}`}>
+                {ideaKinds.map(({ value }) => <IdeaList key={value} stop={stop} kind={value} onOpen={(idea) => setDetailsId(idea.id)} />)}
+              </div>
             </>
           ) : (
             <p className="sub">Add your first destination on Plan. Then everyone can suggest places here.</p>
           )}
         </Card>
+        <section className={`glass card map-card places-map ${showMap ? '' : 'not-on-phone'}`}>
+          <TripMap stops={route} ideas={placed} everyone={everyone} focus={focus} onTap={tapMap} picking={picking !== null} spot={spot} onOpenIdea={setDetailsId} />
+          {picking && <MapHint text={`Tap where ${picking.item.name} is`} onCancel={() => setPicking(null)} />}
+          {spot && stop && (
+            <MapHint onCancel={() => setSpot(null)}>
+              <button className="btn primary" onClick={() => addHere(spot)}>Add a place here</button>
+            </MapHint>
+          )}
+          <p className="sub map-tip">Tap the map to add a place there.</p>
+        </section>
       </Screen>
 
       {detailsId && (
         <IdeaSheet
           ideaId={detailsId}
           onClose={() => setDetailsId('')}
-          onShow={({ lat, lng }) => { setDetailsId(''); setFocus({ at: [lat!, lng!], how: 'closeUp' }); }}
+          onShow={({ lat, lng }) => { setDetailsId(''); setSpot(null); setShowMap(true); setFocus({ at: [lat!, lng!], how: 'closeUp' }); }}
           onPlace={(item) => { setDetailsId(''); startPicking({ collection: 'ideas', item }); }}
         />
       )}

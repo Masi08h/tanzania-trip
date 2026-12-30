@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Card } from '../../components/Card';
-import { Choices } from '../../components/Choices';
 import { More } from '../../components/More';
 import { Screen } from '../../components/Screen';
 import { photoForPlace, photos } from '../../data/photos';
@@ -23,9 +22,6 @@ import { StopHeader } from './StopHeader';
 import { TripGrid } from './TripGrid';
 import { usePlanActions } from './usePlanActions';
 
-type View = 'list' | 'calendar';
-const views: { value: View; label: string }[] = [{ value: 'list', label: 'List' }, { value: 'calendar', label: 'Calendar' }];
-
 /** The whole trip, as a list or a calendar. Today opens during the trip, and the first day before it. */
 export function PlanPage() {
   const trip = useTrip();
@@ -33,7 +29,7 @@ export function PlanPage() {
   const now = localNow(new Date(useNow()));
   const stops = useEditor('stops', 'Destination');
   const actions = usePlanActions();
-  const [view, setView] = useState<View>('list');
+  const [view, setView] = useState<'list' | 'calendar'>('list');
   /** The day open in the calendar, or empty for the whole trip. */
   const [calendarDay, setCalendarDay] = useState('');
   /** undefined until someone opens or closes a day. */
@@ -57,20 +53,13 @@ export function PlanPage() {
         photo={photoForPlace(stopOn(trip, shownDay)?.name) ?? photos.sunrise}
         action={dates ? { label: 'Add a plan', onClick: () => actions.addPlan(shownDay) } : { label: 'Add a destination', onClick: () => stops.add() }}
       >
-        {hasSample(trip) && <SampleNote />}
-        <Card title="Our trip" aside={dates && <button className="btn" onClick={() => stops.add()}>Add a destination</button>}>
-          <p className="sub">
-            {dates
-              ? `${dateRange(dates.start, dates.end)}${daysToGo > 0 ? `. ${count(daysToGo, 'day')} until we leave.` : ''}`
-              : "No dates yet. Add the first place you'll stay."}
-          </p>
-          {dates && (
-            <>
+        <Card title={dates ? dateRange(dates.start, dates.end) : 'Our trip'} aside={daysToGo > 0 && <span className="sub">{count(daysToGo, 'day')} to go</span>}>
+          {dates ? (
+            <div className="tools">
               <button className="btn" onClick={() => setDrafting(true)}>Plan our days</button>
-              <Choices label="View" value={view} options={views} onChange={(next) => { setView(next); setCalendarDay(''); }} />
-              {view === 'list' && mealsMissing && <p className="sub legend"><span className="dot" /> Meals still to pick</p>}
-            </>
-          )}
+              <button className="btn" onClick={() => { setView(view === 'list' ? 'calendar' : 'list'); setCalendarDay(''); }}>{view === 'list' ? 'Show calendar' : 'Show list'}</button>
+            </div>
+          ) : <p className="sub">No dates yet. Add the first place you'll stay.</p>}
         </Card>
         {view === 'calendar' && dates && (
           <Card>
@@ -104,6 +93,13 @@ export function PlanPage() {
             )}
           </Card>
         ))}
+        {dates && view === 'list' && (
+          <Card>
+            {mealsMissing && <p className="sub legend"><span className="dot" /> Days with a meal still to pick</p>}
+            <div className="tools"><button className="btn" onClick={() => stops.add()}>Add a destination</button></div>
+          </Card>
+        )}
+        {hasSample(trip) && <SampleNote />}
       </Screen>
       {actions.dialogs}
       {drafting && <PlanDraft onClose={() => setDrafting(false)} />}

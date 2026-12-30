@@ -9,17 +9,22 @@ export function StopHeader({ stop, onEdit, onGluten }: { stop?: Stop; onEdit: ()
   if (!stop) return <h2 className="name">Nowhere to stay yet</h2>;
   const photo = photoForPlace(stop.name);
   return (
-    <div className="stop">
-      <span className="thumb" style={photo && { backgroundImage: `url(${photo.small})` }}>{!photo && <Icon name="mountain" />}</span>
-      <div className="stop-text">
-        <h2 className="name">{stop.name}</h2>
-        <div className="sub">
-          {stop.arrive ? `${dateRange(stop.arrive, stop.leave)}, ${count(daysBetween(stop.arrive, stop.leave), 'night')}` : 'Dates not set'}
+    <>
+      <div className="stop">
+        <span className="thumb" style={photo && { backgroundImage: `url(${photo.small})` }}>{!photo && <Icon name="mountain" />}</span>
+        <div className="stop-text">
+          <h2 className="name">{stop.name}</h2>
+          <div className="sub">
+            {stop.arrive ? `${dateRange(stop.arrive, stop.leave)}, ${count(daysBetween(stop.arrive, stop.leave), 'night')}` : 'Dates not set'}
+          </div>
+          {stop.note && <p>{stop.note}</p>}
         </div>
-        {stop.note && <p>{stop.note}</p>}
-        <button className="text-link" aria-label={`Update the gluten check for our stay in ${stop.name}`} onClick={onGluten}><span className="sub">Our stay: </span><GlutenLabel place={stop} /></button>
+        <button className="btn quiet" aria-label={`Edit ${stop.name}`} onClick={onEdit}>Edit</button>
       </div>
-      <button className="btn quiet" aria-label={`Edit ${stop.name}`} onClick={onEdit}>Edit</button>
-    </div>
+      <div className="section">
+        <span className="stay"><span className="sub">Our stay</span><GlutenLabel place={stop} /></span>
+        <button className="btn" aria-label={`Update the gluten check for our stay in ${stop.name}`} onClick={onGluten}>Update</button>
+      </div>
+    </>
   );
 }

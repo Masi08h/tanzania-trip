@@ -261,6 +261,11 @@ test('a kitchen only counts as confirmed once both things are ticked', async () 
   await act(async () => void store.put('ideas', idea));
   await user.click(screen.getByRole('checkbox', { name: 'Gluten-free only' }));
   expect(screen.queryByRole('button', { name: /^Spice cafe/ })).toBeNull();
+  await act(async () => void store.put('ideas', { ...idea, gluten: { level: 'food', by: '', date: '2027-01-01' } }));
+  const askFirst = within(screen.getByRole('heading', { name: 'Ask first' }).closest('section')!);
+  expect(askFirst.getByRole('button', { name: /^Spice cafe/ })).toBeTruthy();
+  expect(screen.getByText(/No kitchens confirmed yet/)).toBeTruthy();
+  await act(async () => void store.put('ideas', idea));
   await user.click(screen.getByRole('checkbox', { name: 'Gluten-free only' }));
 
   await user.click(screen.getByRole('button', { name: /^Spice cafe/ }));
@@ -308,7 +313,7 @@ test('plans our days from the votes, and one Undo removes it all', async () => {
 
 test('the calendar opens a day hour by hour, and adds a plan at the hour tapped', async () => {
   const { user, store } = open('plan');
-  await user.click(button('Calendar'));
+  await user.click(button('Show calendar'));
   await user.click(screen.getByRole('button', { name: /^Saturday 29 May\. Arusha/ }));
   await user.click(button('Add a plan at 09:00'));
   await type('What are we doing?', 'Market');
@@ -338,4 +343,27 @@ test('Now appears from the day before we leave, and shows what is next', async (
   await user.click(button('Ana'));
   expect(next.getByText('Going: nobody. Not coming: Ana.')).toBeTruthy();
   expect(button('Pick dinner')).toBeTruthy();
+});
+
+test('the calendar warns about a meal whose kitchen nobody has confirmed', async () => {
+  const { user, store } = open('plan');
+  await act(async () => void store.put('meals', { id: '2027-05-29:dinner', date: '2027-05-29', slot: 'dinner', title: 'Night market', ideaId: '', chosenBy: '' }));
+  await user.click(button('Show calendar'));
+  await user.click(screen.getByRole('button', { name: /^Saturday 29 May.*Kitchen not confirmed for gluten/ }));
+  expect(screen.getByRole('button', { name: /Night market.*Kitchen not confirmed/ })).toBeTruthy();
+});
+
+test('Now shows directions to what is next, and only what comes after it below', async () => {
+  vi.useFakeTimers({ now: new Date(2027, 5, 4, 15), toFake: ['Date'] });
+  const { store } = open('');
+  await act(async () => {
+    store.put('ideas', { ...idea, stopId: 's3', kind: 'todo', name: 'Dhow sail', lat: -6.1, lng: 39.2 });
+    store.put('dayPlans', { id: 'd1', date: '2027-06-04', time: '16:30', title: 'Dhow sail', ideaId: 'i1' });
+    store.put('dayPlans', { id: 'd2', date: '2027-06-04', time: '09:00', title: 'Swim' });
+    store.put('dayPlans', { id: 'd3', date: '2027-06-04', time: '21:00', title: 'Stargazing' });
+  });
+  expect(screen.getByRole('link', { name: 'Directions' }).getAttribute('href')).toContain('destination=-6.1,39.2');
+  expect(screen.getAllByText('Dhow sail')).toHaveLength(1);
+  expect(screen.queryByText('Swim')).toBeNull();
+  expect(screen.getByText('Stargazing')).toBeTruthy();
 });

@@ -7,7 +7,7 @@ interface ScreenProps {
   title: string;
   photo: Photo;
   /** The page's one main button: above the tabs on a phone, beside the title on a computer. */
-  action: { label: string; onClick: () => void };
+  action: { label: string; onClick: () => void } | { label: string; href: string };
   /** How panels sit on a computer. 'split' is a wide and a narrow column, 'grid' is equal columns. */
   layout?: 'single' | 'split' | 'grid';
   children: ReactNode;
@@ -24,7 +24,9 @@ export function Screen({ title, photo, action, layout = 'single', children }: Sc
         <div className={`panels ${layout}`}>{children}</div>
         <footer className="glass credit">Photo: {photo.alt}. {photo.credit}</footer>
       </div>
-      <button className="btn primary" onClick={action.onClick}>{action.label}</button>
+      {'href' in action
+        ? <a className="btn primary" href={action.href} target="_blank" rel="noreferrer">{action.label}</a>
+        : <button className="btn primary" onClick={action.onClick}>{action.label}</button>}
     </main>
   );
 }

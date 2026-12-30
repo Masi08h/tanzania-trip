@@ -14,6 +14,8 @@
   --line: rgba(0, 0, 0, .12);
   --btn: rgba(0, 0, 0, .05);
   --btn-line: rgba(0, 0, 0, .16);
+  --picked: color-mix(in srgb, var(--accent) 16%, #fff);
+  --on-picked: color-mix(in srgb, var(--accent) 80%, #000);
 
   /* Corners. A shape inside another uses the outer radius minus the gap, so the curves run parallel. */
   --r-sheet: 26px;

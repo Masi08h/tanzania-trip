@@ -56,7 +56,7 @@ test("'Love it' counts double, and old votes count as love", () => {
   const votes = [{ ...vote('Market', 'a'), choice: 'ok' as const }, { ...vote('Market', 'b'), choice: 'ok' as const }, vote('Cafe', 'a')];
   const [first, second] = rankedIdeas({ ...trip, votes }, 's3', 'food');
   expect([first.name, first.score, second.name, second.score]).toEqual(['Market', 2, 'Cafe', 2]);
-  expect(voteSummary(withVotes({ ...trip, votes: [votes[0], vote('Market', 'b')] }, trip.ideas[0]))).toBe('Ben loves it. Ana is happy to.');
+  expect(voteSummary(withVotes({ ...trip, votes: [votes[0], vote('Market', 'b')] }, trip.ideas[0]))).toBe('Ben loves it. Ana is happy to go.');
 });
 
 test('changing an answer leaves only the new one', () => {
