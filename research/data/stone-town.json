@@ -3,7 +3,7 @@
  "title": "Stone Town",
  "covers": "Stone Town, the islands off it, and the middle of Zanzibar",
  "state": "working",
- "now": "Checked four Stone Town restaurants, kept four",
+ "now": "Saved the cathedral and Darajani market. Round over, out of web calls",
  "areas": [
   {
    "name": "Stone Town",
@@ -13,7 +13,23 @@
     "zanzibar city",
     "zanzibar"
    ],
-   "state": "todo"
+   "state": "working",
+   "about": "The old stone quarter of Zanzibar City, visited for its history, music, food and lanes.",
+   "tips": [
+    "March to May is the main rainy season and lanes can flood briefly; June starts the dry season.",
+    "Dress modestly, and watch bags and phones in crowds and after dark."
+   ],
+   "sources": [
+    {
+     "url": "https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do",
+     "shows": "rain season and safety",
+     "date": "2026"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "official safety and dress advice"
+    }
+   ]
   },
   {
    "name": "Islands off Stone Town",
@@ -24,7 +40,7 @@
     "bawe",
     "nakupenda"
    ],
-   "state": "todo"
+   "state": "working"
   },
   {
    "name": "Central Zanzibar",
@@ -33,18 +49,382 @@
     "mangapwani",
     "kizimbani"
    ],
-   "state": "todo"
+   "state": "working"
   }
  ],
- "places": [],
- "leftOut": [],
+ "places": [
+  {
+   "name": "Dhow Countries Music Academy",
+   "area": "Stone Town",
+   "kind": "todo",
+   "icon": "todo",
+   "what": "Music school for taarab and other Indian Ocean styles that has put on evening concerts.",
+   "why": "The chance to hear local musicians and students up close. Highly rated, though the reviews seen are old.",
+   "mayJune": "Ask ahead whether concerts are running on your dates.",
+   "price": "About US$7 in an older review",
+   "hours": "Office: Monday to Friday 9 am to 5 pm, Saturday 9 am to 3 pm. Concerts have been around 8 pm.",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.163089,
+    39.189474
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.7,
+    "count": 73,
+    "where": "Tripadvisor, shown on Wanderlog"
+   },
+   "sure": [
+    "Rated 4.7 on Tripadvisor (73) and 4.6 on Google (35)",
+    "Listed without a closed tag in a list updated September 2026",
+    "Address given as the Culture Musical Club building"
+   ],
+   "unsure": [
+    "Whether concerts run now, and on which nights",
+    "The newest review seen is from December 2022 and was poor",
+    "Concert price is from an older review"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/place/details/238659",
+     "shows": "ratings, hours, position, reviews",
+     "date": "2022-12"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/134957",
+     "shows": "still listed, concerts around 8 pm",
+     "date": "2026-09"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Lukmaan Restaurant",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "food",
+   "what": "Busy local eatery where you pick Zanzibari dishes at the counter: biryani, coconut curries, fried fish and grilled skewers.",
+   "why": "Very large numbers of visitor ratings, and they are good on two review sites. Guides call it cheap and filling.",
+   "mayJune": "No May or June closure found. Rain seating was not checked.",
+   "price": "Cheap; no figures found",
+   "splurge": false,
+   "hours": "8 am to 10 pm, per a tour company's guide",
+   "at": [
+    -6.1705,
+    39.1951
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.2,
+    "count": 5753,
+    "where": "Google, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "One gluten-free travel guide says it has several gluten-free options. Lonely Planet says fresh naan is served, so wheat flour is on the premises. Nothing found on how cross-contact is handled.",
+    "source": "https://globallysauced.com/gluten-free-zanzibar/"
+   },
+   "sure": [
+    "By the Mkunazini baobab tree, New Mkunazini Road",
+    "Rated 4.2 on Google (5,753) and 4.1 on Tripadvisor (1,486), seen October 2026",
+    "Listed as operating in a guide revised May 2026"
+   ],
+   "unsure": [
+    "Hours come from one source",
+    "No prices found",
+    "Map point is worked out from a Plus Code on the listing; check it on a map"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/34692/",
+     "shows": "ratings and address",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://altezzatravel.com/articles/restaurants-in-zanzibar",
+     "shows": "food, hours, address",
+     "date": "2026-05"
+    },
+    {
+     "url": "https://www.lonelyplanet.com/pois/1501073",
+     "shows": "counter service and dishes, including naan"
+    },
+    {
+     "url": "https://globallysauced.com/gluten-free-zanzibar/",
+     "shows": "gluten-free note",
+     "date": "2026-03"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Beach House Zanzibar",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant on Shangani Street in the old town's waterfront quarter.",
+   "why": "Well rated on two review sites, and the one Stone Town place where a gluten-free guide reports labelled options and trained staff.",
+   "mayJune": "No May or June closure found. Check how much seating is under cover.",
+   "price": "Not found",
+   "splurge": false,
+   "hours": "Not found",
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 1689,
+    "where": "Google, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "A March 2026 gluten-free guide says options are clearly labelled and staff are trained. This is one source, so ask about fryers and flour before ordering.",
+    "source": "https://globallysauced.com/gluten-free-zanzibar/"
+   },
+   "sure": [
+    "Shangani Street",
+    "Rated 4.4 on Google (1,689) and 4.5 on Tripadvisor (904), seen October 2026",
+    "Named in a gluten-free guide published March 2026"
+   ],
+   "unsure": [
+    "Gluten handling rests on one guide",
+    "Menu, prices and hours not checked",
+    "Map point marks the neighbourhood only and did not come from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/34692/",
+     "shows": "ratings and address",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://globallysauced.com/gluten-free-zanzibar/",
+     "shows": "gluten-free options and staff training",
+     "date": "2026-03"
+    }
+   ],
+   "at": [
+    -6.162,
+    39.187
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "6 Degrees South",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "food",
+   "what": "Waterfront restaurant at Shangani serving Zanzibari dishes with a modern turn, plus burgers and steaks.",
+   "why": "Consistently well rated across a large number of reviews, in a sea-front setting.",
+   "mayJune": "No May or June closure found.",
+   "price": "Higher than local eateries; no figures found",
+   "splurge": true,
+   "hours": "Noon to midnight",
+   "best": [
+    "evening"
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.3,
+    "count": 2028,
+    "where": "Google, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found."
+   },
+   "sure": [
+    "Plot 60, Shangani waterfront",
+    "Rated 4.3 on Google (2,028) and 4.3 on Tripadvisor (1,764), seen October 2026",
+    "Listed in a guide revised May 2026"
+   ],
+   "unsure": [
+    "Hours come from one source",
+    "No prices found",
+    "Map point marks the neighbourhood only and did not come from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/34692/",
+     "shows": "ratings and address",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://altezzatravel.com/articles/restaurants-in-zanzibar",
+     "shows": "menu style, hours",
+     "date": "2026-05"
+    }
+   ],
+   "at": [
+    -6.162,
+    39.187
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Taarab Restaurant",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "food",
+   "what": "Zanzibari and Arabic food at the Spice Tree Hotel in Shangani, with live taarab music.",
+   "why": "Dinner and the island's own music in one sitting, with good ratings.",
+   "mayJune": "No May or June closure found. Ask which nights have musicians.",
+   "price": "Not found",
+   "splurge": false,
+   "hours": "7 am to 10:30 pm, per a tour company's guide",
+   "best": [
+    "evening"
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 811,
+    "where": "Tripadvisor, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found."
+   },
+   "sure": [
+    "Rated 4.5 on Tripadvisor (811) and 4.2 on Google (201), seen October 2026",
+    "A guide revised May 2026 lists it with live taarab"
+   ],
+   "unsure": [
+    "Which nights and times there is music",
+    "Prices not found",
+    "Map point is worked out from a Plus Code on the listing; check it on a map"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/34692/",
+     "shows": "ratings",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://altezzatravel.com/articles/restaurants-in-zanzibar",
+     "shows": "address, hours, live music",
+     "date": "2026-05"
+    }
+   ],
+   "at": [
+    -6.1628,
+    39.1869
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Former slave market and Anglican Cathedral",
+   "area": "Stone Town",
+   "kind": "todo",
+   "icon": "info",
+   "what": "The cathedral built on the old slave market site, with holding chambers below that you can visit and an exhibition.",
+   "why": "The most important history stop in town, well rated by many visitors.",
+   "mayJune": "A good choice for a wet day in part, though walking there is outdoors.",
+   "price": "Not found",
+   "hours": "Not found",
+   "rough": true,
+   "rating": {
+    "score": 4.3,
+    "count": 771,
+    "where": "Tripadvisor (guided tour listing), shown on Wanderlog"
+   },
+   "caution": "Dress modestly. The subject is heavy.",
+   "sure": [
+    "Mkunazini Street",
+    "Guided tour listing rated 4.3 on Tripadvisor (771) and 4.4 on Google (532), seen October 2026",
+    "The chambers are visited with the cathedral, per a 2026 guide"
+   ],
+   "unsure": [
+    "Entry price and opening hours",
+    "Ratings are for a guided tour of about 3 hours that also walks the town",
+    "Map point marks the neighbourhood only and did not come from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/143952",
+     "shows": "ratings and address",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do",
+     "shows": "what you see",
+     "date": "2026"
+    }
+   ],
+   "at": [
+    -6.163,
+    39.192
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Darajani Market",
+   "area": "Stone Town",
+   "kind": "todo",
+   "icon": "shop",
+   "what": "The town's everyday market for fish, produce and spices.",
+   "why": "A real local market rather than a souvenir strip, with many visitor ratings.",
+   "mayJune": "Expect wet, muddy going after rain.",
+   "price": "Free to walk through",
+   "hours": "Not found",
+   "best": [
+    "morning"
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.2,
+    "count": 2630,
+    "where": "Google, shown on Wanderlog"
+   },
+   "caution": "Crowded: keep valuables out of reach.",
+   "sure": [
+    "Darajani Street",
+    "Rated 4.2 on Google (2,630), seen September 2026"
+   ],
+   "unsure": [
+    "Hours",
+    "Whether building work affects any part of it",
+    "Map point marks the neighbourhood only and did not come from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/134957",
+     "shows": "rating, address, what is sold",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do",
+     "shows": "busy market; crowd safety",
+     "date": "2026"
+    }
+   ],
+   "at": [
+    -6.162,
+    39.193
+   ],
+   "checked": "2026-12-30"
+  }
+ ],
+ "leftOut": [
+  {
+   "name": "Old Fort",
+   "area": "Stone Town",
+   "why": "Listed as temporarily closed in September and October 2026. One 2026 guide still says entry is free, so check again before the trip."
+  },
+  {
+   "name": "Sultan's Palace Museum (Beit al-Sahel)",
+   "area": "Stone Town",
+   "why": "Listed as temporarily closed in October 2026"
+  },
+  {
+   "name": "House of Wonders",
+   "area": "Stone Town",
+   "why": "Partly collapsed in 2020; a 2026 guide says you can only see the outside"
+  }
+ ],
  "recheck": [
   "Emerson on Hurumzi Tea House",
-  "Lukmaan Restaurant",
-  "Beach House Zanzibar",
-  "Taarab Restaurant",
   "Forodhani night market",
-  "6 Degrees South",
   "Jozani Chwaka Bay National Park",
   "Prison Island (Changuu)",
   "Spice farm tour",
@@ -52,5 +432,15 @@
   "Stone Town walking tour",
   "Sunset dhow cruise"
  ],
- "next": []
+ "next": [
+  "Jozani: add a second, non-seller source and recent ratings. So far only a tour company guide (May 2026): daily 7:30 to 5, about US$10 with guide",
+  "Spice farm: find a well rated named farm, price and gluten handling at the farm lunch",
+  "Prison Island and Nakupenda: recent reviews, prices, May boat cancellations, tortoise handling",
+  "Chumbe: the official site's 2024 notice said closed April and May, open from June; confirm for 2027 and get reviews and day price",
+  "Forodhani night market: recent celiac reports and visitor ratings. A March 2026 gluten guide warns of shared frying oil and wheat batter and Zanzibar pizza",
+  "Emerson on Hurumzi rooftop dinner: second source and price",
+  "Sunset dhow cruise and guided walking tour: a named, rated operator",
+  "Gluten leads: The Secret Garden and Firefly (named by one guide)",
+  "Not yet checked: Princess Salme Museum, Peace Memorial Museum, cooking classes, Kidichi baths, Mangapwani, sandbanks, ZIFF dates"
+ ]
 }

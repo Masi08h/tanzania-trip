@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:11 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:12 PM (Mountain time). Refresh this page to see what has changed.
 
 ## What is happening now
 
@@ -10,18 +10,31 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 |---|---|---|---|---|---|---|
 | [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | **Working** | Kept two Arusha restaurants; noted what to check next | 2 | 0 | 0 | 0 of 4 |
 | [Northern parks](northern-parks.md) | Waiting | Round finished: two places kept, most areas still to check | 0 | 2 | 4 | 0 of 6 |
-| [Stone Town](stone-town.md) | **Working** | Checked four Stone Town restaurants, kept four | 0 | 0 | 0 | 0 of 3 |
-| [Zanzibar's beaches](zanzibar-beaches.md) | **Working** | Got tides and seasons by coast. Now checking Paje, Jambiani, Kuza Cave and The Rock | 0 | 0 | 0 | 0 of 6 |
-| [Dar es Salaam and the coast near it](dar-coast.md) | **Working** | Moving to the coast: reading pages on Dar, Bagamoyo, Pangani and Saadani | 0 | 0 | 4 | 0 of 5 |
+| [Stone Town](stone-town.md) | **Working** | Saved the cathedral and Darajani market. Round over, out of web calls | 4 | 3 | 3 | 0 of 3 |
+| [Zanzibar's beaches](zanzibar-beaches.md) | **Working** | Corrected one cafe note; round finished with 7 places saved | 7 | 0 | 11 | 0 of 6 |
+| [Dar es Salaam and the coast near it](dar-coast.md) | **Working** | Kept six places: Usambara walks and forest, plus Ushongo beach and Maziwe island. Round over | 1 | 5 | 16 | 0 of 5 |
 | [Southern parks](southern-parks.md) | **Working** | Added Ruaha for June; web calls used up for this round | 1 | 1 | 5 | 0 of 6 |
-| [Mafia, Pemba and Kilwa](islands-south.md) | Waiting | First round done: 2 places kept, more checking needed | 0 | 2 | 6 | 0 of 4 |
-| [The west and Lake Victoria](west-lake-victoria.md) | **Working** | Round over: season and access notes saved; no place confirmed by recent reviews yet | 0 | 0 | 8 | 0 of 6 |
-| **All of Tanzania** | | | **3** | **5** | **27** | |
+| [Mafia, Pemba and Kilwa](islands-south.md) | **Working** | Now checking places to eat on Mafia and in Kilwa, and map positions for the ruins | 0 | 2 | 6 | 0 of 4 |
+| [The west and Lake Victoria](west-lake-victoria.md) | **Working** | Mahale chimp trek passes: recent reviews on two sites | 0 | 0 | 8 | 0 of 6 |
+| **All of Tanzania** | | | **15** | **13** | **53** | |
 
 **Coordinator:** All eight agents are running. I'm building the tool that finds free photos.
 
 ## Latest activity
 
+- Wed 30 Dec, 5:12 PM · **Mafia, Pemba and Kilwa** · Now checking places to eat on Mafia and in Kilwa, and map positions for the ruins
+- Wed 30 Dec, 5:12 PM · **The west and Lake Victoria** · Mahale chimp trek passes: recent reviews on two sites
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Corrected one cafe note; round finished with 7 places saved (1 saved)
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Round finished: 7 places kept, 11 left out, notes saved on what to check next
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Saved 7 restaurants; four promising places still need a second source (7 saved)
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Adding map positions to the restaurants and setting aside four places with only one source
+- Wed 30 Dec, 5:11 PM · **Mafia, Pemba and Kilwa** · Looking for recent visitor reports on Chole, turtle hatching, Misali and Ngezi
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Kept six places: Usambara walks and forest, plus Ushongo beach and Maziwe island. Round over (6 saved)
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Saved the cathedral and Darajani market. Round over, out of web calls (2 saved)
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Saved four Stone Town restaurants with rough map points (4 saved)
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Saved the coast notes and 11 places; a few need a second source
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Web budget for this round nearly used. Writing up the coasts and the places that passed
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Added cathedral, Darajani market and music academy; Old Fort and palace museum listed as closed. Out of web calls (1 saved)
 - Wed 30 Dec, 5:11 PM · **Stone Town** · Checked four Stone Town restaurants, kept four
 - Wed 30 Dec, 5:11 PM · **Northern parks** · Noted what is still thin about the balloon flight (1 saved)
 - Wed 30 Dec, 5:10 PM · **Northern parks** · Added the Ngorongoro crater drive; four unconfirmed Serengeti stops set aside; web calls used up for this round (1 saved)
@@ -49,13 +62,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:09 PM · **Mafia, Pemba and Kilwa** · Reading Mafia reviews and lodge pages for June snorkelling and Chole walks
 - Wed 30 Dec, 5:09 PM · **Northern parks** · Checking what May and June are like in the Serengeti, and the five places to recheck
 - Wed 30 Dec, 5:09 PM · **Southern parks** · Searching for when Nyerere, Mikumi, Udzungwa and Ruaha are open in May and June, and checking Canada's travel advice
-- Wed 30 Dec, 5:09 PM · **Coordinator** · All eight agents are running. I'm building the tool that finds free photos.
-- Wed 30 Dec, 5:08 PM · **Stone Town** · Checking the old places: night market, rooftop dinners and Stone Town restaurants, plus gluten findings
-- Wed 30 Dec, 5:08 PM · **Zanzibar's beaches** · Looking up what May and June are like on each coast: rain, seaweed, tides and closures
-- Wed 30 Dec, 5:08 PM · **Mafia, Pemba and Kilwa** · Checking what on Mafia stays open in May and June, plus whale shark and turtle seasons
-- Wed 30 Dec, 5:08 PM · **Dar es Salaam and the coast near it** · Looking up Usambara hikes around Lushoto and Mambo, and Amani forest
-- Wed 30 Dec, 5:08 PM · **Arusha and Kilimanjaro** · Rechecking the Arusha restaurants and the walks and canoeing in Arusha National Park
-- Wed 30 Dec, 5:06 PM · **Coordinator** · Set up this folder and the rules. The eight agents start next.
 
 Everything since the start is in the [full activity log](activity.md).
 

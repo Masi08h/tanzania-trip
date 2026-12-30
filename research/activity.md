@@ -2,6 +2,19 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:12 PM · **Mafia, Pemba and Kilwa** · Now checking places to eat on Mafia and in Kilwa, and map positions for the ruins
+- Wed 30 Dec, 5:12 PM · **The west and Lake Victoria** · Mahale chimp trek passes: recent reviews on two sites
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Corrected one cafe note; round finished with 7 places saved (1 saved)
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Round finished: 7 places kept, 11 left out, notes saved on what to check next
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Saved 7 restaurants; four promising places still need a second source (7 saved)
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Adding map positions to the restaurants and setting aside four places with only one source
+- Wed 30 Dec, 5:11 PM · **Mafia, Pemba and Kilwa** · Looking for recent visitor reports on Chole, turtle hatching, Misali and Ngezi
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Kept six places: Usambara walks and forest, plus Ushongo beach and Maziwe island. Round over (6 saved)
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Saved the cathedral and Darajani market. Round over, out of web calls (2 saved)
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Saved four Stone Town restaurants with rough map points (4 saved)
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Saved the coast notes and 11 places; a few need a second source
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Web budget for this round nearly used. Writing up the coasts and the places that passed
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Added cathedral, Darajani market and music academy; Old Fort and palace museum listed as closed. Out of web calls (1 saved)
 - Wed 30 Dec, 5:11 PM · **Stone Town** · Checked four Stone Town restaurants, kept four
 - Wed 30 Dec, 5:11 PM · **Northern parks** · Noted what is still thin about the balloon flight (1 saved)
 - Wed 30 Dec, 5:10 PM · **Northern parks** · Added the Ngorongoro crater drive; four unconfirmed Serengeti stops set aside; web calls used up for this round (1 saved)
