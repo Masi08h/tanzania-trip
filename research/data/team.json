@@ -95,5 +95,10 @@
   "title": "Area introductions",
   "boss": "places-manager",
   "state": "finished"
+ },
+ "photo-picker": {
+  "title": "Photo picker",
+  "boss": "photos-manager",
+  "state": "working"
  }
 }

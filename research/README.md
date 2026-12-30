@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:46 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:47 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -27,6 +27,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
   - **Photos** (waiting)
     - **Photo finder** (working)
     - **Website finder** (finished)
+    - **Photo picker** (working)
   - **App** (working)
 
 ## What is happening now
@@ -47,6 +48,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Wed 30 Dec, 5:47 PM · **Photos** · Split the photo work between a finder and a picker. Listing and downloading have separate limits, so both can run at once
 - Wed 30 Dec, 5:46 PM · **Coordinator** · Restarted the App and Photos people after an interruption. The session stopped for a moment. Everything was saved, so they carry on where they were
 - Wed 30 Dec, 5:44 PM · **App** · Writing the script that turns the research into the app's places. Then the research is the only place anyone types this, and the app can't drift from it
 - Wed 30 Dec, 5:43 PM · **Photo finder** · Listing free photo categories on Wikimedia Commons. Parks, Stone Town and beaches first
@@ -86,7 +88,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:36 PM · **Checks** · Tidied a pin note and two gluten entries. Each claim should link its source and not read as safe
 - Wed 30 Dec, 5:36 PM · **Checks** · Tidied gluten notes and two exact map pins. Notes should not claim more than their sources
 - Wed 30 Dec, 5:36 PM · **Checks** · Marked George's Tavern not safe for gluten. An earlier check found a 2019 report of flour beside the gluten-free pizza
-- Wed 30 Dec, 5:36 PM · **Checks** · Spot-checking what the three checkers changed. Every change should match what its source can show
 
 Everything since the start is in the [full activity log](activity.md).
 
