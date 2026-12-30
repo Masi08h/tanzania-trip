@@ -210,7 +210,7 @@ Waterfront cafe-restaurant on Shangani Street.
 
 Italian restaurant and pizzeria on Benjamin Mkapa Road.
 
-- **Why it made the list:** Scores 4.4 on Google from 972 reviews and is listed as having gluten-free options.
+- **Why it made the list:** Scores 4.4 on Google from 972 reviews.
 - **May and June:** No May or June closure found.
 - **Careful:** A pizzeria: ask about flour in the kitchen and oven before ordering.
 - **Price:** Not found

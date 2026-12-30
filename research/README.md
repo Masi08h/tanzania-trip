@@ -16,7 +16,10 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
     - **Southern parks** (finished)
     - **Mafia, Pemba and Kilwa** (finished)
     - **The west** (finished)
-  - **Checks** (working)
+  - **Checks** (waiting)
+    - **Gluten sources** (working)
+    - **Map positions** (working)
+    - **Fact checking** (working)
   - **Photos** (waiting)
     - **Photo finder** (working)
     - **Website finder** (working)
@@ -40,6 +43,8 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Wed 30 Dec, 5:32 PM · **Checks** · Fixed the gluten notes and wrote orders for three checkers. A listing tag is not proof. Next: check sources, map positions and May and June facts
+- Wed 30 Dec, 5:32 PM · **Stone Town** · Made gluten notes say only what their source shows
 - Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Made gluten notes say only what their source shows
 - Wed 30 Dec, 5:32 PM · **Photos** · Wrote orders for a photo finder and a website finder. Two workers are enough, since photos must be fetched one at a time
 - Wed 30 Dec, 5:32 PM · **Dar es Salaam and the coast near it** · Made gluten notes say only what their source shows
@@ -78,8 +83,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:24 PM · **Coordinator** · Stopping in the south too. Its last round found one great hike and three cafes. What's left there is hard to confirm and far off most routes
 - Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Added three more gluten-free listings and a dated Materuni review
 - Wed 30 Dec, 5:24 PM · **Zanzibar's beaches** · Round 3 done: gluten-free listings added; May closures still to check
-- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Added seven places that list gluten-free food, including Rivertrees
-- Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Added Amboni caves and Tanga town; noted coast eateries still to check
 
 Everything since the start is in the [full activity log](activity.md).
 

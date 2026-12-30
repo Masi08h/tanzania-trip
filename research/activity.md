@@ -2,6 +2,8 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:32 PM · **Checks** · Fixed the gluten notes and wrote orders for three checkers. A listing tag is not proof. Next: check sources, map positions and May and June facts
+- Wed 30 Dec, 5:32 PM · **Stone Town** · Made gluten notes say only what their source shows
 - Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Made gluten notes say only what their source shows
 - Wed 30 Dec, 5:32 PM · **Photos** · Wrote orders for a photo finder and a website finder. Two workers are enough, since photos must be fetched one at a time
 - Wed 30 Dec, 5:32 PM · **Dar es Salaam and the coast near it** · Made gluten notes say only what their source shows

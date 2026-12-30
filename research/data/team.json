@@ -7,7 +7,7 @@
  "checks-manager": {
   "title": "Checks",
   "boss": "coordinator",
-  "state": "working"
+  "state": "waiting"
  },
  "photos-manager": {
   "title": "Photos",
@@ -59,6 +59,21 @@
  "website-finder": {
   "title": "Website finder",
   "boss": "photos-manager",
+  "state": "working"
+ },
+ "gluten-checker": {
+  "title": "Gluten sources",
+  "boss": "checks-manager",
+  "state": "working"
+ },
+ "pin-checker": {
+  "title": "Map positions",
+  "boss": "checks-manager",
+  "state": "working"
+ },
+ "fact-checker": {
+  "title": "Fact checking",
+  "boss": "checks-manager",
   "state": "working"
  }
 }
