@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:52 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:54 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -48,6 +48,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Wed 30 Dec, 5:54 PM · **App** · The app now runs on all 172 places, and every test passes. Next come the cards, the details and the map, which were built for 27 places
 - Wed 30 Dec, 5:52 PM · **Photo finder** · Writing photo shortlists for the picker. A second worker now downloads and crops
 - Wed 30 Dec, 5:50 PM · **Coordinator** · Put version 1.8.0 of the app live. It was tested and waiting. The new places follow once the App team finishes
 - Wed 30 Dec, 5:50 PM · **Stone Town** · Moved the dhow cruise's start time here from the app. These were typed in the app itself, and now the research is the only place facts are kept
@@ -87,7 +88,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:37 PM · **Near misses** · Added Tengeru walks and Ndoro waterfall. Both pass the new bar for things to do
 - Wed 30 Dec, 5:37 PM · **Mainland facts** · Looking for official park fee lists. Crater, Tarangire and western Serengeti fees rest on one safari company
 - Wed 30 Dec, 5:37 PM · **Zanzibar facts** · Looking for what shuts in Zanzibar in May. Long rains may close bars, restaurants and boat trips
-- Wed 30 Dec, 5:37 PM · **Mainland facts** · Reading mainland places before checking. Need to know what is already recorded
 
 Everything since the start is in the [full activity log](activity.md).
 

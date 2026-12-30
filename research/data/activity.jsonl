@@ -599,3 +599,4 @@
 {"at": "2026-12-30T17:50:15-06:00", "who": "stone-town", "text": "Moved the dhow cruise's start time here from the app", "why": "These were typed in the app itself, and now the research is the only place facts are kept"}
 {"at": "2026-12-30T17:50:45-06:00", "who": "coordinator", "text": "Put version 1.8.0 of the app live", "why": "It was tested and waiting. The new places follow once the App team finishes"}
 {"at": "2026-12-30T17:52:44-06:00", "who": "photo-finder", "text": "Writing photo shortlists for the picker", "why": "A second worker now downloads and crops"}
+{"at": "2026-12-30T17:54:41-06:00", "who": "app-manager", "text": "The app now runs on all 172 places, and every test passes", "why": "Next come the cards, the details and the map, which were built for 27 places"}
