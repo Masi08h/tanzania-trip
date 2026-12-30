@@ -482,14 +482,8 @@
 {"at": "2026-12-30T17:31:35-06:00", "who": "checks-manager", "text": "Looking through all saved places for weak spots", "why": "Gluten notes, rough positions and one-source facts come first"}
 {"at": "2026-12-30T17:31:47-06:00", "who": "app-manager", "text": "Reading the app's code for places, map pins and offline use", "why": "Six times more places are coming, so I need to know which parts that touches"}
 {"at": "2026-12-30T17:32:03-06:00", "who": "photos-manager", "text": "Matching every place to free photo collections", "why": "So each of the saved places can get a preview picture"}
-{"at": "2026-12-30T17:32:06-06:00", "who": "arusha-kilimanjaro", "text": "Made gluten notes say only what their source shows"}
-{"at": "2026-12-30T17:32:06-06:00", "who": "northern-parks", "text": "Made gluten notes say only what their source shows"}
-{"at": "2026-12-30T17:32:07-06:00", "who": "stone-town", "text": "Made gluten notes say only what their source shows"}
-{"at": "2026-12-30T17:32:07-06:00", "who": "zanzibar-beaches", "text": "Made gluten notes say only what their source shows"}
-{"at": "2026-12-30T17:32:07-06:00", "who": "dar-coast", "text": "Made gluten notes say only what their source shows"}
+{"at": "2026-12-30T17:32:06-06:00", "who": "checks-manager", "text": "Made gluten notes say only what their source shows"}
 {"at": "2026-12-30T17:32:22-06:00", "who": "photos-manager", "text": "Wrote orders for a photo finder and a website finder", "why": "Two workers are enough, since photos must be fetched one at a time"}
-{"at": "2026-12-30T17:32:33-06:00", "who": "zanzibar-beaches", "text": "Made gluten notes say only what their source shows"}
-{"at": "2026-12-30T17:32:35-06:00", "who": "stone-town", "text": "Made gluten notes say only what their source shows"}
 {"at": "2026-12-30T17:32:36-06:00", "who": "checks-manager", "text": "Fixed the gluten notes and wrote orders for three checkers", "why": "A listing tag is not proof. Next: check sources, map positions and May and June facts"}
 {"at": "2026-12-30T17:32:37-06:00", "who": "zanzibar-beaches", "text": "Made vague reasons on the beach pages specific"}
 {"at": "2026-12-30T17:32:37-06:00", "who": "zanzibar-beaches", "text": "Tidied one reason"}
@@ -498,3 +492,24 @@
 {"at": "2026-12-30T17:32:37-06:00", "who": "southern-parks", "text": "Moved the Iringa hotel restaurant back to still checking"}
 {"at": "2026-12-30T17:32:37-06:00", "who": "west-lake-victoria", "text": "Closed the west"}
 {"at": "2026-12-30T17:32:38-06:00", "who": "places-manager", "text": "Wrote orders for two short checks: Stone Town and Mto wa Mbu", "why": "Prison Island and the village walk are the gaps visitors would notice"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "The Pillars Bar and Lounge", "why": "Guides disagree on whether it has a live band, and no regular night or score was found", "kind": "left"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "Coffee farm tour", "why": "No farm with a named host met the bar; the Materuni day already includes coffee making", "kind": "left"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "Tengeru Cultural Tourism Programme", "why": "Coffee and village walks, scored 4.4 from 93 reviews on a listing with no dates: just short of the bar", "kind": "left"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "Arusha Coffee Lodge", "why": "Coffee tour in one guide; no score or second recent source", "kind": "left"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "Marangu waterfalls and Chagga caves", "why": "No score or solid independent 2025 or 2026 guide found; one undated page puts entry near US$10 a sight", "kind": "left"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "Mbuyuni market", "why": "No dated review or score found", "kind": "left"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "Niyara", "why": "Review count and gluten details never confirmed", "kind": "left"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "Rachy's Cafe", "why": "No review count found", "kind": "left"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "Brubru Lodge", "why": "Rated only 3.5 on HappyCow", "kind": "left"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "Legendary Lodge", "why": "Gluten-free listing unverified and no score found", "kind": "left"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "The Kitchen Flavour", "why": "4.4 from 55 reviews is just short of the bar", "kind": "left"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "Via Via Cultural Cafe", "why": "Two 2026 guides single it out for live music; Thursday is the main night.", "kind": "kept"}
+{"at": "2026-12-30T17:32:44-06:00", "who": "arusha-kilimanjaro", "text": "Added Via Via for live music and closed off the open items"}
+{"at": "2026-12-30T17:33:29-06:00", "who": "coordinator", "text": "Started seven workers with their managers' orders", "why": "Photos, map positions, gluten notes and May and June facts can all be done at once"}
+{"at": "2026-12-30T17:33:29-06:00", "who": "coordinator", "text": "Asked Places to bring back the near misses", "why": "Coffee and village walks near Arusha were dropped for being seven reviews short, which is too strict"}
+{"at": "2026-12-30T17:33:32-06:00", "who": "northern-parks", "text": "Looking for a second source on the Mto wa Mbu walk", "why": "Travellers rate it, but one source is not enough"}
+{"at": "2026-12-30T17:33:32-06:00", "who": "pin-checker", "text": "Listing places with rough pins", "why": "To start with Stone Town"}
+{"at": "2026-12-30T17:33:33-06:00", "who": "photo-finder", "text": "Reading the photo list", "why": "Start of the photo job"}
+{"at": "2026-12-30T17:33:33-06:00", "who": "fact-checker", "text": "Picking the most visited places to check", "why": "A second source catches mistakes before the family plans around them"}
+{"at": "2026-12-30T17:33:35-06:00", "who": "stone-town", "text": "Checking Prison Island off Stone Town", "why": "Visitors expect it; need its score, fee, tortoise rules and boat safety"}
+{"at": "2026-12-30T17:33:40-06:00", "who": "gluten-checker", "text": "Opening the gluten guide for Stone Town", "why": "Every gluten note should match its source"}

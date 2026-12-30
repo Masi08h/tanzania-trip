@@ -2,16 +2,16 @@
  "id": "arusha-kilimanjaro",
  "title": "Arusha and Kilimanjaro",
  "covers": "Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro",
- "state": "working",
- "now": "Made gluten notes say only what their source shows",
+ "state": "waiting",
+ "now": "Added Via Via for live music and closed off the open items",
  "areas": [
   {
    "name": "Arusha",
    "words": [
     "arusha"
    ],
-   "state": "working",
-   "note": "Restaurants well covered; live music and a coffee farm are unsettled"
+   "state": "done",
+   "note": "Restaurants and live music covered; no coffee farm met the bar"
   },
   {
    "name": "Arusha National Park",
@@ -20,15 +20,16 @@
     "momella",
     "meru"
    ],
-   "state": "working"
+   "state": "done",
+   "note": "Walk and canoeing listed; May canoeing and fees unconfirmed"
   },
   {
    "name": "Moshi",
    "words": [
     "moshi"
    ],
-   "state": "working",
-   "note": "Restaurants well covered; a market is still unchecked"
+   "state": "done",
+   "note": "Restaurants well covered; no market met the bar"
   },
   {
    "name": "Kilimanjaro foothills",
@@ -39,7 +40,8 @@
     "materuni",
     "chala"
    ],
-   "state": "working"
+   "state": "done",
+   "note": "Materuni and Mandara Hut listed; Marangu day lacked proof"
   }
  ],
  "places": [
@@ -133,7 +135,8 @@
    "sure": [
     "Open: reviewed in November 2026",
     "A listing reports gluten-free options",
-    "A visitor in September 2024 said gluten-free diners were catered for"
+    "A visitor in September 2024 said gluten-free diners were catered for",
+    "A 2026 guide lists live bands, best on Friday and Saturday"
    ],
    "unsure": [
     "Opening time: one site says 10 am, another 11 am",
@@ -160,6 +163,11 @@
     {
      "url": "https://www.happycow.net/africa/tanzania/arusha/print",
      "shows": "hours and a lower rating",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://www.gnadesafaris.com/post/nightlife-in-arusha",
+     "shows": "live bands on Friday and Saturday",
      "date": "2026-10"
     }
    ],
@@ -1647,6 +1655,48 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Via Via Cultural Cafe",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "todo",
+   "what": "Cultural cafe beside the history museum in the old German fort, with live Tanzanian music.",
+   "why": "Two 2026 guides single it out for live music; Thursday is the main night.",
+   "mayJune": "No seasonal closure found. Evenings can be wet in May, so ask about covered seating.",
+   "price": "Not found",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -3.3696,
+    36.6961
+   ],
+   "rough": true,
+   "sure": [
+    "A guide checked in September 2026 gives Thursday as the main live music night",
+    "A second 2026 guide praises it and lists acoustic nights"
+   ],
+   "unsure": [
+    "Nights vary: one guide also lists acoustic music on Tuesdays",
+    "Thursday turns into a late dancing night",
+    "Start time and cover charge",
+    "Sources give Boma Road and Old Moshi Road; the pin is for the museum"
+   ],
+   "caution": "Arrange a taxi both ways after dark.",
+   "sources": [
+    {
+     "url": "https://thebeastofafrica.co.tz/guides/arusha-nightlife-bars/",
+     "shows": "Thursday live music and where it is",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://www.gnadesafaris.com/post/nightlife-in-arusha",
+     "shows": "praise and acoustic nights",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -1664,70 +1714,69 @@
    "name": "El Rancho",
    "area": "Moshi",
    "why": "Listed as temporarily closed"
-  }
- ],
- "recheck": [
-  "Arusha Coffee Lodge",
-  "Arusha National Park",
-  "Coffee farm tour"
- ],
- "next": [
-  "Find a gluten-free trip report that describes kitchens or fryers; listings only so far",
-  "Settle Via Via live music and a named coffee farm host",
-  "Marangu waterfalls and Chagga caves, Mbuyuni market in Moshi",
-  "Dated reviews for Lake Duluti and Arusha National Park",
-  "Map codes for restaurants still on rough pins"
- ],
- "maybe": [
-  {
-   "name": "Via Via Cultural Cafe",
-   "area": "Arusha",
-   "why": "A 2026 guide says live music on Thursdays; a second search found no 2026 proof or score"
   },
   {
    "name": "The Pillars Bar and Lounge",
    "area": "Arusha",
-   "why": "One guide lists a live band; no score seen"
+   "why": "Guides disagree on whether it has a live band, and no regular night or score was found"
   },
   {
    "name": "Coffee farm tour",
    "area": "Arusha",
-   "why": "Rough Guides suggests Burka estate; no score for it yet"
+   "why": "No farm with a named host met the bar; the Materuni day already includes coffee making"
+  },
+  {
+   "name": "Tengeru Cultural Tourism Programme",
+   "area": "Arusha",
+   "why": "Coffee and village walks, scored 4.4 from 93 reviews on a listing with no dates: just short of the bar"
   },
   {
    "name": "Arusha Coffee Lodge",
    "area": "Arusha",
-   "why": "Coffee tour in one guide; no score seen"
+   "why": "Coffee tour in one guide; no score or second recent source"
   },
   {
    "name": "Marangu waterfalls and Chagga caves",
    "area": "Kilimanjaro foothills",
-   "why": "Many tour sellers offer it; needs a score or an independent 2025 or 2026 guide"
+   "why": "No score or solid independent 2025 or 2026 guide found; one undated page puts entry near US$10 a sight"
+  },
+  {
+   "name": "Mbuyuni market",
+   "area": "Moshi",
+   "why": "No dated review or score found"
   },
   {
    "name": "Niyara",
    "area": "Arusha",
-   "why": "HappyCow rates it 5 on Njiro Road; review count and gluten not seen"
+   "why": "Review count and gluten details never confirmed"
   },
   {
    "name": "Rachy's Cafe",
    "area": "Arusha",
-   "why": "HappyCow tags it gluten-free and rates it 4; no review count"
+   "why": "No review count found"
   },
   {
    "name": "Brubru Lodge",
    "area": "Moshi",
-   "why": "HappyCow tags it gluten-free but rates it only 3.5; no count"
+   "why": "Rated only 3.5 on HappyCow"
   },
   {
    "name": "Legendary Lodge",
    "area": "Arusha",
-   "why": "Listed as gluten-free but unverified by Atly; no score seen"
+   "why": "Gluten-free listing unverified and no score found"
   },
   {
    "name": "The Kitchen Flavour",
    "area": "Moshi",
-   "why": "Lists gluten-free options, but 4.4 from 55 is just short of the bar"
+   "why": "4.4 from 55 reviews is just short of the bar"
   }
- ]
+ ],
+ "recheck": [
+  "Arusha National Park"
+ ],
+ "next": [
+  "Before booking, confirm Via Via's music night, and May canoeing at Lake Duluti and Arusha National Park",
+  "If more work is wanted: a dated score for the Marangu caves and waterfalls, and a gluten-free trip report about kitchens"
+ ],
+ "maybe": []
 }

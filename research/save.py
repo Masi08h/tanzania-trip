@@ -1,7 +1,8 @@
 """Keeps the research tidy: checks every place, writes the pages people read, and saves it all to GitHub.
 
   python3 research/save.py log  <who> "What I'm doing now" "The reason"      <who> is a section, or an id in data/team.json
-  python3 research/save.py add  <section> <file.json> "What I just finished"
+  python3 research/save.py add  <section> <file.json> "What I just finished" "The reason" <who>
+                                                   <who> only if it isn't the section's own researcher
   python3 research/save.py show <section>          What's saved so far, and what's left
   python3 research/save.py state <who> <state>     waiting, working, checking, finished or stopped
   python3 research/save.py join <id> <boss> "Job"  Adds someone to the team, under their boss
@@ -348,7 +349,7 @@ def owner(section, new):
             return other
 
 
-def add(section, path, text, why=''):
+def add(section, path, text, why='', by=''):
     data = load(section)
     new = json.loads(Path(path).read_text())
     if other := owner(section, new):
@@ -375,14 +376,18 @@ def add(section, path, text, why=''):
     data['recheck'] = [name for name in data.get('recheck', []) if key({'name': name}) not in done]
     if 'next' in new:
         data['next'] = new['next']
-    data['now'] = text
+    if not by:
+        data['now'] = text
     store(section, data)
     for kind, items in (('left', [item for item in data['leftOut'] if key(item) not in before['leftOut']]),
                         ('maybe', [item for item in data['maybe'] if key(item) not in before['maybe']]),
                         ('kept', [place for place in good if key(place) not in known])):
         for item in items:
-            note(section, item['name'], item['why'], kind)
-    note(section, text, why)
+            note(by or section, item['name'], item['why'], kind)
+    # The same change made to several sections is one step.
+    last = next((item for item in reversed(activity()) if 'kind' not in item), {})
+    if (last.get('who'), last.get('text')) != (by, text):
+        note(by or section, text, why)
     print(f"Saved {len(good)} places. {section} now has {len(data['places'])}, with {len(data['maybe'])} still being checked and {len(data['leftOut'])} left out.")
     for name, wrong in bad.items():
         print(f'NOT saved: {name}')
@@ -436,6 +441,8 @@ def main():
                 sys.exit(f"{who} isn't on the team. Use one of: {', '.join([COORDINATOR, *team()])}")
             note(who, text, *why[:1])
         elif command == 'add':
+            if len(args) > 4 and args[4] not in team():
+                sys.exit(f"{args[4]} isn't on the team. Use one of: {', '.join(team())}")
             add(*args)
         elif command == 'drop':
             drop(*args)

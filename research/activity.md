@@ -2,6 +2,27 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:33 PM · **Gluten sources** · Opening the gluten guide for Stone Town. Every gluten note should match its source
+- Wed 30 Dec, 5:33 PM · **Stone Town** · Checking Prison Island off Stone Town. Visitors expect it; need its score, fee, tortoise rules and boat safety
+- Wed 30 Dec, 5:33 PM · **Fact checking** · Picking the most visited places to check. A second source catches mistakes before the family plans around them
+- Wed 30 Dec, 5:33 PM · **Photo finder** · Reading the photo list. Start of the photo job
+- Wed 30 Dec, 5:33 PM · **Map positions** · Listing places with rough pins. To start with Stone Town
+- Wed 30 Dec, 5:33 PM · **Northern parks** · Looking for a second source on the Mto wa Mbu walk. Travellers rate it, but one source is not enough
+- Wed 30 Dec, 5:33 PM · **Coordinator** · Asked Places to bring back the near misses. Coffee and village walks near Arusha were dropped for being seven reviews short, which is too strict
+- Wed 30 Dec, 5:33 PM · **Coordinator** · Started seven workers with their managers' orders. Photos, map positions, gluten notes and May and June facts can all be done at once
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Added Via Via for live music and closed off the open items
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Kept: Via Via Cultural Cafe. Two 2026 guides single it out for live music; Thursday is the main night.
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Left out: The Kitchen Flavour. 4.4 from 55 reviews is just short of the bar
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Left out: Legendary Lodge. Gluten-free listing unverified and no score found
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Left out: Brubru Lodge. Rated only 3.5 on HappyCow
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Left out: Rachy's Cafe. No review count found
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Left out: Niyara. Review count and gluten details never confirmed
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Left out: Mbuyuni market. No dated review or score found
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Left out: Marangu waterfalls and Chagga caves. No score or solid independent 2025 or 2026 guide found; one undated page puts entry near US$10 a sight
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Left out: Arusha Coffee Lodge. Coffee tour in one guide; no score or second recent source
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Left out: Tengeru Cultural Tourism Programme. Coffee and village walks, scored 4.4 from 93 reviews on a listing with no dates: just short of the bar
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Left out: Coffee farm tour. No farm with a named host met the bar; the Materuni day already includes coffee making
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Left out: The Pillars Bar and Lounge. Guides disagree on whether it has a live band, and no regular night or score was found
 - Wed 30 Dec, 5:32 PM · **Places** · Wrote orders for two short checks: Stone Town and Mto wa Mbu. Prison Island and the village walk are the gaps visitors would notice
 - Wed 30 Dec, 5:32 PM · **The west and Lake Victoria** · Closed the west
 - Wed 30 Dec, 5:32 PM · **Southern parks** · Moved the Iringa hotel restaurant back to still checking
@@ -10,14 +31,8 @@ Newest first, in Mountain time. Back to [live progress](README.md).
 - Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Tidied one reason
 - Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Made vague reasons on the beach pages specific
 - Wed 30 Dec, 5:32 PM · **Checks** · Fixed the gluten notes and wrote orders for three checkers. A listing tag is not proof. Next: check sources, map positions and May and June facts
-- Wed 30 Dec, 5:32 PM · **Stone Town** · Made gluten notes say only what their source shows
-- Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Made gluten notes say only what their source shows
 - Wed 30 Dec, 5:32 PM · **Photos** · Wrote orders for a photo finder and a website finder. Two workers are enough, since photos must be fetched one at a time
-- Wed 30 Dec, 5:32 PM · **Dar es Salaam and the coast near it** · Made gluten notes say only what their source shows
-- Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Made gluten notes say only what their source shows
-- Wed 30 Dec, 5:32 PM · **Stone Town** · Made gluten notes say only what their source shows
-- Wed 30 Dec, 5:32 PM · **Northern parks** · Made gluten notes say only what their source shows
-- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Made gluten notes say only what their source shows
+- Wed 30 Dec, 5:32 PM · **Checks** · Made gluten notes say only what their source shows
 - Wed 30 Dec, 5:32 PM · **Photos** · Matching every place to free photo collections. So each of the saved places can get a preview picture
 - Wed 30 Dec, 5:31 PM · **App** · Reading the app's code for places, map pins and offline use. Six times more places are coming, so I need to know which parts that touches
 - Wed 30 Dec, 5:31 PM · **Checks** · Looking through all saved places for weak spots. Gluten notes, rough positions and one-source facts come first

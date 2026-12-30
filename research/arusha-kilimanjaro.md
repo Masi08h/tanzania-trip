@@ -4,7 +4,7 @@ Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro. Back to
 
 ## Arusha
 
-*Still going. Restaurants well covered; live music and a coffee farm are unsettled*
+*Done. Restaurants and live music covered; no coffee farm met the bar*
 
 ### Places to eat
 
@@ -34,9 +34,9 @@ Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.
 - **Price:** Not found
 - **Reviews:** 4.7 from 799 on TripAdvisor
 - **Gluten:** Has gluten-free food, kitchen not confirmed. A Wanderlog listing reports gluten-free options, including rice-flour pizza, and one 2024 visitor who was catered for. An old report, not traced again, put flour near where that pizza was made. None of this shows the kitchen avoids cross-contact. Ask before ordering. [Source](https://wanderlog.com/list/geoCategory/557572)
-- **Sure of:** Open: reviewed in November 2026; A listing reports gluten-free options; A visitor in September 2024 said gluten-free diners were catered for
+- **Sure of:** Open: reviewed in November 2026; A listing reports gluten-free options; A visitor in September 2024 said gluten-free diners were catered for; A 2026 guide lists live bands, best on Friday and Saturday
 - **Not sure of:** Opening time: one site says 10 am, another 11 am; The old flour report; A smaller vegetarian site rates it only 3 out of 5; The pin marks only Arusha town, not the restaurant
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-Georges_Tavern-Arusha_Arusha_Region.html) (rating, hours, recent reviews, gluten-free listing, 2026-11), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google rating 4.5 from 1,100 and rice-flour pizza, 2026-10), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-or105-Georges_Tavern-Arusha_Arusha_Region.html) (2024 review mentioning gluten-free catering, 2024-10), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (hours and a lower rating, 2026-10)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-Georges_Tavern-Arusha_Arusha_Region.html) (rating, hours, recent reviews, gluten-free listing, 2026-11), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google rating 4.5 from 1,100 and rice-flour pizza, 2026-10), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-or105-Georges_Tavern-Arusha_Arusha_Region.html) (2024 review mentioning gluten-free catering, 2024-10), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (hours and a lower rating, 2026-10), [gnadesafaris.com](https://www.gnadesafaris.com/post/nightlife-in-arusha) (live bands on Friday and Saturday, 2026-10)
 - **Checked:** 2026-12-30
 
 #### Khan's Barbeque
@@ -296,9 +296,22 @@ Paddling on a small crater lake just east of Arusha.
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html) (score, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (canoeing and birds, 2025-06)
 - **Checked:** 2026-12-30
 
+#### Via Via Cultural Cafe
+
+Cultural cafe beside the history museum in the old German fort, with live Tanzanian music.
+
+- **Why it made the list:** Two 2026 guides single it out for live music; Thursday is the main night.
+- **May and June:** No seasonal closure found. Evenings can be wet in May, so ask about covered seating.
+- **Careful:** Arrange a taxi both ways after dark.
+- **Price:** Not found
+- **Sure of:** A guide checked in September 2026 gives Thursday as the main live music night; A second 2026 guide praises it and lists acoustic nights
+- **Not sure of:** Nights vary: one guide also lists acoustic music on Tuesdays; Thursday turns into a late dancing night; Start time and cover charge; Sources give Boma Road and Old Moshi Road; the pin is for the museum
+- **Sources:** [thebeastofafrica.co.tz](https://thebeastofafrica.co.tz/guides/arusha-nightlife-bars/) (Thursday live music and where it is, 2026-09), [gnadesafaris.com](https://www.gnadesafaris.com/post/nightlife-in-arusha) (praise and acoustic nights, 2026-10)
+- **Checked:** 2026-12-30
+
 ## Arusha National Park
 
-*Still going*
+*Done. Walk and canoeing listed; May canoeing and fees unconfirmed*
 
 ### Things to do
 
@@ -318,7 +331,7 @@ Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or 
 
 ## Moshi
 
-*Still going. Restaurants well covered; a market is still unchecked*
+*Done. Restaurants well covered; no market met the bar*
 
 ### Places to eat
 
@@ -481,7 +494,7 @@ Deep crater lake on the Kenya border, for rim walks and views.
 
 ## Kilimanjaro foothills
 
-*Still going*
+*Done. Materuni and Mandara Hut listed; Marangu day lacked proof*
 
 ### Things to do
 
@@ -520,26 +533,19 @@ Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi C
 | SJ's Jikoni | Arusha | Listed as permanently closed |
 | Mimosa | Moshi | Listed as permanently closed |
 | El Rancho | Moshi | Listed as temporarily closed |
-
-## Still checking
-
-| Place | Area | What is missing |
-|---|---|---|
-| Via Via Cultural Cafe | Arusha | A 2026 guide says live music on Thursdays; a second search found no 2026 proof or score |
-| The Pillars Bar and Lounge | Arusha | One guide lists a live band; no score seen |
-| Coffee farm tour | Arusha | Rough Guides suggests Burka estate; no score for it yet |
-| Arusha Coffee Lodge | Arusha | Coffee tour in one guide; no score seen |
-| Marangu waterfalls and Chagga caves | Kilimanjaro foothills | Many tour sellers offer it; needs a score or an independent 2025 or 2026 guide |
-| Niyara | Arusha | HappyCow rates it 5 on Njiro Road; review count and gluten not seen |
-| Rachy's Cafe | Arusha | HappyCow tags it gluten-free and rates it 4; no review count |
-| Brubru Lodge | Moshi | HappyCow tags it gluten-free but rates it only 3.5; no count |
-| Legendary Lodge | Arusha | Listed as gluten-free but unverified by Atly; no score seen |
-| The Kitchen Flavour | Moshi | Lists gluten-free options, but 4.4 from 55 is just short of the bar |
+| The Pillars Bar and Lounge | Arusha | Guides disagree on whether it has a live band, and no regular night or score was found |
+| Coffee farm tour | Arusha | No farm with a named host met the bar; the Materuni day already includes coffee making |
+| Tengeru Cultural Tourism Programme | Arusha | Coffee and village walks, scored 4.4 from 93 reviews on a listing with no dates: just short of the bar |
+| Arusha Coffee Lodge | Arusha | Coffee tour in one guide; no score or second recent source |
+| Marangu waterfalls and Chagga caves | Kilimanjaro foothills | No score or solid independent 2025 or 2026 guide found; one undated page puts entry near US$10 a sight |
+| Mbuyuni market | Moshi | No dated review or score found |
+| Niyara | Arusha | Review count and gluten details never confirmed |
+| Rachy's Cafe | Arusha | No review count found |
+| Brubru Lodge | Moshi | Rated only 3.5 on HappyCow |
+| Legendary Lodge | Arusha | Gluten-free listing unverified and no score found |
+| The Kitchen Flavour | Moshi | 4.4 from 55 reviews is just short of the bar |
 
 ## Still to do
 
-- Find a gluten-free trip report that describes kitchens or fryers; listings only so far
-- Settle Via Via live music and a named coffee farm host
-- Marangu waterfalls and Chagga caves, Mbuyuni market in Moshi
-- Dated reviews for Lake Duluti and Arusha National Park
-- Map codes for restaurants still on rough pins
+- Before booking, confirm Via Via's music night, and May canoeing at Lake Duluti and Arusha National Park
+- If more work is wanted: a dated score for the Marangu caves and waterfalls, and a gluten-free trip report about kitchens
