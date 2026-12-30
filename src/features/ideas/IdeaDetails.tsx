@@ -1,6 +1,6 @@
 import { Dialog } from '../../components/Dialog';
 import type { Idea, Stop } from '../../data/types';
-import { mapsLink, nameOf, plannedFor } from '../../lib/ideas';
+import { mapsLink, nameOf, plannedFor, webLink } from '../../lib/ideas';
 import { useTrip } from '../../state/TripContext';
 
 interface IdeaDetailsProps {
@@ -16,6 +16,9 @@ export function IdeaDetails({ idea, stop, onAddToDay, onEdit, onClose }: IdeaDet
   const planned = plannedFor(trip, idea.id);
   const addedBy = nameOf(trip, idea.addedBy);
 
+  // Checked again here, because it may have come from someone else's device.
+  const link = webLink(idea.link);
+
   return (
     <Dialog title={idea.name} onClose={onClose}>
       {idea.note && <p>{idea.note}</p>}
@@ -23,7 +26,7 @@ export function IdeaDetails({ idea, stop, onAddToDay, onEdit, onClose }: IdeaDet
       {planned.length > 0 && <p>Planned: {planned.join('; ')}</p>}
       <div className="choices">
         <a className="btn" href={mapsLink(idea, stop)} target="_blank" rel="noreferrer">Open in Maps</a>
-        {idea.link && <a className="btn" href={idea.link} target="_blank" rel="noreferrer">Open link</a>}
+        {link && <a className="btn" href={link} target="_blank" rel="noreferrer">Open link</a>}
         <button className="btn" onClick={onEdit}>Edit idea</button>
       </div>
       {idea.kind === 'todo' ? (

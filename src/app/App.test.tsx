@@ -11,7 +11,7 @@ const idea: Idea = { id: 'i1', stopId: 's1', kind: 'food', name: 'Spice cafe', n
 function open(page = 'plan') {
   window.location.hash = `#${page}`;
   localStorage.clear();
-  const store = createTripStore({ load: () => null, save: () => {} });
+  const store = createTripStore({ storage: { load: () => null, save: () => {} } });
   render(<TripProvider store={store}><App /></TripProvider>);
   return { store, user: userEvent.setup() };
 }

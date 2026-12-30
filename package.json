@@ -10,11 +10,13 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
     "leaflet": "^1.9.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
     "@fontsource-variable/source-serif-4": "^6.0.2",
     "@fontsource/cormorant-garamond": "^6.0.1",
     "@fontsource/geist-mono": "^6.0.1",

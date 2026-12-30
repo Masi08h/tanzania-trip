@@ -12,8 +12,10 @@ export const sampleTrip: Trip = {
   ],
 };
 
-const sampleItems = new Set(Object.values(sampleTrip).flat().map((item) => JSON.stringify(item)));
+/** Same text for the same values, whatever order they're stored in. */
+const fingerprint = (item: object) => JSON.stringify(Object.entries(item).sort(([a], [b]) => (a < b ? -1 : 1)));
+const sampleItems = new Set(Object.values(sampleTrip).flat().map(fingerprint));
 /** True for a sample item nobody has changed. A stop that has ideas counts as changed. */
 export const isSampleItem = (trip: Trip, item: { id: string }) =>
-  sampleItems.has(JSON.stringify(item)) && !trip.ideas.some((idea) => idea.stopId === item.id);
+  sampleItems.has(fingerprint(item)) && !trip.ideas.some((idea) => idea.stopId === item.id);
 export const hasSample = (trip: Trip) => Object.values(trip).flat().some((item) => isSampleItem(trip, item));

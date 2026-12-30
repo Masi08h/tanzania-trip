@@ -18,7 +18,7 @@ import { StopForm } from './StopForm';
 
 export function PlanPage() {
   const trip = useTrip();
-  const { me, asMe, switchPerson } = useMe();
+  const { me, asMe, editMe } = useMe();
   const stops = useEditor('stops', 'Stop');
   const ideas = useEditor('ideas', 'Idea');
   const dayPlans = useEditor('dayPlans', 'Plan');
@@ -62,7 +62,7 @@ export function PlanPage() {
           {me && (
             <div className="row voting-as">
               <span className="sub">Voting as {me.name}</span>
-              <button className="btn quiet" onClick={switchPerson}>Change</button>
+              <button className="btn quiet" onClick={editMe}>Change</button>
             </div>
           )}
         </Card>

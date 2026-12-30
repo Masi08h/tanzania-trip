@@ -7,7 +7,7 @@ const balloon: Idea = { id: 'i1', stopId: 's2', kind: 'todo', name: 'Balloon rid
 
 function setup(saved: Partial<Trip> | null = null) {
   let kept = saved as Trip | null;
-  const store = createTripStore({ load: () => kept, save: (trip) => { kept = trip; } });
+  const store = createTripStore({ storage: { load: () => kept, save: (trip) => { kept = trip; } } });
   return { store, kept: () => kept };
 }
 

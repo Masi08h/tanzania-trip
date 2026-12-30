@@ -11,7 +11,7 @@ interface FamilyCardProps {
 
 /** Who is where, and where they're heading. */
 export function FamilyCard({ everyone, now, onGoing, onFind }: FamilyCardProps) {
-  const { me, switchPerson } = useMe();
+  const { me, editMe } = useMe();
   const myOuting = everyone.find(({ person }) => person.id === me?.id)?.outing;
 
   return (
@@ -38,7 +38,7 @@ export function FamilyCard({ everyone, now, onGoing, onFind }: FamilyCardProps) 
       {me && (
         <div className="row voting-as">
           <span className="sub">You are {me.name}</span>
-          <button className="btn quiet" onClick={switchPerson}>Change</button>
+          <button className="btn quiet" onClick={editMe}>Change</button>
         </div>
       )}
     </Card>

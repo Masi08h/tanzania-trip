@@ -79,3 +79,6 @@
 .family-row + .family-row { padding-top: 8px; }
 .family-text { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .family-text .row { margin-top: 6px; gap: 8px; }
+
+.sync-note { margin-bottom: 12px; padding: 10px 16px; border-radius: var(--r-control); font-size: .875rem; }
+.sign-in .scroll .card { max-width: 520px; margin: 0 auto; }

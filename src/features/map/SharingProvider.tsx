@@ -43,6 +43,10 @@ export function SharingProvider({ children }: { children: ReactNode }) {
     store.put('shares', { id, lat, lng, live, updatedAt: time, expiresAt });
   }, [store]);
 
+  // Once it runs out, delete it, so no old location is kept.
+  const ranOut = shares.some((share) => share.id === me?.id && share.expiresAt <= now);
+  useEffect(() => { if (ranOut && me) store.remove('shares', me.id); }, [ranOut, me, store]);
+
   // Follow the phone for as long as this person is sharing live.
   useEffect(() => {
     if (!following || !navigator.geolocation) return;

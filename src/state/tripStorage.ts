@@ -1,11 +1,7 @@
 import { emptyTrip } from '../data/sampleTrip';
 import type { Trip } from '../data/types';
 
-/**
- * Where the trip is kept. For now that's this device only.
- * To share it with the family, write another TripStorage that talks to a shared
- * database, and let the store receive changes made on other phones.
- */
+/** Keeps a copy of the trip on this device. When the trip is shared, it's what shows without signal. */
 export interface TripStorage {
   load(): Trip | null;
   save(trip: Trip): void;
@@ -26,21 +22,22 @@ function upgrade(saved: Partial<Trip> | null): Trip | null {
   return { ...trip, ideas };
 }
 
-const KEY = 'tanzania-trip/v1';
-
-export const deviceStorage: TripStorage = {
+export const createDeviceStorage = (key: string): TripStorage => ({
   load() {
     try {
-      return upgrade(JSON.parse(localStorage.getItem(KEY) ?? 'null'));
+      return upgrade(JSON.parse(localStorage.getItem(key) ?? 'null'));
     } catch {
       return null;
     }
   },
   save(trip) {
     try {
-      localStorage.setItem(KEY, JSON.stringify(trip));
+      localStorage.setItem(key, JSON.stringify(trip));
     } catch {
       console.warn('This browser would not save the trip.');
     }
   },
-};
+});
+
+/** Used when the app isn't connected to a shared database, as in the preview. */
+export const deviceStorage = createDeviceStorage('tanzania-trip/v1');

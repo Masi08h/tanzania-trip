@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import type { Photo } from '../data/photos';
+import { SyncNote } from './SyncNote';
 import { useBackdrop } from './Backdrop';
 
 interface ScreenProps {
@@ -19,6 +20,7 @@ export function Screen({ title, photo, action, layout = 'single', children }: Sc
     <main className="screen">
       <header className="head"><h1 className="title">{title}</h1></header>
       <div className="scroll">
+        <SyncNote />
         <div className={`panels ${layout}`}>{children}</div>
         <footer className="glass credit">Photo: {photo.alt}. {photo.credit}</footer>
       </div>
