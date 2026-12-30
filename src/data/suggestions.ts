@@ -6,6 +6,8 @@ export interface Suggestion {
   note: string;
   price: string;
   link: string;
+  /** Where it is, if a source gave it. Others are looked up when someone adds them. */
+  at?: [lat: number, lng: number];
 }
 
 /**
@@ -38,8 +40,8 @@ export const suggestions: { words: string[]; items: Suggestion[] }[] = [
       { kind: 'food', name: 'Emerson on Hurumzi Tea House', note: 'Rooftop Swahili dinner in Stone Town. Book ahead.', price: '', link: 'https://altezzatravel.com/articles/restaurants-in-zanzibar' },
       { kind: 'food', name: 'Lukmaan Restaurant', note: 'Cheap, popular local food in Stone Town.', price: '', link: 'https://altezzatravel.com/articles/restaurants-in-zanzibar' },
       { kind: 'food', name: '6 Degrees South', note: 'Waterfront restaurant with a rooftop for sunset.', price: '', link: 'https://6degreessouth.co.tz/home/' },
-      { kind: 'todo', name: 'Jozani Chwaka Bay National Park', note: 'Guided forest walk to see red colobus monkeys.', price: '', link: 'https://altezzatravel.com/articles/jozani-forest-zanzibar' },
-      { kind: 'todo', name: 'Prison Island (Changuu)', note: 'Half-hour boat ride from Stone Town to see giant tortoises.', price: '', link: 'https://www.atlasobscura.com/places/changuu-prison-island' },
+      { kind: 'todo', name: 'Jozani Chwaka Bay National Park', note: 'Guided forest walk to see red colobus monkeys.', price: '', link: 'https://altezzatravel.com/articles/jozani-forest-zanzibar', at: [-6.233, 39.404] },
+      { kind: 'todo', name: 'Prison Island (Changuu)', note: 'Half-hour boat ride from Stone Town to see giant tortoises.', price: '', link: 'https://www.atlasobscura.com/places/changuu-prison-island', at: [-6.1195, 39.1664] },
       { kind: 'todo', name: 'Spice farm tour', note: "Walk a farm to see and taste the island's spices.", price: '', link: 'https://visitzanzibarisland.com/spice-farm-jozani-forest-tour/' },
     ],
   },

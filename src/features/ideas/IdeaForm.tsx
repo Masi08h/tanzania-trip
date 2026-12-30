@@ -4,8 +4,9 @@ import { FormDialog, type Field } from '../../components/FormDialog';
 import type { Suggestion } from '../../data/suggestions';
 import type { IdeaKind, Stop } from '../../data/types';
 import { webLink } from '../../lib/ideas';
+import { putOnMap } from '../../lib/locate';
 import { suggestionsFor } from '../../lib/suggestions';
-import { useTrip } from '../../state/TripContext';
+import { useTrip, useTripStore } from '../../state/TripContext';
 import type { Editor } from '../../state/useEditor';
 import { ideaKinds } from './ideaKinds';
 import { SuggestionList } from './SuggestionList';
@@ -22,6 +23,7 @@ const fields: Field<IdeaField>[] = [
 /** `editor.preset` must hold the stop and the person adding the idea. */
 export function IdeaForm({ editor, stops }: { editor: Editor<'ideas'>; stops: Stop[] }) {
   const trip = useTrip();
+  const store = useTripStore();
   const stopFieldId = useId();
   const start = editor.current ?? editor.preset;
   const [kind, setKind] = useState<IdeaKind>(start?.kind ?? 'food');
@@ -31,8 +33,13 @@ export function IdeaForm({ editor, stops }: { editor: Editor<'ideas'>; stops: St
   const stop = stops.find((item) => item.id === stopId);
   const suggestions = stop && !editor.current ? suggestionsFor(trip, stop, kind) : [];
 
-  function addSuggestion({ name, note, price, link }: Suggestion) {
-    editor.save({ name, note, price, link, kind, stopId, addedBy });
+  function save(values: Record<IdeaField, string> & { lat?: number; lng?: number }) {
+    const idea = editor.save({ ...values, kind, stopId, addedBy });
+    if (!editor.current) void putOnMap(store, idea, stop);
+  }
+
+  function addSuggestion({ name, note, price, link, at }: Suggestion) {
+    save({ name, note, price, link, ...(at && { lat: at[0], lng: at[1] }) });
     editor.close();
   }
 
@@ -43,7 +50,7 @@ export function IdeaForm({ editor, stops }: { editor: Editor<'ideas'>; stops: St
       initial={{ ...blank, ...start }}
       saveLabel={editor.current ? 'Save idea' : 'Add idea'}
       check={({ link }) => (webLink(link) === null ? "That link doesn't look right. Copy the whole address." : undefined)}
-      onSave={(values) => editor.save({ ...values, link: webLink(values.link) ?? '', kind, stopId, addedBy })}
+      onSave={(values) => save({ ...values, link: webLink(values.link) ?? '' })}
       onDelete={editor.remove}
       onClose={editor.close}
     >

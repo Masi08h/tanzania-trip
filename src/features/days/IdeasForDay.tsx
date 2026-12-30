@@ -1,10 +1,9 @@
-import { Card } from '../../components/Card';
 import type { Idea, Stop } from '../../data/types';
 import { count } from '../../lib/dates';
 import { plannedFor, rankedIdeas } from '../../lib/ideas';
 import { useTrip } from '../../state/TripContext';
 
-const SHOWN = 5;
+const SHOWN = 4;
 
 /** The stop's most-voted things to do that aren't planned yet, ready to add to the day. */
 export function IdeasForDay({ stop, onAdd }: { stop: Stop; onAdd: (idea: Idea) => void }) {
@@ -12,8 +11,9 @@ export function IdeasForDay({ stop, onAdd }: { stop: Stop; onAdd: (idea: Idea) =
   const ideas = rankedIdeas(trip, stop.id, 'todo').filter((idea) => !plannedFor(trip, idea.id).length).slice(0, SHOWN);
 
   return (
-    <Card title={`Top ideas for ${stop.name}`}>
-      {!ideas.length && <p className="sub">Nothing left to add. Suggest more on Plan.</p>}
+    <section>
+      <h3>Top ideas for {stop.name}</h3>
+      {!ideas.length && <p className="sub">Nothing left to add. Suggest more on Explore.</p>}
       <ul className="rows">
         {ideas.map((idea) => (
           <li key={idea.id} className="idea">
@@ -25,6 +25,6 @@ export function IdeasForDay({ stop, onAdd }: { stop: Stop; onAdd: (idea: Idea) =
           </li>
         ))}
       </ul>
-    </Card>
+    </section>
   );
 }

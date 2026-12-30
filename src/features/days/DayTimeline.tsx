@@ -1,15 +1,17 @@
+import { mediumDate } from '../../lib/dates';
 import type { DayEvent } from '../../lib/itinerary';
 import { nameOf } from '../../lib/ideas';
 import { useTrip } from '../../state/TripContext';
 
 interface DayTimelineProps {
+  date: string;
   events: DayEvent[];
   /** The time now, or null when the day shown isn't today. */
   nowTime: string | null;
   onOpen: (event: DayEvent) => void;
 }
 
-export function DayTimeline({ events, nowTime, onOpen }: DayTimelineProps) {
+export function DayTimeline({ date, events, nowTime, onOpen }: DayTimelineProps) {
   if (!events.length) return <p className="sub">Nothing planned yet.</p>;
   const next = nowTime === null ? undefined : events.find((event) => event.time >= nowTime);
 
@@ -24,7 +26,7 @@ export function DayTimeline({ events, nowTime, onOpen }: DayTimelineProps) {
               <span className={isNext ? `big ${event.kind}` : 'time'}>{event.label ?? (event.time || 'Any time')}</span>
               {isNext && <span className="pill">Next</span>}
               {!isNext && <EventTitle event={event} />}
-              <EventAction event={event} onOpen={() => onOpen(event)} />
+              <EventAction event={event} date={date} onOpen={() => onOpen(event)} />
             </div>
             {isNext && <div className="lead"><EventTitle event={event} /></div>}
           </li>
@@ -45,9 +47,9 @@ function EventTitle({ event }: { event: DayEvent }) {
   );
 }
 
-function EventAction({ event, onOpen }: { event: DayEvent; onOpen: () => void }) {
+function EventAction({ event, date, onOpen }: { event: DayEvent; date: string; onOpen: () => void }) {
   if (event.kind === 'plan') return <button className="btn quiet event-edit" aria-label={`Edit ${event.title}`} onClick={onOpen}>Edit</button>;
-  const label = event.label!.toLowerCase();
+  const label = `${event.label!.toLowerCase()} for ${mediumDate(date)}`;
   return event.meal ? (
     <button className="btn quiet event-edit" aria-label={`Change ${label}`} onClick={onOpen}>Change</button>
   ) : (

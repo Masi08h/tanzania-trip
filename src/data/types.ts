@@ -23,6 +23,9 @@ export interface Idea {
   note: string;
   price: string;
   link: string;
+  /** Where it is on the map, once known. */
+  lat?: number;
+  lng?: number;
   /** Person id. */
   addedBy: string;
 }

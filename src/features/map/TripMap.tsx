@@ -3,7 +3,7 @@ import 'leaflet/dist/leaflet.css';
 import { useEffect, useRef } from 'react';
 import { positionOf } from '../../data/places';
 import outline from '../../data/outlineMap.json';
-import type { Stop } from '../../data/types';
+import type { Idea, Stop } from '../../data/types';
 import { initial, type Whereabouts } from '../../lib/family';
 
 const TANZANIA: L.LatLngBoundsExpression = [[-11.8, 29.3], [-0.9, 40.5]];
@@ -11,25 +11,38 @@ const TANZANIA: L.LatLngBoundsExpression = [[-11.8, 29.3], [-0.9, 40.5]];
 const DRAW_AHEAD = 2;
 const CLOSE_UP = 15;
 /** How close to go while there are only outlines to look at. */
-const OUTLINE_CLOSE_UP = 8;
+const OUTLINE_CLOSE_UP = 10;
+const AREA = 9.5;
+/** Zoom levels where ideas appear, and then their names. */
+const IDEAS_FROM = 8;
+const NAMES_FROM = 12;
+
+export interface MapFocus {
+  at: [lat: number, lng: number];
+  /** 'area' shows a stop and its ideas. 'closeUp' shows a person's street. */
+  how: 'area' | 'closeUp';
+}
 
 interface TripMapProps {
   /** In route order. */
   stops: Stop[];
   everyone: Whereabouts[];
-  /** Set to centre on a person. A new object centres again. */
-  find: { personId: string } | null;
+  ideas: Idea[];
+  /** Set to move the map. A new object moves it again. */
+  focus: MapFocus | null;
   /** Set while the person is choosing a spot. */
   onPick?: (lat: number, lng: number) => void;
+  onOpenIdea: (ideaId: string) => void;
 }
 
 /** The route and everyone's pins. Without signal it falls back to plain outlines (Natural Earth, public domain). */
-export function TripMap({ stops, everyone, find, onPick }: TripMapProps) {
+export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: TripMapProps) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map>(null);
   const hasStreets = useRef(false);
   const routeLayer = useRef<L.LayerGroup>(null);
   const peopleLayer = useRef<L.LayerGroup>(null);
+  const ideaLayer = useRef<L.LayerGroup>(null);
 
   /** On a phone the map may be scrolled out of sight. */
   const showMap = () => box.current?.scrollIntoView?.({ block: 'center', behavior: 'smooth' });
@@ -65,7 +78,15 @@ export function TripMap({ stops, everyone, find, onPick }: TripMapProps) {
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     }).once('tileload', () => { hasStreets.current = true; }).addTo(view);
     routeLayer.current = L.layerGroup().addTo(view);
+    ideaLayer.current = L.layerGroup().addTo(view);
     peopleLayer.current = L.layerGroup().addTo(view);
+    // Far out, ideas would pile up on top of each other, so show them in steps.
+    const showIdeas = () => {
+      box.current?.classList.toggle('hide-ideas', view.getZoom() < IDEAS_FROM);
+      box.current?.classList.toggle('hide-idea-names', view.getZoom() < NAMES_FROM);
+    };
+    view.on('zoomend', showIdeas);
+    showIdeas();
     map.current = view;
     return () => { view.remove(); map.current = null; };
   }, []);
@@ -81,6 +102,17 @@ export function TripMap({ stops, everyone, find, onPick }: TripMapProps) {
   }, [stops]);
 
   useEffect(() => {
+    const layer = ideaLayer.current!.clearLayers();
+    const onRoute = new Set(stops.map((stop) => stop.id));
+    ideas.forEach((idea) => {
+      if (idea.lat === undefined || idea.lng === undefined || !onRoute.has(idea.stopId)) return;
+      L.marker([idea.lat, idea.lng], { icon: icon(`idea-pin ${idea.kind}`, '', idea.name), title: idea.name, interactive: !onPick })
+        .on('click', () => onOpenIdea(idea.id))
+        .addTo(layer);
+    });
+  }, [ideas, stops, onPick]);
+
+  useEffect(() => {
     const layer = peopleLayer.current!.clearLayers();
     everyone.forEach(({ person, share }) => {
       if (share) L.marker([share.lat, share.lng], { icon: icon('pin', initial(person.name), person.name), interactive: false, keyboard: false, zIndexOffset: 1000 }).addTo(layer);
@@ -88,12 +120,10 @@ export function TripMap({ stops, everyone, find, onPick }: TripMapProps) {
   }, [everyone]);
 
   useEffect(() => {
-    const share = everyone.find(({ person }) => person.id === find?.personId)?.share;
-    if (!share) return;
+    if (!focus) return;
     showMap();
-    map.current!.setView([share.lat, share.lng], hasStreets.current ? CLOSE_UP : OUTLINE_CLOSE_UP);
-    // Only move when asked, not each time someone's pin updates.
-  }, [find]);
+    map.current!.flyTo(focus.at, focus.how === 'area' ? AREA : hasStreets.current ? CLOSE_UP : OUTLINE_CLOSE_UP, { duration: 0.8 });
+  }, [focus]);
 
   useEffect(() => {
     if (!onPick) return;

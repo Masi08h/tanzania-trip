@@ -1,3 +1,4 @@
+import { addDays } from './dates';
 import type { Meal, MealSlot, Stop, Trip } from '../data/types';
 
 export interface DayEvent {
@@ -21,6 +22,9 @@ export const mealSlots: { slot: MealSlot; label: string; time: string }[] = [
 
 /** Dates sort as text. Undecided ones go last. */
 export const byDate = (a: string, b: string) => (a || '9999').localeCompare(b || '9999');
+
+/** Stops in the order we visit them. */
+export const routeOf = (stops: Stop[]) => [...stops].sort((a, b) => byDate(a.arrive, b.arrive));
 
 /** First and last day of the trip, or null while no stop has dates. */
 export function tripDates({ stops }: Trip) {
@@ -52,3 +56,34 @@ export function eventsOn(trip: Trip, date: string): DayEvent[] {
 
 /** One id per slot, so two people choosing at once fill the same slot. */
 export const mealId = (date: string, slot: MealSlot) => `${date}:${slot}`;
+
+export interface DayGroup {
+  stop?: Stop;
+  days: string[];
+}
+
+/** Every day of the trip, grouped by where we are. Stops without dates come last, with no days. */
+export function groupDays(trip: Trip): DayGroup[] {
+  const groups: DayGroup[] = [];
+  const dates = tripDates(trip);
+  if (dates) {
+    for (let date = dates.start; date <= dates.end; date = addDays(date, 1)) {
+      const stop = stopOn(trip, date);
+      const last = groups.at(-1);
+      if (last && last.stop?.id === stop?.id) last.days.push(date);
+      else groups.push({ stop, days: [date] });
+    }
+  }
+  const undated = trip.stops.filter((stop) => !groups.some((group) => group.stop?.id === stop.id));
+  return [...groups, ...undated.map((stop) => ({ stop, days: [] }))];
+}
+
+/** What a closed day says, such as 'Dhow sail, Lukmaan' and 'Lunch to choose'. */
+export function daySummary(events: DayEvent[]) {
+  const isMissing = (event: DayEvent) => event.kind === 'meal' && !event.meal;
+  const missing = events.filter(isMissing).map((event) => event.label!);
+  return {
+    planned: events.filter((event) => !isMissing(event)).map((event) => event.title).join(', '),
+    missing: missing.length ? `${missing.join(' and ').replace('and D', 'and d')} to choose` : '',
+  };
+}

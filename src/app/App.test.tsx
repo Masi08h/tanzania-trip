@@ -8,7 +8,7 @@ import { App } from './App';
 
 const idea: Idea = { id: 'i1', stopId: 's1', kind: 'food', name: 'Spice cafe', note: '', price: '', link: '', addedBy: '' };
 
-function open(page = 'plan') {
+function open(page = 'explore') {
   window.location.hash = `#${page}`;
   localStorage.clear();
   const store = createTripStore({ storage: { load: () => null, save: () => {} } });
@@ -18,12 +18,12 @@ function open(page = 'plan') {
 const button = (name: string) => screen.getByRole('button', { name });
 const type = (label: string, text: string) => userEvent.type(screen.getByLabelText(label), text);
 
-test('opens on Plan and moves between pages', async () => {
+test('opens on Explore and moves between pages', async () => {
   open('');
-  expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Plan');
-  await act(async () => { window.location.hash = '#map'; window.dispatchEvent(new HashChangeEvent('hashchange')); });
-  expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Map');
-  expect(screen.getByRole('link', { name: 'Map' }).getAttribute('aria-current')).toBe('page');
+  expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Explore');
+  await act(async () => { window.location.hash = '#days'; window.dispatchEvent(new HashChangeEvent('hashchange')); });
+  expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Days');
+  expect(screen.getByRole('link', { name: 'Days' }).getAttribute('aria-current')).toBe('page');
 });
 
 async function sayWho(user: ReturnType<typeof userEvent.setup>, name: string) {
@@ -71,20 +71,20 @@ test('adds a thing to do to a day', async () => {
 });
 
 test('chooses dinner from the food ideas, then clears it', async () => {
-  const { user, store } = open('today');
+  const { user, store } = open('days');
   await act(async () => void store.put('ideas', idea));
-  await user.click(button('Choose dinner'));
+  await user.click(button('Choose dinner for Fri 28 May'));
   await user.click(screen.getByRole('button', { name: /^Spice cafe/ }));
   await sayWho(user, 'Ana');
   expect(store.get().meals).toMatchObject([{ id: '2027-05-28:dinner', title: 'Spice cafe', ideaId: 'i1' }]);
   expect(screen.getByText('Chosen by Ana')).toBeTruthy();
-  await user.click(button('Change dinner'));
+  await user.click(button('Change dinner for Fri 28 May'));
   await user.click(button('Clear dinner'));
-  expect(button('Choose dinner')).toBeTruthy();
+  expect(button('Choose dinner for Fri 28 May')).toBeTruthy();
 });
 
 test('removes the sample but keeps what we added or changed', async () => {
-  const { user, store } = open();
+  const { user, store } = open('days');
   store.put('ideas', idea);
   store.put('stops', { ...store.get().stops[0], leave: '2027-05-31' });
   await user.click(await screen.findByRole('button', { name: 'Remove the sample' }));
@@ -94,7 +94,7 @@ test('removes the sample but keeps what we added or changed', async () => {
 });
 
 test('rejects a stop that ends before it starts', async () => {
-  const { user, store } = open();
+  const { user, store } = open('days');
   await user.click(button('Add a stop'));
   await type('Place', 'Tarangire');
   await type('Arrive', '2027-06-05');
@@ -117,8 +117,8 @@ test('adds a researched suggestion, and stops offering it', async () => {
 });
 
 test('chooses a suggestion for lunch, and Undo removes the idea too', async () => {
-  const { user, store } = open('today');
-  await user.click(button('Choose lunch'));
+  const { user, store } = open('days');
+  await user.click(button('Choose lunch for Fri 28 May'));
   await user.click(button("Choose George's Tavern"));
   await sayWho(user, 'Ana');
   expect(store.get().meals[0]).toMatchObject({ title: "George's Tavern", ideaId: store.get().ideas[0].id });
@@ -133,7 +133,7 @@ function phoneLocation(answer: (ok: PositionCallback, fail: PositionErrorCallbac
 
 test('shares the phone\'s location, then stops', async () => {
   phoneLocation((ok) => ok({ coords: { latitude: -6.16, longitude: 39.19 } } as GeolocationPosition));
-  const { user, store } = open('map');
+  const { user, store } = open('explore');
   await user.click(button('Share where I am'));
   await sayWho(user, 'Ana');
   await user.click(button('Use my location'));
@@ -145,7 +145,7 @@ test('shares the phone\'s location, then stops', async () => {
 
 test('explains when location is blocked', async () => {
   phoneLocation((_, fail) => fail({ code: 1, PERMISSION_DENIED: 1 } as GeolocationPositionError));
-  const { user, store } = open('map');
+  const { user, store } = open('explore');
   await user.click(button('Share where I am'));
   await sayWho(user, 'Ana');
   await user.click(button('Use my location'));
@@ -154,7 +154,7 @@ test('explains when location is blocked', async () => {
 });
 
 test('says where I\'m going, using one of our ideas', async () => {
-  const { user, store } = open('map');
+  const { user, store } = open('explore');
   await act(async () => void store.put('ideas', idea));
   await user.click(button("Say where I'm going"));
   await sayWho(user, 'Ana');

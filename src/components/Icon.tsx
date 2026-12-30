@@ -1,14 +1,12 @@
 /** Line icons on a 24px grid. */
 const paths = {
-  plan: 'M4 6h16v14H4zM4 10h16M9 3v5M15 3v5',
-  today: 'M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M12 2v2M12 20v2M2 12h2M20 12h2',
+  days: 'M4 6h16v14H4zM4 10h16M9 3v5M15 3v5',
+  todo: 'M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M12 2v2M12 20v2M2 12h2M20 12h2',
   map: 'M12 21c5-5 7-8 7-11a7 7 0 1 0-14 0c0 3 2 6 7 11zM12 7.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 1 0 0-5',
   up: 'M12 19V6M6 11l6-6 6 6',
   food: 'M7 3v7a2 2 0 0 1-4 0V3M5 12v9M17 21v-7M17 14c-3 0-4-2-4-5s2-6 4-6v11',
   mountain: 'M2 19l7-12 4 7 2-3 7 8z',
   down: 'M6 9l6 6 6-6',
-  left: 'M15 6l-6 6 6 6',
-  right: 'M9 6l6 6-6 6',
 };
 export type IconName = keyof typeof paths;
 

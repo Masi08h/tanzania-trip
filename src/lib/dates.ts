@@ -21,6 +21,9 @@ export const shortDate = (date: string) => format(date, { day: 'numeric', month:
 /** 'Friday 4 June' */
 export const longDate = (date: string) => format(date, { weekday: 'long', day: 'numeric', month: 'long' }).replace(',', '');
 
+/** 'Fri 4 June' */
+export const mediumDate = (date: string) => format(date, { weekday: 'short', day: 'numeric', month: 'long' }).replace(',', '');
+
 /** '28 to 30 May', or '30 May to 3 June' */
 export function dateRange(from: string, to: string) {
   const sameMonth = from.slice(0, 7) === to.slice(0, 7);

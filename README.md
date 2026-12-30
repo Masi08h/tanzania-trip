@@ -1,6 +1,6 @@
 # Tanzania Trip
 
-Our family's trip planner: the route with ideas to vote on, the plan for each day, and a map of where everyone is. Works offline once opened.
+Our family's trip planner: a map of places to vote on and where everyone is, and the plan for each day. Works offline once opened.
 
 ## Run it
 
@@ -18,7 +18,7 @@ Pushing to `main` tests the app and publishes it to GitHub Pages. Turn that on o
 | Folder | What's in it |
 | --- | --- |
 | `src/app` | The app frame and the list of pages (`tabs.ts`) |
-| `src/features` | One folder per page, plus `ideas` (lists and voting) and `people` (who is voting) |
+| `src/features` | `explore` and `days` are the pages. `ideas`, `map` and `people` are the parts they use |
 | `src/components` | Parts shared by the pages, such as the form dialog |
 | `src/state` | The trip itself: saving, changing and undoing |
 | `src/shared` | Signing in and keeping everyone's phones the same |

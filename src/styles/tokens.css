@@ -33,5 +33,5 @@
 @supports (corner-shape: squircle) {
   .app { --r-sheet: 40px; --r-panel: 32px; --r-control: 18px; }
   .app *, .sheet::after { corner-shape: squircle; }
-  .app .pill, .app .pin, .app .stop-dot, .event::before { corner-shape: round; }
+  .app .pill, .app .pin, .app .stop-dot, .app .idea-pin, .event::before, .missing::before { corner-shape: round; }
 }

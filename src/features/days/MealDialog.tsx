@@ -5,6 +5,7 @@ import type { MealSlot } from '../../data/types';
 import { count, longDate } from '../../lib/dates';
 import { rankedIdeas } from '../../lib/ideas';
 import { suggestionsFor } from '../../lib/suggestions';
+import { putOnMap } from '../../lib/locate';
 import { mealId, mealSlots, stopOn } from '../../lib/itinerary';
 import { useToast } from '../../state/ToastContext';
 import { useTrip, useTripStore } from '../../state/TripContext';
@@ -39,12 +40,13 @@ export function MealDialog({ date, slot, onClose }: MealDialogProps) {
   }
 
   /** Adds the suggestion to the stop's food ideas too, so it keeps its link and can be voted on. */
-  function chooseSuggestion({ name, note, price, link }: Suggestion) {
+  function chooseSuggestion({ name, note, price, link, at }: Suggestion) {
     asMe((me) => {
-      const idea = { id: newId(), stopId: stop!.id, kind: 'food' as const, name, note, price, link, addedBy: me.id };
+      const idea = { id: newId(), stopId: stop!.id, kind: 'food' as const, name, note, price, link, addedBy: me.id, ...(at && { lat: at[0], lng: at[1] }) };
       const undoIdea = store.put('ideas', idea);
       const undoMeal = store.put('meals', { id, date, slot, title: name, ideaId: idea.id, chosenBy: me.id });
       toast(`${label} chosen`, () => { undoMeal(); undoIdea(); });
+      void putOnMap(store, idea, stop);
     });
     onClose();
   }

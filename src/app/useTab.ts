@@ -6,7 +6,7 @@ function subscribe(listener: () => void) {
   return () => window.removeEventListener('hashchange', listener);
 }
 
-/** The open tab comes from the address (#map), so links and the back button work. */
+/** The open tab comes from the address (#days), so links and the back button work. */
 export function useTab() {
   const hash = useSyncExternalStore(subscribe, () => window.location.hash);
   return tabs.find((tab) => hash === `#${tab.id}`) ?? tabs[0];

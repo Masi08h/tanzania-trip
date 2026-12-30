@@ -22,6 +22,7 @@ export function useEditor<C extends Collection>(collection: C, noun: string) {
     save(values: Omit<ItemOf<C>, 'id'>) {
       const item = { ...preset, ...current, ...values, id: current?.id ?? newId() } as ItemOf<C>;
       toast(`${noun} ${current ? 'saved' : 'added'}`, store.put(collection, item));
+      return item;
     },
     /** Passed to the form only when there is something to delete. */
     remove: current && (() => toast(`${noun} deleted`, store.remove(collection, current.id))),
