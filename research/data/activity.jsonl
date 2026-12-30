@@ -145,3 +145,6 @@
 {"at": "2026-12-30T17:13:04-06:00", "who": "west-lake-victoria", "text": "Round 2 over: kept Mahale and Katavi; Rubondo, Gombe and Hotel Tilapia not confirmed"}
 {"at": "2026-12-30T17:13:06-06:00", "who": "west-lake-victoria", "text": "Mahale marked done"}
 {"at": "2026-12-30T17:17:15-06:00", "who": "coordinator", "text": "Loosened one rule for the next round", "why": "Islands and forests with hundreds of good reviews were being held back only because no dated review was seen. They now make the list, with that gap marked"}
+{"at": "2026-12-30T17:17:18-06:00", "who": "coordinator", "text": "Split \"left out\" in two", "why": "Most of those places were promising and only missing one fact. They now show as still checking, and only real misses count as left out"}
+{"at": "2026-12-30T17:17:18-06:00", "who": "coordinator", "text": "Added a way to turn Google's map codes into exact pins", "why": "Several restaurants only had a pin for the whole village"}
+{"at": "2026-12-30T17:18:15-06:00", "who": "coordinator", "text": "Sent all eight agents back out", "why": "Most sections still have good leads. Mafia and the west get a shorter last round, because they turned up little and are the hardest to reach"}

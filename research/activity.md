@@ -2,6 +2,9 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:18 PM · **Coordinator** · Sent all eight agents back out. Most sections still have good leads. Mafia and the west get a shorter last round, because they turned up little and are the hardest to reach
+- Wed 30 Dec, 5:17 PM · **Coordinator** · Added a way to turn Google's map codes into exact pins. Several restaurants only had a pin for the whole village
+- Wed 30 Dec, 5:17 PM · **Coordinator** · Split "left out" in two. Most of those places were promising and only missing one fact. They now show as still checking, and only real misses count as left out
 - Wed 30 Dec, 5:17 PM · **Coordinator** · Loosened one rule for the next round. Islands and forests with hundreds of good reviews were being held back only because no dated review was seen. They now make the list, with that gap marked
 - Wed 30 Dec, 5:13 PM · **The west and Lake Victoria** · Mahale marked done
 - Wed 30 Dec, 5:13 PM · **The west and Lake Victoria** · Round 2 over: kept Mahale and Katavi; Rubondo, Gombe and Hotel Tilapia not confirmed
