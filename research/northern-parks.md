@@ -44,6 +44,20 @@ Game drives along the Grumeti River in the west of the park.
 - **Sources:** [safaribookings.com](https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc) (park rating, reviews from late 2026, 2026-12), [footslopestours.com](https://footslopestours.com/when-to-go/serengeti-in-may) (May herds, roads, tsetse), [travel.africageographic.com](https://travel.africageographic.com/destinations/tanzania/serengeti-national-park/serengeti-month-by-month-guide) (June herds and crossings)
 - **Checked:** 2026-12-30
 
+#### Retina Hippo Pool
+
+A pool in the Serengeti where crowds of hippos can be watched from the bank on a game drive.
+
+- **Why it made the list:** Tripadvisor's Serengeti hippo pool listing scores 4.6 from 1,299 reviews, and a 2026-updated guide praises Retina pool.
+- **May and June:** A stop on a game drive. Nothing found about May or June access; black soil tracks can be muddy in early May.
+- **Careful:** Hippos are dangerous. Stay where your guide tells you.
+- **Price:** Not found
+- **Reviews:** 4.6 from 1299 on Tripadvisor (listed as Serengeti Hippo Pool)
+- **Sure of:** The Serengeti hippo pool listing is scored 4.6 from 1,299 reviews
+- **Not sure of:** That the Tripadvisor listing is the same pool as Retina; Map point is approximate and not from a source; Fees beyond park entry
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html) (hippo pool score)
+- **Checked:** 2026-12-30
+
 ## Ngorongoro
 
 A huge volcanic crater with dense wildlife, inside a conservation area that also holds Olduvai Gorge and smaller craters.
@@ -135,7 +149,13 @@ Game drives among baobab trees, known for large numbers of elephants.
 
 ## Karatu and Lake Manyara
 
-*Not started yet*
+Highland town and lakeside village on the road to Ngorongoro, with cafes, farm visits and Lake Manyara park.
+
+- At Lake Manyara, May is still in the wet season and June starts the dry months that are better for spotting animals. High water has removed the lake shore game-drive track.
+
+Sources: [safaribookings.com](https://www.safaribookings.com/manyara) (wet and dry seasons, shore track, visitor score)
+
+*Still going*
 
 ### Places to eat
 
@@ -211,6 +231,20 @@ A guided walk of about 5 km return up a narrow river gorge to waterfalls, wading
 - **Sources:** [journeyera.com](https://www.journeyera.com/ngare-sero-waterfall/) (trip report on the walk, 2025-09), [safaribookings.com](https://www.safaribookings.com/blog/guide-to-visiting-lake-natron) (waterfall walk, footprints, roads, heat, 2026-07)
 - **Checked:** 2026-12-30
 
+#### Engare Sero footprints
+
+A site near Lake Natron with hundreds of ancient human footprints preserved in hardened volcanic ash.
+
+- **Why it made the list:** A rare piece of human history beside the waterfall walk, described in a 2026 guide and scored 4.2 on Tripadvisor.
+- **May and June:** June is in the cooler months. Go early or late, as midday at Natron can pass 40C.
+- **Careful:** Very hot and exposed. Carry water.
+- **Price:** Not found
+- **Reviews:** 4.2 from 16 on Tripadvisor
+- **Sure of:** Over 400 footprints, according to a July 2026 guide; Listed on Tripadvisor at 4.2 from 16 reviews
+- **Not sure of:** Fee, guide rules and the road in May; Few reviews, with dates not seen; Map point is approximate and not from a source
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/blog/guide-to-visiting-lake-natron) (footprints, roads, heat, 2026-07), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html) (score)
+- **Checked:** 2026-12-30
+
 ## Lake Eyasi
 
 *Not started yet*
@@ -226,22 +260,21 @@ A guided walk of about 5 km return up a narrow river gorge to waterfalls, wading
 
 | Place | Area | What is missing |
 |---|---|---|
-| Retina Hippo Pool | Serengeti | One 2026-updated guide praises it; needs a second source or a score |
-| Seronera Visitor Centre | Serengeti | One 2026-updated guide praises it; needs a second source or a score |
-| Naabi Hill viewpoint | Serengeti | A December 2025 article mentions the short climb; needs a second source |
-| Engare Sero footprints | Lake Natron | Over 400 ancient human footprints, described in a 2026 guide; needs a visitor report |
+| Seronera Visitor Centre | Serengeti | Only one guide; Tripadvisor scores Seronera 4.8 but does not list the visitor centre itself |
+| Naabi Hill viewpoint | Serengeti | 4.1 from 199 Tripadvisor reviews, just under the bar, plus a December 2025 article on the short climb; it is a gate most drives pass anyway |
 | Lake Manyara game drive | Karatu and Lake Manyara | SafariBookings visitor score is about 4.0 (323 reviews), under the bar; some report few animals |
 | Lake Manyara treetop walkway | Karatu and Lake Manyara | Nothing recent checked |
 | Five Chutneys - Mambo Cafe | Karatu and Lake Manyara | 4.7 from 24 Tripadvisor and 4.3 from 79 Google reviews, closed Wednesdays, lists gluten-free options; needs dated praise |
 | Rhotia Valley Coffee Corner | Karatu and Lake Manyara | 4.6 from 25 Tripadvisor and only 3 Google reviews; needs a second recent source |
 | Happy Days Lounge | Karatu and Lake Manyara | 4.5 from only 22 Tripadvisor reviews; no second source found |
-| Elephant caves hike | Karatu and Lake Manyara | A guide describes caves dug by elephants and waterfalls; needs a visitor report, length and fee |
-| Mto wa Mbu village and market walk | Karatu and Lake Manyara | Nothing opened yet |
-| Ngorongoro Farm House restaurant | Karatu and Lake Manyara | A guide calls it an upmarket option on a coffee plantation; needs a score and whether non-guests can eat |
+| Elephant caves hike | Karatu and Lake Manyara | A guide describes caves dug by elephants and waterfalls; still needs a visitor report, length and fee |
+| Mto wa Mbu village and market walk | Karatu and Lake Manyara | Expert Africa travellers rate it 90% from 10 reviews to October 2026 (banana farm, market, home lunch); needs an independent second source, price and length |
+| Ngorongoro Farm House restaurant | Karatu and Lake Manyara | Needs a score and whether non-guests can eat |
 
 ## Still to do
 
-- Settle the Karatu 'still checking' items: elephant caves, farm lunches, more places to eat with gluten findings, and the Mto wa Mbu market walk. Google scores from a Wanderlog or Tripadvisor list would settle most.
-- Find a second source for Retina Hippo Pool, Seronera Visitor Centre, Naabi Hill and the Natron footprints.
+- Elephant caves hike: find a visitor report with length and fee.
+- Find a second independent source for the Mto wa Mbu village walk and Seronera Visitor Centre.
+- May and June conditions for Tarangire and Lake Natron are still thin; better positions from Wikipedia or map codes for all rough places.
+- Five Chutneys, Rhotia Coffee Corner, Happy Days and Ngorongoro Farm House need dated praise or a score.
 - Lake Eyasi is not started (no hunt-based visits).
-- May conditions for Tarangire, Lake Manyara and Lake Natron are still thin.

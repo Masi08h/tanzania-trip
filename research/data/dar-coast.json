@@ -3,7 +3,7 @@
  "title": "Dar es Salaam and the coast near it",
  "covers": "Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains",
  "state": "working",
- "now": "Looking for live music in Dar es Salaam",
+ "now": "Checking scores for Kaole, Amboni, Tanga and Soni Falls",
  "areas": [
   {
    "name": "Dar es Salaam",
@@ -1220,6 +1220,85 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Jumatano Groove at Alliance Française",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "todo",
+   "what": "Weekly Wednesday evening concert with musicians from the region, held at the French cultural centre.",
+   "why": "A regular, relaxed, non-club music night, still running in March 2026.",
+   "mayJune": "Held in the centre's garden in March 2026, so ask what happens if it rains in May.",
+   "price": "Free for the March 2026 concert; usual price not found",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.812,
+    39.285
+   ],
+   "rough": true,
+   "sure": [
+    "A music site describes it as weekly",
+    "A Wednesday concert at the centre was listed for March 2026, 7:30 to 9 pm"
+   ],
+   "unsure": [
+    "Whether it runs every week in May and June 2027",
+    "Current start time and price",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.musicinafrica.net/node/322146",
+     "shows": "weekly concert and venue",
+     "date": "2024-04"
+    },
+    {
+     "url": "https://20mars.francophonie.org/events/music-jumatano-groove-170-tyson-meya-drc-congolese-jazz",
+     "shows": "Wednesday concert in 2026",
+     "date": "2026-03"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Level 8 Rooftop Bar",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "view",
+   "what": "Rooftop bar at the Hyatt Regency on Kivukoni Road, with live music and a harbour-side city setting.",
+   "why": "Scores 4.5 on Google from 122 reviews and is listed as having live music through the week.",
+   "mayJune": "An open rooftop, so go on a dry evening.",
+   "price": "Not found; expect hotel prices",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.815,
+    39.292
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 122,
+    "where": "Google"
+   },
+   "sure": [
+    "Listed as not closed on a list updated September 2026"
+   ],
+   "unsure": [
+    "Which nights have live music",
+    "Age rules",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1710214/best-nightlife-in-dar-es-salaam",
+     "shows": "scores, live music, not marked closed",
+     "date": "2026-09"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -1285,6 +1364,11 @@
    "name": "Amboni Caves",
    "area": "Tanga",
    "why": "Guide and Wikipedia describe them (about 5.00 S 39.05 E); no visitor scores or praise read"
+  },
+  {
+   "name": "Kitambaa Cheupe Sinza",
+   "area": "Dar es Salaam",
+   "why": "Local bar with live performances, 4.3 on Google from about 1,100, but the night and type of music are not known"
   }
  ]
 }

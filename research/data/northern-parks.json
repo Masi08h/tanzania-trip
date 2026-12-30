@@ -2,8 +2,8 @@
  "id": "northern-parks",
  "title": "Northern parks",
  "covers": "Serengeti, Ngorongoro, Tarangire, Lake Manyara, Lake Natron and Lake Eyasi",
- "state": "working",
- "now": "Checking Serengeti sights",
+ "state": "waiting",
+ "now": "Round 3 finished",
  "areas": [
   {
    "name": "Serengeti",
@@ -85,7 +85,17 @@
     "manyara",
     "mto wa mbu"
    ],
-   "state": "todo"
+   "state": "working",
+   "about": "Highland town and lakeside village on the road to Ngorongoro, with cafes, farm visits and Lake Manyara park.",
+   "tips": [
+    "At Lake Manyara, May is still in the wet season and June starts the dry months that are better for spotting animals. High water has removed the lake shore game-drive track."
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/manyara",
+     "shows": "wet and dry seasons, shore track, visitor score"
+    }
+   ]
   },
   {
    "name": "Lake Natron",
@@ -627,6 +637,90 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Retina Hippo Pool",
+   "area": "Serengeti",
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "A pool in the Serengeti where crowds of hippos can be watched from the bank on a game drive.",
+   "why": "Tripadvisor's Serengeti hippo pool listing scores 4.6 from 1,299 reviews, and a 2026-updated guide praises Retina pool.",
+   "mayJune": "A stop on a game drive. Nothing found about May or June access; black soil tracks can be muddy in early May.",
+   "price": "Not found",
+   "splurge": false,
+   "at": [
+    -2.43,
+    34.86
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 1299,
+    "where": "Tripadvisor (listed as Serengeti Hippo Pool)"
+   },
+   "caution": "Hippos are dangerous. Stay where your guide tells you.",
+   "sure": [
+    "The Serengeti hippo pool listing is scored 4.6 from 1,299 reviews"
+   ],
+   "unsure": [
+    "That the Tripadvisor listing is the same pool as Retina",
+    "Map point is approximate and not from a source",
+    "Fees beyond park entry"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html",
+     "shows": "hippo pool score"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Engare Sero footprints",
+   "area": "Lake Natron",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "A site near Lake Natron with hundreds of ancient human footprints preserved in hardened volcanic ash.",
+   "why": "A rare piece of human history beside the waterfall walk, described in a 2026 guide and scored 4.2 on Tripadvisor.",
+   "mayJune": "June is in the cooler months. Go early or late, as midday at Natron can pass 40C.",
+   "price": "Not found",
+   "splurge": false,
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "at": [
+    -2.45,
+    35.89
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.2,
+    "count": 16,
+    "where": "Tripadvisor"
+   },
+   "caution": "Very hot and exposed. Carry water.",
+   "sure": [
+    "Over 400 footprints, according to a July 2026 guide",
+    "Listed on Tripadvisor at 4.2 from 16 reviews"
+   ],
+   "unsure": [
+    "Fee, guide rules and the road in May",
+    "Few reviews, with dates not seen",
+    "Map point is approximate and not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/blog/guide-to-visiting-lake-natron",
+     "shows": "footprints, roads, heat",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html",
+     "shows": "score"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -643,31 +737,22 @@
  ],
  "recheck": [],
  "next": [
-  "Settle the Karatu 'still checking' items: elephant caves, farm lunches, more places to eat with gluten findings, and the Mto wa Mbu market walk. Google scores from a Wanderlog or Tripadvisor list would settle most.",
-  "Find a second source for Retina Hippo Pool, Seronera Visitor Centre, Naabi Hill and the Natron footprints.",
-  "Lake Eyasi is not started (no hunt-based visits).",
-  "May conditions for Tarangire, Lake Manyara and Lake Natron are still thin."
+  "Elephant caves hike: find a visitor report with length and fee.",
+  "Find a second independent source for the Mto wa Mbu village walk and Seronera Visitor Centre.",
+  "May and June conditions for Tarangire and Lake Natron are still thin; better positions from Wikipedia or map codes for all rough places.",
+  "Five Chutneys, Rhotia Coffee Corner, Happy Days and Ngorongoro Farm House need dated praise or a score.",
+  "Lake Eyasi is not started (no hunt-based visits)."
  ],
  "maybe": [
   {
-   "name": "Retina Hippo Pool",
-   "area": "Serengeti",
-   "why": "One 2026-updated guide praises it; needs a second source or a score"
-  },
-  {
    "name": "Seronera Visitor Centre",
    "area": "Serengeti",
-   "why": "One 2026-updated guide praises it; needs a second source or a score"
+   "why": "Only one guide; Tripadvisor scores Seronera 4.8 but does not list the visitor centre itself"
   },
   {
    "name": "Naabi Hill viewpoint",
    "area": "Serengeti",
-   "why": "A December 2025 article mentions the short climb; needs a second source"
-  },
-  {
-   "name": "Engare Sero footprints",
-   "area": "Lake Natron",
-   "why": "Over 400 ancient human footprints, described in a 2026 guide; needs a visitor report"
+   "why": "4.1 from 199 Tripadvisor reviews, just under the bar, plus a December 2025 article on the short climb; it is a gate most drives pass anyway"
   },
   {
    "name": "Lake Manyara game drive",
@@ -697,17 +782,17 @@
   {
    "name": "Elephant caves hike",
    "area": "Karatu and Lake Manyara",
-   "why": "A guide describes caves dug by elephants and waterfalls; needs a visitor report, length and fee"
+   "why": "A guide describes caves dug by elephants and waterfalls; still needs a visitor report, length and fee"
   },
   {
    "name": "Mto wa Mbu village and market walk",
    "area": "Karatu and Lake Manyara",
-   "why": "Nothing opened yet"
+   "why": "Expert Africa travellers rate it 90% from 10 reviews to October 2026 (banana farm, market, home lunch); needs an independent second source, price and length"
   },
   {
    "name": "Ngorongoro Farm House restaurant",
    "area": "Karatu and Lake Manyara",
-   "why": "A guide calls it an upmarket option on a coffee plantation; needs a score and whether non-guests can eat"
+   "why": "Needs a score and whether non-guests can eat"
   }
  ]
 }

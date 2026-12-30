@@ -248,6 +248,31 @@ Old coastal forest about 20 km from the city, with walks, birds, monkeys and a c
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide)
 - **Checked:** 2026-12-30
 
+#### Jumatano Groove at Alliance Française
+
+Weekly Wednesday evening concert with musicians from the region, held at the French cultural centre.
+
+- **Why it made the list:** A regular, relaxed, non-club music night, still running in March 2026.
+- **May and June:** Held in the centre's garden in March 2026, so ask what happens if it rains in May.
+- **Price:** Free for the March 2026 concert; usual price not found
+- **Sure of:** A music site describes it as weekly; A Wednesday concert at the centre was listed for March 2026, 7:30 to 9 pm
+- **Not sure of:** Whether it runs every week in May and June 2027; Current start time and price; Map pin is a rough placement, not taken from a source
+- **Sources:** [musicinafrica.net](https://www.musicinafrica.net/node/322146) (weekly concert and venue, 2024-04), [20mars.francophonie.org](https://20mars.francophonie.org/events/music-jumatano-groove-170-tyson-meya-drc-congolese-jazz) (Wednesday concert in 2026, 2026-03)
+- **Checked:** 2026-12-30
+
+#### Level 8 Rooftop Bar
+
+Rooftop bar at the Hyatt Regency on Kivukoni Road, with live music and a harbour-side city setting.
+
+- **Why it made the list:** Scores 4.5 on Google from 122 reviews and is listed as having live music through the week.
+- **May and June:** An open rooftop, so go on a dry evening.
+- **Price:** Not found; expect hotel prices
+- **Reviews:** 4.5 from 122 on Google
+- **Sure of:** Listed as not closed on a list updated September 2026
+- **Not sure of:** Which nights have live music; Age rules; Map pin is a rough placement, not taken from a source
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1710214/best-nightlife-in-dar-es-salaam) (scores, live music, not marked closed, 2026-09)
+- **Checked:** 2026-12-30
+
 ## Bagamoyo
 
 *Still going*
@@ -416,6 +441,7 @@ Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-
 | Mike's Beach Restaurant | Saadani and Pangani | Only one source; no recent reviews checked. |
 | Kaole Ruins | Bagamoyo | 13th to 16th century ruins with a small museum, 6.4634 S 38.9468 E per Wikipedia; only one recommending guide read and no score |
 | Amboni Caves | Tanga | Guide and Wikipedia describe them (about 5.00 S 39.05 E); no visitor scores or praise read |
+| Kitambaa Cheupe Sinza | Dar es Salaam | Local bar with live performances, 4.3 on Google from about 1,100, but the night and type of music are not known |
 
 ## Still to do
 

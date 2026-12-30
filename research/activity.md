@@ -2,6 +2,14 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:23 PM · **Northern parks** · Added the hippo pool and Natron footprints
+- Wed 30 Dec, 5:23 PM · **Northern parks** · Kept: Engare Sero footprints. A rare piece of human history beside the waterfall walk, described in a 2026 guide and scored 4.2 on Tripadvisor.
+- Wed 30 Dec, 5:23 PM · **Northern parks** · Kept: Retina Hippo Pool. Tripadvisor's Serengeti hippo pool listing scores 4.6 from 1,299 reviews, and a 2026-updated guide praises Retina pool.
+- Wed 30 Dec, 5:23 PM · **Dar es Salaam and the coast near it** · Checking scores for Kaole, Amboni, Tanga and Soni Falls. Each needs a score or a second page to make the list
+- Wed 30 Dec, 5:23 PM · **Dar es Salaam and the coast near it** · Found a weekly Wednesday concert and a rooftop with live music
+- Wed 30 Dec, 5:23 PM · **Dar es Salaam and the coast near it** · Kept: Level 8 Rooftop Bar. Scores 4.5 on Google from 122 reviews and is listed as having live music through the week.
+- Wed 30 Dec, 5:23 PM · **Dar es Salaam and the coast near it** · Kept: Jumatano Groove at Alliance Française. A regular, relaxed, non-club music night, still running in March 2026.
+- Wed 30 Dec, 5:23 PM · **Dar es Salaam and the coast near it** · Still checking: Kitambaa Cheupe Sinza. Local bar with live performances, 4.3 on Google from about 1,100, but the night and type of music are not known
 - Wed 30 Dec, 5:23 PM · **Southern parks** · Wrapped up the southern parks and highlands
 - Wed 30 Dec, 5:23 PM · **Southern parks** · Still checking: Kiwira God's Bridge. 4.5 on Wanderlog's Mbeya page, but review count and visit details not seen
 - Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Looking for live music in Dar es Salaam. The family likes live music and only one non-club option is saved
