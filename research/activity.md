@@ -2,6 +2,15 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:21 PM · **Stone Town** · Added Jozani, a spice farm, the sandbank and history stops; out of web calls
+- Wed 30 Dec, 5:21 PM · **Stone Town** · Still checking: Arusha Coffee Lodge. Coffee tour in one guide; no score seen
+- Wed 30 Dec, 5:21 PM · **Stone Town** · Still checking: Coffee farm tour. Rough Guides suggests Burka estate; no score for it yet
+- Wed 30 Dec, 5:21 PM · **Stone Town** · Still checking: The Pillars Bar and Lounge. One guide lists a live band; no score seen
+- Wed 30 Dec, 5:21 PM · **Stone Town** · Still checking: Via Via Cultural Cafe. A 2026 guide says live music on Thursdays; no score or open check yet
+- Wed 30 Dec, 5:21 PM · **Stone Town** · Left out: El Rancho. Listed as temporarily closed
+- Wed 30 Dec, 5:21 PM · **Stone Town** · Left out: Mimosa. Listed as permanently closed
+- Wed 30 Dec, 5:21 PM · **Stone Town** · Left out: SJ's Jikoni. Listed as permanently closed
+- Wed 30 Dec, 5:21 PM · **Stone Town** · Added six places to eat, including a cooking class
 - Wed 30 Dec, 5:21 PM · **Coordinator** · Sending three sections out for a third round. The northern parks, Dar es Salaam and the south still have strong leads that need one more fact each
 - Wed 30 Dec, 5:21 PM · **Coordinator** · Stopping at Mafia, Pemba, Kilwa and the west. The last rounds there found little, and they take flights or long drives to reach. The strongest few are saved
 - Wed 30 Dec, 5:21 PM · **Coordinator** · Checked 28 places against four of the pages behind them. Every score matched, give or take newer reviews, and none of them is marked closed

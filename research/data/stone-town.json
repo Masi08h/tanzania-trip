@@ -2,8 +2,8 @@
  "id": "stone-town",
  "title": "Stone Town",
  "covers": "Stone Town, the islands off it, and the middle of Zanzibar",
- "state": "working",
- "now": "Checking Jozani, Chumbe, the gluten leads and the film festival",
+ "state": "waiting",
+ "now": "Round 2 finished",
  "areas": [
   {
    "name": "Stone Town",
@@ -420,6 +420,21 @@
    "name": "House of Wonders",
    "area": "Stone Town",
    "why": "Partly collapsed in 2020; a 2026 guide says you can only see the outside"
+  },
+  {
+   "name": "SJ's Jikoni",
+   "area": "Arusha",
+   "why": "Listed as permanently closed"
+  },
+  {
+   "name": "Mimosa",
+   "area": "Moshi",
+   "why": "Listed as permanently closed"
+  },
+  {
+   "name": "El Rancho",
+   "area": "Moshi",
+   "why": "Listed as temporarily closed"
   }
  ],
  "recheck": [
@@ -433,15 +448,32 @@
   "Sunset dhow cruise"
  ],
  "next": [
-  "Jozani: add a second, non-seller source and recent ratings. So far only a tour company guide (May 2026): daily 7:30 to 5, about US$10 with guide",
-  "Spice farm: find a well rated named farm, price and gluten handling at the farm lunch",
-  "Prison Island and Nakupenda: recent reviews, prices, May boat cancellations, tortoise handling",
-  "Chumbe: the official site's 2024 notice said closed April and May, open from June; confirm for 2027 and get reviews and day price",
-  "Forodhani night market: recent celiac reports and visitor ratings. A March 2026 gluten guide warns of shared frying oil and wheat batter and Zanzibar pizza",
-  "Emerson on Hurumzi rooftop dinner: second source and price",
-  "Sunset dhow cruise and guided walking tour: a named, rated operator",
-  "Gluten leads: The Secret Garden and Firefly (named by one guide)",
-  "Not yet checked: Princess Salme Museum, Peace Memorial Museum, cooking classes, Kidichi baths, Mangapwani, sandbanks, ZIFF dates"
+  "Get map codes for exact pins: The Blue Heron, George's Tavern and the other restaurants with rough pins",
+  "Settle live music (Via Via, Pillars) and a coffee farm tour",
+  "Look for gluten findings on each kept restaurant's own review page; none checked beyond lists",
+  "Find the original report of flour near the gluten-free pizza at George's Tavern",
+  "Moshi market (Mbuyuni) and any Moshi museum or history stop, such as the Chagga caves at Marangu"
  ],
- "maybe": []
+ "maybe": [
+  {
+   "name": "Via Via Cultural Cafe",
+   "area": "Arusha",
+   "why": "A 2026 guide says live music on Thursdays; no score or open check yet"
+  },
+  {
+   "name": "The Pillars Bar and Lounge",
+   "area": "Arusha",
+   "why": "One guide lists a live band; no score seen"
+  },
+  {
+   "name": "Coffee farm tour",
+   "area": "Arusha",
+   "why": "Rough Guides suggests Burka estate; no score for it yet"
+  },
+  {
+   "name": "Arusha Coffee Lodge",
+   "area": "Arusha",
+   "why": "Coffee tour in one guide; no score seen"
+  }
+ ]
 }

@@ -10,18 +10,20 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 |---|---|---|---|---|---|---|---|
 | [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Waiting | Round 2 finished | 12 | 11 | 4 | 3 | 0 of 4 |
 | [Northern parks](northern-parks.md) | Waiting | Round 2 finished | 1 | 8 | 13 | 1 | 0 of 6 |
-| [Stone Town](stone-town.md) | **Working** | Checking Jozani, Chumbe, the gluten leads and the film festival | 4 | 3 | 0 | 3 | 0 of 3 |
+| [Stone Town](stone-town.md) | Waiting | Round 2 finished | 4 | 3 | 4 | 6 | 0 of 3 |
 | [Zanzibar's beaches](zanzibar-beaches.md) | **Working** | Put exact pins on three beaches | 8 | 8 | 5 | 5 | 0 of 6 |
 | [Dar es Salaam and the coast near it](dar-coast.md) | Waiting | Round 2 finished | 4 | 14 | 11 | 4 | 0 of 5 |
 | [Southern parks](southern-parks.md) | Waiting | Round 2 done | 2 | 5 | 7 | 2 | 0 of 6 |
 | [Mafia, Pemba and Kilwa](islands-south.md) | Finished | Last short round done | 1 | 2 | 2 | 7 | 4 of 4 |
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Out of web calls for this round | 2 | 3 | 3 | 3 | 3 of 6 |
-| **All of Tanzania** | | | **34** | **54** | **45** | **28** | |
+| **All of Tanzania** | | | **34** | **54** | **49** | **31** | |
 
 **Coordinator:** Sending three sections out for a third round. The northern parks, Dar es Salaam and the south still have strong leads that need one more fact each
 
 ## Latest activity
 
+- Wed 30 Dec, 5:21 PM · **Stone Town** · Added Jozani, a spice farm, the sandbank and history stops; out of web calls
+- Wed 30 Dec, 5:21 PM · **Stone Town** · Added six places to eat, including a cooking class
 - Wed 30 Dec, 5:21 PM · **Coordinator** · Sending three sections out for a third round. The northern parks, Dar es Salaam and the south still have strong leads that need one more fact each
 - Wed 30 Dec, 5:21 PM · **Coordinator** · Stopping at Mafia, Pemba, Kilwa and the west. The last rounds there found little, and they take flights or long drives to reach. The strongest few are saved
 - Wed 30 Dec, 5:21 PM · **Coordinator** · Checked 28 places against four of the pages behind them. Every score matched, give or take newer reviews, and none of them is marked closed
@@ -60,8 +62,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:18 PM · **Coordinator** · Sent all eight agents back out. Most sections still have good leads. Mafia and the west get a shorter last round, because they turned up little and are the hardest to reach
 - Wed 30 Dec, 5:17 PM · **Coordinator** · Added a way to turn Google's map codes into exact pins. Several restaurants only had a pin for the whole village
 - Wed 30 Dec, 5:17 PM · **Coordinator** · Split "left out" in two. Most of those places were promising and only missing one fact. They now show as still checking, and only real misses count as left out
-- Wed 30 Dec, 5:17 PM · **Coordinator** · Loosened one rule for the next round. Islands and forests with hundreds of good reviews were being held back only because no dated review was seen. They now make the list, with that gap marked
-- Wed 30 Dec, 5:13 PM · **The west and Lake Victoria** · Mahale marked done
 
 Everything since the start is in the [full activity log](activity.md).
 

@@ -136,15 +136,23 @@ The town's everyday market for fish, produce and spices.
 | Old Fort | Stone Town | Listed as temporarily closed in September and October 2026. One 2026 guide still says entry is free, so check again before the trip. |
 | Sultan's Palace Museum (Beit al-Sahel) | Stone Town | Listed as temporarily closed in October 2026 |
 | House of Wonders | Stone Town | Partly collapsed in 2020; a 2026 guide says you can only see the outside |
+| SJ's Jikoni | Arusha | Listed as permanently closed |
+| Mimosa | Moshi | Listed as permanently closed |
+| El Rancho | Moshi | Listed as temporarily closed |
+
+## Still checking
+
+| Place | Area | What is missing |
+|---|---|---|
+| Via Via Cultural Cafe | Arusha | A 2026 guide says live music on Thursdays; no score or open check yet |
+| The Pillars Bar and Lounge | Arusha | One guide lists a live band; no score seen |
+| Coffee farm tour | Arusha | Rough Guides suggests Burka estate; no score for it yet |
+| Arusha Coffee Lodge | Arusha | Coffee tour in one guide; no score seen |
 
 ## Still to do
 
-- Jozani: add a second, non-seller source and recent ratings. So far only a tour company guide (May 2026): daily 7:30 to 5, about US$10 with guide
-- Spice farm: find a well rated named farm, price and gluten handling at the farm lunch
-- Prison Island and Nakupenda: recent reviews, prices, May boat cancellations, tortoise handling
-- Chumbe: the official site's 2024 notice said closed April and May, open from June; confirm for 2027 and get reviews and day price
-- Forodhani night market: recent celiac reports and visitor ratings. A March 2026 gluten guide warns of shared frying oil and wheat batter and Zanzibar pizza
-- Emerson on Hurumzi rooftop dinner: second source and price
-- Sunset dhow cruise and guided walking tour: a named, rated operator
-- Gluten leads: The Secret Garden and Firefly (named by one guide)
-- Not yet checked: Princess Salme Museum, Peace Memorial Museum, cooking classes, Kidichi baths, Mangapwani, sandbanks, ZIFF dates
+- Get map codes for exact pins: The Blue Heron, George's Tavern and the other restaurants with rough pins
+- Settle live music (Via Via, Pillars) and a coffee farm tour
+- Look for gluten findings on each kept restaurant's own review page; none checked beyond lists
+- Find the original report of flour near the gluten-free pizza at George's Tavern
+- Moshi market (Mbuyuni) and any Moshi museum or history stop, such as the Chagga caves at Marangu
