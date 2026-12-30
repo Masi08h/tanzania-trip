@@ -2,8 +2,8 @@
  "id": "islands-south",
  "title": "Mafia, Pemba and Kilwa",
  "covers": "The quieter islands and the south coast",
- "state": "working",
- "now": "Kilwa ruins look strong. Now checking Pemba, Mikindani and recent Mafia reviews",
+ "state": "waiting",
+ "now": "First round done: 2 places kept, more checking needed",
  "areas": [
   {
    "name": "Mafia",
@@ -13,7 +13,29 @@
     "utende",
     "kilindoni"
    ],
-   "state": "todo"
+   "state": "todo",
+   "about": "A quiet island south of Dar es Salaam, visited for its marine park, Chole island and turtles.",
+   "tips": [
+    "Whale sharks are generally a November to March sight, so do not plan a May or June trip around them. Turtle hatchings on Juani usually start in June, with better odds from mid-June.",
+    "Fly from Dar es Salaam (about 30 to 45 minutes). Canada warns that boat routes other than the main Dar to Zanzibar ferries are less reliable and often overloaded."
+   ],
+   "sources": [
+    {
+     "url": "https://www.responsibletravel.com/holidays/safari-and-beach/travel-guide/mafia-island",
+     "shows": "seasons, flights, Chole Bay diving",
+     "date": "undated"
+    },
+    {
+     "url": "https://tanzania-specialist.com/activity/turtle-hatching-mafia-island",
+     "shows": "hatching months",
+     "date": "undated"
+    },
+    {
+     "url": "https://www.easytravel.co.tz/blog/mafia-island-travel-guide/",
+     "shows": "flights",
+     "date": "undated"
+    }
+   ]
   },
   {
    "name": "Pemba",
@@ -22,7 +44,24 @@
     "chake chake",
     "kigomasha"
    ],
-   "state": "todo"
+   "state": "todo",
+   "about": "A green, little-visited island north of Zanzibar with coral reefs, Ngezi forest and Misali island.",
+   "tips": [
+    "Some lodges close in April and May; Manta Resort does, and Fundu Lagoon stays shut until mid-June.",
+    "May often brings heavy rain and storms. June is drier but the windiest month. Fly in rather than take a small boat."
+   ],
+   "sources": [
+    {
+     "url": "https://www.expertafrica.com/tanzania/pemba-island/fundu-lagoon/in-detail",
+     "shows": "May and June weather, lodge closure",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.expertafrica.com/tanzania/pemba-island/manta-resort",
+     "shows": "closed April and May",
+     "date": "2026"
+    }
+   ]
   },
   {
    "name": "Kilwa",
@@ -30,7 +69,18 @@
     "kilwa",
     "songo mnara"
    ],
-   "state": "todo"
+   "state": "todo",
+   "about": "The south coast base for the ruined Swahili trading city on Kilwa Kisiwani and nearby Songo Mnara.",
+   "tips": [
+    "The short boat crossing and walks on the island can depend on the tide, so ask the guide about timing."
+   ],
+   "sources": [
+    {
+     "url": "https://kilwa.co.tz/kilwa-ruins-tour/",
+     "shows": "crossing and tide",
+     "date": "2026"
+    }
+   ]
   },
   {
    "name": "Lindi and Mikindani",
@@ -39,11 +89,164 @@
     "mikindani",
     "mtwara"
    ],
-   "state": "todo"
+   "state": "todo",
+   "about": "Far south coast towns, with Mikindani known for its old Swahili port quarter.",
+   "tips": [
+    "Canada's advice (30 October 2026): high caution in Mtwara city, avoid non-essential travel between the A19 highway and the Mozambique border, and avoid all travel within 10 km of the border in Mtwara Region. Check where any outing goes."
+   ],
+   "sources": [
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "travel advice as given in the research instructions",
+     "date": "2026-10-30"
+    }
+   ]
   }
  ],
- "places": [],
- "leftOut": [],
+ "places": [
+  {
+   "name": "Snorkelling in Mafia Island Marine Park",
+   "area": "Mafia",
+   "kind": "todo",
+   "icon": "boat",
+   "what": "Boat trips to reefs and sandbanks inside the protected marine park around Chole Bay.",
+   "why": "The main reason to come to Mafia, with a fair overall rating, though recent reviews are mixed.",
+   "mayJune": "Chole Bay is dived all year; outer sites are best October to March. Expect June to be better than May, when rain may cut visibility.",
+   "price": "Park fee about US$23 to 25 per person per day (2025 and 2026 reviews), plus the boat trip",
+   "best": [
+    "morning"
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.3,
+    "count": 278,
+    "where": "Tripadvisor"
+   },
+   "caution": "Recent reviews report litter and boats anchoring on coral. Pick an operator that uses moorings or keeps its anchor off the reef, and check for life jackets.",
+   "sure": [
+    "Open: reviewed in December 2026",
+    "A daily park fee applies"
+   ],
+   "unsure": [
+    "How good the snorkelling is: 2025 and 2026 reviews disagree",
+    "Which operators run in May",
+    "Map point is only a rough area position, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317083-d609920-Reviews-Mafia_Marine_National_Park-Mafia_Island_Pwani_Region.html",
+     "shows": "rating, fees, recent reviews",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.responsibletravel.com/holidays/safari-and-beach/travel-guide/mafia-island",
+     "shows": "Chole Bay season",
+     "date": "undated"
+    }
+   ],
+   "at": [
+    -7.97,
+    39.78
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Kilwa Kisiwani ruins",
+   "area": "Kilwa",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Boat trip to a ruined medieval Swahili port with a mosque, palace and fort. Songo Mnara can be added: about US$148 for one or US$247 for two for both.",
+   "why": "A UNESCO site that visitors rate very highly for its ruins, local guides and lack of crowds.",
+   "mayJune": "Nothing found on May or June closures. The long rains may linger into May; it is hot, so carry water.",
+   "price": "From about US$40 per person with guide, boat and entry (year not given)",
+   "best": [
+    "morning"
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 26,
+    "where": "Tripadvisor"
+   },
+   "caution": "Take a boat in good condition with life jackets, and do not cross in an overloaded one.",
+   "sure": [
+    "Open: a cruise group visited in January 2026",
+    "A guide is required and the island is reached by a short boat crossing from the mainland",
+    "Managed by the Tanzania Wildlife Management Authority"
+   ],
+   "unsure": [
+    "Current fees and permit steps",
+    "The newest Tripadvisor review seen was January 2025",
+    "Songo Mnara was not checked separately",
+    "Map point is only a rough area position, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://allafrica.com/stories/202601160271.html",
+     "shows": "visitors in January 2026",
+     "date": "2026-01"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g14050045-d480393-Reviews-or10-Kilwa_Kisiwani_World_Heritage_Site-Kilwa_Kisiwani_Island_Lindi_Region.html",
+     "shows": "rating and reviews",
+     "date": "2025-01"
+    },
+    {
+     "url": "https://www.lonelyplanet.com/tanzania/kilwa-kisiwani/attractions/kilwa-kisiwani/a/poi-sig/1497248/1001334",
+     "shows": "fees and guide rule",
+     "date": "undated"
+    },
+    {
+     "url": "https://kilwa.co.tz/kilwa-ruins-tour/",
+     "shows": "crossing about 20 minutes, tides",
+     "date": "2026"
+    }
+   ],
+   "at": [
+    -8.96,
+    39.51
+   ],
+   "checked": "2026-12-30"
+  }
+ ],
+ "leftOut": [
+  {
+   "name": "Turtle hatching on Juani",
+   "area": "Mafia",
+   "why": "Worth rechecking. Season fits June (better from mid-June, none promised in May) and supports the charity Sea Sense, but only sellers' pages found, nothing dated or from recent visitors. Needs high tide and a 45-minute walk."
+  },
+  {
+   "name": "Chole island ruins and village walk",
+   "area": "Mafia",
+   "why": "Worth rechecking. A travel company describes the ruins, village and bat sanctuary, but no recent visitor reviews were found."
+  },
+  {
+   "name": "Whale shark trips",
+   "area": "Mafia",
+   "why": "Out of season: generally November to March"
+  },
+  {
+   "name": "Misali Island",
+   "area": "Pemba",
+   "why": "Worth rechecking. Described as quiet with good shallow snorkelling, but no recent visitor reviews were read. A May outing depends on weather."
+  },
+  {
+   "name": "Ngezi Forest Reserve",
+   "area": "Pemba",
+   "why": "Worth rechecking. Forest walks and Pemba flying foxes, green after the rains, but no recent visitor reviews were read. News in 2026 reports a disputed resort project involving the reserve."
+  },
+  {
+   "name": "Mikindani old town",
+   "area": "Lindi and Mikindani",
+   "why": "Not checked properly: only search listings seen. Sits in the high-caution south near Mtwara."
+  }
+ ],
  "recheck": [],
- "next": []
+ "next": [
+  "Find recent visitor reviews for Misali Island and Ngezi Forest on Pemba",
+  "Recheck Chole island walk and Juani turtle hatching (Sea Sense): need dated, visitor-based sources",
+  "Check Mikindani old town and Lindi, keeping the Mtwara notice",
+  "Look for places to eat in Mafia, Kilwa and Pemba, with gluten findings; none checked yet",
+  "Check Songo Mnara and add map positions for the two places kept"
+ ]
 }

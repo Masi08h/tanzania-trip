@@ -2,8 +2,8 @@
  "id": "northern-parks",
  "title": "Northern parks",
  "covers": "Serengeti, Ngorongoro, Tarangire, Lake Manyara, Lake Natron and Lake Eyasi",
- "state": "working",
- "now": "Now looking at Karatu, Ngorongoro, Tarangire and Lake Manyara",
+ "state": "waiting",
+ "now": "Round finished: two places kept, most areas still to check",
  "areas": [
   {
    "name": "Serengeti",
@@ -38,7 +38,23 @@
     "olduvai",
     "empakaai"
    ],
-   "state": "todo"
+   "state": "working",
+   "about": "A huge volcanic crater with dense wildlife, inside a conservation area that also holds Olduvai Gorge and smaller craters.",
+   "tips": [
+    "June falls in the dry season, when shorter grass makes smaller animals easier to see. May is counted in the wet season, so pack a rain jacket."
+   ],
+   "sources": [
+    {
+     "url": "https://safaribookings.com/ngorongoro",
+     "shows": "ratings, seasons, Olduvai and Empakaai",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "shows": "crater floor, museum and crater hikes",
+     "date": "2026-11"
+    }
+   ]
   },
   {
    "name": "Tarangire",
@@ -108,7 +124,8 @@
    ],
    "unsure": [
     "Whether flights run all through May",
-    "Exact launch site, which varies with the season; the map point is only the central Serengeti"
+    "Exact launch site, which varies with the season; the map point is approximate and not taken from a source",
+    "Visitor praise was checked on Tripadvisor only; the second source is a safari company's price guide"
    ],
    "sources": [
     {
@@ -122,14 +139,87 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Ngorongoro Crater floor game drive",
+   "area": "Ngorongoro",
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "A full day game drive on the crater floor, reached by steep winding roads, taking in Lake Magadi and Lerai Forest.",
+   "why": "The area is rated 4.8 out of 5 by visitors and the crater is the main reason people come.",
+   "mayJune": "May can still be rainy; June is in the dry season, with shorter grass.",
+   "price": "Not found",
+   "splurge": false,
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -3.17,
+    35.59
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 649,
+    "where": "SafariBookings (whole Ngorongoro area)"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Lunch is usually a packed picnic. Arrange gluten-free food with the lodge or operator beforehand."
+   },
+   "caution": "Stay with your vehicle except at permitted stops. Birds at the picnic spot snatch food.",
+   "sure": [
+    "Open: visitor review dated December 2026",
+    "Picnic spot at a hippo pool on the floor"
+   ],
+   "unsure": [
+    "Fees, gate times and any time limit on the floor",
+    "Map point is approximate and not taken from a source",
+    "The visitor rating covers the whole area, and the second source is a tour company's guide rather than visitor reviews"
+   ],
+   "sources": [
+    {
+     "url": "https://safaribookings.com/ngorongoro",
+     "shows": "visitor rating and December 2026 review",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "shows": "what the drive involves",
+     "date": "2026-11"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
- "leftOut": [],
- "recheck": [
-  "Western Corridor game drive",
-  "Retina Hippo Pool",
-  "Seronera Visitor Centre",
-  "Naabi Hill viewpoint"
+ "leftOut": [
+  {
+   "name": "Western Corridor game drive",
+   "area": "Serengeti",
+   "why": "Herd timing is confirmed and noted for the area, but no recent visitor reviews of it as an outing were checked. Worth another look."
+  },
+  {
+   "name": "Retina Hippo Pool",
+   "area": "Serengeti",
+   "why": "Not confirmed: no recent visitor reviews opened this round"
+  },
+  {
+   "name": "Seronera Visitor Centre",
+   "area": "Serengeti",
+   "why": "Not confirmed: nothing recent showing it is open or liked"
+  },
+  {
+   "name": "Naabi Hill viewpoint",
+   "area": "Serengeti",
+   "why": "A December 2025 article mentions the short walk up the rocks, but no recent visitor reviews could be opened"
+  }
  ],
- "next": []
+ "recheck": [],
+ "next": [
+  "Find a second review source for Lilac Cafe in Karatu (Tripadvisor 4.9 from 139, reviewed December 2026, lists gluten-free options). It is the best lead for food.",
+  "Find visitor reviews for Olduvai Gorge museum and the Empakaai and Olmoti crater hikes; two guides describe them well.",
+  "Check Karatu elephant caves hike, farm lunches, and Mto wa Mbu village and market tour.",
+  "Not started: Tarangire, Lake Manyara, Lake Natron, Lake Eyasi (no hunt-based visits).",
+  "Optional: a second visitor source for the balloon flight."
+ ]
 }

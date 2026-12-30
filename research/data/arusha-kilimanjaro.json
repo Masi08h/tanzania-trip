@@ -3,7 +3,7 @@
  "title": "Arusha and Kilimanjaro",
  "covers": "Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro",
  "state": "working",
- "now": "Rechecked The Blue Heron in Arusha and kept it",
+ "now": "Kept two Arusha restaurants; noted what to check next",
  "areas": [
   {
    "name": "Arusha",
@@ -19,14 +19,14 @@
     "momella",
     "meru"
    ],
-   "state": "todo"
+   "state": "working"
   },
   {
    "name": "Moshi",
    "words": [
     "moshi"
    ],
-   "state": "todo"
+   "state": "working"
   },
   {
    "name": "Kilimanjaro foothills",
@@ -37,15 +37,131 @@
     "materuni",
     "chala"
    ],
-   "state": "todo"
+   "state": "working"
   }
  ],
- "places": [],
+ "places": [
+  {
+   "name": "The Blue Heron",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Garden restaurant known for pizza, with a small workshop and clothes boutique on site.",
+   "why": "Well rated on TripAdvisor and Google, with reviews through late 2026. A relaxed garden meal in town.",
+   "mayJune": "No May or June closure found, and it was reviewed in both months of 2026. Ask for a covered table if it rains.",
+   "price": "Not found",
+   "hours": "Sunday to Friday 10 am to 10 pm, Saturday 9 am to 10 pm",
+   "best": [
+    "afternoon",
+    "evening"
+   ],
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.3,
+    "count": 486,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor lists gluten-free options. Nothing found on how they are prepared, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "Open: reviewed in December 2026",
+    "Listed with gluten-free options and live music"
+   ],
+   "unsure": [
+    "Which nights have live music",
+    "Prices",
+    "The pin marks only Arusha town, not the restaurant"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html",
+     "shows": "rating, hours, recent reviews, gluten-free and live music listing",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557572",
+     "shows": "Google rating 4.4 from 610 and what it is known for",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "George's Tavern",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.",
+   "why": "Highly rated on TripAdvisor and Google, with reviews as recent as November 2026.",
+   "mayJune": "No seasonal closure found. An indoor or covered table is worth asking for on a wet evening.",
+   "price": "Not found",
+   "hours": "Closed Monday. Tuesday to Sunday, about 10 or 11 am to 11 pm",
+   "best": [
+    "afternoon",
+    "evening"
+   ],
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.7,
+    "count": 799,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "Lists gluten-free options, including rice-flour pizza, and a 2024 visitor was catered for. An earlier quick look noted an old report of flour near where the gluten-free pizza was made; that report has not been traced again. Ask before ordering.",
+    "source": "https://wanderlog.com/list/geoCategory/557572"
+   },
+   "caution": "If gluten matters, ask how and where the pizza is made: there is an older, untraced report of flour nearby.",
+   "sure": [
+    "Open: reviewed in November 2026",
+    "Listed with gluten-free options",
+    "A visitor in September 2024 said gluten-free diners were catered for"
+   ],
+   "unsure": [
+    "Opening time: one site says 10 am, another 11 am",
+    "The old flour report",
+    "A smaller vegetarian site rates it only 3 out of 5",
+    "The pin marks only Arusha town, not the restaurant"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-Georges_Tavern-Arusha_Arusha_Region.html",
+     "shows": "rating, hours, recent reviews, gluten-free listing",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557572",
+     "shows": "Google rating 4.5 from 1,100 and rice-flour pizza",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-or105-Georges_Tavern-Arusha_Arusha_Region.html",
+     "shows": "2024 review mentioning gluten-free catering",
+     "date": "2024-10"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/arusha/print",
+     "shows": "hours and a lower rating",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
+  }
+ ],
  "leftOut": [],
  "recheck": [
   "Khan's Barbeque",
-  "The Blue Heron",
-  "George's Tavern",
   "Five Chutneys",
   "Arusha Coffee Lodge",
   "Arusha National Park",
@@ -54,5 +170,13 @@
   "Lake Duluti canoeing",
   "Coffee farm tour"
  ],
- "next": []
+ "next": [
+  "Kikuletwa hot springs: TripAdvisor 4.6 from 517, reviewed November 2026, but reports of strong current, no lifeguards, pushy sellers. Needs a second visitor source before adding, with a schistosomiasis and current caution",
+  "Materuni waterfall and coffee: praised on TripAdvisor in November and December 2026 through one tour company. Needs a second visitor source (try GetYourGuide)",
+  "Arusha National Park walk and Momella canoeing: GetYourGuide 4.2 from only 3 reviews (2025). Check the TripAdvisor Momella Lakes page and park fees",
+  "Khan's Barbeque and Five Chutneys: strong ratings (wanderlog list) but no dated review seen yet",
+  "Moshi food: check dated reviews and gluten notes for Kuonana, Jackfruit Cafe and Milan's",
+  "Not yet checked: Arusha Coffee Lodge, Cultural Heritage Centre, Shanga, Lake Duluti canoeing, coffee farm tour, Mandara Hut walk, Lake Chala, markets, live music, museums",
+  "Find the original report of flour near the gluten-free pizza at George's Tavern"
+ ]
 }

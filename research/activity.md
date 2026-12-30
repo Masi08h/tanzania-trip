@@ -2,6 +2,18 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Checked four Stone Town restaurants, kept four
+- Wed 30 Dec, 5:11 PM · **Northern parks** · Noted what is still thin about the balloon flight (1 saved)
+- Wed 30 Dec, 5:10 PM · **Northern parks** · Added the Ngorongoro crater drive; four unconfirmed Serengeti stops set aside; web calls used up for this round (1 saved)
+- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Kept two Arusha restaurants; noted what to check next (2 saved)
+- Wed 30 Dec, 5:10 PM · **Southern parks** · Added Ruaha for June; web calls used up for this round (1 saved)
+- Wed 30 Dec, 5:10 PM · **Southern parks** · Kept Ruaha (June) and one Iringa restaurant; four promising places need a second source. Web calls used up (1 saved)
+- Wed 30 Dec, 5:10 PM · **The west and Lake Victoria** · Round over: season and access notes saved; no place confirmed by recent reviews yet
+- Wed 30 Dec, 5:10 PM · **Mafia, Pemba and Kilwa** · Saved the Kilwa ruins. Round finished (1 saved)
+- Wed 30 Dec, 5:10 PM · **Mafia, Pemba and Kilwa** · Saved Kilwa ruins and Mafia snorkelling. Round finished (1 saved)
+- Wed 30 Dec, 5:10 PM · **Mafia, Pemba and Kilwa** · First round: kept Kilwa ruins and Mafia snorkelling, noted six to skip or recheck
+- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Last checks of this round: Moshi places to eat, Arusha vegetarian spots and the Kikuletwa hot springs
+- Wed 30 Dec, 5:10 PM · **Dar es Salaam and the coast near it** · Moving to the coast: reading pages on Dar, Bagamoyo, Pangani and Saadani
 - Wed 30 Dec, 5:10 PM · **Dar es Salaam and the coast near it** · Kept three Lushoto finds: a guiding outfit, Irente viewpoint and Irente Farm lunch
 - Wed 30 Dec, 5:09 PM · **Arusha and Kilimanjaro** · Rechecked The Blue Heron in Arusha and kept it
 - Wed 30 Dec, 5:09 PM · **Northern parks** · Now looking at Karatu, Ngorongoro, Tarangire and Lake Manyara
