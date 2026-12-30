@@ -1,5 +1,5 @@
-@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
-@keyframes drop { from { opacity: 0; transform: translateY(-10px); } }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-14px); } }
 @keyframes fade { from { opacity: 0; } }
 @keyframes settle { from { transform: scale(1.08); } }
 @media (prefers-reduced-motion: reduce) {

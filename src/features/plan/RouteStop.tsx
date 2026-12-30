@@ -28,9 +28,11 @@ export function RouteStop({ stop, onEdit }: { stop: Stop; onEdit: () => void }) 
         </span>
         <Icon name="down" className="chevron" />
       </button>
-      <div id={detailId} className="stop-detail" hidden={!open}>
-        <p>{stop.note || 'No notes yet.'}</p>
-        <button className="btn" onClick={onEdit}>Edit {stop.name}</button>
+      <div id={detailId} className={`stop-detail ${open ? 'open' : ''}`} inert={!open}>
+        <div>
+          <p>{stop.note || 'No notes yet.'}</p>
+          <button className="btn" onClick={onEdit}>Edit {stop.name}</button>
+        </div>
       </div>
     </li>
   );

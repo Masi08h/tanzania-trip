@@ -1,11 +1,15 @@
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px; box-sizing: border-box;
-  min-height: 44px; padding: 6px 16px; border: 1px solid var(--btn-line); border-radius: 10px;
+  min-height: 44px; padding: 6px 16px; border: 1px solid var(--btn-line); border-radius: var(--r-control);
   background: var(--btn); box-shadow: var(--high); color: var(--text);
   font: 560 .84rem var(--ui); text-decoration: none; cursor: pointer;
-  transition: background .25s, color .25s, transform .14s;
+  transition: background var(--medium), color var(--medium), border-color var(--medium), transform .2s;
 }
 .btn:active { transform: scale(.97); }
+@media (hover: hover) {
+  .btn:hover { background: rgba(0, 0, 0, .1); transition-duration: .2s; }
+  .btn.primary:hover, .btn.on:hover, .nav [aria-current='page']:hover { background: color-mix(in srgb, var(--accent) 86%, #000); }
+}
 :focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 .btn.primary { flex: none; min-height: 52px; border-color: var(--accent); background: var(--accent); box-shadow: none; color: #fff; font-size: .9375rem; }
 .btn.quiet { border-color: transparent; background: transparent; box-shadow: none; color: var(--muted); }
@@ -13,21 +17,18 @@
 .btn.icon { flex: none; width: 44px; padding: 0; }
 .btn.wide { justify-content: space-between; width: 100%; text-align: left; overflow-wrap: anywhere; }
 
+.check-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 12px 24px; }
 .check-row { display: flex; gap: 4px; }
 .btn.check { flex: 1; min-width: 0; justify-content: flex-start; gap: 12px; text-align: left; overflow-wrap: anywhere; }
 .tick {
   flex: none; display: grid; place-items: center; box-sizing: border-box; width: 24px; height: 24px;
-  border: 2px solid var(--muted); border-radius: 7px; color: transparent; transition: background .2s, border-color .2s;
+  border: 2px solid var(--muted); border-radius: var(--r-tick); color: transparent; transition: background var(--medium), border-color var(--medium);
 }
 [aria-checked='true'] > .tick { border-color: var(--accent); background: var(--accent); color: #fff; }
 
-.switch { flex: none; position: relative; width: 34px; height: 20px; border-radius: 999px; background: rgba(0, 0, 0, .5); transition: background .2s; }
-.switch::after { content: ''; position: absolute; top: 3px; left: 3px; width: 14px; height: 14px; border-radius: 50%; background: #fff; transition: transform .2s; }
-[aria-checked='true'] > .switch { background: var(--accent); }
-[aria-checked='true'] > .switch::after { transform: translateX(14px); }
 
 .field {
   box-sizing: border-box; width: 100%; min-width: 0; height: 3rem; padding: 0 14px;
-  border: 1px solid var(--btn-line); border-radius: 10px; background: var(--btn); color: var(--text); font: 400 1rem var(--mono);
+  border: 1px solid var(--btn-line); border-radius: var(--r-control); background: var(--btn); color: var(--text); font: 400 1rem var(--mono);
 }
 .choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr)); gap: 8px; }

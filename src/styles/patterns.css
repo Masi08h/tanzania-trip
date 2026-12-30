@@ -1,8 +1,11 @@
 /* Panels and text */
-.glass { box-sizing: border-box; border: 1px solid var(--edge); border-radius: 20px; background: var(--panel); box-shadow: var(--high); }
-.card { flex: none; display: flex; flex-direction: column; gap: 12px; padding: 20px; animation: rise .4s var(--settle) both; }
+.glass { box-sizing: border-box; border: 1px solid var(--edge); border-radius: var(--r-panel); background: var(--panel); box-shadow: var(--high); }
+.card { flex: none; display: flex; flex-direction: column; gap: 12px; padding: 20px; animation: rise var(--slow) var(--settle) both; }
+.panels > :nth-child(2) { animation-delay: .1s; }
+.panels > :nth-child(n + 3) { animation-delay: .2s; }
+.sample-note { flex-flow: row wrap; align-items: center; justify-content: space-between; }
 .section { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.section h2, .dialog h2, .dialog h3 { font: 600 1rem var(--ui); }
+.section h2, .dialog h2 { font: 600 1rem var(--ui); }
 .row { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; }
 .name { font: 600 1.1875rem/1.25 var(--ui); overflow-wrap: break-word; }
 .lead { font: 350 1.3125rem/1.45 var(--ui); }
@@ -15,12 +18,15 @@
 .stop { position: relative; }
 .stop + .stop { margin-top: 16px; }
 .stop:not(:last-child)::before { content: ''; position: absolute; left: 25px; top: 56px; bottom: -12px; width: 2px; background: var(--accent); }
-.stop-toggle { display: flex; align-items: center; gap: 14px; width: 100%; padding: 0; border: 0; border-radius: 14px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.stop-toggle { display: flex; align-items: center; gap: 14px; width: 100%; padding: 0; border: 0; border-radius: var(--r-control); background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .stop-text { flex: 1; min-width: 0; }
-.stop-detail { padding: 6px 0 0 66px; }
-.stop-detail .btn { margin-top: 8px; }
-.thumb { flex: none; align-self: flex-start; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 12px; background: center/cover color-mix(in srgb, var(--accent) 14%, #fff); color: var(--accent); }
-.chevron { flex: none; transition: transform .2s var(--settle); }
+.stop-detail { display: grid; grid-template-rows: 0fr; padding-left: 66px; opacity: 0; transition: grid-template-rows var(--medium) var(--settle), opacity var(--medium); }
+.stop-detail.open { grid-template-rows: 1fr; opacity: 1; }
+.stop-detail > div { min-height: 0; overflow: hidden; }
+.stop-detail p { padding-top: 6px; }
+.stop-detail .btn { margin: 8px 0 4px; }
+.thumb { flex: none; align-self: flex-start; display: grid; place-items: center; width: 52px; height: 52px; border-radius: var(--r-control); background: center/cover color-mix(in srgb, var(--accent) 14%, #fff); color: var(--accent); }
+.chevron { flex: none; transition: transform var(--medium) var(--settle); }
 [aria-expanded='true'] .chevron { transform: rotate(180deg); }
 
 /* Timeline: one line through the day, with the next thing largest */
@@ -48,4 +54,4 @@
 .leg .path { flex: 1; min-width: 24px; height: 2px; background: var(--accent); }
 
 .bar { height: 4px; border-radius: 2px; background: var(--line); }
-.bar > div { height: 4px; border-radius: 2px; background: var(--accent); transform-origin: left; transition: transform .45s var(--settle); }
+.bar > div { height: 4px; border-radius: 2px; background: var(--accent); transform-origin: left; transition: transform .9s var(--settle); }

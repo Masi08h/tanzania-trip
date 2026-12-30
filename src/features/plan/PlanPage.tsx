@@ -1,7 +1,7 @@
 import { Card } from '../../components/Card';
 import { Screen } from '../../components/Screen';
 import { photos } from '../../data/photos';
-import { sampleTrip } from '../../data/sampleTrip';
+import { hasSample } from '../../data/sampleTrip';
 import { byDate } from '../../lib/itinerary';
 import { useTrip } from '../../state/TripContext';
 import { useEditor } from '../../state/useEditor';
@@ -18,8 +18,8 @@ export function PlanPage() {
 
   return (
     <>
-      <Screen title="Plan" photo={photos.sunrise} action={{ label: 'Add an idea', onClick: ideas.add }}>
-        {trip === sampleTrip && <SampleNote />}
+      <Screen title="Plan" photo={photos.sunrise} layout="split" action={{ label: 'Add an idea', onClick: ideas.add }}>
+        {hasSample(trip) && <SampleNote />}
         <Card title="Our route" aside={<button className="btn" onClick={stops.add}>Add a stop</button>}>
           {route.length ? (
             <ol className="route">

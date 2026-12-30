@@ -22,3 +22,8 @@ export const sampleTrip: Trip = {
 };
 
 export const emptyTrip: Trip = { stops: [], ideas: [], bookings: [], dayPlans: [], packing: [] };
+
+const sampleItems = new Set(Object.values(sampleTrip).flat().map((item) => JSON.stringify(item)));
+/** True for a sample item that nobody has changed. */
+export const isSampleItem = (item: object) => sampleItems.has(JSON.stringify(item));
+export const hasSample = (trip: Trip) => Object.values(trip).flat().some(isSampleItem);

@@ -15,8 +15,23 @@
   --btn: rgba(0, 0, 0, .05);
   --btn-line: rgba(0, 0, 0, .16);
 
+  /* Corners. A shape inside another uses the outer radius minus the gap, so the curves run parallel. */
+  --r-sheet: 26px;
+  --r-panel: 20px;
+  --r-control: 12px;
+  --r-tick: 7px;
+
   --hero: clamp(120px, 21vh, 220px);           /* height of the clear photo strip */
   --gutter: max(16px, calc(50% - 284px));      /* side margin, keeps content 568px wide at most */
+  --slow: 1.1s;                                /* changing page */
+  --medium: .6s;                               /* opening, ticking, messages */
   --settle: cubic-bezier(.2, .8, .2, 1);
 }
-.app.readable { --ui: 'Atkinson Hyperlegible', Verdana, sans-serif; }
+
+/* Squircle corners where the browser can draw them. Others keep the round corners above.
+   A squircle fills more of its corner, so it needs a larger radius to look as soft. */
+@supports (corner-shape: squircle) {
+  .app { --r-sheet: 40px; --r-panel: 32px; --r-control: 18px; --r-tick: 11px; }
+  .app *, .app::before { corner-shape: squircle; }
+  .app .pill, .event::before { corner-shape: round; }
+}

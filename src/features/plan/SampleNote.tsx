@@ -1,13 +1,14 @@
-import { Card } from '../../components/Card';
-import { useClearTrip } from '../../state/useClearTrip';
+import { useToast } from '../../state/ToastContext';
+import { useTripStore } from '../../state/TripContext';
 
-/** Shown until someone makes the first change. */
+/** Shown until every sample item has been changed or removed. */
 export function SampleNote() {
-  const clearTrip = useClearTrip();
+  const store = useTripStore();
+  const toast = useToast();
   return (
-    <Card>
-      <p>This is a sample trip. Edit it, or start with an empty one.</p>
-      <button className="btn" onClick={clearTrip}>Start our own</button>
-    </Card>
+    <section className="glass card full sample-note">
+      <p>Parts of this trip are made up. Edit them, or remove them all.</p>
+      <button className="btn" onClick={() => toast('Sample removed', store.removeSample())}>Remove the sample</button>
+    </section>
   );
 }

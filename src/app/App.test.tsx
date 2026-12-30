@@ -34,11 +34,15 @@ test('adds an idea, then undoes it', async () => {
   expect(screen.queryByRole('button', { name: 'Balloon ride' })).toBeNull();
 });
 
-test('clears the sample trip', async () => {
+test('removes the sample but keeps what we added or changed', async () => {
   const { user, store } = open();
-  await user.click(button('Start our own'));
-  expect(store.get().stops).toEqual([]);
-  expect(screen.queryByText(/sample trip/)).toBeNull();
+  store.put('ideas', { id: 'i1', text: 'Balloon ride' });
+  store.put('stops', { ...store.get().stops[0], leave: '2027-05-31' });
+  await user.click(await screen.findByRole('button', { name: 'Remove the sample' }));
+  expect(store.get().stops.map((stop) => stop.name)).toEqual(['Arusha']);
+  expect(store.get().ideas).toHaveLength(1);
+  expect(store.get().bookings).toEqual([]);
+  expect(screen.queryByRole('button', { name: 'Remove the sample' })).toBeNull();
 });
 
 test('rejects a stop that ends before it starts', async () => {

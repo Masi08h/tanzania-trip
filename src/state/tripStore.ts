@@ -1,4 +1,4 @@
-import { emptyTrip, sampleTrip } from '../data/sampleTrip';
+import { emptyTrip, isSampleItem, sampleTrip } from '../data/sampleTrip';
 import type { Collection, ItemOf, Trip } from '../data/types';
 import type { TripStorage } from './tripStorage';
 
@@ -38,9 +38,11 @@ export function createTripStore(storage: TripStorage) {
     return () => (before ? put(collection, before) : remove(collection, item.id));
   }
 
-  function clear(): Undo {
+  /** Removes the sample items nobody has changed, and keeps everything else. */
+  function removeSample(): Undo {
     const before = trip;
-    set(emptyTrip);
+    const kept = Object.entries(trip).map(([collection, list]) => [collection, list.filter((item: object) => !isSampleItem(item))]);
+    set(Object.fromEntries(kept) as Trip);
     return () => set(before);
   }
 
@@ -52,7 +54,7 @@ export function createTripStore(storage: TripStorage) {
     },
     put,
     remove,
-    clear,
+    removeSample,
   };
 }
 

@@ -28,8 +28,8 @@ export function TodayPage() {
 
   return (
     <>
-      <Screen title="Today" photo={photoForPlace(stop?.name) ?? photos.sunrise} action={{ label: 'Add to this day', onClick: plans.add }}>
-        <div className="glass day-picker">
+      <Screen title="Today" photo={photoForPlace(stop?.name) ?? photos.sunrise} layout="split" action={{ label: 'Add to this day', onClick: plans.add }}>
+        <div className="glass full day-picker">
           <button className="btn icon quiet" aria-label="Day before" onClick={() => setPicked(addDays(day, -1))}><Icon name="left" /></button>
           <div aria-live="polite">
             <div className="name">{longDate(day)}</div>
@@ -47,15 +47,13 @@ export function TodayPage() {
             }}
           />
         </Card>
-        {stay && (
-          <Card>
-            <div>
-              <div className="sub">{isToday ? 'Staying tonight' : 'Staying that night'}</div>
-              <div className="name">{stay.title}</div>
-              <div className="sub">{stay.place}</div>
-            </div>
-          </Card>
-        )}
+        <Card>
+          <div>
+            <div className="sub">{isToday ? 'Staying tonight' : 'Staying that night'}</div>
+            <div className="name">{stay?.title ?? 'No stay booked'}</div>
+            {stay && <div className="sub">{stay.place}</div>}
+          </div>
+        </Card>
       </Screen>
       {plans.isOpen && <DayPlanForm editor={plans} day={day} />}
     </>

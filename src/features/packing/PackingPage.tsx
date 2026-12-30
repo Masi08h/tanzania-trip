@@ -28,14 +28,16 @@ export function PackingPage() {
           ) : (
             <p className="sub">Nothing to pack yet. Add the first item.</p>
           )}
-          {packing.map((item) => (
-            <div key={item.id} className="check-row">
-              <button className="btn check" role="checkbox" aria-checked={item.packed} onClick={() => toggle(item)}>
-                <span className="tick"><Icon name="check" /></span>{item.name}
-              </button>
-              <button className="btn icon quiet" aria-label={`Edit ${item.name}`} onClick={() => editor.edit(item)}><Icon name="edit" /></button>
-            </div>
-          ))}
+          <div className="check-list">
+            {packing.map((item) => (
+              <div key={item.id} className="check-row">
+                <button className="btn check" role="checkbox" aria-checked={item.packed} onClick={() => toggle(item)}>
+                  <span className="tick"><Icon name="check" /></span>{item.name}
+                </button>
+                <button className="btn icon quiet" aria-label={`Edit ${item.name}`} onClick={() => editor.edit(item)}><Icon name="edit" /></button>
+              </div>
+            ))}
+          </div>
         </Card>
       </Screen>
       {editor.isOpen && (
