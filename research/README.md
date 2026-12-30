@@ -2,13 +2,13 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:06 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:08 PM (Mountain time). Refresh this page to see what has changed.
 
 ## What is happening now
 
 | Section | Status | Doing now | Places to eat | Things to do | Left out | Areas done |
 |---|---|---|---|---|---|---|
-| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Waiting | Not started yet | 0 | 0 | 0 | 0 of 4 |
+| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | **Working** | Starting | 0 | 0 | 0 | 0 of 4 |
 | [Northern parks](northern-parks.md) | Waiting | Not started yet | 0 | 0 | 0 | 0 of 6 |
 | [Stone Town](stone-town.md) | Waiting | Not started yet | 0 | 0 | 0 | 0 of 3 |
 | [Zanzibar's beaches](zanzibar-beaches.md) | Waiting | Not started yet | 0 | 0 | 0 | 0 of 6 |
