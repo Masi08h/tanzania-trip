@@ -67,6 +67,57 @@
 .event.next::before { left: 0; top: 14px; width: 16px; height: 16px; }
 .event.next::after { top: 30px; }
 
+/* Voting */
+.quick-vote .vote-photo { display: grid; place-items: center; height: clamp(140px, 26vh, 240px); border-radius: var(--r-control); background: center/cover color-mix(in srgb, var(--accent) 14%, #fff); color: var(--accent); }
+.vote-card { display: flex; flex-direction: column; gap: 10px; animation: next var(--medium) var(--settle) both; }
+.answers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.btn.answer { flex-direction: column; gap: 4px; min-height: 68px; }
+.plain-link { align-self: flex-start; padding: 4px 0; color: var(--accent); font-size: .875rem; }
+
+/* Gluten checks: a sign and words, never colour alone */
+.gluten { display: inline-flex; align-items: flex-start; gap: 6px; color: var(--muted); font-size: .875rem; font-weight: 400; }
+.gluten svg { flex: none; margin-top: 1px; }
+.gluten.kitchen { color: #1d5a2e; font-weight: 600; }
+.gluten.food { color: #7c3000; font-weight: 600; }
+.meal-option { display: flex; flex-direction: column; gap: 2px; }
+.btn.on .gluten { color: inherit; }
+
+/* Calendar */
+.trip-grid { display: flex; flex-direction: column; gap: 6px; }
+.week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.week.names { color: var(--muted); font-size: .75rem; text-align: center; }
+.cell { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 0; min-height: 76px; padding: 6px 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.cell.off { color: var(--muted); cursor: default; opacity: .7; }
+.cell-date { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; font-weight: 600; }
+.cell.today .cell-date { background: var(--accent); color: #fff; }
+.band { width: 100%; height: 20px; background: var(--band); font: 600 .75rem/20px var(--ui); text-align: left; white-space: nowrap; }
+.band.start { position: relative; z-index: 1; text-indent: 6px; }
+/* A one-day stay can be narrower than its name. */
+.band.short { overflow: hidden; text-indent: 4px; font-size: .6875rem; text-overflow: ellipsis; }
+.cell-plans { display: flex; flex-direction: column; gap: 2px; width: 100%; padding: 0 4px; box-sizing: border-box; font-size: .75rem; line-height: 1.25; }
+.cell-plans > span { height: 5px; overflow: hidden; border-radius: 3px; background: var(--accent); color: transparent; }
+.cell-meals { display: inline-flex; gap: 4px; }
+.cell-meals > span { width: 8px; height: 8px; box-sizing: border-box; border: 1.5px solid var(--accent); border-radius: 50%; }
+.cell-meals > .full { background: var(--accent); }
+.meal-legend { margin-top: 6px; }
+.meal-legend .cell-meals ~ .cell-meals { margin-left: 12px; }
+.day-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; text-align: center; }
+.day-head .sub { display: block; font-weight: 400; }
+.any-time { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+.hours { --row: 48px; position: relative; }
+.hour { display: block; width: 100%; height: var(--row); padding: 2px 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: none; color: var(--muted); text-align: left; cursor: pointer; }
+.hour .time { font-size: .75rem; }
+.block { box-sizing: border-box; min-height: 44px; padding: 4px 10px; overflow: hidden; border: 1px solid var(--accent); border-radius: var(--r-control); background: var(--accent); color: #fff; font: 600 .84rem/1.3 var(--ui); text-align: left; cursor: pointer; }
+.block.meal { background: color-mix(in srgb, var(--accent) 14%, #fff); color: var(--text); }
+.block.empty { border-style: dashed; background: rgba(255, 255, 255, .7); color: var(--text); }
+.block > span { font-weight: 400; }
+.hours .block { --area: calc(100% - 56px); position: absolute; top: calc(var(--start) * var(--row) + 2px); left: calc(56px + var(--lane) * var(--area) / var(--lanes)); width: calc(var(--area) / var(--lanes) - 4px); height: calc(var(--row) - 4px); }
+.wide-back { width: 100%; margin-top: 8px; }
+@media (min-width: 56em) and (min-height: 481px) {
+  .cell { min-height: 112px; }
+  .cell-plans > span { display: -webkit-box; height: auto; padding: 2px 6px; -webkit-line-clamp: 2; -webkit-box-orient: vertical; color: #fff; }
+}
+
 /* Map */
 .map-card { position: relative; padding: 6px; }
 .map { isolation: isolate; height: clamp(260px, 40vh, 560px); overflow: hidden; border-radius: calc(var(--r-panel) - 6px); }

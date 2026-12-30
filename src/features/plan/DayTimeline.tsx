@@ -1,14 +1,17 @@
+import { whoComes } from '../../lib/coming';
 import { mediumDate } from '../../lib/dates';
-import type { DayEvent } from '../../lib/itinerary';
+import { mealLevel } from '../../lib/gluten';
+import { stopOn, type DayEvent } from '../../lib/itinerary';
 import { nameOf } from '../../lib/ideas';
 import { useTrip } from '../../state/TripContext';
+import { GlutenWarning } from '../gluten/GlutenLabel';
 
 interface DayTimelineProps {
   date: string;
   events: DayEvent[];
   /** The time now, or null when the day shown isn't today. */
   nowTime: string | null;
-  /** Edits or chooses it. */
+  /** Edits or picks it. */
   onOpen: (event: DayEvent) => void;
   onOpenIdea: (ideaId: string) => void;
 }
@@ -27,10 +30,10 @@ export function DayTimeline({ date, events, nowTime, onOpen, onOpenIdea }: DayTi
             <div className="row">
               <span className={isNext ? `big ${event.kind}` : 'time'}>{event.label ?? (event.time || 'Any time')}</span>
               {isNext && <span className="pill">Next</span>}
-              {!isNext && <EventTitle event={event} onOpenIdea={onOpenIdea} />}
+              {!isNext && <EventTitle event={event} date={date} onOpenIdea={onOpenIdea} />}
               <EventAction event={event} date={date} onOpen={() => onOpen(event)} />
             </div>
-            {isNext && <div className="lead"><EventTitle event={event} onOpenIdea={onOpenIdea} /></div>}
+            {isNext && <div className="lead"><EventTitle event={event} date={date} onOpenIdea={onOpenIdea} /></div>}
           </li>
         );
       })}
@@ -39,16 +42,20 @@ export function DayTimeline({ date, events, nowTime, onOpen, onOpenIdea }: DayTi
 }
 
 /** If it came from one of our ideas, tapping it shows the details. */
-function EventTitle({ event, onOpenIdea }: { event: DayEvent; onOpenIdea: (ideaId: string) => void }) {
+export function EventTitle({ event, date, onOpenIdea }: { event: DayEvent; date: string; onOpenIdea: (ideaId: string) => void }) {
   const trip = useTrip();
   const chosenBy = event.meal && nameOf(trip, event.meal.chosenBy);
+  const { away } = whoComes(trip, event.id);
+  const isUnconfirmed = event.meal && mealLevel(trip, event.meal, stopOn(trip, date)) !== 'kitchen';
   const idea = trip.ideas.find((item) => item.id === event.ideaId);
   return (
     <span className="event-title">
       {event.kind === 'meal' && !event.meal ? <span className="sub">{event.title}</span>
         : idea ? <button className="text-link" onClick={() => onOpenIdea(idea.id)}>{event.title}</button>
         : event.title}
-      {chosenBy && <span className="sub by">Chosen by {chosenBy}</span>}
+      {chosenBy && <span className="sub by">Picked by {chosenBy}</span>}
+      {away.length > 0 && <span className="sub by">Not coming: {away.map((person) => person.name).join(', ')}</span>}
+      {isUnconfirmed && <GlutenWarning />}
     </span>
   );
 }
@@ -59,6 +66,6 @@ function EventAction({ event, date, onOpen }: { event: DayEvent; date: string; o
   return event.meal ? (
     <button className="btn quiet event-edit" aria-label={`Change ${label}`} onClick={onOpen}>Change</button>
   ) : (
-    <button className="btn event-edit" aria-label={`Choose ${label}`} onClick={onOpen}>Choose</button>
+    <button className="btn event-edit" aria-label={`Pick ${label}`} onClick={onOpen}>Pick</button>
   );
 }

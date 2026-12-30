@@ -9,7 +9,7 @@ export interface DayEvent {
   /** Shown in place of the time, for meals. */
   label?: string;
   title: string;
-  /** Set for meal slots. `meal` is missing until someone chooses. */
+  /** Set for meal slots. `meal` is missing until someone picks. */
   slot?: MealSlot;
   meal?: Meal;
   /** The idea it came from, if any. */
@@ -38,6 +38,12 @@ export function tripDates({ stops }: Trip) {
   };
 }
 
+/** From the day before we leave until we're home. */
+export function isTripTime(trip: Trip, today: string) {
+  const dates = tripDates(trip);
+  return dates !== null && addDays(dates.start, -1) <= today && today <= dates.end;
+}
+
 /** Where we are on a date. On a travel day, that's the place we're arriving in. */
 export function stopOn({ stops }: Trip, date: string): Stop | undefined {
   return stops.filter((stop) => stop.arrive && stop.arrive <= date && date <= stop.leave).sort((a, b) => byDate(b.arrive, a.arrive))[0];
@@ -58,7 +64,7 @@ export function eventsOn(trip: Trip, date: string): DayEvent[] {
     .map(({ id, time, title, ideaId }) => ({ id, kind: 'plan', time, title, ideaId }));
   const meals: DayEvent[] = mealSlots.map(({ slot, label, time }) => {
     const meal = trip.meals.find((item) => item.date === date && item.slot === slot);
-    return { id: mealId(date, slot), kind: 'meal', time, label, slot, meal, title: meal?.title ?? 'Not chosen yet', ideaId: meal?.ideaId };
+    return { id: mealId(date, slot), kind: 'meal', time, label, slot, meal, title: meal?.title ?? 'Nothing picked yet', ideaId: meal?.ideaId };
   });
   const shown = stopOn(trip, date) ? meals : meals.filter((event) => event.meal);
   return [...planned, ...shown].sort((a, b) => byDate(a.time, b.time));
@@ -88,12 +94,12 @@ export function groupDays(trip: Trip): DayGroup[] {
   return [...groups, ...undated.map((stop) => ({ stop, days: [] }))];
 }
 
-/** What a closed day says, such as 'Dhow sail, Lukmaan' and 'Lunch to choose'. */
+/** What a closed day says, such as 'Dhow sail, Lukmaan' and 'Lunch to pick'. */
 export function daySummary(events: DayEvent[]) {
   const isMissing = (event: DayEvent) => event.kind === 'meal' && !event.meal;
   const missing = events.filter(isMissing).map((event) => event.label!);
   return {
     planned: events.filter((event) => !isMissing(event)).map((event) => event.title).join(', '),
-    missing: missing.length ? `${missing.join(' and ').replace('and D', 'and d')} to choose` : '',
+    missing: missing.length ? `${missing.join(' and ').replace('and D', 'and d')} to pick` : '',
   };
 }

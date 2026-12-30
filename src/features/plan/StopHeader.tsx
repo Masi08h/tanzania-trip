@@ -1,10 +1,11 @@
 import { Icon } from '../../components/Icon';
 import { photoForPlace } from '../../data/photos';
 import type { Stop } from '../../data/types';
+import { GlutenLabel } from '../gluten/GlutenLabel';
 import { count, dateRange, daysBetween } from '../../lib/dates';
 
 /** The place a group of days belongs to. Without a stop, these days have nowhere to stay yet. */
-export function StopHeader({ stop, onEdit }: { stop?: Stop; onEdit: () => void }) {
+export function StopHeader({ stop, onEdit, onGluten }: { stop?: Stop; onEdit: () => void; onGluten: () => void }) {
   if (!stop) return <h2 className="name">Nowhere to stay yet</h2>;
   const photo = photoForPlace(stop.name);
   return (
@@ -16,6 +17,7 @@ export function StopHeader({ stop, onEdit }: { stop?: Stop; onEdit: () => void }
           {stop.arrive ? `${dateRange(stop.arrive, stop.leave)}, ${count(daysBetween(stop.arrive, stop.leave), 'night')}` : 'Dates not set'}
         </div>
         {stop.note && <p>{stop.note}</p>}
+        <button className="text-link" aria-label={`Update the gluten check for our stay in ${stop.name}`} onClick={onGluten}><span className="sub">Our stay: </span><GlutenLabel place={stop} /></button>
       </div>
       <button className="btn quiet" aria-label={`Edit ${stop.name}`} onClick={onEdit}>Edit</button>
     </div>

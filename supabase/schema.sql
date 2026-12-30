@@ -33,23 +33,26 @@ end $$;
 
 -- Everything in the trip: one row per stop, idea, vote and so on. `data` is the item as the app uses it (src/data/types.ts).
 create table if not exists public.items (
-  collection text not null check (collection in ('stops', 'people', 'ideas', 'votes', 'meals', 'dayPlans', 'shares', 'outings')),
+  collection text not null,
   id text not null check (length(id) between 1 and 100),
   data jsonb not null check (data ->> 'id' = id and pg_column_size(data) < 8192),
   created_at timestamptz not null default now(),
   primary key (collection, id)
 );
+alter table public.items drop constraint if exists items_collection_check;
+alter table public.items add constraint items_collection_check
+  check (collection in ('stops', 'people', 'ideas', 'votes', 'skips', 'meals', 'dayPlans', 'absences', 'shares', 'outings'));
 alter table public.items enable row level security;
 revoke all on public.items from anon;
 grant select, insert, update, delete on public.items to authenticated;
 
--- A person's name, votes, location and outing are theirs alone to change. The rest is everyone's.
+-- A person's name, votes, skips, location and outing are theirs alone to change. The rest is everyone's.
 create or replace function public.may_change(collection text, id text, data jsonb) returns boolean
 language sql stable set search_path = ''
 as $$
   select public.is_member() and case
     when collection in ('people', 'shares', 'outings') then id = auth.uid()::text
-    when collection = 'votes' then data ->> 'personId' = auth.uid()::text and id = (data ->> 'ideaId') || ':' || auth.uid()::text
+    when collection in ('votes', 'skips') then data ->> 'personId' = auth.uid()::text and id = (data ->> 'ideaId') || ':' || auth.uid()::text
     else true
   end
 $$;
@@ -58,9 +61,12 @@ drop policy if exists "read" on public.items;
 drop policy if exists "add" on public.items;
 drop policy if exists "change" on public.items;
 drop policy if exists "remove" on public.items;
+-- Skips are private to whoever made them.
 -- A location that has run out can only be seen by its owner, whose app then deletes it.
 create policy "read" on public.items for select to authenticated using (
-  public.is_member() and (collection <> 'shares' or id = auth.uid()::text or (data ->> 'expiresAt')::numeric > extract(epoch from now()) * 1000)
+  public.is_member()
+  and (collection <> 'skips' or data ->> 'personId' = auth.uid()::text)
+  and (collection <> 'shares' or id = auth.uid()::text or (data ->> 'expiresAt')::numeric > extract(epoch from now()) * 1000)
 );
 create policy "add" on public.items for insert to authenticated with check (public.may_change(collection, id, data));
 create policy "change" on public.items for update to authenticated using (public.may_change(collection, id, data)) with check (public.may_change(collection, id, data));

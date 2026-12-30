@@ -4,11 +4,10 @@ import { Icon } from '../components/Icon';
 import { SharingProvider } from '../features/family/SharingProvider';
 import { MeProvider } from '../features/people/MeProvider';
 import { ToastProvider } from '../state/ToastContext';
-import { tabs } from './tabs';
 import { useTab } from './useTab';
 
 export function App() {
-  const tab = useTab();
+  const { shown, tab } = useTab();
 
   return (
     <div className="app" style={{ '--accent': tab.accent } as CSSProperties}>
@@ -18,7 +17,7 @@ export function App() {
             <SharingProvider>
               <tab.Page key={tab.id} />
               <nav className="glass nav" aria-label="Main">
-                {tabs.map(({ id, label, icon }) => (
+                {shown.map(({ id, label, icon }) => (
                   <a key={id} className="btn quiet" href={`#${id}`} aria-current={id === tab.id ? 'page' : undefined}>
                     <Icon name={icon} />{label}
                   </a>

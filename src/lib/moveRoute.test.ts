@@ -55,3 +55,9 @@ test('a meal that lands on one already chosen is kept as a plan', () => {
 test('stops without dates move nothing', () => {
   expect(laterStops(trip, serengeti, { ...serengeti, arrive: '', leave: '' }).stops).toEqual([]);
 });
+
+test("someone who isn't coming to a meal still isn't after it moves", () => {
+  const away = { ...trip, absences: [{ id: '2027-06-04:dinner:a', eventId: '2027-06-04:dinner', personId: 'a' }] };
+  const { changes } = moveRoute(away, arusha, { ...arusha, leave: '2027-05-31' }, true);
+  expect(applyChanges(away, changes).absences).toContainEqual({ id: '2027-06-05:dinner:a', eventId: '2027-06-05:dinner', personId: 'a' });
+});

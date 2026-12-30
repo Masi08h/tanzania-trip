@@ -3,11 +3,12 @@ import { useLayoutEffect, useId, useRef, type ReactNode } from 'react';
 interface DialogProps {
   title: string;
   onClose: () => void;
+  className?: string;
   children: ReactNode;
 }
 
 /** Uses the browser's own dialog, which keeps focus inside, closes with Escape and returns focus. */
-export function Dialog({ title, onClose, children }: DialogProps) {
+export function Dialog({ title, onClose, className = '', children }: DialogProps) {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
 
@@ -21,7 +22,7 @@ export function Dialog({ title, onClose, children }: DialogProps) {
   return (
     <dialog
       ref={ref}
-      className="dialog"
+      className={`dialog ${className}`}
       aria-labelledby={titleId}
       onCancel={(event) => { event.preventDefault(); onClose(); }}
       onClick={(event) => { if (event.target === ref.current) onClose(); }}

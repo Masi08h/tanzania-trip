@@ -28,8 +28,8 @@ export function StopForm({ editor }: { editor: Editor<'stops'> }) {
 
   function stopFrom({ name, arrive, leave, note }: Record<StopField, string>): Stop {
     const stop = { ...current, id, name, arrive, leave, note };
-    // A new name is a new place, so forget where the old one was.
-    if (current && current.name !== name) { delete stop.lat; delete stop.lng; }
+    // A new name is a new place, so forget where the old one was and what its kitchen said.
+    if (current && current.name !== name) { delete stop.lat; delete stop.lng; delete stop.gluten; }
     return stop;
   }
   /** Half-typed dates would give odd answers. */
@@ -38,17 +38,17 @@ export function StopForm({ editor }: { editor: Editor<'stops'> }) {
   function save(values: Record<StopField, string>) {
     const stop = stopFrom(values);
     const { changes, movedStops, movedPlans } = moveRoute(trip, current, stop, moveLater ?? later(values).needed);
-    const moved = [movedStops && count(movedStops, 'later stop'), movedPlans && count(movedPlans, 'plan')].filter(Boolean).join(' and ');
-    toast(`Stop ${current ? 'saved' : 'added'}${moved && `. ${moved} moved too`}`, store.change(changes));
+    const moved = [movedStops && count(movedStops, 'later destination'), movedPlans && count(movedPlans, 'plan')].filter(Boolean).join(' and ');
+    toast(`Destination ${current ? 'saved' : 'added'}${moved && `. ${moved} moved too`}`, store.change(changes));
     void putStopOnMap(store, stop);
   }
 
   return (
     <FormDialog
-      title={current ? 'Edit stop' : 'Add a stop'}
+      title={current ? 'Edit destination' : 'Add a destination'}
       fields={fields}
       initial={{ name: '', arrive: '', leave: '', note: '', ...current }}
-      saveLabel={current ? 'Save stop' : 'Add stop'}
+      saveLabel={current ? 'Save destination' : 'Add destination'}
       check={({ arrive, leave }) => {
         if (!arrive !== !leave) return 'Set both dates, or leave both empty.';
         if (leave < arrive) return 'The leave date is before the arrive date.';

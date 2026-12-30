@@ -56,6 +56,21 @@ test("nobody can vote as someone else, or remove someone's vote", async () => {
   expect(await ben('select id from public.items')).toHaveLength(1);
 });
 
+test('only the person who skipped something can see that', async () => {
+  await ana(add, ['skips', `i1:${ANA}`, { id: `i1:${ANA}`, ideaId: 'i1', personId: ANA }]);
+  expect(await ana('select id from public.items')).toHaveLength(1);
+  expect(await ben('select id from public.items')).toEqual([]);
+  await expect(ben(add, ['skips', `i2:${ANA}`, { id: `i2:${ANA}`, ideaId: 'i2', personId: ANA }])).rejects.toThrow(/row-level security/);
+});
+
+test('every list in the app is allowed in the database', async () => {
+  const mine = { ideaId: 'i1', personId: ANA, expiresAt: 0 };
+  for (const list of Object.keys(emptyTrip)) {
+    const id = ['votes', 'skips'].includes(list) ? `i1:${ANA}` : ANA;
+    await ana(add, [list, id, { ...mine, id }]);
+  }
+});
+
 test('locations belong to their owner and disappear when they run out', async () => {
   await ana(add, share(ANA, Date.now() + 60_000));
   expect(await ben('select id from public.items')).toHaveLength(1);

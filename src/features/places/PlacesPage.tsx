@@ -4,9 +4,9 @@ import { Screen } from '../../components/Screen';
 import { photos } from '../../data/photos';
 import { nearestStop, positionOf } from '../../data/places';
 import type { Idea, Stop } from '../../data/types';
-import { localNow } from '../../lib/dates';
+import { count, localNow } from '../../lib/dates';
 import { whereEveryoneIs } from '../../lib/family';
-import { hasBeen } from '../../lib/ideas';
+import { hasBeen, toVoteOn } from '../../lib/ideas';
 import { routeOf, stopOn } from '../../lib/itinerary';
 import { useNow } from '../../lib/useNow';
 import { useToast } from '../../state/ToastContext';
@@ -16,6 +16,7 @@ import { IdeaForm } from '../ideas/IdeaForm';
 import { ideaKinds } from '../ideas/ideaKinds';
 import { IdeaList } from '../ideas/IdeaList';
 import { IdeaSheet } from '../ideas/IdeaSheet';
+import { QuickVote } from '../ideas/QuickVote';
 import { MapHint } from '../map/MapHint';
 import { TripMap, type MapFocus } from '../map/TripMap';
 import { useMe } from '../people/MeProvider';
@@ -24,18 +25,20 @@ import { useMe } from '../people/MeProvider';
 type Picking = { collection: 'ideas'; item: Idea } | { collection: 'stops'; item: Stop };
 
 /** Find places and vote on them. */
-export function ExplorePage() {
+export function PlacesPage() {
   const trip = useTrip();
   const store = useTripStore();
   const now = useNow();
   const toast = useToast();
-  const { asMe } = useMe();
-  const ideas = useEditor('ideas', 'Idea');
+  const { me, asMe } = useMe();
+  const ideas = useEditor('ideas', 'Place');
 
   const route = useMemo(() => routeOf(trip.stops), [trip.stops]);
   const [stopId, setStopId] = useState(() => (stopOn(trip, localNow().date) ?? route[0])?.id ?? '');
   const stop = route.find((item) => item.id === stopId) ?? route[0];
 
+  const unvoted = toVoteOn(trip, route, me?.id);
+  const [voting, setVoting] = useState(false);
   const [detailsId, setDetailsId] = useState('');
   const [picking, setPicking] = useState<Picking | null>(null);
   /** Where someone tapped the map, before saying what's there. */
@@ -71,10 +74,10 @@ export function ExplorePage() {
   return (
     <>
       <Screen
-        title="Explore"
+        title="Places"
         photo={photos.stoneTown}
         layout="split"
-        action={stop ? { label: 'Add an idea', onClick: addIdea } : { label: 'Plan the route', onClick: () => { window.location.hash = '#days'; } }}
+        action={stop ? { label: 'Suggest a place', onClick: addIdea } : { label: 'Plan the route', onClick: () => { window.location.hash = '#plan'; } }}
       >
         <section className="glass card map-card">
           <TripMap stops={route} ideas={placed} everyone={everyone} focus={focus} onTap={tapMap} picking={picking !== null} spot={spot} onOpenIdea={setDetailsId} />
@@ -89,11 +92,12 @@ export function ExplorePage() {
         <Card>
           {stop ? (
             <>
-              <div className="stop-picker" role="group" aria-label="Stop">
+              <div className="stop-picker" role="group" aria-label="Destination">
                 {route.map((item) => (
                   <button key={item.id} className={`btn ${item.id === stop.id ? 'on' : ''}`} aria-pressed={item.id === stop.id} onClick={() => chooseStop(item.id)}>{item.name}</button>
                 ))}
               </div>
+              {unvoted.length > 0 && <button className="btn on" onClick={() => asMe(() => setVoting(true))}>Vote on {count(unvoted.length, 'place')}</button>}
               <p className="sub">Tap the map to add a place there.</p>
               {!positionOf(stop) && (
                 <div className="section">
@@ -104,7 +108,7 @@ export function ExplorePage() {
               {ideaKinds.map(({ value }) => <IdeaList key={value} stop={stop} kind={value} onOpen={(idea) => setDetailsId(idea.id)} />)}
             </>
           ) : (
-            <p className="sub">Add your first stop on Days. Then everyone can suggest places here.</p>
+            <p className="sub">Add your first destination on Plan. Then everyone can suggest places here.</p>
           )}
         </Card>
       </Screen>
@@ -117,6 +121,7 @@ export function ExplorePage() {
           onPlace={(item) => { setDetailsId(''); startPicking({ collection: 'ideas', item }); }}
         />
       )}
+      {voting && me && <QuickVote me={me} ideas={unvoted} onClose={() => setVoting(false)} />}
       {ideas.isOpen && <IdeaForm editor={ideas} stops={route} />}
     </>
   );

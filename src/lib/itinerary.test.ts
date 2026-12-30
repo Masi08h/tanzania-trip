@@ -55,10 +55,10 @@ test('days are grouped by stop, with travel days under the place we arrive in', 
 });
 
 test('a closed day says what is planned and what is missing', () => {
-  expect(daySummary(eventsOn(sampleTrip, '2027-06-04'))).toEqual({ planned: '', missing: 'Lunch and dinner to choose' });
+  expect(daySummary(eventsOn(sampleTrip, '2027-06-04'))).toEqual({ planned: '', missing: 'Lunch and dinner to pick' });
   const meals: Meal[] = [{ id: '2027-06-04:lunch', date: '2027-06-04', slot: 'lunch', title: 'Lukmaan', ideaId: '', chosenBy: '' }];
   const dayPlans = [{ id: 'd1', date: '2027-06-04', time: '16:30', title: 'Dhow sail' }];
-  expect(daySummary(eventsOn({ ...sampleTrip, meals, dayPlans }, '2027-06-04'))).toEqual({ planned: 'Lukmaan, Dhow sail', missing: 'Dinner to choose' });
+  expect(daySummary(eventsOn({ ...sampleTrip, meals, dayPlans }, '2027-06-04'))).toEqual({ planned: 'Lukmaan, Dhow sail', missing: 'Dinner to pick' });
 });
 
 test('a plan outside the trip dates still shows', () => {

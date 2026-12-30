@@ -1,6 +1,6 @@
 import type { Trip } from './types';
 
-export const emptyTrip: Trip = { stops: [], people: [], ideas: [], votes: [], meals: [], dayPlans: [], shares: [], outings: [] };
+export const emptyTrip: Trip = { stops: [], people: [], ideas: [], votes: [], skips: [], meals: [], dayPlans: [], absences: [], shares: [], outings: [] };
 
 /** Made-up route shown on first open, until the real one is decided. */
 export const sampleTrip: Trip = {

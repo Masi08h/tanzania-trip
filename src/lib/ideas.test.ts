@@ -1,7 +1,8 @@
 import { expect, test } from 'vitest';
 import { sampleTrip } from '../data/sampleTrip';
 import type { Idea, Trip } from '../data/types';
-import { beenTo, hasBeen, mapsLink, plannedFor, rankedIdeas, webLink } from './ideas';
+import { applyChanges } from '../state/tripStore';
+import { beenTo, choiceOf, choose, hasBeen, mapsLink, plannedFor, rankedIdeas, voteSummary, webLink, withVotes } from './ideas';
 
 const idea = (id: string, stopId = 's3'): Idea => ({ id, stopId, kind: 'food', name: id, note: '', price: '', link: '', addedBy: 'a' });
 const vote = (ideaId: string, personId: string) => ({ id: `${ideaId}:${personId}`, ideaId, personId });
@@ -15,7 +16,7 @@ const trip: Trip = {
 test('most votes come first, and only for that stop', () => {
   const ranked = rankedIdeas(trip, 's3', 'food');
   expect(ranked.map((item) => item.name)).toEqual(['Grill', 'Cafe', 'Market']);
-  expect(ranked[0].voters.map((person) => person.name)).toEqual(['Ana', 'Ben']);
+  expect(ranked[0].lovers.map((person) => person.name)).toEqual(['Ana', 'Ben']);
 });
 
 test('shows when an idea is planned', () => {
@@ -49,4 +50,19 @@ test('a planned place counts as visited once its last day has passed, unless we 
   expect(hasBeen(planned, grill, '2027-06-06')).toBe(false);
   expect(hasBeen(planned, grill, '2027-06-07')).toBe(true);
   expect(hasBeen(planned, { ...grill, done: false }, '2027-06-07')).toBe(false);
+});
+
+test("'Love it' counts double, and old votes count as love", () => {
+  const votes = [{ ...vote('Market', 'a'), choice: 'ok' as const }, { ...vote('Market', 'b'), choice: 'ok' as const }, vote('Cafe', 'a')];
+  const [first, second] = rankedIdeas({ ...trip, votes }, 's3', 'food');
+  expect([first.name, first.score, second.name, second.score]).toEqual(['Market', 2, 'Cafe', 2]);
+  expect(voteSummary(withVotes({ ...trip, votes: [votes[0], vote('Market', 'b')] }, trip.ideas[0]))).toBe('Ben loves it. Ana is happy to.');
+});
+
+test('changing an answer leaves only the new one', () => {
+  const skipped = applyChanges(trip, choose('Cafe', 'a', 'skip'));
+  expect(choiceOf(skipped, 'Cafe', 'a')).toBe('skip');
+  expect(skipped.votes.some((item) => item.id === 'Cafe:a')).toBe(false);
+  expect(choiceOf(applyChanges(skipped, choose('Cafe', 'a', 'ok')), 'Cafe', 'a')).toBe('ok');
+  expect(choiceOf(applyChanges(skipped, choose('Cafe', 'a')), 'Cafe', 'a')).toBeUndefined();
 });

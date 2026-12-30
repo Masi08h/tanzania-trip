@@ -1,4 +1,4 @@
-import type { IdeaKind } from './types';
+import type { GlutenCheck, IdeaKind } from './types';
 
 export interface Suggestion {
   kind: IdeaKind;
@@ -8,6 +8,8 @@ export interface Suggestion {
   link: string;
   /** Where it is, if a source gave it. Others are looked up when someone adds them. */
   at?: [lat: number, lng: number];
+  /** Only from a source, and never 'kitchen': that takes one of us asking. */
+  gluten?: GlutenCheck & { level: 'food' };
 }
 
 /**

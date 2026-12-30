@@ -2,12 +2,13 @@ import { Icon, type IconName } from './Icon';
 
 interface ChoicesProps<Value extends string> {
   label: string;
-  value: Value;
+  /** Undefined while nothing is picked yet. */
+  value?: Value;
   options: { value: Value; label: string; icon?: IconName }[];
   onChange: (value: Value) => void;
 }
 
-/** A row of buttons where one is always picked. */
+/** A row of buttons where one can be picked. */
 export function Choices<Value extends string>({ label, value, options, onChange }: ChoicesProps<Value>) {
   return (
     <div className="choices" role="group" aria-label={label}>

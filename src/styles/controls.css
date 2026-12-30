@@ -26,4 +26,5 @@
 .suggestions { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 8px; }
 .choices.roomy { grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); }
 .tick-row { display: flex; align-items: flex-start; gap: 12px; min-height: 44px; cursor: pointer; }
+.tick-row.filter { align-items: center; }
 .tick-row input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--accent); }
