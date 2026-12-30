@@ -3,7 +3,7 @@
  "title": "Zanzibar's beaches",
  "covers": "The north, east and south coasts of Zanzibar",
  "state": "working",
- "now": "Looking for village tours, walks and music, then places to eat in Kiwengwa and Kizimkazi",
+ "now": "Put exact pins on three beaches",
  "areas": [
   {
    "name": "Nungwi and Kendwa",
@@ -563,10 +563,10 @@
    "mayJune": "Tides barely matter and seaweed is slight. June is drier than May; no June wind report found.",
    "price": "Free",
    "at": [
-    -5.7306,
-    39.2915
+    -5.750812,
+    39.287688
    ],
-   "rough": true,
+   "rough": false,
    "best": [
     "morning",
     "afternoon",
@@ -582,7 +582,7 @@
     "Google 4.5 from 212 ratings"
    ],
    "unsure": [
-    "Pin is only for the Nungwi end of the coast; Kendwa is a short way south-west"
+    "No June wind report found"
    ],
    "sources": [
     {
@@ -653,10 +653,10 @@
    "mayJune": "June is among the cleaner months for drift seaweed and is windier, so expect some chop.",
    "price": "Free",
    "at": [
-    -6.3034,
-    39.534
+    -6.317563,
+    39.546938
    ],
-   "rough": true,
+   "rough": false,
    "best": [
     "morning",
     "afternoon"
@@ -672,7 +672,7 @@
     "Good for swimming at high tide"
    ],
    "unsure": [
-    "Pin is for Jambiani village"
+    "No May conditions report"
    ],
    "sources": [
     {
@@ -741,10 +741,10 @@
    "mayJune": "June is among the cleaner months for drift seaweed and is windier. No closures checked.",
    "price": "Free",
    "at": [
-    -6.0,
-    39.38
+    -5.987688,
+    39.378438
    ],
-   "rough": true,
+   "rough": false,
    "best": [
     "morning",
     "afternoon"
@@ -759,7 +759,7 @@
     "Tripadvisor 4.3 from 341 reviews"
    ],
    "unsure": [
-    "Pin is approximate"
+    "No May closures checked"
    ],
    "sources": [
     {

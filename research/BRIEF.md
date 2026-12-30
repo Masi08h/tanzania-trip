@@ -71,7 +71,7 @@ A round is at most **20 web calls**, counting searches and pages together. Then 
 
 ## The file
 
-Every part is optional, so send only what's new. A place with the same name is updated.
+Every part is optional, so send only what's new. A place with the same name is updated, so keep the names already saved. If one ends up listed twice, run `python3 research/save.py drop <section> "Name"` for the extra one.
 
 ```json
 {

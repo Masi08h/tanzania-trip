@@ -83,7 +83,7 @@ North-coast beach known for calm swimming.
 - **Price:** Free
 - **Reviews:** 4.6 from 845 on TripAdvisor
 - **Sure of:** Google 4.5 from 212 ratings
-- **Not sure of:** Pin is only for the Nungwi end of the coast; Kendwa is a short way south-west
+- **Not sure of:** No June wind report found
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tide, 2026)
 - **Checked:** 2026-12-30
 
@@ -135,7 +135,7 @@ East-coast beach with Italian restaurants and a very big tide.
 - **Price:** Free
 - **Reviews:** 4.4 from 195 on Google
 - **Sure of:** Tripadvisor 4.3 from 341 reviews
-- **Not sure of:** Pin is approximate
+- **Not sure of:** No May closures checked
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [safaribookings.com](https://www.safaribookings.com/zanzibar/beaches) (what it suits, 2026)
 - **Checked:** 2026-12-30
 
@@ -296,7 +296,7 @@ Long, wide and quieter village beach with seaweed farms.
 - **Price:** Free
 - **Reviews:** 4.6 from 696 on TripAdvisor
 - **Sure of:** Google 4.5 from 634 ratings; Good for swimming at high tide
-- **Not sure of:** Pin is for Jambiani village
+- **Not sure of:** No May conditions report
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [safaribookings.com](https://www.safaribookings.com/zanzibar/beaches) (tide and what it suits, 2026)
 - **Checked:** 2026-12-30
 

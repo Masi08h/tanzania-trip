@@ -4,6 +4,7 @@
   python3 research/save.py add  <section> <file.json> "What I just finished"
   python3 research/save.py show <section>          What's saved so far, and what's left
   python3 research/save.py state <section> <state> waiting, working, finished or stopped
+  python3 research/save.py drop <section> "Name"   Removes a place listed twice under different names
   python3 research/save.py spot <code> <lat,lng>  Turns a Google map code, like R5QW+2F, into an exact position
   python3 research/save.py push                    Sends anything not on GitHub yet
 
@@ -344,6 +345,16 @@ def add(section, path, text, why=''):
             print(f'  - {item}')
 
 
+def drop(section, name):
+    data = load(section)
+    lists = ('places', 'maybe', 'leftOut')
+    before = sum(len(data.get(part, [])) for part in lists)
+    for part in lists:
+        data[part] = undecided(data.get(part, []), [{'name': name}])
+    store(section, data)
+    print('Removed.' if sum(len(data[part]) for part in lists) < before else f'Nothing here is called "{name}".')
+
+
 def show(section):
     data = load(section)
     print(f"{data['title']}: {STATES[data['state']]}. {data['covers']}")
@@ -376,6 +387,8 @@ def main():
             note(who, text, *why[:1])
         elif command == 'add':
             add(*args)
+        elif command == 'drop':
+            drop(*args)
         elif command == 'state':
             data = load(args[0])
             data['state'] = args[1] if args[1] in STATES else sys.exit(f"state must be one of: {', '.join(STATES)}")

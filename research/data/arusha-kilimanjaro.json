@@ -2,8 +2,8 @@
  "id": "arusha-kilimanjaro",
  "title": "Arusha and Kilimanjaro",
  "covers": "Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro",
- "state": "working",
- "now": "Reading independent guides to things to do in Moshi and Arusha",
+ "state": "waiting",
+ "now": "Round 2 finished",
  "areas": [
   {
    "name": "Arusha",
@@ -75,7 +75,7 @@
     "Listed with gluten-free options and live music"
    ],
    "unsure": [
-    "Which nights have live music",
+    "Which nights have live music: a guide says evenings",
     "Prices",
     "The pin marks only Arusha town, not the restaurant"
    ],
@@ -87,8 +87,13 @@
     },
     {
      "url": "https://wanderlog.com/list/geoCategory/557572",
-     "shows": "Google rating 4.4 from 610 and what it is known for",
+     "shows": "Google rating",
      "date": "2026-10"
+    },
+    {
+     "url": "https://thebeastofafrica.co.tz/guides/arusha-nightlife-bars/",
+     "shows": "evening live music",
+     "date": "2026-09"
     }
    ],
    "checked": "2026-12-30"
@@ -466,10 +471,10 @@
    "price": "Not found",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "at": [
-    -3.35,
-    37.34
+    -3.354187,
+    37.339063
    ],
-   "rough": true,
+   "rough": false,
    "rating": {
     "score": 4.2,
     "count": 1485,
@@ -484,8 +489,7 @@
    ],
    "unsure": [
     "Hours and prices",
-    "The cooperative link rests on its website address, kncutanzania.com",
-    "The pin marks only the town, not the spot"
+    "The cooperative link rests on its website address, kncutanzania.com"
    ],
    "sources": [
     {
@@ -504,41 +508,655 @@
     "afternoon"
    ],
    "checked": "2026-12-30"
-  }
- ],
- "leftOut": [],
- "recheck": [
-  "Arusha Coffee Lodge",
-  "Arusha National Park",
-  "Cultural Heritage Centre",
-  "Shanga workshop",
-  "Lake Duluti canoeing",
-  "Coffee farm tour"
- ],
- "next": [
-  "Kikuletwa hot springs: TripAdvisor 4.6 from 517, reviewed November 2026, but reports of strong current, no lifeguards, pushy sellers. Needs a second visitor source before adding, with a schistosomiasis and current caution",
-  "Materuni waterfall and coffee: praised on TripAdvisor in November and December 2026 through one tour company. Needs a second visitor source (try GetYourGuide)",
-  "Arusha National Park walk and Momella canoeing: GetYourGuide 4.2 from only 3 reviews (2025). Check the TripAdvisor Momella Lakes page and park fees",
-  "Khan's Barbeque and Five Chutneys: strong ratings (wanderlog list) but no dated review seen yet",
-  "Moshi food: check dated reviews and gluten notes for Kuonana, Jackfruit Cafe and Milan's",
-  "Not yet checked: Arusha Coffee Lodge, Cultural Heritage Centre, Shanga, Lake Duluti canoeing, coffee farm tour, Mandara Hut walk, Lake Chala, markets, live music, museums",
-  "Find the original report of flour near the gluten-free pizza at George's Tavern"
- ],
- "maybe": [
-  {
-   "name": "Kikuletwa hot springs",
-   "area": "Arusha",
-   "why": "Scores 4.6 from 517 and was reviewed in November 2026, but visitors mention a strong current, no lifeguards and pushy sellers"
   },
   {
-   "name": "Materuni waterfall and coffee",
+   "name": "Africafe",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Cafe and restaurant on Boma Road with a mixed menu.",
+   "why": "Scores 4.2 from about 500 TripAdvisor reviews and 4.3 from over 800 on Google; handy near the museums.",
+   "mayJune": "No May or June closure found.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html",
+     "shows": "TripAdvisor score",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
+     "shows": "Google score and address",
+     "date": "2026"
+    }
+   ],
+   "sure": [
+    "On Boma Road"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.2,
+    "count": 521,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Jay's Kitchen",
    "area": "Moshi",
-   "why": "Praised in November and December 2026, but only through one tour company"
+   "kind": "food",
+   "icon": "food",
+   "what": "Korean and Asian food with a coffee shop, on Boma Road.",
+   "why": "Scores 4.7 from about 160 TripAdvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.",
+   "mayJune": "No May or June closure found.",
+   "price": "Not found",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html",
+     "shows": "TripAdvisor score",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score and address",
+     "date": "2026-12"
+    }
+   ],
+   "sure": [
+    "Listed as open in December 2026"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.7,
+    "count": 161,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Moshi Delight",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Italian and Indian restaurant on Boma Road.",
+   "why": "Scores 4.9 on TripAdvisor and 4.6 from 268 on Google.",
+   "mayJune": "No May or June closure found.",
+   "price": "Not found",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html",
+     "shows": "TripAdvisor score",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score and address",
+     "date": "2026-12"
+    }
+   ],
+   "sure": [
+    "Listed as open in December 2026"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 268,
+    "where": "Google"
+   },
+   "website": "https://moshidelightrestaurant.com",
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Cultural Heritage Centre",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Large privately owned gallery of African art and crafts, with a cafe.",
+   "why": "Scores 4.5 from over 3,000 Google reviews and 4.2 from 1,200 on TripAdvisor; good for an hour or two of art.",
+   "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
+   "price": "Not found",
+   "at": [
+    -3.376312,
+    36.659813
+   ],
+   "rough": false,
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
+     "shows": "scores and map code",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "what is there",
+     "date": "2025-06"
+    }
+   ],
+   "sure": [
+    "Art, carvings, paintings and beadwork"
+   ],
+   "unsure": [
+    "Hours and entry cost",
+    "Much of it is also a shop"
+   ],
+   "rating": {
+    "score": 4.5,
+    "count": 3406,
+    "where": "Google"
+   },
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Shanga workshop",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "shop",
+   "what": "Craft workshop that employs people with disabilities and uses recycled materials.",
+   "why": "Scores 4.6 from 179 Google reviews; you can see things being made, with a social purpose.",
+   "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
+   "price": "Not found",
+   "at": [
+    -3.374313,
+    36.644063
+   ],
+   "rough": false,
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
+     "shows": "score, map code and description",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "listed as worth a visit",
+     "date": "2025-06"
+    }
+   ],
+   "sure": [
+    "Listed as open"
+   ],
+   "unsure": [
+    "Hours and visit times"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 179,
+    "where": "Google"
+   },
+   "website": "https://shanga.org",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "National Natural History Museum",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Museum in the old German fort, with human origins exhibits.",
+   "why": "Scores 4.2 from 284 Google reviews; the best short history stop in town.",
+   "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
+   "price": "Not found",
+   "at": [
+    -3.369563,
+    36.696063
+   ],
+   "rough": false,
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
+     "shows": "score and map code",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "building and exhibits",
+     "date": "2025-06"
+    }
+   ],
+   "sure": [
+    "In a former German colonial fort",
+    "Has human evolution exhibits"
+   ],
+   "unsure": [
+    "Hours and fee",
+    "TripAdvisor lists the Old Boma at only 3.8"
+   ],
+   "rating": {
+    "score": 4.2,
+    "count": 284,
+    "where": "Google"
+   },
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Arusha Declaration Museum",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Small museum on independence and the 1967 Arusha Declaration.",
+   "why": "Scores 4.2 from 128 Google reviews; adds the modern political history of Tanzania.",
+   "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
+   "price": "Not found",
+   "at": [
+    -3.368938,
+    36.687938
+   ],
+   "rough": false,
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
+     "shows": "score and map code",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "what it covers",
+     "date": "2025-06"
+    }
+   ],
+   "sure": [
+    "Covers the 1967 Arusha Declaration"
+   ],
+   "unsure": [
+    "Hours and fee"
+   ],
+   "rating": {
+    "score": 4.2,
+    "count": 128,
+    "where": "Google"
+   },
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Arusha Central Market",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "shop",
+   "what": "Large, busy public market for produce, spices and household goods.",
+   "why": "A real local market rather than a souvenir one; scores 4.2 on Google and is in an independent guide.",
+   "mayJune": "Open-air parts can be muddy in May.",
+   "price": "Not found",
+   "at": [
+    -3.370937,
+    36.687438
+   ],
+   "rough": false,
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
+     "shows": "score and address",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "what it is like",
+     "date": "2025-06"
+    }
+   ],
+   "sure": [
+    "Sells food, spices and clothing",
+    "Busy and loosely organised"
+   ],
+   "unsure": [
+    "Hours",
+    "Other listings score it 3.8 to 3.9"
+   ],
+   "rating": {
+    "score": 4.2,
+    "count": 193,
+    "where": "Google"
+   },
+   "caution": "Busy and crowded: keep valuables out of sight.",
+   "checked": "2026-12-30"
   },
   {
    "name": "Arusha National Park walk and canoeing",
+   "area": "Arusha National Park",
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or so from Arusha.",
+   "why": "One of the few parks where you can walk and paddle among wildlife; Momella Lakes score 4.8 on TripAdvisor.",
+   "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
+   "price": "Tours about US$215 to 340 a person",
+   "at": [
+    -3.23,
+    36.88
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html",
+     "shows": "Momella Lakes score",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "walking with a ranger and wildlife",
+     "date": "2025-06"
+    },
+    {
+     "url": "https://kilimania.co.tz/arusha-national-park-day-trip-guide/",
+     "shows": "canoeing, armed ranger and tour price",
+     "date": "2026"
+    }
+   ],
+   "sure": [
+    "Walks are led by a ranger",
+    "Giraffe, zebra and buffalo can be seen"
+   ],
+   "unsure": [
+    "Park fees",
+    "Whether canoeing runs in May",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.8,
+    "count": 19,
+    "where": "TripAdvisor"
+   },
+   "splurge": true,
+   "caution": "Hippos live in the lakes: canoe only with a guide.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Lake Duluti canoeing",
    "area": "Arusha",
-   "why": "Only three reviews seen so far, from 2025"
+   "kind": "todo",
+   "icon": "boat",
+   "what": "Paddling on a small crater lake just east of Arusha.",
+   "why": "A calm half day with birdlife, scoring 4.3 on TripAdvisor and listed by Rough Guides.",
+   "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
+   "price": "Not found",
+   "at": [
+    -3.39,
+    36.79
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html",
+     "shows": "score",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "canoeing and birds",
+     "date": "2025-06"
+    }
+   ],
+   "sure": [
+    "No paddling experience needed"
+   ],
+   "unsure": [
+    "Price and booking",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.3,
+    "count": 77,
+    "where": "TripAdvisor"
+   },
+   "caution": "Fresh water can carry schistosomiasis.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Materuni waterfall and coffee",
+   "area": "Kilimanjaro foothills",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Village walk on Kilimanjaro's slopes to a tall waterfall, with coffee making and lunch.",
+   "why": "Very well reviewed: a combined tour scores 5.0 from over 800 TripAdvisor reviews.",
+   "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
+   "price": "Private tours from about US$85 to 130 a person",
+   "at": [
+    -3.25,
+    37.4
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g3532482-Activities-c57-t162-Kilimanjaro_Region.html",
+     "shows": "tour score and price",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania",
+     "shows": "what the day includes",
+     "date": "2024-04"
+    },
+    {
+     "url": "https://kilimania.co.tz/waterfalls-near-moshi/",
+     "shows": "walk time and rain conditions",
+     "date": "2026"
+    }
+   ],
+   "sure": [
+    "About 45 to 60 minutes' walk each way",
+    "Path gets slippery after rain"
+   ],
+   "unsure": [
+    "The score is for a tour, not the waterfall",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 5.0,
+    "count": 828,
+    "where": "TripAdvisor"
+   },
+   "caution": "Slick rocks. Fresh water can carry schistosomiasis.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Kikuletwa hot springs",
+   "area": "Moshi",
+   "kind": "todo",
+   "icon": "leaf",
+   "what": "Clear, warm spring pools under trees, about an hour from Moshi, also called Chemka.",
+   "why": "Scores 4.6 from 517 TripAdvisor reviews; an easy swim day.",
+   "mayJune": "Rain can make paths slippery, and May water may be less clear.",
+   "price": "Not found",
+   "at": [
+    -3.44,
+    37.19
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317084-d3860235-Reviews-Kikuletwa_Hotsprings-Moshi_Kilimanjaro_Region.html",
+     "shows": "score and recent reviews",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania",
+     "shows": "what it is like",
+     "date": "2024-04"
+    }
+   ],
+   "sure": [
+    "Reviewed in November 2026",
+    "No official lifeguards"
+   ],
+   "unsure": [
+    "Entry fee",
+    "Rainy season water clarity",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 517,
+    "where": "TripAdvisor"
+   },
+   "caution": "Current and deep spots, no lifeguards, reports of pushy sellers. Fresh water can carry schistosomiasis.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Lake Chala",
+   "area": "Moshi",
+   "kind": "todo",
+   "icon": "view",
+   "what": "Deep crater lake on the Kenya border, for rim walks and views.",
+   "why": "Scores 4.4 from 196 TripAdvisor reviews and appears in an independent guide.",
+   "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
+   "price": "Not found",
+   "at": [
+    -3.32,
+    37.7
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g3532482-Activities-c57-t162-Kilimanjaro_Region.html",
+     "shows": "score",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania",
+     "shows": "description and swimming warning",
+     "date": "2024-04"
+    }
+   ],
+   "sure": [
+    "A guide warns of possible crocodiles"
+   ],
+   "unsure": [
+    "Entry fee and canoe rules",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.4,
+    "count": 196,
+    "where": "TripAdvisor"
+   },
+   "caution": "Do not swim: crocodiles may be present. Fresh water can carry schistosomiasis.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Mandara Hut day walk",
+   "area": "Kilimanjaro foothills",
+   "kind": "todo",
+   "icon": "mountain",
+   "what": "Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi Crater.",
+   "why": "A real taste of Kilimanjaro in one day; day-hike tours score 5.0 from about 90 reviews.",
+   "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier. Take a rain jacket.",
+   "price": "Tours about US$100 to 275 a person, joining or private",
+   "at": [
+    -3.23,
+    37.52
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/AttractionProductReview-g317084-d26723541-6_Hours_Kilimanjaro_Day_Hike_to_Mandara_Hut_and_Maundi_Crater-Moshi_Kilimanjaro_Re.html",
+     "shows": "tour scores and prices",
+     "date": "2026"
+    },
+    {
+     "url": "https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/",
+     "shows": "distance and time",
+     "date": "2026-10"
+    }
+   ],
+   "sure": [
+    "About 8 km each way, 5 to 7 hours"
+   ],
+   "unsure": [
+    "Park fee",
+    "The score is for one company's tour",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 5.0,
+    "count": 90,
+    "where": "TripAdvisor"
+   },
+   "caution": "Tell the guide at once if you feel unwell at height.",
+   "checked": "2026-12-30"
+  }
+ ],
+ "leftOut": [
+  {
+   "name": "SJ's Jikoni",
+   "area": "Arusha",
+   "why": "Listed as permanently closed"
+  },
+  {
+   "name": "Mimosa",
+   "area": "Moshi",
+   "why": "Listed as permanently closed"
+  },
+  {
+   "name": "El Rancho",
+   "area": "Moshi",
+   "why": "Listed as temporarily closed"
+  }
+ ],
+ "recheck": [
+  "Arusha Coffee Lodge",
+  "Arusha National Park",
+  "Coffee farm tour"
+ ],
+ "next": [
+  "Get map codes for exact pins: The Blue Heron, George's Tavern and the other restaurants with rough pins",
+  "Settle live music (Via Via, Pillars) and a coffee farm tour",
+  "Look for gluten findings on each kept restaurant's own review page; none checked beyond lists",
+  "Find the original report of flour near the gluten-free pizza at George's Tavern",
+  "Moshi market (Mbuyuni) and any Moshi museum or history stop, such as the Chagga caves at Marangu"
+ ],
+ "maybe": [
+  {
+   "name": "Via Via Cultural Cafe",
+   "area": "Arusha",
+   "why": "A 2026 guide says live music on Thursdays; no score or open check yet"
+  },
+  {
+   "name": "The Pillars Bar and Lounge",
+   "area": "Arusha",
+   "why": "One guide lists a live band; no score seen"
+  },
+  {
+   "name": "Coffee farm tour",
+   "area": "Arusha",
+   "why": "Rough Guides suggests Burka estate; no score for it yet"
+  },
+  {
+   "name": "Arusha Coffee Lodge",
+   "area": "Arusha",
+   "why": "Coffee tour in one guide; no score seen"
   }
  ]
 }

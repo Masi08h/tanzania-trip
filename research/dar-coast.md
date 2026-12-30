@@ -311,8 +311,6 @@ Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-
 |---|---|---|
 | Soni Falls | Usambara Mountains | Only one source found, with no recent visitor reviews |
 | Lushoto market | Usambara Mountains | Only one source describes it. Worth a look if already in town; the same source warns of petty theft there |
-| National Museum of Tanzania | Dar es Salaam | Recommended in a December 2026 review, but only one source and a middling 3.3 rating. |
-| Kivukoni Fish Market | Dar es Salaam | Only one source and no dated review; a visitor was warned to watch belongings |
 | Mambo View Point Eco Lodge | Usambara Mountains | No recent reviews or rating of the lodge itself found. |
 | Saadani National Park | Saadani and Pangani | SafariBookings 3.7 from 13, few recent reports, sparse wildlife and high grass in rains |
 | Mike's Beach Restaurant | Saadani and Pangani | Only one source; no recent reviews checked. |

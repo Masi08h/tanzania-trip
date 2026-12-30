@@ -19,8 +19,8 @@ Garden restaurant known for pizza, with a small workshop and clothes boutique on
 - **Reviews:** 4.3 from 486 on TripAdvisor
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists gluten-free options. Nothing found on how they are prepared, so ask. [Source](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html)
 - **Sure of:** Open: reviewed in December 2026; Listed with gluten-free options and live music
-- **Not sure of:** Which nights have live music; Prices; The pin marks only Arusha town, not the restaurant
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html) (rating, hours, recent reviews, gluten-free and live music listing, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google rating 4.4 from 610 and what it is known for, 2026-10)
+- **Not sure of:** Which nights have live music: a guide says evenings; Prices; The pin marks only Arusha town, not the restaurant
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html) (rating, hours, recent reviews, gluten-free and live music listing, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google rating, 2026-10), [thebeastofafrica.co.tz](https://thebeastofafrica.co.tz/guides/arusha-nightlife-bars/) (evening live music, 2026-09)
 - **Checked:** 2026-12-30
 
 #### George's Tavern
@@ -85,9 +85,122 @@ Chinese and international restaurant upstairs at Njiro Complex.
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026)
 - **Checked:** 2026-12-30
 
+#### Africafe
+
+Cafe and restaurant on Boma Road with a mixed menu.
+
+- **Why it made the list:** Scores 4.2 from about 500 TripAdvisor reviews and 4.3 from over 800 on Google; handy near the museums.
+- **May and June:** No May or June closure found.
+- **Price:** Not found
+- **Reviews:** 4.2 from 521 on TripAdvisor
+- **Gluten:** Nothing found
+- **Sure of:** On Boma Road
+- **Not sure of:** Hours and prices; The pin is approximate
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (Google score and address, 2026)
+- **Checked:** 2026-12-30
+
+### Things to do
+
+#### Cultural Heritage Centre
+
+Large privately owned gallery of African art and crafts, with a cafe.
+
+- **Why it made the list:** Scores 4.5 from over 3,000 Google reviews and 4.2 from 1,200 on TripAdvisor; good for an hour or two of art.
+- **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
+- **Price:** Not found
+- **Reviews:** 4.5 from 3406 on Google
+- **Sure of:** Art, carvings, paintings and beadwork
+- **Not sure of:** Hours and entry cost; Much of it is also a shop
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (scores and map code, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (what is there, 2025-06)
+- **Checked:** 2026-12-30
+
+#### Shanga workshop
+
+Craft workshop that employs people with disabilities and uses recycled materials.
+
+- **Why it made the list:** Scores 4.6 from 179 Google reviews; you can see things being made, with a social purpose.
+- **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
+- **Price:** Not found
+- **Reviews:** 4.6 from 179 on Google
+- **Sure of:** Listed as open
+- **Not sure of:** Hours and visit times
+- **Website:** https://shanga.org
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (score, map code and description, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (listed as worth a visit, 2025-06)
+- **Checked:** 2026-12-30
+
+#### National Natural History Museum
+
+Museum in the old German fort, with human origins exhibits.
+
+- **Why it made the list:** Scores 4.2 from 284 Google reviews; the best short history stop in town.
+- **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
+- **Price:** Not found
+- **Reviews:** 4.2 from 284 on Google
+- **Sure of:** In a former German colonial fort; Has human evolution exhibits
+- **Not sure of:** Hours and fee; TripAdvisor lists the Old Boma at only 3.8
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (score and map code, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (building and exhibits, 2025-06)
+- **Checked:** 2026-12-30
+
+#### Arusha Declaration Museum
+
+Small museum on independence and the 1967 Arusha Declaration.
+
+- **Why it made the list:** Scores 4.2 from 128 Google reviews; adds the modern political history of Tanzania.
+- **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
+- **Price:** Not found
+- **Reviews:** 4.2 from 128 on Google
+- **Sure of:** Covers the 1967 Arusha Declaration
+- **Not sure of:** Hours and fee
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (score and map code, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (what it covers, 2025-06)
+- **Checked:** 2026-12-30
+
+#### Arusha Central Market
+
+Large, busy public market for produce, spices and household goods.
+
+- **Why it made the list:** A real local market rather than a souvenir one; scores 4.2 on Google and is in an independent guide.
+- **May and June:** Open-air parts can be muddy in May.
+- **Careful:** Busy and crowded: keep valuables out of sight.
+- **Price:** Not found
+- **Reviews:** 4.2 from 193 on Google
+- **Sure of:** Sells food, spices and clothing; Busy and loosely organised
+- **Not sure of:** Hours; Other listings score it 3.8 to 3.9
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (score and address, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (what it is like, 2025-06)
+- **Checked:** 2026-12-30
+
+#### Lake Duluti canoeing
+
+Paddling on a small crater lake just east of Arusha.
+
+- **Why it made the list:** A calm half day with birdlife, scoring 4.3 on TripAdvisor and listed by Rough Guides.
+- **May and June:** May can still be in the long rains: paths are slippery. June is usually drier.
+- **Careful:** Fresh water can carry schistosomiasis.
+- **Price:** Not found
+- **Reviews:** 4.3 from 77 on TripAdvisor
+- **Sure of:** No paddling experience needed
+- **Not sure of:** Price and booking; The pin is approximate
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html) (score, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (canoeing and birds, 2025-06)
+- **Checked:** 2026-12-30
+
 ## Arusha National Park
 
 *Still going*
+
+### Things to do
+
+#### Arusha National Park walk and canoeing · splurge
+
+Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or so from Arusha.
+
+- **Why it made the list:** One of the few parks where you can walk and paddle among wildlife; Momella Lakes score 4.8 on TripAdvisor.
+- **May and June:** May can still be in the long rains: paths are slippery. June is usually drier.
+- **Careful:** Hippos live in the lakes: canoe only with a guide.
+- **Price:** Tours about US$215 to 340 a person
+- **Reviews:** 4.8 from 19 on TripAdvisor
+- **Sure of:** Walks are led by a ranger; Giraffe, zebra and buffalo can be seen
+- **Not sure of:** Park fees; Whether canoeing runs in May; The pin is approximate
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html) (Momella Lakes score, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (walking with a ranger and wildlife, 2025-06), [kilimania.co.tz](https://kilimania.co.tz/arusha-national-park-day-trip-guide/) (canoeing, armed ranger and tour price, 2026)
+- **Checked:** 2026-12-30
 
 ## Moshi
 
@@ -147,28 +260,124 @@ Coffee house linked to the local coffee growers' cooperative, on Arusha Road.
 - **Reviews:** 4.2 from 1485 on Google
 - **Gluten:** Nothing found
 - **Sure of:** Listed as open
-- **Not sure of:** Hours and prices; The cooperative link rests on its website address, kncutanzania.com; The pin marks only the town, not the spot
+- **Not sure of:** Hours and prices; The cooperative link rests on its website address, kncutanzania.com
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (scores and address, 2026-12), [wanderlog.com](https://wanderlog.com/explore/79312/moshi) (address code and open status, 2026-10)
+- **Checked:** 2026-12-30
+
+#### Jay's Kitchen
+
+Korean and Asian food with a coffee shop, on Boma Road.
+
+- **Why it made the list:** Scores 4.7 from about 160 TripAdvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.
+- **May and June:** No May or June closure found.
+- **Price:** Not found
+- **Reviews:** 4.7 from 161 on TripAdvisor
+- **Gluten:** Nothing found
+- **Sure of:** Listed as open in December 2026
+- **Not sure of:** Hours and prices; The pin is approximate
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12)
+- **Checked:** 2026-12-30
+
+#### Moshi Delight
+
+Italian and Indian restaurant on Boma Road.
+
+- **Why it made the list:** Scores 4.9 on TripAdvisor and 4.6 from 268 on Google.
+- **May and June:** No May or June closure found.
+- **Price:** Not found
+- **Reviews:** 4.6 from 268 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Listed as open in December 2026
+- **Not sure of:** Hours and prices; The pin is approximate
+- **Website:** https://moshidelightrestaurant.com
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12)
+- **Checked:** 2026-12-30
+
+### Things to do
+
+#### Kikuletwa hot springs
+
+Clear, warm spring pools under trees, about an hour from Moshi, also called Chemka.
+
+- **Why it made the list:** Scores 4.6 from 517 TripAdvisor reviews; an easy swim day.
+- **May and June:** Rain can make paths slippery, and May water may be less clear.
+- **Careful:** Current and deep spots, no lifeguards, reports of pushy sellers. Fresh water can carry schistosomiasis.
+- **Price:** Not found
+- **Reviews:** 4.6 from 517 on TripAdvisor
+- **Sure of:** Reviewed in November 2026; No official lifeguards
+- **Not sure of:** Entry fee; Rainy season water clarity; The pin is approximate
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g317084-d3860235-Reviews-Kikuletwa_Hotsprings-Moshi_Kilimanjaro_Region.html) (score and recent reviews, 2026-11), [safaribookings.com](https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania) (what it is like, 2024-04)
+- **Checked:** 2026-12-30
+
+#### Lake Chala
+
+Deep crater lake on the Kenya border, for rim walks and views.
+
+- **Why it made the list:** Scores 4.4 from 196 TripAdvisor reviews and appears in an independent guide.
+- **May and June:** May can still be in the long rains: paths are slippery. June is usually drier.
+- **Careful:** Do not swim: crocodiles may be present. Fresh water can carry schistosomiasis.
+- **Price:** Not found
+- **Reviews:** 4.4 from 196 on TripAdvisor
+- **Sure of:** A guide warns of possible crocodiles
+- **Not sure of:** Entry fee and canoe rules; The pin is approximate
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g3532482-Activities-c57-t162-Kilimanjaro_Region.html) (score, 2026), [safaribookings.com](https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania) (description and swimming warning, 2024-04)
 - **Checked:** 2026-12-30
 
 ## Kilimanjaro foothills
 
 *Still going*
 
+### Things to do
+
+#### Materuni waterfall and coffee
+
+Village walk on Kilimanjaro's slopes to a tall waterfall, with coffee making and lunch.
+
+- **Why it made the list:** Very well reviewed: a combined tour scores 5.0 from over 800 TripAdvisor reviews.
+- **May and June:** May can still be in the long rains: paths are slippery. June is usually drier.
+- **Careful:** Slick rocks. Fresh water can carry schistosomiasis.
+- **Price:** Private tours from about US$85 to 130 a person
+- **Reviews:** 5.0 from 828 on TripAdvisor
+- **Sure of:** About 45 to 60 minutes' walk each way; Path gets slippery after rain
+- **Not sure of:** The score is for a tour, not the waterfall; The pin is approximate
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g3532482-Activities-c57-t162-Kilimanjaro_Region.html) (tour score and price, 2026), [safaribookings.com](https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania) (what the day includes, 2024-04), [kilimania.co.tz](https://kilimania.co.tz/waterfalls-near-moshi/) (walk time and rain conditions, 2026)
+- **Checked:** 2026-12-30
+
+#### Mandara Hut day walk
+
+Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi Crater.
+
+- **Why it made the list:** A real taste of Kilimanjaro in one day; day-hike tours score 5.0 from about 90 reviews.
+- **May and June:** May can still be in the long rains: paths are slippery. June is usually drier. Take a rain jacket.
+- **Careful:** Tell the guide at once if you feel unwell at height.
+- **Price:** Tours about US$100 to 275 a person, joining or private
+- **Reviews:** 5.0 from 90 on TripAdvisor
+- **Sure of:** About 8 km each way, 5 to 7 hours
+- **Not sure of:** Park fee; The score is for one company's tour; The pin is approximate
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/AttractionProductReview-g317084-d26723541-6_Hours_Kilimanjaro_Day_Hike_to_Mandara_Hut_and_Maundi_Crater-Moshi_Kilimanjaro_Re.html) (tour scores and prices, 2026), [kilimania.co.tz](https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/) (distance and time, 2026-10)
+- **Checked:** 2026-12-30
+
+## Left out
+
+| Place | Area | Why |
+|---|---|---|
+| SJ's Jikoni | Arusha | Listed as permanently closed |
+| Mimosa | Moshi | Listed as permanently closed |
+| El Rancho | Moshi | Listed as temporarily closed |
+
 ## Still checking
 
 | Place | Area | What is missing |
 |---|---|---|
-| Kikuletwa hot springs | Arusha | Scores 4.6 from 517 and was reviewed in November 2026, but visitors mention a strong current, no lifeguards and pushy sellers |
-| Materuni waterfall and coffee | Moshi | Praised in November and December 2026, but only through one tour company |
-| Arusha National Park walk and canoeing | Arusha | Only three reviews seen so far, from 2025 |
+| Via Via Cultural Cafe | Arusha | A 2026 guide says live music on Thursdays; no score or open check yet |
+| The Pillars Bar and Lounge | Arusha | One guide lists a live band; no score seen |
+| Coffee farm tour | Arusha | Rough Guides suggests Burka estate; no score for it yet |
+| Arusha Coffee Lodge | Arusha | Coffee tour in one guide; no score seen |
 
 ## Still to do
 
-- Kikuletwa hot springs: TripAdvisor 4.6 from 517, reviewed November 2026, but reports of strong current, no lifeguards, pushy sellers. Needs a second visitor source before adding, with a schistosomiasis and current caution
-- Materuni waterfall and coffee: praised on TripAdvisor in November and December 2026 through one tour company. Needs a second visitor source (try GetYourGuide)
-- Arusha National Park walk and Momella canoeing: GetYourGuide 4.2 from only 3 reviews (2025). Check the TripAdvisor Momella Lakes page and park fees
-- Khan's Barbeque and Five Chutneys: strong ratings (wanderlog list) but no dated review seen yet
-- Moshi food: check dated reviews and gluten notes for Kuonana, Jackfruit Cafe and Milan's
-- Not yet checked: Arusha Coffee Lodge, Cultural Heritage Centre, Shanga, Lake Duluti canoeing, coffee farm tour, Mandara Hut walk, Lake Chala, markets, live music, museums
+- Get map codes for exact pins: The Blue Heron, George's Tavern and the other restaurants with rough pins
+- Settle live music (Via Via, Pillars) and a coffee farm tour
+- Look for gluten findings on each kept restaurant's own review page; none checked beyond lists
 - Find the original report of flour near the gluten-free pizza at George's Tavern
+- Moshi market (Mbuyuni) and any Moshi museum or history stop, such as the Chagga caves at Marangu

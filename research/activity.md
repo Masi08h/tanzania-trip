@@ -2,6 +2,33 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:21 PM · **Coordinator** · Sending three sections out for a third round. The northern parks, Dar es Salaam and the south still have strong leads that need one more fact each
+- Wed 30 Dec, 5:21 PM · **Coordinator** · Stopping at Mafia, Pemba, Kilwa and the west. The last rounds there found little, and they take flights or long drives to reach. The strongest few are saved
+- Wed 30 Dec, 5:21 PM · **Coordinator** · Checked 28 places against four of the pages behind them. Every score matched, give or take newer reviews, and none of them is marked closed
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Put exact pins on three beaches
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Added sights, walks and more food; checked pages for each
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Mandara Hut day walk. A real taste of Kilimanjaro in one day; day-hike tours score 5.0 from about 90 reviews.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Lake Chala. Scores 4.4 from 196 TripAdvisor reviews and appears in an independent guide.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Kikuletwa hot springs. Scores 4.6 from 517 TripAdvisor reviews; an easy swim day.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Materuni waterfall and coffee. Very well reviewed: a combined tour scores 5.0 from over 800 TripAdvisor reviews.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Lake Duluti canoeing. A calm half day with birdlife, scoring 4.3 on TripAdvisor and listed by Rough Guides.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Arusha National Park walk and canoeing. One of the few parks where you can walk and paddle among wildlife; Momella Lakes score 4.8 on TripAdvisor.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Arusha Central Market. A real local market rather than a souvenir one; scores 4.2 on Google and is in an independent guide.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Arusha Declaration Museum. Scores 4.2 from 128 Google reviews; adds the modern political history of Tanzania.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: National Natural History Museum. Scores 4.2 from 284 Google reviews; the best short history stop in town.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Shanga workshop. Scores 4.6 from 179 Google reviews; you can see things being made, with a social purpose.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Cultural Heritage Centre. Scores 4.5 from over 3,000 Google reviews and 4.2 from 1,200 on TripAdvisor; good for an hour or two of art.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Moshi Delight. Scores 4.9 on TripAdvisor and 4.6 from 268 on Google.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Jay's Kitchen. Scores 4.7 from about 160 TripAdvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Kept: Africafe. Scores 4.2 from about 500 TripAdvisor reviews and 4.3 from over 800 on Google; handy near the museums.
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Still checking: Arusha Coffee Lodge. Coffee tour in one guide; no score seen
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Still checking: Coffee farm tour. Rough Guides suggests Burka estate; no score for it yet
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Still checking: The Pillars Bar and Lounge. One guide lists a live band; no score seen
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Still checking: Via Via Cultural Cafe. A 2026 guide says live music on Thursdays; no score or open check yet
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Left out: El Rancho. Listed as temporarily closed
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Left out: Mimosa. Listed as permanently closed
+- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Left out: SJ's Jikoni. Listed as permanently closed
+- Wed 30 Dec, 5:20 PM · **Zanzibar's beaches** · Looking for first-hand gluten reports on these coasts. Review lists hardly mention gluten at all
 - Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Added three Dar restaurants, Bagamoyo old town and Magamba forest, and fixed two map pins. Round over
 - Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Kept: Magamba Forest Reserve. Two guides recommend it as the forest walk near Lushoto.
 - Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Kept: Bagamoyo old town and museums. Two independent guides recommend it for the history of the caravan and slave trade on this coast.
