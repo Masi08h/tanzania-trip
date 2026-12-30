@@ -11,7 +11,7 @@ npm test        # run the tests
 npm run build   # make the version that goes online
 ```
 
-Pushing to `main` tests the app and publishes it to GitHub Pages. Turn that on once, under Settings > Pages > Source > GitHub Actions.
+Pushing to `main` puts the new version live at <https://tanzania-trip.pages.dev> in about a minute. Cloudflare Pages does this, and only if the tests pass: its build command is `npm test && npm run build`, and it serves `dist`.
 
 ## Where things are
 
