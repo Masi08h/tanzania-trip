@@ -4,7 +4,53 @@ Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains. Bac
 
 ## Dar es Salaam
 
-*Not started yet. Candidates found; most need a dated recent source*
+*Still going*
+
+### Places to eat
+
+#### Addis in Dar
+
+Ethiopian restaurant on Ursino Street serving injera, tibs, vegetable dishes and coffee.
+
+- **Why it made the list:** Scores 4.5 on Google and 4.4 on TripAdvisor, each from hundreds of reviews.
+- **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
+- **Price:** Not found
+- **Reviews:** 4.5 from 634 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide
+- **Not sure of:** Injera is sometimes mixed with wheat or barley, so ask what theirs is made of; Map pin is a rough placement, not taken from a source; Gluten-free options and kitchen handling: nothing found
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants)
+- **Checked:** 2026-12-30
+
+#### Karambezi Cafe
+
+Cafe-restaurant at the Sea Cliff Hotel on Toure Drive in Masaki, with a broad menu.
+
+- **Why it made the list:** Scores 4.5 on Google from over 4,000 reviews and 4.3 on TripAdvisor from about 1,000.
+- **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
+- **Careful:** Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.
+- **Price:** Not found
+- **Reviews:** 4.5 from 4240 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide
+- **Not sure of:** Prices; Map pin is a rough placement, not taken from a source; Gluten-free options and kitchen handling: nothing found
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants)
+- **Checked:** 2026-12-30
+
+#### The Waterfront
+
+Seafood restaurant by the water at the Slipway.
+
+- **Why it made the list:** Scores 4.3 on Google and 4.0 on TripAdvisor, and sits where the Bongoyo boats leave.
+- **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
+- **Careful:** Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.
+- **Price:** Not found
+- **Reviews:** 4.3 from 1839 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide
+- **Not sure of:** Prices; Pin is the Slipway; Gluten-free options and kitchen handling: nothing found
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants)
+- **Checked:** 2026-12-30
 
 ### Things to do
 
@@ -104,7 +150,22 @@ Old coastal forest about 20 km from the city, with walks, birds, monkeys and a c
 
 ## Bagamoyo
 
-*Not started yet. Candidates found; need a dated recent source*
+*Still going*
+
+### Things to do
+
+#### Bagamoyo old town and museums
+
+Old Swahili and German-era streets with carved doors, the Caravan Serai museum and the Catholic mission museum.
+
+- **Why it made the list:** Two independent guides recommend it for the history of the caravan and slave trade on this coast.
+- **May and June:** Long rains can last into May and leave lanes muddy. June is easier.
+- **Careful:** Arrange transport after dark.
+- **Price:** Not found
+- **Sure of:** Sights listed in two guides
+- **Not sure of:** Opening hours and fees; Map pin is a rough placement, not taken from a source
+- **Sources:** [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/) (sights), [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-kaole-ruins/) (old town, museums and safety, 2026-12)
+- **Checked:** 2026-12-30
 
 ## Saadani and Pangani
 
@@ -136,12 +197,12 @@ Long, quiet white-sand beach with coconut palms near Pangani, reached over the P
 Boat trip of about an hour from Pangani to a small sandbar in a marine reserve, for snorkelling and swimming.
 
 - **Why it made the list:** Clear-water snorkelling off a bare sandbank, with a chance of dolphins.
-- **May and June:** Trips may not run in rough or rainy May weather. June is a better bet.
+- **May and June:** One guide says long rains cut some boat trips in April and May. June is a better bet.
 - **Careful:** Ask about life jackets. Do not let the boat chase dolphins. A bare sandbank has little shade.
 - **Price:** Not found
 - **Sure of:** Described in a 2026 guide as a marine reserve reached by boat
-- **Not sure of:** Price, park fee and tide timing; No recent individual visitor reviews were checked; Map pin is a rough placement, not taken from a source
-- **Sources:** [dumaexplorer.com](https://www.dumaexplorer.com/blog/pangani-tanzania-beaches-history-saadani-guide) (reserve and boat trip, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/pangani-ushongo/) (snorkelling and dolphin sightings)
+- **Not sure of:** Price, park fee and tide timing; No recent individual visitor reviews were checked
+- **Sources:** [dumaexplorer.com](https://www.dumaexplorer.com/blog/pangani-tanzania-beaches-history-saadani-guide) (reserve and boat trip, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/pangani-ushongo/) (snorkelling and dolphin sightings), [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-tanga/) (rain and boat trips, 2026-12), [latitude.to](https://latitude.to/articles-by-country/tz/tanzania/200201/maziwi-island) (position)
 - **Checked:** 2026-12-30
 
 ## Usambara Mountains
@@ -153,7 +214,7 @@ Cool, green highlands above the coast, best known for walking between villages, 
 
 Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-lushoto/) (hikes, seasons and safety in Lushoto, 2026-12), [safarani.co.tz](https://safarani.co.tz/guides/usambara) (hike lengths and seasons, 2026-12-30)
 
-*Not started yet. Mambo and the East Usambaras need more checking*
+*Still going*
 
 ### Places to eat
 
@@ -210,13 +271,30 @@ Rainforest reserve in the East Usambaras with short forest paths, night walks, w
 - **Careful:** Swimming at the waterfalls is in fresh water, which can carry schistosomiasis.
 - **Price:** Not found
 - **Sure of:** Open: a national newspaper reported 2026 visitor numbers; Day and night forest walks are offered
-- **Not sure of:** Entry and guide fees; Road conditions in May; Map pin is a rough placement, not taken from a source; No recent individual visitor reviews were checked
-- **Sources:** [thecitizen.co.tz](https://www.thecitizen.co.tz/tanzania/news/national/amani-emerges-as-global-eco-tourism-gem-as-visitor-numbers-rise-5467770) (visitor numbers and activities, 2026), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/amani-nature-reserve/attractions/amani-nature-reserve/a/poi-sig/1497179/1331823) (short walking trails, with or without a guide)
+- **Not sure of:** Entry and guide fees; Road conditions in May; No recent individual visitor reviews were checked
+- **Sources:** [thecitizen.co.tz](https://www.thecitizen.co.tz/tanzania/news/national/amani-emerges-as-global-eco-tourism-gem-as-visitor-numbers-rise-5467770) (visitor numbers and activities, 2026), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/amani-nature-reserve/attractions/amani-nature-reserve/a/poi-sig/1497179/1331823) (short walking trails), [en.wikipedia.org](https://en.wikipedia.org/wiki/Amani_Nature_Reserve) (position)
+- **Checked:** 2026-12-30
+
+#### Magamba Forest Reserve
+
+Cool mountain forest near Lushoto with trails, colobus monkeys and chameleons, about half a day.
+
+- **Why it made the list:** Two guides recommend it as the forest walk near Lushoto.
+- **May and June:** Trails are muddy in the long rains; June is better.
+- **Careful:** Take a guide: trails branch and mist comes in fast.
+- **Price:** A guide is about US$10 to 20, plus the reserve fee
+- **Sure of:** Described in two guides
+- **Not sure of:** Reserve fee; No visitor reviews checked; Map pin is Lushoto town
+- **Sources:** [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/lushoto/) (forest and wildlife, 2026), [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-lushoto/) (trails and guide cost, 2026-12)
 - **Checked:** 2026-12-30
 
 ## Tanga
 
-*Not started yet*
+A quiet port city with caves, ruins and boat trips nearby.
+
+Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-tanga/) (sights and seasons, 2026-12)
+
+*Still going*
 
 ## Left out
 
@@ -233,16 +311,20 @@ Rainforest reserve in the East Usambaras with short forest paths, night walks, w
 |---|---|---|
 | Soni Falls | Usambara Mountains | Only one source found, with no recent visitor reviews |
 | Lushoto market | Usambara Mountains | Only one source describes it. Worth a look if already in town; the same source warns of petty theft there |
-| Magamba Forest Reserve | Usambara Mountains | Guides describe it, but no recent visitor reviews were checked |
 | National Museum of Tanzania | Dar es Salaam | Recommended in a December 2026 review, but only one source and a middling 3.3 rating. |
 | Kivukoni Fish Market | Dar es Salaam | Only one source and no dated review; a visitor was warned to watch belongings |
-| Bagamoyo old town and museums | Bagamoyo | Strong candidate in a guide, with well-rated day tours, but no dated recent source seen yet. |
 | Mambo View Point Eco Lodge | Usambara Mountains | No recent reviews or rating of the lodge itself found. |
-| Saadani National Park | Saadani and Pangani | Only one source checked for the park itself. |
+| Saadani National Park | Saadani and Pangani | SafariBookings 3.7 from 13, few recent reports, sparse wildlife and high grass in rains |
 | Mike's Beach Restaurant | Saadani and Pangani | Only one source; no recent reviews checked. |
+| Epi d'or | Dar es Salaam | Bakery cafe, 4.5 Google (2,666) and 4.1 TripAdvisor; needs a second source and gluten check |
+| Chef's Pride Restaurant | Dar es Salaam | 4.4 Google (2,520), 3.8 TripAdvisor; needs a second source |
+| Grand Restaurant | Dar es Salaam | 4.5 Google (1,749), 4.4 TripAdvisor; needs a second source |
+| Chili and Lime | Dar es Salaam | 4.5 Google (302), 4.6 TripAdvisor (47); needs a second source |
+| Kaole Ruins | Bagamoyo | 13th to 16th century ruins with a small museum, 6.4634 S 38.9468 E per Wikipedia; only one recommending guide read and no score |
+| Amboni Caves | Tanga | Guide and Wikipedia describe them (about 5.00 S 39.05 E); no visitor scores or praise read |
 
 ## Still to do
 
-- Find one dated 2026 source each for Mbudya, Bongoyo, Pugu Hills, Bagamoyo old town, Village Museum and Nafasi Art Space
-- Find Dar restaurants with recent reviews and gluten findings; none are on the list yet
-- Check Saadani park, Kaole ruins, Tanga and Amboni caves, and replace rough map pins with sourced coordinates
+- Find a second source for Epi d'or, Grand, Chef's Pride and Chili and Lime, and any gluten findings in Dar
+- Settle Kaole ruins, Amboni caves and Saadani with visitor scores
+- Source pins for Irente viewpoint, Ushongo, Bagamoyo and the Dar islands

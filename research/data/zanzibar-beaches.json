@@ -3,7 +3,7 @@
  "title": "Zanzibar's beaches",
  "covers": "The north, east and south coasts of Zanzibar",
  "state": "working",
- "now": "Found scores for eight beaches, now finding pins and places to eat",
+ "now": "Looking for village tours, walks and music, then places to eat in Kiwengwa and Kizimkazi",
  "areas": [
   {
    "name": "Nungwi and Kendwa",
@@ -507,6 +507,408 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Nungwi Beach",
+   "area": "Nungwi and Kendwa",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "Lively north-tip beach for swimming, snorkelling and sunsets.",
+   "why": "You can usually swim at any tide, and it scores 4.4 on Google from 1,400 ratings.",
+   "mayJune": "Little tide movement and little drift seaweed. June is drier than May; no June wind report found.",
+   "price": "Free",
+   "at": [
+    -5.7306,
+    39.2915
+   ],
+   "rough": true,
+   "best": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "rating": {
+    "score": 4.4,
+    "count": 1411,
+    "where": "Google"
+   },
+   "caution": "Sellers can be persistent. Canada advises care about petty crime here and warns of strong currents. Some visitors report seaweed.",
+   "sure": [
+    "Tripadvisor 4.4 from 2,854 reviews"
+   ],
+   "unsure": [
+    "Pin is for Nungwi village"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1504968",
+     "shows": "ratings and visitor points",
+     "date": "2026"
+    },
+    {
+     "url": "https://travelzanzibar.io/beaches/",
+     "shows": "tide and seaweed",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Kendwa Beach",
+   "area": "Nungwi and Kendwa",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "North-coast beach known for calm swimming.",
+   "why": "The easiest swimming for any time of day, rated 4.6 on Tripadvisor from 845 reviews.",
+   "mayJune": "Tides barely matter and seaweed is slight. June is drier than May; no June wind report found.",
+   "price": "Free",
+   "at": [
+    -5.7306,
+    39.2915
+   ],
+   "rough": true,
+   "best": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 845,
+    "where": "TripAdvisor"
+   },
+   "caution": "Visitors mention pushy sellers and some jellyfish.",
+   "sure": [
+    "Google 4.5 from 212 ratings"
+   ],
+   "unsure": [
+    "Pin is only for the Nungwi end of the coast; Kendwa is a short way south-west"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1504968",
+     "shows": "ratings and visitor points",
+     "date": "2026"
+    },
+    {
+     "url": "https://tanzaniafrontier.com/guides/zanzibar-tides/",
+     "shows": "tide",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Paje Beach",
+   "area": "Paje and Michamvi",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "Wide south-east beach with a shallow lagoon, the island's kitesurfing spot.",
+   "why": "Best for watching or trying kitesurfing, with 4.5 on both Google and Tripadvisor.",
+   "mayJune": "Trade winds from about June bring kiting and choppier water. June is among the cleaner months for drift seaweed.",
+   "price": "Free",
+   "at": [
+    -6.2659,
+    39.5364
+   ],
+   "rough": true,
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "rating": {
+    "score": 4.5,
+    "count": 1200,
+    "where": "TripAdvisor"
+   },
+   "caution": "Swim near high tide; at low tide the sea is far out. Vendors are frequent. Canada advises care about petty crime in Paje.",
+   "sure": [
+    "Google 4.5 from 864 ratings",
+    "Seaweed is farmed here and gathered at low tide"
+   ],
+   "unsure": [
+    "Pin is for Paje village"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1504968",
+     "shows": "ratings and visitor points",
+     "date": "2026"
+    },
+    {
+     "url": "https://travelzanzibar.io/beaches/",
+     "shows": "tide, wind and seaweed",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Jambiani Beach",
+   "area": "Jambiani and Makunduchi",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "Long, wide and quieter village beach with seaweed farms.",
+   "why": "Best for a calm village stay and low-tide walks, rated 4.6 on Tripadvisor from nearly 700 reviews.",
+   "mayJune": "June is among the cleaner months for drift seaweed and is windier, so expect some chop.",
+   "price": "Free",
+   "at": [
+    -6.3034,
+    39.534
+   ],
+   "rough": true,
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 696,
+    "where": "TripAdvisor"
+   },
+   "caution": "Big tide swing: swim near high tide. Watch for sea urchins. Canada advises care about petty crime here.",
+   "sure": [
+    "Google 4.5 from 634 ratings",
+    "Good for swimming at high tide"
+   ],
+   "unsure": [
+    "Pin is for Jambiani village"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1504968",
+     "shows": "ratings and visitor points",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.safaribookings.com/zanzibar/beaches",
+     "shows": "tide and what it suits",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Matemwe Beach",
+   "area": "Matemwe and Mnemba",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "Quiet north-east beach facing Mnemba, with a wide reef flat at low tide.",
+   "why": "Best for a quiet base and for snorkelling and diving trips to Mnemba.",
+   "mayJune": "June is among the cleaner months for drift seaweed and is windier. May seas are reported rough.",
+   "price": "Free",
+   "at": [
+    -5.8569,
+    39.3501
+   ],
+   "rough": true,
+   "best": [
+    "morning"
+   ],
+   "rating": {
+    "score": 4.3,
+    "count": 54,
+    "where": "Google"
+   },
+   "caution": "Visitors mention seaweed, plastic litter, sea urchins and persistent sellers.",
+   "sure": [
+    "Low tide uncovers coral flats"
+   ],
+   "unsure": [
+    "One guide says you can walk it even at the highest tides; swimming is best near high tide"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1504968",
+     "shows": "rating and visitor points",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.safaribookings.com/zanzibar/beaches",
+     "shows": "what it suits",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Kiwengwa Beach",
+   "area": "Kiwengwa and Pongwe",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "East-coast beach with Italian restaurants and a very big tide.",
+   "why": "Best for long low-tide walks, with 4.4 on Google from about 200 ratings.",
+   "mayJune": "June is among the cleaner months for drift seaweed and is windier. No closures checked.",
+   "price": "Free",
+   "at": [
+    -6.0,
+    39.38
+   ],
+   "rough": true,
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "rating": {
+    "score": 4.4,
+    "count": 195,
+    "where": "Google"
+   },
+   "caution": "At low tide almost 1 km of seabed can be exposed. Watch for sea urchins; vendors are persistent.",
+   "sure": [
+    "Tripadvisor 4.3 from 341 reviews"
+   ],
+   "unsure": [
+    "Pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1504968",
+     "shows": "ratings and visitor points",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.safaribookings.com/zanzibar/beaches",
+     "shows": "what it suits",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Pongwe Beach",
+   "area": "Kiwengwa and Pongwe",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "Small quiet east-coast beach.",
+   "why": "Best for a slow, quiet day if you time the swim for high tide.",
+   "mayJune": "June is among the cleaner months for drift seaweed and is windier.",
+   "price": "Free",
+   "at": [
+    -6.0508,
+    39.4094
+   ],
+   "rough": false,
+   "best": [
+    "morning"
+   ],
+   "rating": {
+    "score": 4.4,
+    "count": 30,
+    "where": "Google"
+   },
+   "caution": "Swim at high tide; expect seaweed at low tide and some litter.",
+   "sure": [
+    "The sea draws back at low tide"
+   ],
+   "unsure": [
+    "Only 30 ratings"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1504968",
+     "shows": "rating, map code, visitor points",
+     "date": "2026"
+    },
+    {
+     "url": "https://travelzanzibar.io/beaches/",
+     "shows": "tide",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Michamvi Sunset Beach",
+   "area": "Paje and Michamvi",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "Beach on the Michamvi peninsula known for sunsets.",
+   "why": "The place on these eastern shores to watch the sun go down, rated 4.6 on Google.",
+   "mayJune": "Tide matters and varies by cove. No June wind or seaweed report for this cove.",
+   "price": "Free",
+   "at": [
+    -6.1446,
+    39.5163
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 112,
+    "where": "Google"
+   },
+   "caution": "Some visitors mention sellers and new building work.",
+   "sure": [
+    "Swimming varies with which side of the point you are on"
+   ],
+   "unsure": [
+    "Pin is only for the peninsula"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1504968",
+     "shows": "rating and visitor points",
+     "date": "2026"
+    },
+    {
+     "url": "https://tanzaniafrontier.com/guides/zanzibar-tides/",
+     "shows": "tide",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Sharazad The View",
+   "area": "Jambiani and Makunduchi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Open-air beach restaurant at Kibigija with local and international dishes and, some visitors say, musicians.",
+   "why": "4.9 on Tripadvisor from 147 reviews and 4.5 on Google from 220.",
+   "mayJune": "Open-air, so check in rainy May. No closure found.",
+   "price": "Not found",
+   "at": [
+    -6.3034,
+    39.534
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.9,
+    "count": 147,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found.",
+    "source": "https://wanderlog.com/list/geoCategory/205546/restaurants"
+   },
+   "sure": [
+    "Google 4.5 from 220 ratings",
+    "Not marked closed"
+   ],
+   "unsure": [
+    "Prices, hours and music nights not checked",
+    "Pin is only for Jambiani"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/264855",
+     "shows": "ratings",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205546/restaurants",
+     "shows": "ratings, open status, music",
+     "date": "2026-11"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -548,7 +950,7 @@
   {
    "name": "Mnemba atoll snorkelling",
    "area": "Matemwe and Mnemba",
-   "why": "Only one source read, which reports heavy crowding and poor May conditions. for June."
+   "why": "Only one source read, which reports heavy crowding and poor May conditions. Needs a check for June."
   },
   {
    "name": "Safari Blue",
@@ -569,11 +971,6 @@
    "name": "Matlai Restaurant",
    "area": "Paje and Michamvi",
    "why": "Promising: 4.8 on Google at Michamvi Pingwe. Only one page read so far."
-  },
-  {
-   "name": "Sharazad The View",
-   "area": "Jambiani and Makunduchi",
-   "why": "Promising: 4.5 on Google, 4.9 on Tripadvisor. Only one page read so far."
   }
  ]
 }

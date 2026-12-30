@@ -2,8 +2,8 @@
  "id": "southern-parks",
  "title": "Southern parks",
  "covers": "Nyerere, Mikumi, Udzungwa, Ruaha, and the towns and highlands around them",
- "state": "working",
- "now": "Checking Mbeya's lake and beach, Udzungwa, and park positions",
+ "state": "waiting",
+ "now": "Round 2 done",
  "areas": [
   {
    "name": "Nyerere",
@@ -158,7 +158,7 @@
    "kind": "todo",
    "icon": "wildlife",
    "what": "Large park along the Great Ruaha River, visited on game drives and, from some camps, on foot.",
-   "why": "Camps inside the park are rated very highly by travellers, and June brings animals toward the river with fairly few visitors.",
+   "why": "Guests rate camps inside the park very highly, and in June animals gather toward the river with fairly few visitors",
    "mayJune": "Go in June. May is poor: most camps are closed, the river floods and some roads can be impassable. Exact 2027 reopening dates were not found.",
    "price": "Park fee about US$35 per adult per day with tax; vehicle and camp extra",
    "splurge": true,
@@ -170,8 +170,7 @@
    ],
    "unsure": [
     "Which camps will be open on a given date in June 2027",
-    "Cost and length of a trip from Iringa",
-    "Map point is only an approximate spot near the Msembe side of the park, not taken from a source"
+    "Cost and length of a trip from Iringa"
    ],
    "sources": [
     {
@@ -183,11 +182,16 @@
      "url": "https://www.expertafrica.com/tanzania/ruaha-national-park",
      "shows": "traveller ratings of camps and June conditions (sells safaris)",
      "date": "2026"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ruaha_National_Park",
+     "shows": "position",
+     "date": "2026"
     }
    ],
    "at": [
-    -7.65,
-    34.9
+    -7.5,
+    35.0
    ],
    "checked": "2026-12-30"
   },
@@ -334,6 +338,88 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Mikumi National Park",
+   "area": "Mikumi and Udzungwa",
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "Savanna park near Morogoro with game drives, crossed by the main road; tour firms run visits using the new railway.",
+   "why": "4.6 from 836 TripAdvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro",
+   "mayJune": "Reviews include a June 2026 visit with some rain. May conditions were not checked.",
+   "price": "Not found",
+   "at": [
+    -7.35,
+    37.15
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 836,
+    "where": "TripAdvisor"
+   },
+   "caution": "The highway crosses the park, so drivers should watch for animals.",
+   "sure": [
+    "Reviewed in November 2026"
+   ],
+   "unsure": [
+    "Track conditions in May",
+    "Train times, fees and day-trip prices"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g608449-d4790606-Reviews-Mikumi_National_Park-Mikumi_National_Park_Morogoro_Region.html",
+     "shows": "score and recent reviews",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mikumi_National_Park",
+     "shows": "position and the road through the park",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Lake Ngozi",
+   "area": "Southern highlands",
+   "kind": "todo",
+   "icon": "mountain",
+   "what": "Forested crater lake in the Poroto Mountains near Tukuyu, in Mbeya Region.",
+   "why": "One of Africa's largest crater lakes, ringed by forest and scored 4.6 from 68 Google reviews",
+   "mayJune": "Not checked. The long rains may still affect the access road and path in May.",
+   "price": "Not found",
+   "at": [
+    -9.008,
+    33.553
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.6,
+    "count": 68,
+    "where": "Google (shown on Wanderlog)"
+   },
+   "caution": "High steep crater walls. Scientists suggest a risk of sudden gas release from the lake. Do not swim without local advice; fresh water can carry schistosomiasis.",
+   "sure": [
+    "A crater lake with forested walls and cliffs that block parts of the shore"
+   ],
+   "unsure": [
+    "Hike length, guide, fees and access",
+    "No visit date was seen"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/tp/90967/mbeya-region-trip-planner",
+     "shows": "Google score",
+     "date": "2026"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lake_Ngozi",
+     "shows": "position, description, gas risk",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -350,21 +436,15 @@
  ],
  "recheck": [],
  "next": [
-  "Find a second source for Mikumi, Sanje waterfall, Isimila and the Nyerere boat safari; all four are likely to pass",
-  "Check Kondoa rock art (worldheritagesite.org/list/Kondoa and cycloscope.net/kondoa-irangi-rock-paintings/), not yet opened",
-  "Check Uluguru hikes from Morogoro, Ngozi crater lake and Matema beach (with schistosomiasis and crocodile checks), not yet opened",
-  "Look for gluten findings for places to eat in Iringa and Morogoro"
+  "Find a visitor score or recent account for Sanje, Kondoa, Choma Waterfall and Matema (check crocodiles and schistosomiasis)",
+  "Second source for Clock Tower Cafe, Iringa Sunset Hotel and Maua Cafe",
+  "Restaurant lists for Dodoma and Morogoro, with gluten findings"
  ],
  "maybe": [
   {
    "name": "Sanje Waterfall hike, Udzungwa",
    "area": "Mikumi and Udzungwa",
-   "why": "Very promising (about 3 to 4 hours, guide compulsory), but only one guide read so far; needs a second source on recent visitors"
-  },
-  {
-   "name": "Mikumi National Park",
-   "area": "Mikumi and Udzungwa",
-   "why": "Very promising (4.6 from 836 TripAdvisor reviews, recent in 2026), but needs a second source, and May conditions are unchecked"
+   "why": "A December 2026 guide supports it, but no visitor score or second account could be read"
   },
   {
    "name": "Clock Tower Cafe",
@@ -380,6 +460,21 @@
    "name": "Maua Cafe",
    "area": "Southern highlands",
    "why": "Mbeya, 4.7 from 32 TripAdvisor reviews, but only one source and no sign of its date"
+  },
+  {
+   "name": "Matema Beach",
+   "area": "Southern highlands",
+   "why": "One independent guide praises the quiet lakeshore; needs a second source, and crocodiles and schistosomiasis are unchecked"
+  },
+  {
+   "name": "Choma Waterfall hike, Uluguru Mountains",
+   "area": "Morogoro",
+   "why": "Komoot gives the hikes 4.6, but from only 11 reviews"
+  },
+  {
+   "name": "Kondoa rock art",
+   "area": "Dodoma and Kondoa",
+   "why": "Visit details confirmed (guide required, rough last road), but no score or recent praise seen"
   }
  ]
 }

@@ -57,6 +57,36 @@ Small casual spot near Nungwi House for local street food, coffee and sandwiches
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings and open status, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10)
 - **Checked:** 2026-12-30
 
+### Things to do
+
+#### Nungwi Beach
+
+Lively north-tip beach for swimming, snorkelling and sunsets.
+
+- **Why it made the list:** You can usually swim at any tide, and it scores 4.4 on Google from 1,400 ratings.
+- **May and June:** Little tide movement and little drift seaweed. June is drier than May; no June wind report found.
+- **Careful:** Sellers can be persistent. Canada advises care about petty crime here and warns of strong currents. Some visitors report seaweed.
+- **Price:** Free
+- **Reviews:** 4.4 from 1411 on Google
+- **Sure of:** Tripadvisor 4.4 from 2,854 reviews
+- **Not sure of:** Pin is for Nungwi village
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tide and seaweed, 2026)
+- **Checked:** 2026-12-30
+
+#### Kendwa Beach
+
+North-coast beach known for calm swimming.
+
+- **Why it made the list:** The easiest swimming for any time of day, rated 4.6 on Tripadvisor from 845 reviews.
+- **May and June:** Tides barely matter and seaweed is slight. June is drier than May; no June wind report found.
+- **Careful:** Visitors mention pushy sellers and some jellyfish.
+- **Price:** Free
+- **Reviews:** 4.6 from 845 on TripAdvisor
+- **Sure of:** Google 4.5 from 212 ratings
+- **Not sure of:** Pin is only for the Nungwi end of the coast; Kendwa is a short way south-west
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tide, 2026)
+- **Checked:** 2026-12-30
+
 ## Matemwe and Mnemba
 
 A quieter north-east shore facing Mnemba atoll; the sea goes far out at low tide, leaving a wide reef flat.
@@ -67,6 +97,22 @@ Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tid
 
 *Still going*
 
+### Things to do
+
+#### Matemwe Beach
+
+Quiet north-east beach facing Mnemba, with a wide reef flat at low tide.
+
+- **Why it made the list:** Best for a quiet base and for snorkelling and diving trips to Mnemba.
+- **May and June:** June is among the cleaner months for drift seaweed and is windier. May seas are reported rough.
+- **Careful:** Visitors mention seaweed, plastic litter, sea urchins and persistent sellers.
+- **Price:** Free
+- **Reviews:** 4.3 from 54 on Google
+- **Sure of:** Low tide uncovers coral flats
+- **Not sure of:** One guide says you can walk it even at the highest tides; swimming is best near high tide
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (rating and visitor points, 2026), [safaribookings.com](https://www.safaribookings.com/zanzibar/beaches) (what it suits, 2026)
+- **Checked:** 2026-12-30
+
 ## Kiwengwa and Pongwe
 
 East-coast beaches where the sea draws back at low tide, so swimming depends on the tide.
@@ -76,6 +122,36 @@ East-coast beaches where the sea draws back at low tide, so swimming depends on 
 Sources: [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tides, 2026)
 
 *Still going*
+
+### Things to do
+
+#### Kiwengwa Beach
+
+East-coast beach with Italian restaurants and a very big tide.
+
+- **Why it made the list:** Best for long low-tide walks, with 4.4 on Google from about 200 ratings.
+- **May and June:** June is among the cleaner months for drift seaweed and is windier. No closures checked.
+- **Careful:** At low tide almost 1 km of seabed can be exposed. Watch for sea urchins; vendors are persistent.
+- **Price:** Free
+- **Reviews:** 4.4 from 195 on Google
+- **Sure of:** Tripadvisor 4.3 from 341 reviews
+- **Not sure of:** Pin is approximate
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [safaribookings.com](https://www.safaribookings.com/zanzibar/beaches) (what it suits, 2026)
+- **Checked:** 2026-12-30
+
+#### Pongwe Beach
+
+Small quiet east-coast beach.
+
+- **Why it made the list:** Best for a slow, quiet day if you time the swim for high tide.
+- **May and June:** June is among the cleaner months for drift seaweed and is windier.
+- **Careful:** Swim at high tide; expect seaweed at low tide and some litter.
+- **Price:** Free
+- **Reviews:** 4.4 from 30 on Google
+- **Sure of:** The sea draws back at low tide
+- **Not sure of:** Only 30 ratings
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (rating, map code, visitor points, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tide, 2026)
+- **Checked:** 2026-12-30
 
 ## Paje and Michamvi
 
@@ -151,6 +227,36 @@ Restaurant on a lone rock off Pingwe beach; you wade out at low tide or take a b
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, 2026-10), [joinpearl.co](https://joinpearl.co/restaurants/pingwe-michamvi/the-rock-restaurant-zanzibar) (price, hours, access, position, 2026-12)
 - **Checked:** 2026-12-30
 
+### Things to do
+
+#### Paje Beach
+
+Wide south-east beach with a shallow lagoon, the island's kitesurfing spot.
+
+- **Why it made the list:** Best for watching or trying kitesurfing, with 4.5 on both Google and Tripadvisor.
+- **May and June:** Trade winds from about June bring kiting and choppier water. June is among the cleaner months for drift seaweed.
+- **Careful:** Swim near high tide; at low tide the sea is far out. Vendors are frequent. Canada advises care about petty crime in Paje.
+- **Price:** Free
+- **Reviews:** 4.5 from 1200 on TripAdvisor
+- **Sure of:** Google 4.5 from 864 ratings; Seaweed is farmed here and gathered at low tide
+- **Not sure of:** Pin is for Paje village
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tide, wind and seaweed, 2026)
+- **Checked:** 2026-12-30
+
+#### Michamvi Sunset Beach
+
+Beach on the Michamvi peninsula known for sunsets.
+
+- **Why it made the list:** The place on these eastern shores to watch the sun go down, rated 4.6 on Google.
+- **May and June:** Tide matters and varies by cove. No June wind or seaweed report for this cove.
+- **Careful:** Some visitors mention sellers and new building work.
+- **Price:** Free
+- **Reviews:** 4.6 from 112 on Google
+- **Sure of:** Swimming varies with which side of the point you are on
+- **Not sure of:** Pin is only for the peninsula
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (rating and visitor points, 2026), [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tide, 2026)
+- **Checked:** 2026-12-30
+
 ## Jambiani and Makunduchi
 
 A long village shore with seaweed farming; at low tide the sea leaves sandbars, seagrass and seaweed plots.
@@ -161,6 +267,38 @@ A long village shore with seaweed farming; at low tide the sea leaves sandbars, 
 Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tides, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (seaweed, 2026)
 
 *Still going*
+
+### Places to eat
+
+#### Sharazad The View
+
+Open-air beach restaurant at Kibigija with local and international dishes and, some visitors say, musicians.
+
+- **Why it made the list:** 4.9 on Tripadvisor from 147 reviews and 4.5 on Google from 220.
+- **May and June:** Open-air, so check in rainy May. No closure found.
+- **Price:** Not found
+- **Reviews:** 4.9 from 147 on TripAdvisor
+- **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/list/geoCategory/205546/restaurants)
+- **Sure of:** Google 4.5 from 220 ratings; Not marked closed
+- **Not sure of:** Prices, hours and music nights not checked; Pin is only for Jambiani
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings, open status, music, 2026-11)
+- **Checked:** 2026-12-30
+
+### Things to do
+
+#### Jambiani Beach
+
+Long, wide and quieter village beach with seaweed farms.
+
+- **Why it made the list:** Best for a calm village stay and low-tide walks, rated 4.6 on Tripadvisor from nearly 700 reviews.
+- **May and June:** June is among the cleaner months for drift seaweed and is windier, so expect some chop.
+- **Careful:** Big tide swing: swim near high tide. Watch for sea urchins. Canada advises care about petty crime here.
+- **Price:** Free
+- **Reviews:** 4.6 from 696 on TripAdvisor
+- **Sure of:** Google 4.5 from 634 ratings; Good for swimming at high tide
+- **Not sure of:** Pin is for Jambiani village
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [safaribookings.com](https://www.safaribookings.com/zanzibar/beaches) (tide and what it suits, 2026)
+- **Checked:** 2026-12-30
 
 ## Kizimkazi and Menai Bay
 
@@ -186,12 +324,11 @@ Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkelin
 
 | Place | Area | What is missing |
 |---|---|---|
-| Mnemba atoll snorkelling | Matemwe and Mnemba | Only one source read, which reports heavy crowding and poor May conditions. for June. |
+| Mnemba atoll snorkelling | Matemwe and Mnemba | Only one source read, which reports heavy crowding and poor May conditions. Needs a check for June. |
 | Safari Blue | Kizimkazi and Menai Bay | Only one source read, reporting 25 or more boats at the sandbanks on busy days. |
 | Kuza Cave | Jambiani and Makunduchi | Promising: 4.2 from 1,249 Google ratings, about US$10, freshwater swim. Only one page read so far. |
 | Mwani Zanzibar seaweed centre | Paje and Michamvi | Promising: 4.7 from 281 Google ratings, about US$15. Only one page read so far. |
 | Matlai Restaurant | Paje and Michamvi | Promising: 4.8 on Google at Michamvi Pingwe. Only one page read so far. |
-| Sharazad The View | Jambiani and Makunduchi | Promising: 4.5 on Google, 4.9 on Tripadvisor. Only one page read so far. |
 
 ## Still to do
 

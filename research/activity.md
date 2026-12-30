@@ -2,6 +2,65 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Added three Dar restaurants, Bagamoyo old town and Magamba forest, and fixed two map pins. Round over
+- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Kept: Magamba Forest Reserve. Two guides recommend it as the forest walk near Lushoto.
+- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Kept: Bagamoyo old town and museums. Two independent guides recommend it for the history of the caravan and slave trade on this coast.
+- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Kept: The Waterfront. Scores 4.3 on Google and 4.0 on TripAdvisor, and sits where the Bongoyo boats leave.
+- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Kept: Karambezi Cafe. Scores 4.5 on Google from over 4,000 reviews and 4.3 on TripAdvisor from about 1,000.
+- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Kept: Addis in Dar. Scores 4.5 on Google and 4.4 on TripAdvisor, each from hundreds of reviews.
+- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Still checking: Amboni Caves. Guide and Wikipedia describe them (about 5.00 S 39.05 E); no visitor scores or praise read
+- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Still checking: Kaole Ruins. 13th to 16th century ruins with a small museum, 6.4634 S 38.9468 E per Wikipedia; only one recommending guide read and no score
+- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Still checking: Chili and Lime. 4.5 Google (302), 4.6 TripAdvisor (47); needs a second source
+- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Still checking: Grand Restaurant. 4.5 Google (1,749), 4.4 TripAdvisor; needs a second source
+- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Still checking: Chef's Pride Restaurant. 4.4 Google (2,520), 3.8 TripAdvisor; needs a second source
+- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Still checking: Epi d'or. Bakery cafe, 4.5 Google (2,666) and 4.1 TripAdvisor; needs a second source and gluten check
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Looking for village tours, walks and music, then places to eat in Kiwengwa and Kizimkazi. Those parts of the coast still have nothing listed
+- Wed 30 Dec, 5:19 PM · **Coordinator** · Checking a sample of the agents' sources myself. Scores and opening details can be misread, and one wrong page can affect several places
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Added Mikumi and Lake Ngozi; web calls used up for this round
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Kept: Lake Ngozi. One of Africa's largest crater lakes, ringed by forest and scored 4.6 from 68 Google reviews
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Kept: Mikumi National Park. 4.6 from 836 TripAdvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Still checking: Kondoa rock art. Visit details confirmed (guide required, rough last road), but no score or recent praise seen
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Still checking: Choma Waterfall hike, Uluguru Mountains. Komoot gives the hikes 4.6, but from only 11 reviews
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Still checking: Matema Beach. One independent guide praises the quiet lakeshore; needs a second source, and crocodiles and schistosomiasis are unchecked
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Added eight beaches with tide notes, plus one Jambiani restaurant
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Kept: Sharazad The View. 4.9 on Tripadvisor from 147 reviews and 4.5 on Google from 220.
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Kept: Michamvi Sunset Beach. The place on these eastern shores to watch the sun go down, rated 4.6 on Google.
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Kept: Pongwe Beach. Best for a slow, quiet day if you time the swim for high tide.
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Kept: Kiwengwa Beach. Best for long low-tide walks, with 4.4 on Google from about 200 ratings.
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Kept: Matemwe Beach. Best for a quiet base and for snorkelling and diving trips to Mnemba.
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Kept: Jambiani Beach. Best for a calm village stay and low-tide walks, rated 4.6 on Tripadvisor from nearly 700 reviews.
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Kept: Paje Beach. Best for watching or trying kitesurfing, with 4.5 on both Google and Tripadvisor.
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Kept: Kendwa Beach. The easiest swimming for any time of day, rated 4.6 on Tripadvisor from 845 reviews.
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Kept: Nungwi Beach. You can usually swim at any tide, and it scores 4.4 on Google from 1,400 ratings.
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Added Tarangire, the crater walks, the Natron waterfall and the Western Corridor
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Kept: Tarangire game drive. Rated 4.6 from 415 visitor reviews, with many praising the elephants and baobabs.
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Kept: Western Corridor game drive. This is where the migration usually is in June, and the Serengeti is rated 4.9 from 596 visitor reviews.
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Kept: Ngare Sero waterfall walk. A recent trip report and a July 2026 guide both describe a rewarding walk to a natural pool below the falls.
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Kept: Olmoti crater walk. An easier highland walk than Empakaai that fits around a crater visit.
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Kept: Empakaai crater hike. A real hike in the highlands that few day visitors make; guides call it scenic and good for walking.
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Still checking: Gibbs Farm coffee tour and lunch. A guide mentions a coffee tour; needs a score and lunch details
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Still checking: Ngorongoro Farm House restaurant. A guide calls it an upmarket option on a coffee plantation; needs a score and whether non-guests can eat
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Still checking: Mto wa Mbu village and market walk. Nothing opened yet
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Still checking: Elephant caves hike. A guide describes caves dug by elephants and waterfalls; needs a visitor report, length and fee
+- Wed 30 Dec, 5:19 PM · **Arusha and Kilimanjaro** · Reading independent guides to things to do in Moshi and Arusha. Waterfalls, the hot springs and museums need a second opinion
+- Wed 30 Dec, 5:19 PM · **Arusha and Kilimanjaro** · Added seven well scored places to eat in Arusha and Moshi
+- Wed 30 Dec, 5:19 PM · **Arusha and Kilimanjaro** · Kept: Union Coffee. Scores 4.2 from about 1,500 Google and 600 TripAdvisor reviews; an easy coffee stop with a local story.
+- Wed 30 Dec, 5:19 PM · **Arusha and Kilimanjaro** · Kept: Milan's. Scores 4.7 from over 700 TripAdvisor reviews and 4.3 on Google, at low prices.
+- Wed 30 Dec, 5:19 PM · **Arusha and Kilimanjaro** · Kept: Jackfruit Cafe. Scores 4.9 on TripAdvisor and 4.7 from 459 on Google, one of the best liked in Moshi.
+- Wed 30 Dec, 5:19 PM · **Arusha and Kilimanjaro** · Kept: Kuonana. Scores 4.8 from about 350 TripAdvisor reviews and 4.4 from 422 on Google.
+- Wed 30 Dec, 5:19 PM · **Arusha and Kilimanjaro** · Kept: Chinese Whispers. Scores 4.8 from 710 TripAdvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.
+- Wed 30 Dec, 5:19 PM · **Arusha and Kilimanjaro** · Kept: Five Chutneys. Scores 4.8 from about 300 TripAdvisor reviews and 4.7 from 642 on Google, and it is cheap.
+- Wed 30 Dec, 5:19 PM · **Arusha and Kilimanjaro** · Kept: Khan's Barbeque. Scores 4.6 from over 1,000 TripAdvisor reviews and 4.4 to 4.5 on Google; a lively, cheap taste of Arusha street barbecue.
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Added crater hikes, Olduvai, the Natron waterfall walk and the Western Corridor
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Kept: Olduvai Gorge museum. One of the key sites for human origins; two guides describe the museum as modern and very good.
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Still checking: Happy Days Lounge. Tripadvisor 4.5 but only 22 reviews
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Still checking: Rhotia Valley Coffee Corner. Tripadvisor 4.6 but only 25 reviews
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Still checking: Five Chutneys - Mambo Cafe. Tripadvisor 4.7 but only 24 reviews
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Still checking: Lake Manyara treetop walkway. Nothing recent checked
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Still checking: Lake Manyara game drive. SafariBookings visitor score is about 4.0 (323 reviews), under the bar; some report few animals
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Still checking: Engare Sero footprints. Over 400 ancient human footprints, described in a 2026 guide; needs a visitor report
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Left out: Madiba Cafe. Wanderlog shows it as temporarily closed
+- Wed 30 Dec, 5:19 PM · **Dar es Salaam and the coast near it** · Checking Kaole ruins, Saadani park and gluten notes for Dar restaurants. These are the biggest gaps left in this section
 - Wed 30 Dec, 5:19 PM · **Stone Town** · Checking Jozani, Chumbe, the gluten leads and the film festival. Jozani and Chumbe are the main nature days, and safe eating needs more options
 - Wed 30 Dec, 5:19 PM · **Mafia, Pemba and Kilwa** · Added one Mafia restaurant and closed the four areas. Further searching is unlikely to find places worth a detour
 - Wed 30 Dec, 5:19 PM · **Mafia, Pemba and Kilwa** · Kept: Swahili Local Restaurants. Rated 4.9 from 58 Tripadvisor reviews, reviewed into August 2026, and close to the Chole Bay boats.
@@ -82,7 +141,7 @@ Newest first, in Mountain time. Back to [live progress](README.md).
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Still checking: Mwani Zanzibar seaweed centre. Promising: 4.7 from 281 Google ratings, about US$15. Only one page read so far.
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Still checking: Kuza Cave. Promising: 4.2 from 1,249 Google ratings, about US$10, freshwater swim. Only one page read so far.
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Still checking: Safari Blue. Only one source read, reporting 25 or more boats at the sandbanks on busy days.
-- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Still checking: Mnemba atoll snorkelling. Only one source read, which reports heavy crowding and poor May conditions. for June.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Still checking: Mnemba atoll snorkelling. Only one source read, which reports heavy crowding and poor May conditions. Needs a check for June.
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Left out: Cholo's Beach Bar. Listed as permanently closed.
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Left out: Badolina Secret Garden. Listed as temporarily closed.
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Left out: Matemwe Rock local restaurant. Listed as permanently closed.

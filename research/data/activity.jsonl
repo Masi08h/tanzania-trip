@@ -118,7 +118,7 @@
 {"at": "2026-12-30T17:11:59-06:00", "who": "zanzibar-beaches", "text": "Matemwe Rock local restaurant", "why": "Listed as permanently closed.", "kind": "left"}
 {"at": "2026-12-30T17:11:59-06:00", "who": "zanzibar-beaches", "text": "Badolina Secret Garden", "why": "Listed as temporarily closed.", "kind": "left"}
 {"at": "2026-12-30T17:11:59-06:00", "who": "zanzibar-beaches", "text": "Cholo's Beach Bar", "why": "Listed as permanently closed.", "kind": "left"}
-{"at": "2026-12-30T17:11:59-06:00", "who": "zanzibar-beaches", "text": "Mnemba atoll snorkelling", "why": "Only one source read, which reports heavy crowding and poor May conditions. for June.", "kind": "maybe"}
+{"at": "2026-12-30T17:11:59-06:00", "who": "zanzibar-beaches", "text": "Mnemba atoll snorkelling", "why": "Only one source read, which reports heavy crowding and poor May conditions. Needs a check for June.", "kind": "maybe"}
 {"at": "2026-12-30T17:11:59-06:00", "who": "zanzibar-beaches", "text": "Safari Blue", "why": "Only one source read, reporting 25 or more boats at the sandbanks on busy days.", "kind": "maybe"}
 {"at": "2026-12-30T17:11:59-06:00", "who": "zanzibar-beaches", "text": "Kuza Cave", "why": "Promising: 4.2 from 1,249 Google ratings, about US$10, freshwater swim. Only one page read so far.", "kind": "maybe"}
 {"at": "2026-12-30T17:11:59-06:00", "who": "zanzibar-beaches", "text": "Mwani Zanzibar seaweed centre", "why": "Promising: 4.7 from 281 Google ratings, about US$15. Only one page read so far.", "kind": "maybe"}
@@ -199,3 +199,62 @@
 {"at": "2026-12-30T17:19:24-06:00", "who": "islands-south", "text": "Swahili Local Restaurants", "why": "Rated 4.9 from 58 Tripadvisor reviews, reviewed into August 2026, and close to the Chole Bay boats.", "kind": "kept"}
 {"at": "2026-12-30T17:19:24-06:00", "who": "islands-south", "text": "Added one Mafia restaurant and closed the four areas", "why": "Further searching is unlikely to find places worth a detour"}
 {"at": "2026-12-30T17:19:26-06:00", "who": "stone-town", "text": "Checking Jozani, Chumbe, the gluten leads and the film festival", "why": "Jozani and Chumbe are the main nature days, and safe eating needs more options"}
+{"at": "2026-12-30T17:19:28-06:00", "who": "dar-coast", "text": "Checking Kaole ruins, Saadani park and gluten notes for Dar restaurants", "why": "These are the biggest gaps left in this section"}
+{"at": "2026-12-30T17:19:33-06:00", "who": "northern-parks", "text": "Madiba Cafe", "why": "Wanderlog shows it as temporarily closed", "kind": "left"}
+{"at": "2026-12-30T17:19:33-06:00", "who": "northern-parks", "text": "Engare Sero footprints", "why": "Over 400 ancient human footprints, described in a 2026 guide; needs a visitor report", "kind": "maybe"}
+{"at": "2026-12-30T17:19:33-06:00", "who": "northern-parks", "text": "Lake Manyara game drive", "why": "SafariBookings visitor score is about 4.0 (323 reviews), under the bar; some report few animals", "kind": "maybe"}
+{"at": "2026-12-30T17:19:33-06:00", "who": "northern-parks", "text": "Lake Manyara treetop walkway", "why": "Nothing recent checked", "kind": "maybe"}
+{"at": "2026-12-30T17:19:33-06:00", "who": "northern-parks", "text": "Five Chutneys - Mambo Cafe", "why": "Tripadvisor 4.7 but only 24 reviews", "kind": "maybe"}
+{"at": "2026-12-30T17:19:33-06:00", "who": "northern-parks", "text": "Rhotia Valley Coffee Corner", "why": "Tripadvisor 4.6 but only 25 reviews", "kind": "maybe"}
+{"at": "2026-12-30T17:19:33-06:00", "who": "northern-parks", "text": "Happy Days Lounge", "why": "Tripadvisor 4.5 but only 22 reviews", "kind": "maybe"}
+{"at": "2026-12-30T17:19:33-06:00", "who": "northern-parks", "text": "Olduvai Gorge museum", "why": "One of the key sites for human origins; two guides describe the museum as modern and very good.", "kind": "kept"}
+{"at": "2026-12-30T17:19:33-06:00", "who": "northern-parks", "text": "Added crater hikes, Olduvai, the Natron waterfall walk and the Western Corridor"}
+{"at": "2026-12-30T17:19:44-06:00", "who": "arusha-kilimanjaro", "text": "Khan's Barbeque", "why": "Scores 4.6 from over 1,000 TripAdvisor reviews and 4.4 to 4.5 on Google; a lively, cheap taste of Arusha street barbecue.", "kind": "kept"}
+{"at": "2026-12-30T17:19:44-06:00", "who": "arusha-kilimanjaro", "text": "Five Chutneys", "why": "Scores 4.8 from about 300 TripAdvisor reviews and 4.7 from 642 on Google, and it is cheap.", "kind": "kept"}
+{"at": "2026-12-30T17:19:44-06:00", "who": "arusha-kilimanjaro", "text": "Chinese Whispers", "why": "Scores 4.8 from 710 TripAdvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.", "kind": "kept"}
+{"at": "2026-12-30T17:19:44-06:00", "who": "arusha-kilimanjaro", "text": "Kuonana", "why": "Scores 4.8 from about 350 TripAdvisor reviews and 4.4 from 422 on Google.", "kind": "kept"}
+{"at": "2026-12-30T17:19:44-06:00", "who": "arusha-kilimanjaro", "text": "Jackfruit Cafe", "why": "Scores 4.9 on TripAdvisor and 4.7 from 459 on Google, one of the best liked in Moshi.", "kind": "kept"}
+{"at": "2026-12-30T17:19:44-06:00", "who": "arusha-kilimanjaro", "text": "Milan's", "why": "Scores 4.7 from over 700 TripAdvisor reviews and 4.3 on Google, at low prices.", "kind": "kept"}
+{"at": "2026-12-30T17:19:44-06:00", "who": "arusha-kilimanjaro", "text": "Union Coffee", "why": "Scores 4.2 from about 1,500 Google and 600 TripAdvisor reviews; an easy coffee stop with a local story.", "kind": "kept"}
+{"at": "2026-12-30T17:19:44-06:00", "who": "arusha-kilimanjaro", "text": "Added seven well scored places to eat in Arusha and Moshi"}
+{"at": "2026-12-30T17:19:44-06:00", "who": "arusha-kilimanjaro", "text": "Reading independent guides to things to do in Moshi and Arusha", "why": "Waterfalls, the hot springs and museums need a second opinion"}
+{"at": "2026-12-30T17:19:49-06:00", "who": "northern-parks", "text": "Elephant caves hike", "why": "A guide describes caves dug by elephants and waterfalls; needs a visitor report, length and fee", "kind": "maybe"}
+{"at": "2026-12-30T17:19:49-06:00", "who": "northern-parks", "text": "Mto wa Mbu village and market walk", "why": "Nothing opened yet", "kind": "maybe"}
+{"at": "2026-12-30T17:19:49-06:00", "who": "northern-parks", "text": "Ngorongoro Farm House restaurant", "why": "A guide calls it an upmarket option on a coffee plantation; needs a score and whether non-guests can eat", "kind": "maybe"}
+{"at": "2026-12-30T17:19:49-06:00", "who": "northern-parks", "text": "Gibbs Farm coffee tour and lunch", "why": "A guide mentions a coffee tour; needs a score and lunch details", "kind": "maybe"}
+{"at": "2026-12-30T17:19:49-06:00", "who": "northern-parks", "text": "Empakaai crater hike", "why": "A real hike in the highlands that few day visitors make; guides call it scenic and good for walking.", "kind": "kept"}
+{"at": "2026-12-30T17:19:49-06:00", "who": "northern-parks", "text": "Olmoti crater walk", "why": "An easier highland walk than Empakaai that fits around a crater visit.", "kind": "kept"}
+{"at": "2026-12-30T17:19:49-06:00", "who": "northern-parks", "text": "Ngare Sero waterfall walk", "why": "A recent trip report and a July 2026 guide both describe a rewarding walk to a natural pool below the falls.", "kind": "kept"}
+{"at": "2026-12-30T17:19:49-06:00", "who": "northern-parks", "text": "Western Corridor game drive", "why": "This is where the migration usually is in June, and the Serengeti is rated 4.9 from 596 visitor reviews.", "kind": "kept"}
+{"at": "2026-12-30T17:19:49-06:00", "who": "northern-parks", "text": "Tarangire game drive", "why": "Rated 4.6 from 415 visitor reviews, with many praising the elephants and baobabs.", "kind": "kept"}
+{"at": "2026-12-30T17:19:49-06:00", "who": "northern-parks", "text": "Added Tarangire, the crater walks, the Natron waterfall and the Western Corridor"}
+{"at": "2026-12-30T17:19:52-06:00", "who": "zanzibar-beaches", "text": "Nungwi Beach", "why": "You can usually swim at any tide, and it scores 4.4 on Google from 1,400 ratings.", "kind": "kept"}
+{"at": "2026-12-30T17:19:52-06:00", "who": "zanzibar-beaches", "text": "Kendwa Beach", "why": "The easiest swimming for any time of day, rated 4.6 on Tripadvisor from 845 reviews.", "kind": "kept"}
+{"at": "2026-12-30T17:19:52-06:00", "who": "zanzibar-beaches", "text": "Paje Beach", "why": "Best for watching or trying kitesurfing, with 4.5 on both Google and Tripadvisor.", "kind": "kept"}
+{"at": "2026-12-30T17:19:52-06:00", "who": "zanzibar-beaches", "text": "Jambiani Beach", "why": "Best for a calm village stay and low-tide walks, rated 4.6 on Tripadvisor from nearly 700 reviews.", "kind": "kept"}
+{"at": "2026-12-30T17:19:52-06:00", "who": "zanzibar-beaches", "text": "Matemwe Beach", "why": "Best for a quiet base and for snorkelling and diving trips to Mnemba.", "kind": "kept"}
+{"at": "2026-12-30T17:19:52-06:00", "who": "zanzibar-beaches", "text": "Kiwengwa Beach", "why": "Best for long low-tide walks, with 4.4 on Google from about 200 ratings.", "kind": "kept"}
+{"at": "2026-12-30T17:19:52-06:00", "who": "zanzibar-beaches", "text": "Pongwe Beach", "why": "Best for a slow, quiet day if you time the swim for high tide.", "kind": "kept"}
+{"at": "2026-12-30T17:19:52-06:00", "who": "zanzibar-beaches", "text": "Michamvi Sunset Beach", "why": "The place on these eastern shores to watch the sun go down, rated 4.6 on Google.", "kind": "kept"}
+{"at": "2026-12-30T17:19:52-06:00", "who": "zanzibar-beaches", "text": "Sharazad The View", "why": "4.9 on Tripadvisor from 147 reviews and 4.5 on Google from 220.", "kind": "kept"}
+{"at": "2026-12-30T17:19:52-06:00", "who": "zanzibar-beaches", "text": "Added eight beaches with tide notes, plus one Jambiani restaurant"}
+{"at": "2026-12-30T17:19:55-06:00", "who": "southern-parks", "text": "Matema Beach", "why": "One independent guide praises the quiet lakeshore; needs a second source, and crocodiles and schistosomiasis are unchecked", "kind": "maybe"}
+{"at": "2026-12-30T17:19:55-06:00", "who": "southern-parks", "text": "Choma Waterfall hike, Uluguru Mountains", "why": "Komoot gives the hikes 4.6, but from only 11 reviews", "kind": "maybe"}
+{"at": "2026-12-30T17:19:55-06:00", "who": "southern-parks", "text": "Kondoa rock art", "why": "Visit details confirmed (guide required, rough last road), but no score or recent praise seen", "kind": "maybe"}
+{"at": "2026-12-30T17:19:55-06:00", "who": "southern-parks", "text": "Mikumi National Park", "why": "4.6 from 836 TripAdvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro", "kind": "kept"}
+{"at": "2026-12-30T17:19:55-06:00", "who": "southern-parks", "text": "Lake Ngozi", "why": "One of Africa's largest crater lakes, ringed by forest and scored 4.6 from 68 Google reviews", "kind": "kept"}
+{"at": "2026-12-30T17:19:55-06:00", "who": "southern-parks", "text": "Added Mikumi and Lake Ngozi; web calls used up for this round"}
+{"at": "2026-12-30T17:19:57-06:00", "who": "coordinator", "text": "Checking a sample of the agents' sources myself", "why": "Scores and opening details can be misread, and one wrong page can affect several places"}
+{"at": "2026-12-30T17:19:58-06:00", "who": "zanzibar-beaches", "text": "Looking for village tours, walks and music, then places to eat in Kiwengwa and Kizimkazi", "why": "Those parts of the coast still have nothing listed"}
+{"at": "2026-12-30T17:20:17-06:00", "who": "dar-coast", "text": "Epi d'or", "why": "Bakery cafe, 4.5 Google (2,666) and 4.1 TripAdvisor; needs a second source and gluten check", "kind": "maybe"}
+{"at": "2026-12-30T17:20:17-06:00", "who": "dar-coast", "text": "Chef's Pride Restaurant", "why": "4.4 Google (2,520), 3.8 TripAdvisor; needs a second source", "kind": "maybe"}
+{"at": "2026-12-30T17:20:17-06:00", "who": "dar-coast", "text": "Grand Restaurant", "why": "4.5 Google (1,749), 4.4 TripAdvisor; needs a second source", "kind": "maybe"}
+{"at": "2026-12-30T17:20:17-06:00", "who": "dar-coast", "text": "Chili and Lime", "why": "4.5 Google (302), 4.6 TripAdvisor (47); needs a second source", "kind": "maybe"}
+{"at": "2026-12-30T17:20:17-06:00", "who": "dar-coast", "text": "Kaole Ruins", "why": "13th to 16th century ruins with a small museum, 6.4634 S 38.9468 E per Wikipedia; only one recommending guide read and no score", "kind": "maybe"}
+{"at": "2026-12-30T17:20:17-06:00", "who": "dar-coast", "text": "Amboni Caves", "why": "Guide and Wikipedia describe them (about 5.00 S 39.05 E); no visitor scores or praise read", "kind": "maybe"}
+{"at": "2026-12-30T17:20:17-06:00", "who": "dar-coast", "text": "Addis in Dar", "why": "Scores 4.5 on Google and 4.4 on TripAdvisor, each from hundreds of reviews.", "kind": "kept"}
+{"at": "2026-12-30T17:20:17-06:00", "who": "dar-coast", "text": "Karambezi Cafe", "why": "Scores 4.5 on Google from over 4,000 reviews and 4.3 on TripAdvisor from about 1,000.", "kind": "kept"}
+{"at": "2026-12-30T17:20:17-06:00", "who": "dar-coast", "text": "The Waterfront", "why": "Scores 4.3 on Google and 4.0 on TripAdvisor, and sits where the Bongoyo boats leave.", "kind": "kept"}
+{"at": "2026-12-30T17:20:17-06:00", "who": "dar-coast", "text": "Bagamoyo old town and museums", "why": "Two independent guides recommend it for the history of the caravan and slave trade on this coast.", "kind": "kept"}
+{"at": "2026-12-30T17:20:17-06:00", "who": "dar-coast", "text": "Magamba Forest Reserve", "why": "Two guides recommend it as the forest walk near Lushoto.", "kind": "kept"}
+{"at": "2026-12-30T17:20:17-06:00", "who": "dar-coast", "text": "Added three Dar restaurants, Bagamoyo old town and Magamba forest, and fixed two map pins. Round over"}

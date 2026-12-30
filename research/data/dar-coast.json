@@ -2,8 +2,8 @@
  "id": "dar-coast",
  "title": "Dar es Salaam and the coast near it",
  "covers": "Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains",
- "state": "working",
- "now": "Added seven Dar sights, including two islands and a music-friendly art space",
+ "state": "waiting",
+ "now": "Round 2 finished",
  "areas": [
   {
    "name": "Dar es Salaam",
@@ -11,16 +11,16 @@
     "dar es salaam",
     "kigamboni"
    ],
-   "state": "todo",
-   "note": "Candidates found; most need a dated recent source"
+   "state": "working",
+   "note": ""
   },
   {
    "name": "Bagamoyo",
    "words": [
     "bagamoyo"
    ],
-   "state": "todo",
-   "note": "Candidates found; need a dated recent source"
+   "state": "working",
+   "note": ""
   },
   {
    "name": "Saadani and Pangani",
@@ -49,7 +49,7 @@
     "amani",
     "mambo"
    ],
-   "state": "todo",
+   "state": "working",
    "about": "Cool, green highlands above the coast, best known for walking between villages, forests and cliff-edge viewpoints.",
    "tips": [
     "The long rains run from March into May and bring heavy downpours and mud, so ask locally about trails before a May hike.",
@@ -67,7 +67,7 @@
      "date": "2026-12-30"
     }
    ],
-   "note": "Mambo and the East Usambaras need more checking"
+   "note": ""
   },
   {
    "name": "Tanga",
@@ -75,7 +75,15 @@
     "tanga",
     "amboni"
    ],
-   "state": "todo"
+   "state": "working",
+   "about": "A quiet port city with caves, ruins and boat trips nearby.",
+   "sources": [
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-tanga/",
+     "shows": "sights and seasons",
+     "date": "2026-12"
+    }
+   ]
   }
  ],
  "places": [
@@ -234,10 +242,10 @@
     "evening"
    ],
    "at": [
-    -5.1,
-    38.63
+    -5.083,
+    38.667
    ],
-   "rough": true,
+   "rough": false,
    "caution": "Swimming at the waterfalls is in fresh water, which can carry schistosomiasis.",
    "sure": [
     "Open: a national newspaper reported 2026 visitor numbers",
@@ -246,7 +254,6 @@
    "unsure": [
     "Entry and guide fees",
     "Road conditions in May",
-    "Map pin is a rough placement, not taken from a source",
     "No recent individual visitor reviews were checked"
    ],
    "sources": [
@@ -257,7 +264,11 @@
     },
     {
      "url": "https://www.lonelyplanet.com/tanzania/amani-nature-reserve/attractions/amani-nature-reserve/a/poi-sig/1497179/1331823",
-     "shows": "short walking trails, with or without a guide"
+     "shows": "short walking trails"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Amani_Nature_Reserve",
+     "shows": "position"
     }
    ],
    "checked": "2026-12-30"
@@ -309,24 +320,23 @@
    "icon": "boat",
    "what": "Boat trip of about an hour from Pangani to a small sandbar in a marine reserve, for snorkelling and swimming.",
    "why": "Clear-water snorkelling off a bare sandbank, with a chance of dolphins.",
-   "mayJune": "Trips may not run in rough or rainy May weather. June is a better bet.",
+   "mayJune": "One guide says long rains cut some boat trips in April and May. June is a better bet.",
    "price": "Not found",
    "best": [
     "morning"
    ],
    "at": [
     -5.5,
-    39.07
+    39.0667
    ],
-   "rough": true,
+   "rough": false,
    "caution": "Ask about life jackets. Do not let the boat chase dolphins. A bare sandbank has little shade.",
    "sure": [
     "Described in a 2026 guide as a marine reserve reached by boat"
    ],
    "unsure": [
     "Price, park fee and tide timing",
-    "No recent individual visitor reviews were checked",
-    "Map pin is a rough placement, not taken from a source"
+    "No recent individual visitor reviews were checked"
    ],
    "sources": [
     {
@@ -337,6 +347,15 @@
     {
      "url": "https://roadtripafrica.com/en/tanzania/travel-notes/pangani-ushongo/",
      "shows": "snorkelling and dolphin sightings"
+    },
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-tanga/",
+     "shows": "rain and boat trips",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://latitude.to/articles-by-country/tz/tanzania/200201/maziwi-island",
+     "shows": "position"
     }
    ],
    "checked": "2026-12-30"
@@ -662,6 +681,233 @@
     "morning"
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Addis in Dar",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Ethiopian restaurant on Ursino Street serving injera, tibs, vegetable dishes and coffee.",
+   "why": "Scores 4.5 on Google and 4.4 on TripAdvisor, each from hundreds of reviews.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "splurge": false,
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.77,
+    39.25
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 634,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026",
+    "Also named by an independent guide"
+   ],
+   "unsure": [
+    "Injera is sometimes mixed with wheat or barley, so ask what theirs is made of",
+    "Map pin is a rough placement, not taken from a source",
+    "Gluten-free options and kitchen handling: nothing found"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "Google and TripAdvisor scores, address",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "recommended restaurants"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Karambezi Cafe",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Cafe-restaurant at the Sea Cliff Hotel on Toure Drive in Masaki, with a broad menu.",
+   "why": "Scores 4.5 on Google from over 4,000 reviews and 4.3 on TripAdvisor from about 1,000.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "splurge": false,
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.74,
+    39.28
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 4240,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026",
+    "Also named by an independent guide"
+   ],
+   "unsure": [
+    "Prices",
+    "Map pin is a rough placement, not taken from a source",
+    "Gluten-free options and kitchen handling: nothing found"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "Google and TripAdvisor scores, address",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "recommended restaurants"
+    }
+   ],
+   "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "The Waterfront",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Seafood restaurant by the water at the Slipway.",
+   "why": "Scores 4.3 on Google and 4.0 on TripAdvisor, and sits where the Bongoyo boats leave.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "splurge": false,
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.752437,
+    39.272813
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.3,
+    "count": 1839,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026",
+    "Also named by an independent guide"
+   ],
+   "unsure": [
+    "Prices",
+    "Pin is the Slipway",
+    "Gluten-free options and kitchen handling: nothing found"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "Google and TripAdvisor scores, address",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "recommended restaurants"
+    }
+   ],
+   "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Bagamoyo old town and museums",
+   "area": "Bagamoyo",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Old Swahili and German-era streets with carved doors, the Caravan Serai museum and the Catholic mission museum.",
+   "why": "Two independent guides recommend it for the history of the caravan and slave trade on this coast.",
+   "mayJune": "Long rains can last into May and leave lanes muddy. June is easier.",
+   "price": "Not found",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -6.44,
+    38.9
+   ],
+   "rough": true,
+   "sure": [
+    "Sights listed in two guides"
+   ],
+   "unsure": [
+    "Opening hours and fees",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "caution": "Arrange transport after dark.",
+   "sources": [
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/",
+     "shows": "sights"
+    },
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-kaole-ruins/",
+     "shows": "old town, museums and safety",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Magamba Forest Reserve",
+   "area": "Usambara Mountains",
+   "kind": "todo",
+   "icon": "leaf",
+   "what": "Cool mountain forest near Lushoto with trails, colobus monkeys and chameleons, about half a day.",
+   "why": "Two guides recommend it as the forest walk near Lushoto.",
+   "mayJune": "Trails are muddy in the long rains; June is better.",
+   "price": "A guide is about US$10 to 20, plus the reserve fee",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -4.7951,
+    38.2905
+   ],
+   "rough": true,
+   "caution": "Take a guide: trails branch and mist comes in fast.",
+   "sure": [
+    "Described in two guides"
+   ],
+   "unsure": [
+    "Reserve fee",
+    "No visitor reviews checked",
+    "Map pin is Lushoto town"
+   ],
+   "sources": [
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/lushoto/",
+     "shows": "forest and wildlife",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-lushoto/",
+     "shows": "trails and guide cost",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -688,9 +934,9 @@
  ],
  "recheck": [],
  "next": [
-  "Find one dated 2026 source each for Mbudya, Bongoyo, Pugu Hills, Bagamoyo old town, Village Museum and Nafasi Art Space",
-  "Find Dar restaurants with recent reviews and gluten findings; none are on the list yet",
-  "Check Saadani park, Kaole ruins, Tanga and Amboni caves, and replace rough map pins with sourced coordinates"
+  "Find a second source for Epi d'or, Grand, Chef's Pride and Chili and Lime, and any gluten findings in Dar",
+  "Settle Kaole ruins, Amboni caves and Saadani with visitor scores",
+  "Source pins for Irente viewpoint, Ushongo, Bagamoyo and the Dar islands"
  ],
  "maybe": [
   {
@@ -704,11 +950,6 @@
    "why": "Only one source describes it. Worth a look if already in town; the same source warns of petty theft there"
   },
   {
-   "name": "Magamba Forest Reserve",
-   "area": "Usambara Mountains",
-   "why": "Guides describe it, but no recent visitor reviews were checked"
-  },
-  {
    "name": "National Museum of Tanzania",
    "area": "Dar es Salaam",
    "why": "Recommended in a December 2026 review, but only one source and a middling 3.3 rating."
@@ -719,11 +960,6 @@
    "why": "Only one source and no dated review; a visitor was warned to watch belongings"
   },
   {
-   "name": "Bagamoyo old town and museums",
-   "area": "Bagamoyo",
-   "why": "Strong candidate in a guide, with well-rated day tours, but no dated recent source seen yet."
-  },
-  {
    "name": "Mambo View Point Eco Lodge",
    "area": "Usambara Mountains",
    "why": "No recent reviews or rating of the lodge itself found."
@@ -731,12 +967,42 @@
   {
    "name": "Saadani National Park",
    "area": "Saadani and Pangani",
-   "why": "Only one source checked for the park itself."
+   "why": "SafariBookings 3.7 from 13, few recent reports, sparse wildlife and high grass in rains"
   },
   {
    "name": "Mike's Beach Restaurant",
    "area": "Saadani and Pangani",
    "why": "Only one source; no recent reviews checked."
+  },
+  {
+   "name": "Epi d'or",
+   "area": "Dar es Salaam",
+   "why": "Bakery cafe, 4.5 Google (2,666) and 4.1 TripAdvisor; needs a second source and gluten check"
+  },
+  {
+   "name": "Chef's Pride Restaurant",
+   "area": "Dar es Salaam",
+   "why": "4.4 Google (2,520), 3.8 TripAdvisor; needs a second source"
+  },
+  {
+   "name": "Grand Restaurant",
+   "area": "Dar es Salaam",
+   "why": "4.5 Google (1,749), 4.4 TripAdvisor; needs a second source"
+  },
+  {
+   "name": "Chili and Lime",
+   "area": "Dar es Salaam",
+   "why": "4.5 Google (302), 4.6 TripAdvisor (47); needs a second source"
+  },
+  {
+   "name": "Kaole Ruins",
+   "area": "Bagamoyo",
+   "why": "13th to 16th century ruins with a small museum, 6.4634 S 38.9468 E per Wikipedia; only one recommending guide read and no score"
+  },
+  {
+   "name": "Amboni Caves",
+   "area": "Tanga",
+   "why": "Guide and Wikipedia describe them (about 5.00 S 39.05 E); no visitor scores or praise read"
   }
  ]
 }

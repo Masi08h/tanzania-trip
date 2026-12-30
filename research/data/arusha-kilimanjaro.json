@@ -3,7 +3,7 @@
  "title": "Arusha and Kilimanjaro",
  "covers": "Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro",
  "state": "working",
- "now": "Settling the places still being checked, starting with town lists for Arusha and Moshi",
+ "now": "Reading independent guides to things to do in Moshi and Arusha",
  "areas": [
   {
    "name": "Arusha",
@@ -157,12 +157,357 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Khan's Barbeque",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Street barbecue on Mosque Street, a motor-parts shop by day, serving chicken, kebabs and salads in the evening.",
+   "why": "Scores 4.6 from over 1,000 TripAdvisor reviews and 4.4 to 4.5 on Google; a lively, cheap taste of Arusha street barbecue.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 1075,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "sure": [
+    "On Mosque Street",
+    "Cheap price band"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Opening time: said to start around sunset",
+    "The pin marks only the town, not the spot"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html",
+     "shows": "TripAdvisor score and price band",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557572",
+     "shows": "Google score, address and what it is",
+     "date": "2026"
+    }
+   ],
+   "best": [
+    "evening"
+   ],
+   "website": "https://khansbbq.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Five Chutneys",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Small vegetarian and vegan Indian eatery on Azimio Street with dosas and other street food.",
+   "why": "Scores 4.8 from about 300 TripAdvisor reviews and 4.7 from 642 on Google, and it is cheap.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 302,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "sure": [
+    "Cash only",
+    "Vegetarian and vegan"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Wednesday hours not listed",
+    "The pin marks only the town, not the spot"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html",
+     "shows": "TripAdvisor score and price band",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557572",
+     "shows": "Google score and address",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/arusha/print",
+     "shows": "hours and cash only",
+     "date": "2026"
+    }
+   ],
+   "hours": "About 8:30 am to 8:30 pm, Sunday 9 am to 5 pm",
+   "best": [
+    "afternoon"
+   ],
+   "website": "https://fivechutneys.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Chinese Whispers",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Chinese and international restaurant upstairs at Njiro Complex.",
+   "why": "Scores 4.8 from 710 TripAdvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 710,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "sure": [
+    "Mid to upper price band",
+    "First floor of Njiro Complex, Njiro Road"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "The pin marks only the town, not the spot"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html",
+     "shows": "TripAdvisor score and price band",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557572",
+     "shows": "Google score and address",
+     "date": "2026"
+    }
+   ],
+   "best": [
+    "evening"
+   ],
+   "website": "https://chinesewhispers.co.tz",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Kuonana",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "food",
+   "what": "African and European restaurant on Kibongoto Road.",
+   "why": "Scores 4.8 from about 350 TripAdvisor reviews and 4.4 from 422 on Google.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 353,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "sure": [
+    "Listed as open in December 2026"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "The pin marks only the town, not the spot"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html",
+     "shows": "TripAdvisor score",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score and address",
+     "date": "2026-12"
+    }
+   ],
+   "best": [
+    "evening"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Jackfruit Cafe",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Cafe on Peter's Road known for Italian food and pizza.",
+   "why": "Scores 4.9 on TripAdvisor and 4.7 from 459 on Google, one of the best liked in Moshi.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.9,
+    "count": 113,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "sure": [
+    "Listed as open in December 2026"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "Whether pizza flour is shared with other dishes",
+    "The pin marks only the town, not the spot"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html",
+     "shows": "TripAdvisor score",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score and address",
+     "date": "2026-12"
+    }
+   ],
+   "best": [
+    "afternoon"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Milan's",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Cheap Indian restaurant on Mawenzi Road that also does pizza.",
+   "why": "Scores 4.7 from over 700 TripAdvisor reviews and 4.3 on Google, at low prices.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.7,
+    "count": 765,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "sure": [
+    "Cheap price band",
+    "Listed as open in December 2026"
+   ],
+   "unsure": [
+    "Hours",
+    "The pin marks only the town, not the spot"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html",
+     "shows": "TripAdvisor score and price band",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score and address",
+     "date": "2026-12"
+    }
+   ],
+   "best": [
+    "evening"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Union Coffee",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Coffee house linked to the local coffee growers' cooperative, on Arusha Road.",
+   "why": "Scores 4.2 from about 1,500 Google and 600 TripAdvisor reviews; an easy coffee stop with a local story.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.2,
+    "count": 1485,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "sure": [
+    "Listed as open"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "The cooperative link rests on its website address, kncutanzania.com",
+    "The pin marks only the town, not the spot"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "scores and address",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://wanderlog.com/explore/79312/moshi",
+     "shows": "address code and open status",
+     "date": "2026-10"
+    }
+   ],
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [],
  "recheck": [
-  "Khan's Barbeque",
-  "Five Chutneys",
   "Arusha Coffee Lodge",
   "Arusha National Park",
   "Cultural Heritage Centre",
@@ -194,31 +539,6 @@
    "name": "Arusha National Park walk and canoeing",
    "area": "Arusha",
    "why": "Only three reviews seen so far, from 2025"
-  },
-  {
-   "name": "Khan's Barbeque",
-   "area": "Arusha",
-   "why": "Strong scores, but nothing yet shows it was open recently"
-  },
-  {
-   "name": "Five Chutneys",
-   "area": "Arusha",
-   "why": "Strong scores, but nothing yet shows it was open recently"
-  },
-  {
-   "name": "Kuonana",
-   "area": "Moshi",
-   "why": "Rated highly on one list only"
-  },
-  {
-   "name": "Jackfruit Cafe",
-   "area": "Moshi",
-   "why": "Rated highly on one list only"
-  },
-  {
-   "name": "Milan's",
-   "area": "Moshi",
-   "why": "Rated highly on one list only"
   }
  ]
 }

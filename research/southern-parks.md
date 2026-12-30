@@ -38,6 +38,22 @@ Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-
 
 *Still going*
 
+### Things to do
+
+#### Mikumi National Park
+
+Savanna park near Morogoro with game drives, crossed by the main road; tour firms run visits using the new railway.
+
+- **Why it made the list:** 4.6 from 836 TripAdvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro
+- **May and June:** Reviews include a June 2026 visit with some rain. May conditions were not checked.
+- **Careful:** The highway crosses the park, so drivers should watch for animals.
+- **Price:** Not found
+- **Reviews:** 4.6 from 836 on TripAdvisor
+- **Sure of:** Reviewed in November 2026
+- **Not sure of:** Track conditions in May; Train times, fees and day-trip prices
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g608449-d4790606-Reviews-Mikumi_National_Park-Mikumi_National_Park_Morogoro_Region.html) (score and recent reviews, 2026-11), [en.wikipedia.org](https://en.wikipedia.org/wiki/Mikumi_National_Park) (position and the road through the park, 2026)
+- **Checked:** 2026-12-30
+
 ## Ruaha and Iringa
 
 A highland town with good food and Stone Age history, and the road to the large, quiet Ruaha park.
@@ -88,12 +104,12 @@ Daytime cafe at the Neema Crafts centre in Iringa, serving European and Swahili 
 
 Large park along the Great Ruaha River, visited on game drives and, from some camps, on foot.
 
-- **Why it made the list:** Camps inside the park are rated very highly by travellers, and June brings animals toward the river with fairly few visitors.
+- **Why it made the list:** Guests rate camps inside the park very highly, and in June animals gather toward the river with fairly few visitors
 - **May and June:** Go in June. May is poor: most camps are closed, the river floods and some roads can be impassable. Exact 2027 reopening dates were not found.
 - **Price:** Park fee about US$35 per adult per day with tax; vehicle and camp extra
 - **Sure of:** A guest who stayed in June 2026 rated a camp there excellent; Two sources say June is the start of the good season and May is very limited; Iringa to Msembe gate is about 3 to 4 hours by road
-- **Not sure of:** Which camps will be open on a given date in June 2027; Cost and length of a trip from Iringa; Map point is only an approximate spot near the Msembe side of the park, not taken from a source
-- **Sources:** [thetanzanianguide.com](https://www.thetanzanianguide.com/destinations/ruaha-national-park/) (May and June conditions, fee, drive time, 2026-12), [expertafrica.com](https://www.expertafrica.com/tanzania/ruaha-national-park) (traveller ratings of camps and June conditions (sells safaris), 2026)
+- **Not sure of:** Which camps will be open on a given date in June 2027; Cost and length of a trip from Iringa
+- **Sources:** [thetanzanianguide.com](https://www.thetanzanianguide.com/destinations/ruaha-national-park/) (May and June conditions, fee, drive time, 2026-12), [expertafrica.com](https://www.expertafrica.com/tanzania/ruaha-national-park) (traveller ratings of camps and June conditions (sells safaris), 2026), [en.wikipedia.org](https://en.wikipedia.org/wiki/Ruaha_National_Park) (position, 2026)
 - **Checked:** 2026-12-30
 
 #### Isimila Stone Age Site
@@ -118,6 +134,22 @@ Stone Age tool finds and tall eroded earth pillars about 22 km south of Iringa, 
 
 *Not started yet*
 
+### Things to do
+
+#### Lake Ngozi
+
+Forested crater lake in the Poroto Mountains near Tukuyu, in Mbeya Region.
+
+- **Why it made the list:** One of Africa's largest crater lakes, ringed by forest and scored 4.6 from 68 Google reviews
+- **May and June:** Not checked. The long rains may still affect the access road and path in May.
+- **Careful:** High steep crater walls. Scientists suggest a risk of sudden gas release from the lake. Do not swim without local advice; fresh water can carry schistosomiasis.
+- **Price:** Not found
+- **Reviews:** 4.6 from 68 on Google (shown on Wanderlog)
+- **Sure of:** A crater lake with forested walls and cliffs that block parts of the shore
+- **Not sure of:** Hike length, guide, fees and access; No visit date was seen
+- **Sources:** [wanderlog.com](https://wanderlog.com/tp/90967/mbeya-region-trip-planner) (Google score, 2026), [en.wikipedia.org](https://en.wikipedia.org/wiki/Lake_Ngozi) (position, description, gas risk, 2026)
+- **Checked:** 2026-12-30
+
 ## Dodoma and Kondoa
 
 *Not started yet*
@@ -133,15 +165,16 @@ Stone Age tool finds and tall eroded earth pillars about 22 km south of Iringa, 
 
 | Place | Area | What is missing |
 |---|---|---|
-| Sanje Waterfall hike, Udzungwa | Mikumi and Udzungwa | Very promising (about 3 to 4 hours, guide compulsory), but only one guide read so far; needs a second source on recent visitors |
-| Mikumi National Park | Mikumi and Udzungwa | Very promising (4.6 from 836 TripAdvisor reviews, recent in 2026), but needs a second source, and May conditions are unchecked |
+| Sanje Waterfall hike, Udzungwa | Mikumi and Udzungwa | A December 2026 guide supports it, but no visitor score or second account could be read |
 | Clock Tower Cafe | Ruaha and Iringa | 4.2 from 285 Google reviews, but only one source |
 | Iringa Sunset Hotel restaurant | Ruaha and Iringa | 4.4 from 1,185 Google reviews, but only one source and the food is unchecked |
 | Maua Cafe | Southern highlands | Mbeya, 4.7 from 32 TripAdvisor reviews, but only one source and no sign of its date |
+| Matema Beach | Southern highlands | One independent guide praises the quiet lakeshore; needs a second source, and crocodiles and schistosomiasis are unchecked |
+| Choma Waterfall hike, Uluguru Mountains | Morogoro | Komoot gives the hikes 4.6, but from only 11 reviews |
+| Kondoa rock art | Dodoma and Kondoa | Visit details confirmed (guide required, rough last road), but no score or recent praise seen |
 
 ## Still to do
 
-- Find a second source for Mikumi, Sanje waterfall, Isimila and the Nyerere boat safari; all four are likely to pass
-- Check Kondoa rock art (worldheritagesite.org/list/Kondoa and cycloscope.net/kondoa-irangi-rock-paintings/), not yet opened
-- Check Uluguru hikes from Morogoro, Ngozi crater lake and Matema beach (with schistosomiasis and crocodile checks), not yet opened
-- Look for gluten findings for places to eat in Iringa and Morogoro
+- Find a visitor score or recent account for Sanje, Kondoa, Choma Waterfall and Matema (check crocodiles and schistosomiasis)
+- Second source for Clock Tower Cafe, Iringa Sunset Hotel and Maua Cafe
+- Restaurant lists for Dodoma and Morogoro, with gluten findings

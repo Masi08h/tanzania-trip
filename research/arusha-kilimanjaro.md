@@ -39,6 +39,52 @@ Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-Georges_Tavern-Arusha_Arusha_Region.html) (rating, hours, recent reviews, gluten-free listing, 2026-11), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google rating 4.5 from 1,100 and rice-flour pizza, 2026-10), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-or105-Georges_Tavern-Arusha_Arusha_Region.html) (2024 review mentioning gluten-free catering, 2024-10), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (hours and a lower rating, 2026-10)
 - **Checked:** 2026-12-30
 
+#### Khan's Barbeque
+
+Street barbecue on Mosque Street, a motor-parts shop by day, serving chicken, kebabs and salads in the evening.
+
+- **Why it made the list:** Scores 4.6 from over 1,000 TripAdvisor reviews and 4.4 to 4.5 on Google; a lively, cheap taste of Arusha street barbecue.
+- **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
+- **Price:** Not found
+- **Reviews:** 4.6 from 1075 on TripAdvisor
+- **Gluten:** Nothing found
+- **Sure of:** On Mosque Street; Cheap price band
+- **Not sure of:** No date seen for the latest review; Opening time: said to start around sunset; The pin marks only the town, not the spot
+- **Website:** https://khansbbq.com
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score, address and what it is, 2026)
+- **Checked:** 2026-12-30
+
+#### Five Chutneys
+
+Small vegetarian and vegan Indian eatery on Azimio Street with dosas and other street food.
+
+- **Why it made the list:** Scores 4.8 from about 300 TripAdvisor reviews and 4.7 from 642 on Google, and it is cheap.
+- **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
+- **Hours:** About 8:30 am to 8:30 pm, Sunday 9 am to 5 pm
+- **Price:** Not found
+- **Reviews:** 4.8 from 302 on TripAdvisor
+- **Gluten:** Nothing found
+- **Sure of:** Cash only; Vegetarian and vegan
+- **Not sure of:** No date seen for the latest review; Wednesday hours not listed; The pin marks only the town, not the spot
+- **Website:** https://fivechutneys.com
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (hours and cash only, 2026)
+- **Checked:** 2026-12-30
+
+#### Chinese Whispers
+
+Chinese and international restaurant upstairs at Njiro Complex.
+
+- **Why it made the list:** Scores 4.8 from 710 TripAdvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.
+- **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
+- **Price:** Not found
+- **Reviews:** 4.8 from 710 on TripAdvisor
+- **Gluten:** Nothing found
+- **Sure of:** Mid to upper price band; First floor of Njiro Complex, Njiro Road
+- **Not sure of:** No date seen for the latest review; The pin marks only the town, not the spot
+- **Website:** https://chinesewhispers.co.tz
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026)
+- **Checked:** 2026-12-30
+
 ## Arusha National Park
 
 *Still going*
@@ -46,6 +92,64 @@ Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.
 ## Moshi
 
 *Still going*
+
+### Places to eat
+
+#### Kuonana
+
+African and European restaurant on Kibongoto Road.
+
+- **Why it made the list:** Scores 4.8 from about 350 TripAdvisor reviews and 4.4 from 422 on Google.
+- **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
+- **Price:** Not found
+- **Reviews:** 4.8 from 353 on TripAdvisor
+- **Gluten:** Nothing found
+- **Sure of:** Listed as open in December 2026
+- **Not sure of:** Hours and prices; The pin marks only the town, not the spot
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12)
+- **Checked:** 2026-12-30
+
+#### Jackfruit Cafe
+
+Cafe on Peter's Road known for Italian food and pizza.
+
+- **Why it made the list:** Scores 4.9 on TripAdvisor and 4.7 from 459 on Google, one of the best liked in Moshi.
+- **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
+- **Price:** Not found
+- **Reviews:** 4.9 from 113 on TripAdvisor
+- **Gluten:** Nothing found
+- **Sure of:** Listed as open in December 2026
+- **Not sure of:** Hours and prices; Whether pizza flour is shared with other dishes; The pin marks only the town, not the spot
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12)
+- **Checked:** 2026-12-30
+
+#### Milan's
+
+Cheap Indian restaurant on Mawenzi Road that also does pizza.
+
+- **Why it made the list:** Scores 4.7 from over 700 TripAdvisor reviews and 4.3 on Google, at low prices.
+- **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
+- **Price:** Not found
+- **Reviews:** 4.7 from 765 on TripAdvisor
+- **Gluten:** Nothing found
+- **Sure of:** Cheap price band; Listed as open in December 2026
+- **Not sure of:** Hours; The pin marks only the town, not the spot
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12)
+- **Checked:** 2026-12-30
+
+#### Union Coffee
+
+Coffee house linked to the local coffee growers' cooperative, on Arusha Road.
+
+- **Why it made the list:** Scores 4.2 from about 1,500 Google and 600 TripAdvisor reviews; an easy coffee stop with a local story.
+- **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
+- **Price:** Not found
+- **Reviews:** 4.2 from 1485 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Listed as open
+- **Not sure of:** Hours and prices; The cooperative link rests on its website address, kncutanzania.com; The pin marks only the town, not the spot
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (scores and address, 2026-12), [wanderlog.com](https://wanderlog.com/explore/79312/moshi) (address code and open status, 2026-10)
+- **Checked:** 2026-12-30
 
 ## Kilimanjaro foothills
 
@@ -58,11 +162,6 @@ Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.
 | Kikuletwa hot springs | Arusha | Scores 4.6 from 517 and was reviewed in November 2026, but visitors mention a strong current, no lifeguards and pushy sellers |
 | Materuni waterfall and coffee | Moshi | Praised in November and December 2026, but only through one tour company |
 | Arusha National Park walk and canoeing | Arusha | Only three reviews seen so far, from 2025 |
-| Khan's Barbeque | Arusha | Strong scores, but nothing yet shows it was open recently |
-| Five Chutneys | Arusha | Strong scores, but nothing yet shows it was open recently |
-| Kuonana | Moshi | Rated highly on one list only |
-| Jackfruit Cafe | Moshi | Rated highly on one list only |
-| Milan's | Moshi | Rated highly on one list only |
 
 ## Still to do
 

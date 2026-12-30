@@ -2,8 +2,8 @@
  "id": "northern-parks",
  "title": "Northern parks",
  "covers": "Serengeti, Ngorongoro, Tarangire, Lake Manyara, Lake Natron and Lake Eyasi",
- "state": "working",
- "now": "Reading visitor reviews for Tarangire and Lake Manyara, and reports on Lake Natron",
+ "state": "waiting",
+ "now": "Round 2 finished",
  "areas": [
   {
    "name": "Serengeti",
@@ -61,7 +61,22 @@
    "words": [
     "tarangire"
    ],
-   "state": "todo"
+   "state": "working",
+   "about": "A park of baobabs and elephants along the Tarangire River.",
+   "tips": [
+    "The June to November dry season draws large herds to the river, so June should be better for animals than May."
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tarangire_National_Park",
+     "shows": "position and dry season wildlife"
+    },
+    {
+     "url": "https://www.safaribookings.com/tarangire/user-reviews",
+     "shows": "visitor rating and late 2026 reviews",
+     "date": "2026-11"
+    }
+   ]
   },
   {
    "name": "Karatu and Lake Manyara",
@@ -78,7 +93,24 @@
     "natron",
     "lengai"
    ],
-   "state": "todo"
+   "state": "working",
+   "about": "A remote, very hot soda lake below Ol Doinyo Lengai, known for flamingos, a gorge walk and ancient footprints.",
+   "tips": [
+    "June is in the cooler months. Go out early or near sunset, as midday can pass 40C.",
+    "The drive from Arusha takes up to 5 hours through Mto wa Mbu; the rough road on to the Serengeti takes about half a day."
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/blog/guide-to-visiting-lake-natron",
+     "shows": "waterfall walk, footprints, roads, heat",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://www.journeyera.com/ngare-sero-waterfall/",
+     "shows": "trip report on the walk",
+     "date": "2025-09"
+    }
+   ]
   },
   {
    "name": "Lake Eyasi",
@@ -241,37 +273,348 @@
     }
    ],
    "checked": "2026-12-30"
-  }
- ],
- "leftOut": [],
- "recheck": [],
- "next": [
-  "Find a second review source for Lilac Cafe in Karatu (Tripadvisor 4.9 from 139, reviewed December 2026, lists gluten-free options). It is the best lead for food.",
-  "Find visitor reviews for Olduvai Gorge museum and the Empakaai and Olmoti crater hikes; two guides describe them well.",
-  "Check Karatu elephant caves hike, farm lunches, and Mto wa Mbu village and market tour.",
-  "Not started: Tarangire, Lake Manyara, Lake Natron, Lake Eyasi (no hunt-based visits).",
-  "Optional: a second visitor source for the balloon flight."
- ],
- "maybe": [
+  },
+  {
+   "name": "Olduvai Gorge museum",
+   "area": "Ngorongoro",
+   "kind": "todo",
+   "icon": "info",
+   "what": "A museum on the rim of the gorge with fossils and exhibits on early human finds.",
+   "why": "One of the key sites for human origins; two guides describe the museum as modern and very good.",
+   "mayJune": "We found no May or June closure. The museum is a short stop on the way between the crater and the Serengeti side.",
+   "price": "Not found",
+   "splurge": false,
+   "at": [
+    -2.9936,
+    35.3512
+   ],
+   "rough": true,
+   "sure": [
+    "Described in a November 2026 guide",
+    "On the gorge rim at the junction with the side gorge"
+   ],
+   "unsure": [
+    "Hours and entry fee",
+    "Map point is for the gorge, not the museum door",
+    "No visitor score was checked"
+   ],
+   "sources": [
+    {
+     "url": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "shows": "what the visit involves",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://safaribookings.com/ngorongoro",
+     "shows": "praise for Olduvai, Empakaai and Olmoti",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Olduvai_Gorge",
+     "shows": "position and museum site"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Empakaai crater hike",
+   "area": "Ngorongoro",
+   "kind": "todo",
+   "icon": "mountain",
+   "what": "A full day outing to walk down into a smaller crater with a lake, with an armed ranger and a Maasai guide.",
+   "why": "A real hike in the highlands that few day visitors make; guides call it scenic and good for walking.",
+   "mayJune": "No month-specific report found. The road in can take hours and May may still be wet, so bring boots and a rain jacket.",
+   "price": "Not found",
+   "splurge": false,
+   "best": [
+    "morning"
+   ],
+   "sure": [
+    "About 30 minutes down; the climb back takes longer",
+    "Ranger and guide go with the group"
+   ],
+   "unsure": [
+    "Fees",
+    "Road state in May",
+    "No visitor score was checked"
+   ],
+   "caution": "Steep path at altitude. Wear hiking boots.",
+   "sources": [
+    {
+     "url": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "shows": "what the visit involves",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://safaribookings.com/ngorongoro",
+     "shows": "praise for Olduvai, Empakaai and Olmoti",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Empakaai_Crater",
+     "shows": "position"
+    }
+   ],
+   "at": [
+    -2.9126,
+    35.7871
+   ],
+   "rough": true,
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Olmoti crater walk",
+   "area": "Ngorongoro",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "A one to two hour walk with a Maasai guide and armed ranger, less than 20 km from the main crater.",
+   "why": "An easier highland walk than Empakaai that fits around a crater visit.",
+   "mayJune": "No month-specific report found. Expect mud if the rains run late.",
+   "price": "Not found",
+   "splurge": false,
+   "sure": [
+    "One to two hours, easier than Empakaai",
+    "Ranger and guide go with the group"
+   ],
+   "unsure": [
+    "Fees",
+    "Exact position",
+    "Map point is approximate and not taken from a source for this spot"
+   ],
+   "sources": [
+    {
+     "url": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "shows": "what the visit involves",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://safaribookings.com/ngorongoro",
+     "shows": "praise for Olduvai, Empakaai and Olmoti",
+     "date": "2026-12"
+    }
+   ],
+   "at": [
+    -3.01,
+    35.65
+   ],
+   "rough": true,
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Ngare Sero waterfall walk",
+   "area": "Lake Natron",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "A guided walk of about 5 km return up a narrow river gorge to waterfalls, wading the river several times.",
+   "why": "A recent trip report and a July 2026 guide both describe a rewarding walk to a natural pool below the falls.",
+   "mayJune": "June is in the cooler season. We found nothing about May, when river level and the road should be checked.",
+   "price": "Not found; park fees and a permit apply",
+   "splurge": false,
+   "best": [
+    "morning"
+   ],
+   "sure": [
+    "A guide is required",
+    "About two hours, with slippery rocks",
+    "Reached by 4x4, up to 5 hours from Arusha"
+   ],
+   "unsure": [
+    "Conditions in May",
+    "Exact position",
+    "Fees",
+    "Map point is approximate and not taken from a source for this spot"
+   ],
+   "caution": "Very hot at midday. Slippery rocks and strong flow under the upper falls. Fresh water can carry schistosomiasis. Never swim in the lake itself, which is caustic and can be scalding.",
+   "sources": [
+    {
+     "url": "https://www.journeyera.com/ngare-sero-waterfall/",
+     "shows": "trip report on the walk",
+     "date": "2025-09"
+    },
+    {
+     "url": "https://www.safaribookings.com/blog/guide-to-visiting-lake-natron",
+     "shows": "waterfall walk, footprints, roads, heat",
+     "date": "2026-07"
+    }
+   ],
+   "at": [
+    -2.417,
+    36.0
+   ],
+   "rough": true,
+   "checked": "2026-12-30"
+  },
   {
    "name": "Western Corridor game drive",
    "area": "Serengeti",
-   "why": "Herd timing is confirmed and noted for the area, but no recent visitor reviews of it as an outing were checked."
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "Game drives along the Grumeti River in the west of the park.",
+   "why": "This is where the migration usually is in June, and the Serengeti is rated 4.9 from 596 visitor reviews.",
+   "mayJune": "Herds arrive in May and most gather here in June, with first river crossings possible. Black soil tracks can be muddy in May.",
+   "price": "Not found",
+   "splurge": false,
+   "rating": {
+    "score": 4.9,
+    "count": 596,
+    "where": "SafariBookings (whole Serengeti)"
+   },
+   "caution": "Tsetse flies occur in wooded western areas; avoid dark blue and black clothes.",
+   "sure": [
+    "Grumeti crossings usually fall in June to early July"
+   ],
+   "unsure": [
+    "Herd timing shifts with the rains",
+    "The rating covers the whole park",
+    "Exact position",
+    "Map point is approximate and not taken from a source for this spot"
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc",
+     "shows": "park rating, reviews from late 2026",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://footslopestours.com/when-to-go/serengeti-in-may",
+     "shows": "May herds, roads, tsetse"
+    },
+    {
+     "url": "https://travel.africageographic.com/destinations/tanzania/serengeti-national-park/serengeti-month-by-month-guide",
+     "shows": "June herds and crossings"
+    }
+   ],
+   "at": [
+    -2.2,
+    34.2
+   ],
+   "rough": true,
+   "checked": "2026-12-30"
   },
+  {
+   "name": "Tarangire game drive",
+   "area": "Tarangire",
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "Game drives among baobab trees, known for large numbers of elephants.",
+   "why": "Rated 4.6 from 415 visitor reviews, with many praising the elephants and baobabs.",
+   "mayJune": "June starts the dry season, when animals gather toward the river. May is at the end of the rains, so wildlife may be more spread out.",
+   "price": "Not found",
+   "splurge": false,
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -3.833,
+    36.0
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 415,
+    "where": "SafariBookings"
+   },
+   "sure": [
+    "Reviews from visits in late 2026"
+   ],
+   "unsure": [
+    "What May is like on the ground",
+    "Fees",
+    "No May or June reviews were seen"
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/tarangire/user-reviews",
+     "shows": "visitor rating and late 2026 reviews",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tarangire_National_Park",
+     "shows": "position and dry season wildlife"
+    }
+   ],
+   "checked": "2026-12-30"
+  }
+ ],
+ "leftOut": [
+  {
+   "name": "Madiba Cafe",
+   "area": "Karatu and Lake Manyara",
+   "why": "Wanderlog shows it as temporarily closed"
+  }
+ ],
+ "recheck": [],
+ "next": [
+  "Settle the Karatu 'still checking' items: elephant caves, farm lunches, more places to eat with gluten findings, and the Mto wa Mbu market walk. Google scores from a Wanderlog or Tripadvisor list would settle most.",
+  "Find a second source for Retina Hippo Pool, Seronera Visitor Centre, Naabi Hill and the Natron footprints.",
+  "Lake Eyasi is not started (no hunt-based visits).",
+  "May conditions for Tarangire, Lake Manyara and Lake Natron are still thin."
+ ],
+ "maybe": [
   {
    "name": "Retina Hippo Pool",
    "area": "Serengeti",
-   "why": "Not confirmed: no recent visitor reviews opened this round"
+   "why": "One 2026-updated guide praises it; needs a second source or a score"
   },
   {
    "name": "Seronera Visitor Centre",
    "area": "Serengeti",
-   "why": "Not confirmed: nothing recent showing it is open or liked"
+   "why": "One 2026-updated guide praises it; needs a second source or a score"
   },
   {
    "name": "Naabi Hill viewpoint",
    "area": "Serengeti",
-   "why": "A December 2025 article mentions the short walk up the rocks, but no recent visitor reviews could be opened"
+   "why": "A December 2025 article mentions the short climb; needs a second source"
+  },
+  {
+   "name": "Engare Sero footprints",
+   "area": "Lake Natron",
+   "why": "Over 400 ancient human footprints, described in a 2026 guide; needs a visitor report"
+  },
+  {
+   "name": "Lake Manyara game drive",
+   "area": "Karatu and Lake Manyara",
+   "why": "SafariBookings visitor score is about 4.0 (323 reviews), under the bar; some report few animals"
+  },
+  {
+   "name": "Lake Manyara treetop walkway",
+   "area": "Karatu and Lake Manyara",
+   "why": "Nothing recent checked"
+  },
+  {
+   "name": "Five Chutneys - Mambo Cafe",
+   "area": "Karatu and Lake Manyara",
+   "why": "Tripadvisor 4.7 but only 24 reviews"
+  },
+  {
+   "name": "Rhotia Valley Coffee Corner",
+   "area": "Karatu and Lake Manyara",
+   "why": "Tripadvisor 4.6 but only 25 reviews"
+  },
+  {
+   "name": "Happy Days Lounge",
+   "area": "Karatu and Lake Manyara",
+   "why": "Tripadvisor 4.5 but only 22 reviews"
+  },
+  {
+   "name": "Elephant caves hike",
+   "area": "Karatu and Lake Manyara",
+   "why": "A guide describes caves dug by elephants and waterfalls; needs a visitor report, length and fee"
+  },
+  {
+   "name": "Mto wa Mbu village and market walk",
+   "area": "Karatu and Lake Manyara",
+   "why": "Nothing opened yet"
+  },
+  {
+   "name": "Ngorongoro Farm House restaurant",
+   "area": "Karatu and Lake Manyara",
+   "why": "A guide calls it an upmarket option on a coffee plantation; needs a score and whether non-guests can eat"
+  },
+  {
+   "name": "Gibbs Farm coffee tour and lunch",
+   "area": "Karatu and Lake Manyara",
+   "why": "A guide mentions a coffee tour; needs a score and lunch details"
   }
  ]
 }
