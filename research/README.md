@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:44 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:46 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -43,10 +43,11 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Asked for fewer, better photos. The free photo library lets us ask about twice a minute, so the most visited places come first
+**Coordinator:** Restarted the App and Photos people after an interruption. The session stopped for a moment. Everything was saved, so they carry on where they were
 
 ## Latest activity
 
+- Wed 30 Dec, 5:46 PM · **Coordinator** · Restarted the App and Photos people after an interruption. The session stopped for a moment. Everything was saved, so they carry on where they were
 - Wed 30 Dec, 5:44 PM · **App** · Writing the script that turns the research into the app's places. Then the research is the only place anyone types this, and the app can't drift from it
 - Wed 30 Dec, 5:43 PM · **Photo finder** · Listing free photo categories on Wikimedia Commons. Parks, Stone Town and beaches first
 - Wed 30 Dec, 5:41 PM · **Area introductions** · Finished nine area introductions. Each tip has a source behind it
@@ -86,7 +87,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:36 PM · **Checks** · Tidied gluten notes and two exact map pins. Notes should not claim more than their sources
 - Wed 30 Dec, 5:36 PM · **Checks** · Marked George's Tavern not safe for gluten. An earlier check found a 2019 report of flour beside the gluten-free pizza
 - Wed 30 Dec, 5:36 PM · **Checks** · Spot-checking what the three checkers changed. Every change should match what its source can show
-- Wed 30 Dec, 5:36 PM · **Photos** · Removed one unconfirmed website. The site would not open for checking, so it may show the wrong place
 
 Everything since the start is in the [full activity log](activity.md).
 
