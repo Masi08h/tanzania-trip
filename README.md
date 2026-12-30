@@ -29,6 +29,7 @@ Pushing to `main` tests the app and publishes it to GitHub Pages. Turn that on o
 
 - **Add a page:** make a folder in `src/features`, then add it to `src/app/tabs.ts`.
 - **Add a photo:** follow the note in `src/data/photos.ts`. Stops pick up a photo by name.
+- **Add researched suggestions:** add them to `src/data/suggestions.ts`.
 - **Put a new place on the map:** add its position to `src/data/places.ts`.
 - **Share the trip between phones:** write another `TripStorage` (`src/state/tripStorage.ts`) that uses a shared database. It will also need a way to receive other people's changes.
 

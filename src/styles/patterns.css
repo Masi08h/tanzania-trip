@@ -33,6 +33,9 @@
 .idea { display: flex; align-items: center; gap: 12px; }
 .idea-text { flex: 1; min-width: 0; min-height: 44px; display: flex; flex-direction: column; justify-content: center; padding: 0; border: 0; border-radius: var(--r-control); background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .idea-name { font-weight: 600; overflow-wrap: anywhere; }
+.suggestion-list { margin-top: 8px; }
+.suggestion-text { flex: 1; min-width: 0; display: flex; flex-direction: column; overflow-wrap: anywhere; }
+.suggestion-text a { align-self: flex-start; padding: 4px 0; color: var(--accent); font-size: .875rem; }
 .voting-as { justify-content: space-between; border-top: 1px solid var(--line); padding-top: 8px; }
 .thumb { flex: none; align-self: flex-start; display: grid; place-items: center; width: 52px; height: 52px; border-radius: var(--r-control); background: center/cover color-mix(in srgb, var(--accent) 14%, #fff); color: var(--accent); }
 .chevron { flex: none; transition: transform var(--medium) var(--settle); }
@@ -58,7 +61,10 @@
 .map { isolation: isolate; height: clamp(280px, 46vh, 560px); overflow: hidden; border-radius: calc(var(--r-panel) - 6px); }
 .map > div { height: 100%; background: color-mix(in srgb, var(--accent) 18%, #fff); font: inherit; }
 .map.picking > div { cursor: crosshair; }
-.map .country { fill: #fff; fill-opacity: 1; stroke: var(--accent); stroke-width: 1.5; }
+.map .outline { fill-opacity: 1; stroke: rgba(0, 0, 0, .25); stroke-width: 1; }
+.map .land { fill: #ececee; }
+.map .home { fill: #fff; stroke: var(--accent); stroke-width: 1.5; }
+.map .lake { fill: color-mix(in srgb, var(--accent) 18%, #fff); }
 .map .route-line { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 4 6; }
 .map .leaflet-control-attribution { font: 400 .75rem var(--ui); }
 .map .leaflet-control-zoom a { width: 44px; height: 44px; color: var(--text); font: 400 1.25rem/44px var(--ui); }

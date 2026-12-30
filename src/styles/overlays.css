@@ -6,6 +6,7 @@
 .dialog::backdrop { background: rgba(0, 0, 0, .55); animation: fade .6s both; }
 .dialog-body, .form { display: flex; flex-direction: column; gap: 14px; }
 .dialog-body { padding: 20px; }
+.dialog h3 { font: 600 1rem var(--ui); }
 .fields { display: flex; flex-wrap: wrap; gap: 14px; }
 .fields label, .form-label { flex: 1 1 100%; display: flex; flex-direction: column; gap: 6px; }
 .fields .half { flex: 1 1 9.5rem; min-width: 0; }

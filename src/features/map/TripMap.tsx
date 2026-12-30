@@ -2,11 +2,13 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { useEffect, useRef } from 'react';
 import { positionOf } from '../../data/places';
-import outline from '../../data/tanzaniaOutline.json';
+import outline from '../../data/outlineMap.json';
 import type { Stop } from '../../data/types';
 import { initial, type Whereabouts } from '../../lib/family';
 
 const TANZANIA: L.LatLngBoundsExpression = [[-11.8, 29.3], [-0.9, 40.5]];
+/** How many map-widths to draw past each edge, so dragging never uncovers an empty area. */
+const DRAW_AHEAD = 2;
 const CLOSE_UP = 15;
 /** How close to go while there are only outlines to look at. */
 const OUTLINE_CLOSE_UP = 8;
@@ -21,7 +23,7 @@ interface TripMapProps {
   onPick?: (lat: number, lng: number) => void;
 }
 
-/** The route and everyone's pins. Without signal it falls back to a plain outline of Tanzania. */
+/** The route and everyone's pins. Without signal it falls back to plain outlines (Natural Earth, public domain). */
 export function TripMap({ stops, everyone, find, onPick }: TripMapProps) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map>(null);
@@ -33,14 +35,35 @@ export function TripMap({ stops, everyone, find, onPick }: TripMapProps) {
   const showMap = () => box.current?.scrollIntoView?.({ block: 'center', behavior: 'smooth' });
 
   useEffect(() => {
-    const view = L.map(box.current!, { zoomSnap: 0.25, zoomControl: false }).addControl(L.control.zoom({ position: 'topright' })).fitBounds(TANZANIA);
+    const outlineRenderer = L.svg({ padding: DRAW_AHEAD, pane: 'outlines' });
+    const view = L.map(box.current!, {
+      zoomSnap: 0, // zoom smoothly instead of in steps
+      wheelDebounceTime: 16,
+      wheelPxPerZoomLevel: 120,
+      minZoom: 3,
+      worldCopyJump: true,
+      zoomControl: false,
+      renderer: L.svg({ padding: DRAW_AHEAD }),
+    }).fitBounds(TANZANIA);
+    view.addControl(L.control.zoom({ position: 'topright' }));
     view.attributionControl.setPrefix(false);
-    const country = L.geoJSON(outline as GeoJSON.GeoJsonObject, { interactive: false, style: { className: 'country' } }).addTo(view);
+
+    // Outlines sit under the streets, so they show wherever streets haven't loaded.
+    view.createPane('outlines').style.zIndex = '100';
+    L.geoJSON(outline as GeoJSON.FeatureCollection, {
+      pane: 'outlines',
+      interactive: false,
+      style: (shape) => ({ className: `outline ${shape?.properties.kind}`, renderer: outlineRenderer }),
+    }).addTo(view);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19,
       crossOrigin: true,
+      // Load streets while the map is still moving, not after letting go.
+      updateWhenIdle: false,
+      updateInterval: 60,
+      keepBuffer: 6,
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-    }).once('tileload', () => { hasStreets.current = true; country.remove(); }).addTo(view);
+    }).once('tileload', () => { hasStreets.current = true; }).addTo(view);
     routeLayer.current = L.layerGroup().addTo(view);
     peopleLayer.current = L.layerGroup().addTo(view);
     map.current = view;

@@ -104,6 +104,28 @@ test('rejects a stop that ends before it starts', async () => {
   expect(store.get().stops).toHaveLength(3);
 });
 
+test('adds a researched suggestion, and stops offering it', async () => {
+  const { user, store } = open();
+  await user.click(button('Add an idea'));
+  await sayWho(user, 'Ana');
+  await user.click(button('Things to do'));
+  await user.click(button('Add Shanga workshop'));
+  expect(store.get().ideas).toMatchObject([{ name: 'Shanga workshop', kind: 'todo', stopId: 's1' }]);
+  await user.click(button('Add to Things to do in Arusha'));
+  expect(screen.queryByRole('button', { name: 'Add Shanga workshop' })).toBeNull();
+  expect(button('Add Arusha National Park')).toBeTruthy();
+});
+
+test('chooses a suggestion for lunch, and Undo removes the idea too', async () => {
+  const { user, store } = open('today');
+  await user.click(button('Choose lunch'));
+  await user.click(button("Choose George's Tavern"));
+  await sayWho(user, 'Ana');
+  expect(store.get().meals[0]).toMatchObject({ title: "George's Tavern", ideaId: store.get().ideas[0].id });
+  await user.click(button('Undo'));
+  expect([store.get().meals, store.get().ideas]).toEqual([[], []]);
+});
+
 function phoneLocation(answer: (ok: PositionCallback, fail: PositionErrorCallback) => void) {
   const geolocation = { getCurrentPosition: answer, watchPosition: () => 1, clearWatch: () => {} };
   Object.defineProperty(navigator, 'geolocation', { value: geolocation, configurable: true });

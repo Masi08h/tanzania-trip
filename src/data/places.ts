@@ -1,3 +1,5 @@
+import { matchPlace } from '../lib/matchPlace';
+
 /** Rough map positions for places we might stay, found by words in a stop's name. More specific names go first. */
 const places: { words: string[]; at: [lat: number, lng: number] }[] = [
   { words: ['stone town'], at: [-6.162, 39.189] },
@@ -20,6 +22,5 @@ const places: { words: string[]; at: [lat: number, lng: number] }[] = [
 ];
 
 export function positionOf(name: string): [number, number] | undefined {
-  const place = name.toLowerCase();
-  return places.find(({ words }) => words.some((word) => place.includes(word)))?.at;
+  return places.find(({ words }) => matchPlace(name, words))?.at;
 }

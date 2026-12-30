@@ -4,6 +4,7 @@ import stoneTown from '../assets/photos/stone-town.webp';
 import stoneTownSmall from '../assets/photos/stone-town-small.webp';
 import sunrise from '../assets/photos/sunrise.webp';
 import sunriseSmall from '../assets/photos/sunrise-small.webp';
+import { matchPlace } from '../lib/matchPlace';
 
 export interface Photo {
   large: string;
@@ -41,6 +42,5 @@ export const photos = {
 } satisfies Record<string, Photo>;
 
 export function photoForPlace(name = ''): Photo | undefined {
-  const place = name.toLowerCase();
-  return Object.values(photos).find((photo) => photo.places.some((word) => place.includes(word)));
+  return Object.values(photos).find((photo) => matchPlace(name, photo.places));
 }

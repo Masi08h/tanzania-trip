@@ -1,11 +1,15 @@
 import { useState, type FormEvent } from 'react';
 import { Dialog } from '../../components/Dialog';
+import type { Suggestion } from '../../data/suggestions';
 import type { MealSlot } from '../../data/types';
 import { count, longDate } from '../../lib/dates';
 import { rankedIdeas } from '../../lib/ideas';
+import { suggestionsFor } from '../../lib/suggestions';
 import { mealId, mealSlots, stopOn } from '../../lib/itinerary';
 import { useToast } from '../../state/ToastContext';
 import { useTrip, useTripStore } from '../../state/TripContext';
+import { newId } from '../../state/useEditor';
+import { SuggestionList } from '../ideas/SuggestionList';
 import { useMe } from '../people/MeProvider';
 
 interface MealDialogProps {
@@ -34,6 +38,17 @@ export function MealDialog({ date, slot, onClose }: MealDialogProps) {
     onClose();
   }
 
+  /** Adds the suggestion to the stop's food ideas too, so it keeps its link and can be voted on. */
+  function chooseSuggestion({ name, note, price, link }: Suggestion) {
+    asMe((me) => {
+      const idea = { id: newId(), stopId: stop!.id, kind: 'food' as const, name, note, price, link, addedBy: me.id };
+      const undoIdea = store.put('ideas', idea);
+      const undoMeal = store.put('meals', { id, date, slot, title: name, ideaId: idea.id, chosenBy: me.id });
+      toast(`${label} chosen`, () => { undoMeal(); undoIdea(); });
+    });
+    onClose();
+  }
+
   function submit(event: FormEvent) {
     event.preventDefault();
     if (!other.trim()) return setError('Type a place first.');
@@ -47,8 +62,9 @@ export function MealDialog({ date, slot, onClose }: MealDialogProps) {
           <span>{idea.name}</span><span>{count(idea.voters.length, 'vote')}</span>
         </button>
       ))}
-      {!ideas.length && <p className="sub">{stop ? `No food ideas for ${stop.name} yet. You can add some on Plan.` : 'No stop on this day.'}</p>}
+      {!ideas.length && <p className="sub">{stop ? `No food ideas for ${stop.name} yet.` : 'No stop on this day.'}</p>}
       <button className="btn wide" onClick={() => choose('At our stay')}>At our stay</button>
+      {stop && <SuggestionList stopName={stop.name} suggestions={suggestionsFor(trip, stop, 'food')} action="Choose" onPick={chooseSuggestion} />}
       <form className="form" onSubmit={submit} noValidate>
         <label className="form-label">
           Somewhere else
