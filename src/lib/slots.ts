@@ -55,7 +55,7 @@ function freeId({ slots }: Trip, date: string, kind: SlotKind) {
   return id;
 }
 
-/** The places suggested for a slot, best first. On a tie, more 'Love it' wins, then whichever was suggested first. */
+/** The places suggested for a slot, best first. On a tie, more double thumbs up wins, then whichever was suggested first. */
 export function optionsOf(trip: Trip, slotId: string): RankedIdea[] {
   return trip.options
     .filter((option) => option.slotId === slotId)

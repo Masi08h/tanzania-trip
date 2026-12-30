@@ -122,7 +122,7 @@ test('Home and the tab count the votes waiting, and open them one after another'
   expect(screen.getByRole('link', { name: 'Calendar, 2 votes waiting' })).toBeTruthy();
   await user.click(button('2 things need your vote'));
   await user.click(button('Ana'));
-  await user.click(dialog().getByRole('button', { name: 'Skip' }));
+  await user.click(dialog().getByRole('button', { name: 'Not for me' }));
   expect(store.get().skips).toMatchObject([{ ideaId: 'i1', personId: 'a' }]);
   await user.click(button('Next vote: Dinner, Sat 29 May'));
   await user.click(dialog().getByRole('button', { name: 'Love it' }));
@@ -437,4 +437,21 @@ test('says where I\'m going, using one of our ideas', async () => {
   await type('Back by (optional)', '18:00');
   await user.click(button('Tell the family'));
   expect(screen.getByText('Going to Spice cafe, back by 18:00')).toBeTruthy();
+});
+
+test('the map has every researched place, and tapping one offers the way there and a vote', async () => {
+  const { user, store } = open('map');
+  const pin = screen.getAllByRole('button', { name: /Lake Duluti canoeing/ })[0];
+  await user.click(pin);
+  // Without a real screen everything is in one spot, so it may ask which one first.
+  const choice = screen.queryByRole('region', { name: 'Places here' });
+  if (choice) await user.click(within(choice).getByRole('button', { name: 'Lake Duluti canoeing' }));
+  const card = () => within(screen.getByRole('region', { name: 'Lake Duluti canoeing' }));
+  expect(card().getByRole('link', { name: 'Directions' }).getAttribute('href')).toContain('google.com/maps/dir');
+  await user.click(card().getByRole('button', { name: 'Suggest' }));
+  await user.click(button('Suggest it'));
+  await sayWho(user, 'Ana');
+  expect(store.get().ideas).toMatchObject([{ name: 'Lake Duluti canoeing', lat: -3.386 }]);
+  // It's one of ours now, and its card is still open.
+  expect(card().getByText('On the calendar, 29 May')).toBeTruthy();
 });

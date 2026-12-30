@@ -7,7 +7,7 @@ import { nearestStop, positionOf } from '../../data/places';
 import type { Idea, Stop } from '../../data/types';
 import { localNow } from '../../lib/dates';
 import { whereEveryoneIs } from '../../lib/family';
-import { hasBeen } from '../../lib/ideas';
+import { spotOf } from '../../lib/suggestions';
 import { routeOf } from '../../lib/itinerary';
 import { useNow } from '../../lib/useNow';
 import { useToast } from '../../state/ToastContext';
@@ -17,11 +17,15 @@ import { FamilyCard } from '../family/FamilyCard';
 import { OutingForm } from '../family/OutingForm';
 import { ShareDialog } from '../family/ShareDialog';
 import { useSharing } from '../family/SharingProvider';
+import { PlaceDetails } from '../guide/PlaceDetails';
+import { AddToDayForm } from '../ideas/AddToDayForm';
 import { IdeaForm } from '../ideas/IdeaForm';
 import { IdeaSheet } from '../ideas/IdeaSheet';
 import { useMe } from '../people/MeProvider';
 import { useHere } from '../where/HereProvider';
 import { MapHint } from './MapHint';
+import { keyOf, mapPlaces } from './mapPlaces';
+import { PlaceCard, PlaceChoice } from './PlaceCard';
 import { TripMap, type MapFocus } from './TripMap';
 
 /** What the next tap on the map is for: this person's spot, or a place that isn't on the map. */
@@ -39,34 +43,44 @@ export function MapPage({ param }: PageProps) {
   const ideas = useEditor('ideas', 'Place');
 
   const [dialog, setDialog] = useState<'share' | 'going' | null>(null);
-  const [openId, setOpenId] = useState('');
+  /** The places whose card is open over the map. More than one when they're too close together to tell apart. */
+  const [tapped, setTapped] = useState<string[]>([]);
+  const [sheet, setSheet] = useState<'details' | 'suggest' | null>(null);
   const [picking, setPicking] = useState<Picking | null>(null);
   /** Where someone tapped the map, before saying what's there. */
   const [spot, setSpot] = useState<[lat: number, lng: number] | null>(null);
+  const route = useMemo(() => routeOf(trip.stops), [trip.stops]);
+  const places = useMemo(() => mapPlaces(trip, route), [trip, route]);
   const [focus, setFocus] = useState<MapFocus | null>(() => {
     const at = here && positionOf(here);
-    return at && !param ? { at, how: 'area' } : null;
+    return at && !param ? { at, how: 'area', fit: places.filter(({ stop }) => stop.id === here.id).map((place) => place.at) } : null;
   });
 
-  const route = useMemo(() => routeOf(trip.stops), [trip.stops]);
   const everyone = useMemo(() => whereEveryoneIs(trip, now, localNow(new Date(now)).date), [trip, now]);
-  const placed = useMemo(() => trip.ideas.map((idea) => ({ ...idea, done: hasBeen(trip, idea) })), [trip]);
+  const near = places.filter(({ key }) => tapped.includes(key));
+  const open = near.length === 1 ? near[0] : undefined;
 
   const show = ({ lat, lng }: { lat?: number; lng?: number }) => setFocus({ at: [lat!, lng!], how: 'closeUp' });
   function startPicking(next: Picking) {
     setSpot(null);
-    setOpenId('');
+    setTapped([]);
+    setSheet(null);
     setPicking(next);
   }
 
   useEffect(() => {
     const idea = store.get().ideas.find((item) => item.id === param);
     if (!idea) return;
-    if (idea.lat !== undefined) show(idea);
-    else startPicking({ collection: 'ideas', item: idea });
+    const at = spotOf(idea)?.at;
+    if (at) {
+      show({ lat: at[0], lng: at[1] });
+      setTapped([keyOf(idea)]);
+    } else startPicking({ collection: 'ideas', item: idea });
   }, [param, store]);
 
   function tapMap(lat: number, lng: number) {
+    // Like any map app, tapping away from a place closes its card.
+    if (!picking && tapped.length) return setTapped([]);
     if (!picking) return route.length ? setSpot([lat, lng]) : undefined;
     setPicking(null);
     if (picking === 'me') {
@@ -95,13 +109,15 @@ export function MapPage({ param }: PageProps) {
           : { label: 'Share where I am', onClick: () => asMe(() => setDialog('share')) }}
       >
         <section className="glass card map-card">
-          <TripMap stops={route} ideas={placed} everyone={everyone} people={trip.people} focus={focus} onTap={tapMap} picking={picking !== null} spot={spot} onOpenIdea={setOpenId} />
+          <TripMap stops={route} places={places} selected={open?.key} everyone={everyone} people={trip.people} focus={focus} onTap={tapMap} picking={picking !== null} spot={spot} onOpen={(keys) => { setSpot(null); setTapped(keys); }} />
           {picking && <MapHint text={picking === 'me' ? 'Tap where you are' : `Tap where ${picking.item.name} is`} onCancel={() => setPicking(null)} />}
           {spot && (
             <MapHint onCancel={() => setSpot(null)}>
               <button className="btn primary" onClick={() => addHere(spot)}>Add a place here</button>
             </MapHint>
           )}
+          {open && !picking && <PlaceCard place={open} onSuggest={() => setSheet('suggest')} onDetails={() => setSheet('details')} onClose={() => setTapped([])} />}
+          {near.length > 1 && !picking && <PlaceChoice places={near} onChoose={(key) => setTapped([key])} onClose={() => setTapped([])} />}
         </section>
         <div className="panels">
           {here && !positionOf(here) && (
@@ -115,7 +131,10 @@ export function MapPage({ param }: PageProps) {
           <FamilyCard everyone={everyone} now={now} onGoing={() => asMe(() => setDialog('going'))} onFind={show} />
         </div>
       </Screen>
-      {openId && <IdeaSheet ideaId={openId} onClose={() => setOpenId('')} onShow={(idea) => { setOpenId(''); show(idea); }} onPlace={(item) => startPicking({ collection: 'ideas', item })} />}
+      {open && sheet === 'suggest' && <AddToDayForm place={open.place} stop={open.stop} onClose={() => setSheet(null)} />}
+      {open && sheet === 'details' && ('id' in open.place
+        ? <IdeaSheet ideaId={open.place.id} onClose={() => setSheet(null)} onShow={() => setSheet(null)} onPlace={(item) => startPicking({ collection: 'ideas', item })} />
+        : <PlaceDetails place={open.place} stop={open.stop} suggestLabel="Suggest it for a day" onSuggest={() => setSheet('suggest')} onClose={() => setSheet(null)} />)}
       {dialog === 'share' && <ShareDialog onClose={() => setDialog(null)} onPickSpot={() => { setDialog(null); startPicking('me'); }} />}
       {dialog === 'going' && me && <OutingForm person={me} current={everyone.find(({ person }) => person.id === me.id)?.outing} onClose={() => setDialog(null)} />}
       {ideas.isOpen && <IdeaForm editor={ideas} stops={route} />}

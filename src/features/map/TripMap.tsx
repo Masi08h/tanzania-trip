@@ -4,8 +4,11 @@ import { useEffect, useRef } from 'react';
 import { positionOf } from '../../data/places';
 import outline from '../../data/outlineMap.json';
 import towns from '../../data/towns.json';
-import type { Idea, Person, Stop } from '../../data/types';
+import { iconPath } from '../../components/Icon';
+import type { Person, Stop } from '../../data/types';
+import { groupNearby } from '../../lib/clusters';
 import { colourOf, initial, type Whereabouts } from '../../lib/family';
+import type { MapPlace } from './mapPlaces';
 
 const TANZANIA: L.LatLngBoundsExpression = [[-11.8, 29.3], [-0.9, 40.5]];
 /** How many map-widths to draw past each edge, so dragging never uncovers an empty area. */
@@ -14,20 +17,32 @@ const CLOSE_UP = 15;
 /** How close to go while there are only outlines to look at. */
 const OUTLINE_CLOSE_UP = 10;
 const AREA = 9.5;
-/** Zoom levels where ideas appear, and then their names. */
+const FIT_CLOSEST = 14;
+/** Zoom levels where places appear, and then their names. */
 const IDEAS_FROM = 8;
-const NAMES_FROM = 12;
+const NAMES_FROM = 14;
 /** Smaller towns on the plain map appear from this zoom. Cities always show. */
 const TOWNS_FROM = 7.5;
 const CITY_RANK = 4;
-const NO_IDEAS: Idea[] = [];
+/** Pins closer than this, in pixels, become one with a number on it. */
+const PIN_REACH = 38;
+/** The part of a pin you can tap, in pixels. */
+const PIN_SIZE = 44;
+/** Close enough to tell most pins apart. */
+const APART = 17;
+/** Room to leave around several pins, clear of the zoom buttons. */
+const FIT_ROOM: { paddingTopLeft: L.PointTuple; paddingBottomRight: L.PointTuple } = { paddingTopLeft: [60, 40], paddingBottomRight: [84, 56] };
+/** Room to leave around a pin, with the card below it. */
+const CARD_ROOM: { paddingTopLeft: L.PointTuple; paddingBottomRight: L.PointTuple } = { paddingTopLeft: [64, 72], paddingBottomRight: [96, 270] };
 /** In degrees, about 20 km. */
 const SAME_PLACE = 0.2;
 
 export interface MapFocus {
   at: [lat: number, lng: number];
-  /** 'area' shows a stop and its ideas. 'closeUp' shows a person's street. */
+  /** 'area' shows a stop and its places. 'closeUp' shows a person's street. */
   how: 'area' | 'closeUp';
+  /** Everything an area should fit in, if there's more than the stop itself. */
+  fit?: [lat: number, lng: number][];
 }
 
 interface TripMapProps {
@@ -36,7 +51,9 @@ interface TripMapProps {
   everyone: Whereabouts[];
   /** For each person's own colour. */
   people: Person[];
-  ideas?: Idea[];
+  places: MapPlace[];
+  /** The place whose card is open. */
+  selected?: string;
   /** Set to move the map. A new object moves it again. */
   focus: MapFocus | null;
   onTap: (lat: number, lng: number) => void;
@@ -44,11 +61,12 @@ interface TripMapProps {
   picking: boolean;
   /** Marks where someone just tapped. */
   spot?: [lat: number, lng: number] | null;
-  onOpenIdea?: (ideaId: string) => void;
+  /** One place, several that are too close together to tell apart, or none to close what's open. */
+  onOpen: (keys: string[]) => void;
 }
 
 /** The route and everyone's pins. Without signal it falls back to a plain map kept in the app (Natural Earth, public domain). */
-export function TripMap({ stops, ideas = NO_IDEAS, everyone, people, focus, onTap, picking, spot, onOpenIdea }: TripMapProps) {
+export function TripMap({ stops, places, selected, everyone, people, focus, onTap, picking, spot, onOpen }: TripMapProps) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map>(null);
   const hasStreets = useRef(false);
@@ -59,7 +77,8 @@ export function TripMap({ stops, ideas = NO_IDEAS, everyone, people, focus, onTa
   /** What to look at when a hidden map is first shown. */
   const whenShown = useRef<(() => void) | null>(null);
   const latestTap = useRef(onTap);
-  useEffect(() => { latestTap.current = onTap; });
+  const latestOpen = useRef(onOpen);
+  useEffect(() => { latestTap.current = onTap; latestOpen.current = onOpen; });
 
   /** On a phone the map may be scrolled out of sight. */
   const showMap = () => box.current?.scrollIntoView?.({ block: 'center', behavior: 'smooth' });
@@ -157,16 +176,46 @@ export function TripMap({ stops, ideas = NO_IDEAS, everyone, people, focus, onTa
     tidyTowns(map.current!);
   }, [stops]);
 
+  // Pins, grouped afresh at every zoom. The one whose card is open always stands on its own.
   useEffect(() => {
-    const layer = ideaLayer.current!.clearLayers();
-    const onRoute = new Set(stops.map((stop) => stop.id));
-    ideas.forEach((idea) => {
-      if (idea.lat === undefined || idea.lng === undefined || !onRoute.has(idea.stopId)) return;
-      L.marker([idea.lat, idea.lng], { icon: icon(`idea-pin ${idea.kind} ${idea.done ? 'done' : ''}`, '', idea.name), title: idea.name, interactive: !picking })
-        .on('click', () => onOpenIdea?.(idea.id))
-        .addTo(layer);
-    });
-  }, [ideas, stops, picking]);
+    const view = map.current!;
+    const layer = ideaLayer.current!;
+    const open = (group: MapPlace[]) => {
+      const bounds = L.latLngBounds(group.map(({ at }) => at));
+      const isApart = view.getBoundsZoom(bounds) < APART && view.getZoom() < APART;
+      if (group.length > 1 && isApart) {
+        latestOpen.current([]);
+        view.flyToBounds(bounds, { ...FIT_ROOM, maxZoom: APART, duration: 0.6 });
+      } else latestOpen.current(group.map(({ key }) => key));
+    };
+    const draw = () => {
+      layer.clearLayers();
+      const zoom = view.getZoom();
+      const spots = places.map((place) => ({ place, ...pick(view.project(place.at, zoom)) }));
+      const groups = [...spots.filter(({ place }) => place.key === selected).map((spot) => [spot]), ...groupNearby(spots.filter(({ place }) => place.key !== selected), PIN_REACH)];
+      for (const members of groups) {
+        const group = members.map(({ place }) => place);
+        const [first] = group;
+        const isOne = group.length === 1;
+        const name = isOne ? first.place.name : `${group.length} places`;
+        const at = isOne ? first.at : L.latLngBounds(group.map((place) => place.at)).getCenter();
+        const marker = L.marker(at, { icon: isOne ? placeIcon(first, first.key === selected) : icon('place-pin many', String(group.length), '', '', PIN_SIZE), title: name, alt: name, interactive: !picking, zIndexOffset: first.key === selected ? 900 : isOne ? 0 : 500 });
+        marker.on('click', () => open(group)).addTo(layer);
+        // Leaflet makes it a button, but doesn't give it a name.
+        marker.getElement()?.setAttribute('aria-label', isOne ? name : `${name}: ${group.map(({ place }) => place.name).join(', ')}`);
+      }
+    };
+    const redraw = () => { draw(); tidyNames(view); };
+    redraw();
+    view.on('zoomend', redraw);
+    return () => void view.off('zoomend', redraw);
+  }, [places, selected, picking]);
+
+  // Keeps the open place in sight, above its card.
+  useEffect(() => {
+    const place = places.find(({ key }) => key === selected);
+    if (place && map.current!.getSize().x) map.current!.panInside(place.at, CARD_ROOM);
+  }, [selected]);
 
   useEffect(() => {
     const layer = peopleLayer.current!.clearLayers();
@@ -181,9 +230,10 @@ export function TripMap({ stops, ideas = NO_IDEAS, everyone, people, focus, onTa
     const zoom = focus.how === 'area' ? AREA : hasStreets.current ? CLOSE_UP : OUTLINE_CLOSE_UP;
     const { x } = view.getSize();
     // A hidden map can't fly, so it's already there when it's shown.
-    if (!x) return void (whenShown.current = () => view.setView(focus.at, zoom, { animate: false }));
+    if (!x) return void (whenShown.current = () => (focus.how === 'area' && focus.fit?.length ? view.fitBounds([focus.at, ...focus.fit], { ...FIT_ROOM, maxZoom: FIT_CLOSEST, animate: false }) : view.setView(focus.at, zoom, { animate: false })));
     if (focus.how === 'closeUp') showMap();
-    view.flyTo(focus.at, zoom, { duration: 0.8 });
+    if (focus.how === 'area' && focus.fit?.length) view.flyToBounds([focus.at, ...focus.fit], { ...FIT_ROOM, maxZoom: FIT_CLOSEST, duration: 0.8 });
+    else view.flyTo(focus.at, zoom, { duration: 0.8 });
   }, [focus]);
 
   useEffect(() => { if (picking) showMap(); }, [picking]);
@@ -202,6 +252,22 @@ export function TripMap({ stops, ideas = NO_IDEAS, everyone, people, focus, onTa
   );
 }
 
+/** Hides place names that would run into another name or pin. The open place keeps its own. */
+function tidyNames(view: L.Map) {
+  const markers = [...view.getContainer().querySelectorAll('.marker:has(.place-pin)')].sort((a, b) => Number(Boolean(b.querySelector('.open'))) - Number(Boolean(a.querySelector('.open'))));
+  const pins = markers.map((marker) => ({ marker, box: marker.querySelector('.place-pin')!.getBoundingClientRect() }));
+  const names: DOMRect[] = [];
+  for (const marker of markers) {
+    const name = marker.querySelector('.marker-name')!;
+    name.classList.remove('hidden-name');
+    const box = name.getBoundingClientRect();
+    const isHit = names.some((other) => overlaps(box, other)) || pins.some((pin) => pin.marker !== marker && overlaps(box, pin.box));
+    if (isHit && !marker.querySelector('.open')) name.classList.add('hidden-name');
+    else names.push(box);
+  }
+}
+const overlaps = (a: DOMRect, b: DOMRect) => a.width > 0 && b.width > 0 && a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+
 /** Hides town names that would run into a destination's name or a bigger town's. */
 function tidyTowns(view: L.Map) {
   const boxes = [...view.getContainer().querySelectorAll('.marker:has(.stop-dot) .marker-name')].map((name) => name.getBoundingClientRect());
@@ -214,8 +280,23 @@ function tidyTowns(view: L.Map) {
   });
 }
 
+const pick = ({ x, y }: L.Point) => ({ x, y });
+
+/** A pin with the place's own sign. Solid once it's one of ours, outlined while it's only an idea. */
+function placeIcon({ place, icon: sign, status, done }: MapPlace, isOpen: boolean) {
+  const isOurs = 'id' in place;
+  const made = icon(['place-pin', place.kind, isOurs ? 'ours' : '', status ? 'planned' : '', done ? 'done' : '', isOpen ? 'open' : ''].filter(Boolean).join(' '), '', place.name, '', PIN_SIZE);
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  path.setAttribute('d', iconPath(sign));
+  svg.append(path);
+  (made.options.html as HTMLElement).firstElementChild!.append(svg);
+  return made;
+}
+
 /** A round marker with a name under it. Names are added as text, never as HTML. */
-function icon(className: string, letter: string, name: string, colour = '') {
+function icon(className: string, letter: string, name: string, colour = '', size = 0) {
   const html = document.createElement('div');
   const dot = document.createElement('span');
   dot.className = className;
@@ -226,5 +307,5 @@ function icon(className: string, letter: string, name: string, colour = '') {
   label.textContent = name;
   html.append(dot, label);
   html.className = 'marker';
-  return L.divIcon({ html, className: '', iconSize: [0, 0] });
+  return L.divIcon({ html, className: '', iconSize: [size, size] });
 }

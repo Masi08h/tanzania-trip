@@ -7,6 +7,7 @@ import { shortDate } from '../../lib/dates';
 import { choiceOf, nameOf, plannedFor, voteSummary, webLink, withVotes, type Choice } from '../../lib/ideas';
 import { useTrip } from '../../state/TripContext';
 import { checkedPlace } from '../../lib/gluten';
+import { spotOf } from '../../lib/suggestions';
 import { GlutenLabel } from '../gluten/GlutenLabel';
 import { useMe } from '../people/MeProvider';
 import { Answers } from './Answers';
@@ -64,7 +65,7 @@ export function IdeaDetails({ idea, stop, been, onVote, onGluten, onPlan, onTogg
         <div className="choices roomy">
           <button className="btn" onClick={onToggleBeen}>{been ? 'Not visited yet' : 'Mark as visited'}</button>
           {link && <a className="btn" href={link} target="_blank" rel="noreferrer">More info</a>}
-          {isPlaced && <button className="btn" onClick={onShow}>Show on our map</button>}
+          {spotOf(idea) && <button className="btn" onClick={onShow}>Show on our map</button>}
           {onPlace && <button className="btn" onClick={onPlace}>{isPlaced ? 'Move on our map' : 'Put on our map'}</button>}
           <button className="btn" onClick={onEdit}>Edit place</button>
         </div>

@@ -33,6 +33,7 @@ Pushing to `main` puts the new version live at <https://tanzania-trip.pages.dev>
 - **Add researched suggestions**, or what a place is like: add them to `src/data/suggestions.ts`. `best` says which part of the day a place suits.
 - **What the guide offers:** `src/lib/guide.ts` picks a different place for each open slot, that suits its time. `start` in the research says when something begins, such as 05:00 for the balloons, and is used until someone sets a time. It never puts forward somewhere with a known gluten problem, and it doesn't affect votes.
 - **Put a new place on the map:** the app looks it up once, or people tap its spot on the map. For places we use often, add a position to `src/data/places.ts`.
+- **Pins on the map:** `icon` and `at` in `src/data/suggestions.ts`. Set `rough` when only the street or area is known, and Directions will go by name. Overlapping pins become a number (`src/lib/clusters.ts`).
 - **The plain map** (`outlineMap.json` and `towns.json` in `src/data`) comes from Natural Earth's public-domain data, simplified to about 1 km.
 - **How a vote is decided** is in `src/lib/slots.ts`, with a test for each rule. A slot's time is voted on only if someone suggests another one. Then its place is, and the leader is settled once everyone has answered, or the day before.
 - **How stops and slots move together** when dates change is in `src/lib/moveRoute.ts`.

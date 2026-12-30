@@ -11,7 +11,7 @@ export interface RankedIdea extends Idea {
   lovers: Person[];
   /** People who'd be happy to go. */
   happy: Person[];
-  /** 2 for each 'Love it' and 1 for each 'Happy to go'. */
+  /** 2 for each double thumbs up and 1 for each thumbs up. */
   score: number;
 }
 
@@ -20,8 +20,8 @@ export const voteId = (ideaId: string, personId: string) => `${ideaId}:${personI
 export const nameOf = ({ people }: Trip, personId: string) => people.find((person) => person.id === personId)?.name ?? '';
 
 /** A new idea made from a suggestion. */
-export const ideaFrom = ({ kind, name, note, price, link, at, gluten }: Suggestion, stopId: string, addedBy: string): Idea =>
-  ({ id: newId(), stopId, kind, name, note, price, link, addedBy, ...(at && { lat: at[0], lng: at[1] }), ...(gluten && { gluten }) });
+export const ideaFrom = ({ kind, name, note, price, link, at, rough, gluten }: Suggestion, stopId: string, addedBy: string): Idea =>
+  ({ id: newId(), stopId, kind, name, note, price, link, addedBy, ...(!rough && { lat: at[0], lng: at[1] }), ...(gluten && { gluten }) });
 
 const choiceIn = (vote: Vote) => vote.choice ?? 'love';
 
