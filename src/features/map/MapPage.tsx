@@ -62,6 +62,9 @@ export function MapPage({ param }: PageProps) {
     return at && !param ? { at, how: 'area', fit: places.filter(({ stop }) => stop.id === here.id).map((place) => place.at) } : null;
   });
 
+  /** True once the map shows somewhere other than where our plans say we are. */
+  const [isAway, setIsAway] = useState(expected?.stop.id !== here?.id || param !== '');
+
   const everyone = useMemo(() => whereEveryoneIs(trip, now, today.date), [trip, now]);
   const near = places.filter(({ key }) => tapped.includes(key));
   const open = near.length === 1 ? near[0] : undefined;
@@ -70,7 +73,7 @@ export function MapPage({ param }: PageProps) {
   function focusOn({ at, stop, plan }: Expected): MapFocus {
     return { at, how: 'area', fit: plan ? [at] : places.filter((place) => place.stop.id === stop.id).map((place) => place.at) };
   }
-  const show = ({ lat, lng }: { lat?: number; lng?: number }) => setFocus({ at: [lat!, lng!], how: 'closeUp' });
+  const show = ({ lat, lng }: { lat?: number; lng?: number }) => { setIsAway(true); setFocus({ at: [lat!, lng!], how: 'closeUp' }); };
   function startPicking(next: Picking) {
     setSpot(null);
     setTapped([]);
@@ -119,9 +122,9 @@ export function MapPage({ param }: PageProps) {
           : { label: 'Share where I am', onClick: () => asMe(() => setDialog('share')) }}
       >
         <section className="glass card map-card">
-          <TripMap stops={route} places={places} selected={open?.key} everyone={everyone} people={trip.people} focus={focus} onTap={tapMap} picking={picking !== null} spot={spot} expected={expected?.at} onOpen={(keys) => { setSpot(null); setTapped(keys); }} />
-          {expected && !picking && (
-            <button className="btn planned-here" onClick={() => setFocus(focusOn(expected))}>
+          <TripMap stops={route} places={places} selected={open?.key} everyone={everyone} people={trip.people} focus={focus} onTap={tapMap} picking={picking !== null} spot={spot} expected={expected?.at} onWander={() => setIsAway(true)} onOpen={(keys) => { setSpot(null); setTapped(keys); }} />
+          {expected && (isAway || expected.plan) && !picking && (
+            <button className="btn planned-here" onClick={() => { setFocus(focusOn(expected)); setIsAway(false); }}>
               <Icon name="map" /><span>{expected.plan ? `Planned now: ${expected.plan.title}` : `Planned today: ${expected.stop.name}`}</span>
             </button>
           )}

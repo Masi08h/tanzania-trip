@@ -2,6 +2,9 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 import { defineConfig } from 'vitest/config';
 
+// Tests expect times and dates the British way, whatever the computer they run on.
+if (process.env.VITEST) process.env.LC_ALL = 'en_GB.UTF-8';
+
 export default defineConfig({
   base: './', // relative paths, so the site works from any address
   plugins: [

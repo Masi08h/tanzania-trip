@@ -43,7 +43,7 @@ export function TripGrid({ today, onOpenDay }: { today: string; onOpenDay: (date
                 <span className="cell-date">{Number(date.slice(8))}</span>
                 <span className={`band ${isStart ? 'start' : ''}`}>{isStart && !isShort && stop?.name}</span>
                 <span className="cell-plans">{entries.filter((entry) => entry.kind === 'activity').map((entry) => <span key={entry.id} className={entry.phase}>{entry.title}</span>)}</span>
-                <span className="cell-meals">{entries.filter((entry) => entry.kind !== 'activity').map((entry) => warningFor(trip, entry) ? <Icon key={entry.id} name="warn" /> : <span key={entry.id} className={hasPlan(entry) ? 'full' : ''} />)}</span>
+                <span className="cell-meals">{entries.filter((entry) => entry.kind !== 'activity' && hasPlan(entry)).map((entry) => warningFor(trip, entry) ? <Icon key={entry.id} name="warn" /> : <span key={entry.id} />)}</span>
               </button>
             );
           })}
@@ -52,9 +52,8 @@ export function TripGrid({ today, onOpenDay }: { today: string; onOpenDay: (date
       <ul className="key sub">
         {route.filter((stop) => stop.arrive).map((stop) => <li key={stop.id}><span className="band" style={bandOf(stop)} />{stop.name}</li>)}
         <li><span className="cell-plans"><span /></span>Something to do</li>
-        <li><span className="cell-meals"><span className="full" /></span>Meal decided</li>
+        <li><span className="cell-meals"><span /></span>Meal decided</li>
         <li><span className="cell-meals"><Icon name="warn" /></span>Gluten: ask first</li>
-        <li><span className="cell-meals"><span /></span>Meal to decide</li>
       </ul>
     </div>
   );

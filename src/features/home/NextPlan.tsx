@@ -1,6 +1,6 @@
 import { pictureFor } from '../../data/photos';
 import type { Stop } from '../../data/types';
-import { dayName, minutesOf } from '../../lib/dates';
+import { clock, dayName, minutesOf } from '../../lib/dates';
 import { directionsLink } from '../../lib/googleMaps';
 import { placeOf, type Entry } from '../../lib/slots';
 import { FoodWarning } from '../calendar/FoodWarning';
@@ -35,7 +35,7 @@ export function NextPlan({ entry, now, stop, hasDates, onOpen }: NextPlanProps) 
 
   const { date, time, label, title, phase, id } = entry;
   const isOn = date === now.date && time !== '' && minutesOf(time) <= minutesOf(now.time);
-  const when = isOn ? 'Now' : [dayName(date, now.date), time].filter(Boolean).join(', ');
+  const when = isOn ? 'Now' : [dayName(date, now.date), clock(time)].filter(Boolean).join(', ');
 
   return (
     <article className="glass next-plan">

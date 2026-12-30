@@ -20,6 +20,17 @@ export const minutesOf = (time: string) => Number(time.slice(0, 2)) * 60 + Numbe
 /** The other way round: 870 is '14:30'. Midnight at the end of a day is '24:00'. */
 export const timeOf = (minutes: number) => `${String(Math.floor(minutes / 60)).padStart(2, '0')}:${String(minutes % 60).padStart(2, '0')}`;
 
+/** Whether this phone or computer writes 3:00 PM rather than 15:00. Its own time boxes do the same. */
+const isTwelveHour = new Intl.DateTimeFormat(undefined, { hour: 'numeric' }).resolvedOptions().hour12 === true;
+/** A time as this device writes it: '15:00' or '3:00 PM'. Times are always stored as '15:00'. */
+export function clock(time: string, twelveHour = isTwelveHour) {
+  if (!twelveHour || !time) return time;
+  const hour = Number(time.slice(0, 2)) % 24;
+  return `${hour % 12 || 12}${time.slice(2)} ${hour < 12 ? 'AM' : 'PM'}`;
+}
+/** Just the hour, for the side of the calendar: '15:00' or '3 PM'. */
+export const clockHour = (hour: number, twelveHour = isTwelveHour) => clock(timeOf(hour * 60), twelveHour).replace(twelveHour ? ':00' : '', '');
+
 /** '3 June' */
 export const shortDate = (date: string) => format(date, { day: 'numeric', month: 'long' });
 /** 'Friday 4 June' */

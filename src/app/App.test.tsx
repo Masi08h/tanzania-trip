@@ -81,9 +81,9 @@ test('a family fills in a dinner together: suggest, vote, settled', async () => 
   await user.click(row(/^Fri 28 May.*Dinner\. Nothing planned/));
   await user.click(button('Suggestions'));
   await user.click(button("Choose Khan's Barbeque"));
-  // Choosing fills in the name and puts the list away, so the time can still be changed.
+  // Choosing goes back to the card with the name filled in, so the time can still be changed.
   expect((screen.getByLabelText('What') as HTMLInputElement).value).toBe("Khan's Barbeque");
-  expect(button('Suggestions').getAttribute('aria-expanded')).toBe('false');
+  expect(screen.queryByRole('heading', { name: 'Suggestions for Arusha' })).toBeNull();
   await user.click(button('Suggest'));
   await user.click(button('Ana'));
   expect(screen.getByText("Khan's Barbeque suggested. Everyone votes on it.")).toBeTruthy();
@@ -149,6 +149,7 @@ test('typing your own idea adds it, and Undo takes it back', async () => {
   await user.click(row(/^Fri 28 May.*Lunch\. Nothing planned/));
   await user.click(dialog().getByRole('button', { name: 'Add' }));
   expect(screen.getByRole('alert').textContent).toBe('Type a name, or choose a suggestion.');
+  expect(document.activeElement).toBe(screen.getByLabelText('What'));
   await type('What', 'Picnic');
   await user.click(dialog().getByRole('button', { name: 'Add' }));
   await sayWho(user, 'Ana');
@@ -185,7 +186,7 @@ test('suggestions put food first at a mealtime, and choosing some fills that mea
   tapGrid('2027-05-29', 11.5);
   await user.click(button('Suggestions'));
   const headings = () => dialog().getAllByRole('heading', { level: 3 }).map(({ textContent }) => textContent);
-  expect(headings()).toEqual(['Places to eat in Arusha', 'Things to do in Arusha']);
+  expect(headings()).toEqual(['Places to eat', 'Things to do']);
   // A place opens for its details, and can be chosen from there.
   await user.click(row(/^The Blue Heron/));
   await user.click(button('Choose it'));
@@ -441,14 +442,31 @@ test('the menu holds the ideas, the route and a copy, and Today goes back to now
   await user.click(button('Today'));
   await act(async () => void window.dispatchEvent(new HashChangeEvent('hashchange')));
   expect(screen.getByRole('heading', { name: '3 to 9 June' })).toBeTruthy();
+  // Nothing to go back to any more.
+  expect(screen.queryByRole('button', { name: 'Today' })).toBeNull();
 });
 
 test('during the trip the map says where our plans put us', async () => {
   vi.useFakeTimers({ now: new Date(2027, 5, 4, 19, 30), toFake: ['Date'] });
   const { store } = open('map');
-  expect(button('Planned today: Zanzibar')).toBeTruthy();
+  // It opened there, so there's nothing to go back to.
+  expect(screen.queryByRole('button', { name: /^Planned/ })).toBeNull();
   await act(async () => { store.put('ideas', { ...idea, stopId: 's3' }); store.put('slots', settled({ date: '2027-06-04' })); });
   expect(button('Planned now: Spice cafe')).toBeTruthy();
+});
+
+test('something else for a slot keeps its name as written, and Back returns to the card', async () => {
+  const { user, store } = open('calendar');
+  await anaAndBen(store);
+  await act(async () => {
+    store.put('ideas', { ...idea, kind: 'todo' });
+    store.put('slots', settled({ kind: 'activity', title: 'Friday walk', time: '15:00', choice: undefined }));
+    store.put('options', { id: 'd1:i1', slotId: 'd1', ideaId: 'i1', addedBy: 'b', at: 1 });
+  });
+  await user.click(row(/Friday walk/));
+  await user.click(button('Suggest another'));
+  await user.click(button('Back'));
+  expect(screen.getByRole('heading', { name: 'Something else for Friday walk' })).toBeTruthy();
 });
 
 test('removes the sample but keeps what we added or changed', async () => {
