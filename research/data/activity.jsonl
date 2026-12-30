@@ -527,3 +527,18 @@
 {"at": "2026-12-30T17:34:28-06:00", "who": "stone-town", "text": "Checking when Chumbe Island reopens for 2027", "why": "It shuts in the rains, which decides whether a May or June visit works"}
 {"at": "2026-12-30T17:34:40-06:00", "who": "stone-town", "text": "Finished the islands off Stone Town", "why": "Prison Island is settled; one Chumbe date is left for next time"}
 {"at": "2026-12-30T17:34:45-06:00", "who": "coordinator", "text": "Gave sights a slightly easier bar than restaurants", "why": "There is only one Prison Island or Naabi Hill, but always another restaurant"}
+{"at": "2026-12-30T17:34:52-06:00", "who": "stone-town", "text": "Added a crowding warning for Prison Island", "why": "Recent reviews mention crowds near the tortoises"}
+{"at": "2026-12-30T17:34:58-06:00", "who": "fact-checker", "text": "Comparing prices and May-June claims with new sources", "why": "Sea trips and park fees matter most for the family's budget and dates"}
+{"at": "2026-12-30T17:34:58-06:00", "who": "fact-checker", "text": "Checked when Chumbe Island reopens", "why": "Its own site gives early June and warns that June is windy"}
+{"at": "2026-12-30T17:34:58-06:00", "who": "fact-checker", "text": "Corrected The Rock reviews and added sea trip fees", "why": "The Rock has thousands of reviews, and Mnemba charges an area fee"}
+{"at": "2026-12-30T17:34:58-06:00", "who": "fact-checker", "text": "Added park fees and checked balloon seasons", "why": "Fees were missing, and the balloon operator says where it flies in May"}
+{"at": "2026-12-30T17:34:59-06:00", "who": "website-finder", "text": "Added restaurant websites", "why": "Shown on the listing pages in sources"}
+{"at": "2026-12-30T17:35:00-06:00", "who": "places-manager", "text": "Checked the village walk entry and tidied its notes", "why": "The trip report gives no year for the visit"}
+{"at": "2026-12-30T17:35:00-06:00", "who": "places-manager", "text": "Wrote orders to bring back seven near misses", "why": "Sights visitors come for now pass the new, fairer bar"}
+{"at": "2026-12-30T17:35:03-06:00", "who": "fact-checker", "text": "Finished: 8 popular places checked, several corrected", "why": "The web call limit is used up, so the rest of the list is unchecked"}
+{"at": "2026-12-30T17:35:05-06:00", "who": "gluten-checker", "text": "Checked Arusha gluten tags and George's Tavern", "why": "Each note should match the page it links to"}
+{"at": "2026-12-30T17:35:05-06:00", "who": "gluten-checker", "text": "Matched Stone Town gluten notes to the guide", "why": "Some notes said more than the guide does"}
+{"at": "2026-12-30T17:35:05-06:00", "who": "gluten-checker", "text": "Checked beach gluten tags", "why": "The listed places do appear on the filtered pages"}
+{"at": "2026-12-30T17:35:24-06:00", "who": "pin-checker", "text": "Fixed two map pins in Stone Town", "why": "Directions can now go to the exact spot"}
+{"at": "2026-12-30T17:35:24-06:00", "who": "pin-checker", "text": "Fixed one map pin in Paje", "why": "Its listing gives a map code"}
+{"at": "2026-12-30T17:35:24-06:00", "who": "pin-checker", "text": "Finished: three pins made exact, 120 still approximate", "why": "Most listings give only a street, so those stay approximate"}

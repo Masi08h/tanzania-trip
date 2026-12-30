@@ -24,9 +24,10 @@ Busy local eatery where you pick Zanzibari dishes at the counter: biryani, cocon
 - **Hours:** 8 am to 10 pm, per a tour company's guide
 - **Price:** Cheap; no figures found
 - **Reviews:** 4.2 from 5753 on Google, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. One gluten-free travel guide says it has several gluten-free options. Lonely Planet says it serves fresh naan, so expect wheat flour on the premises. Nothing found on cross-contact. Ask before ordering. [Source](https://globallysauced.com/gluten-free-zanzibar/)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. A March 2026 gluten-free guide says it has a number of gluten-free options, and says nothing about labels or training. Lonely Planet was noted as listing fresh naan (not reopened in this check), so expect wheat flour on the premises. Ask before ordering. [Source](https://globallysauced.com/gluten-free-zanzibar/)
 - **Sure of:** By the Mkunazini baobab tree, New Mkunazini Road; Rated 4.2 on Google (5,753) and 4.1 on Tripadvisor (1,486), seen October 2026; Listed as operating in a guide revised May 2026
 - **Not sure of:** Hours come from one source; No prices found
+- **Website:** https://lukmaanrestaurant.shop/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (ratings and address, 2026-10), [altezzatravel.com](https://altezzatravel.com/articles/restaurants-in-zanzibar) (food, hours, address, 2026-05), [lonelyplanet.com](https://www.lonelyplanet.com/pois/1501073) (counter service and dishes, including naan), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten-free note, 2026-03)
 - **Checked:** 2026-12-30
 
@@ -39,7 +40,7 @@ Restaurant on Shangani Street in the old town's waterfront quarter.
 - **Hours:** Not found
 - **Price:** Not found
 - **Reviews:** 4.4 from 1689 on Google, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. A March 2026 gluten-free guide says choices are labelled and staff are trained on cross-contamination. TripAdvisor also tags it. This is not confirmed with the kitchen, and flour and fryers are not mentioned. Ask before ordering. [Source](https://globallysauced.com/gluten-free-zanzibar/)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. A March 2026 gluten-free guide, which reports no visit of its own, says choices are labelled and staff are trained on cross-contamination. TripAdvisor also lists it under gluten-free options. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering. [Source](https://globallysauced.com/gluten-free-zanzibar/)
 - **Sure of:** Shangani Street; Rated 4.4 on Google (1,689) and 4.5 on Tripadvisor (904), seen October 2026; Named in a gluten-free guide published March 2026
 - **Not sure of:** Gluten handling rests on one guide; Menu, prices and hours not checked; Map point marks the neighbourhood only and did not come from a source
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (ratings and address, 2026-10), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten-free options and staff training, 2026-03)
@@ -57,6 +58,7 @@ Waterfront restaurant at Shangani serving Zanzibari dishes with a modern turn, p
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Plot 60, Shangani waterfront; Rated 4.3 on Google (2,028) and 4.3 on Tripadvisor (1,764), seen October 2026; Listed in a guide revised May 2026
 - **Not sure of:** Hours come from one source; No prices found; Map point marks the neighbourhood only and did not come from a source
+- **Website:** http://www.6degreessouth.co.tz/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (ratings and address, 2026-10), [altezzatravel.com](https://altezzatravel.com/articles/restaurants-in-zanzibar) (menu style, hours, 2026-05)
 - **Checked:** 2026-12-30
 
@@ -87,6 +89,7 @@ Rooftop dinner in an old merchant house, with Persian, Omani and East African di
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A 2026 guide advises naming dietary needs when booking. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** 236 Hurumzi; Google 4.5 (764) and Tripadvisor 4.6 (648); Google reviews dated up to September 2026
 - **Not sure of:** Price; Recent views on food and service are mixed; One review mentions refurbishment work
+- **Website:** https://www.emerson-on-hurumzi.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/place/details/238668) (scores, position, music, recent reviews, 2026-09), [altezzatravel.com](https://altezzatravel.com/articles/restaurants-in-zanzibar) (hours and set dinner, 2026-05)
 - **Checked:** 2026-12-30
 
@@ -99,9 +102,10 @@ Garden restaurant belonging to the Emerson Spice hotel.
 - **Hours:** Daily, noon to 10 pm
 - **Price:** Not found
 - **Reviews:** 4.4 from 667 on Google, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. A March 2026 gluten-free guide says the menu is labelled, staff are trained on cross-contamination and dishes are changed on request. This is not confirmed with the kitchen, and flour and fryers are not mentioned. Ask before ordering. [Source](https://globallysauced.com/gluten-free-zanzibar/)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. A March 2026 gluten-free guide, which reports no visit of its own, says the menu at "The Secret Garden" is labelled and staff are trained on cross-contamination. It does not name Emerson Spice. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering. [Source](https://globallysauced.com/gluten-free-zanzibar/)
 - **Sure of:** Tharia Street; Google 4.4 (667), not marked closed
-- **Not sure of:** Dates of recent reviews; Gluten handling rests on one guide; Price
+- **Not sure of:** Dates of recent reviews; Gluten handling rests on one guide; Price; That the guide means this Secret Garden: it does not name Emerson Spice
+- **Website:** https://emersonzanzibar.com/emerson-spice-hotel-stone-town/
 - **Sources:** [wanderlog.com](https://wanderlog.com/place/details/1296470/the-secret-garden-at-emerson-spice) (score, hours, position, 2026-11), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten handling, 2026-03)
 - **Checked:** 2026-12-30
 
@@ -116,6 +120,7 @@ Coffee house on Mkunazini Street.
 - **Gluten:** Nothing found
 - **Sure of:** 64 Mkunazini Street; Google 4.6 (1,435), Tripadvisor 4.5 (1,115)
 - **Not sure of:** Menu, hours and price; Map point marks the street area only and did not come from a source
+- **Website:** https://www.utengule.com/zanzibar-coffee-house
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (scores and address, 2026-09), [wanderlog.com](https://wanderlog.com/list/geoCategory/105772) (scores, 2026-11)
 - **Checked:** 2026-12-30
 
@@ -159,6 +164,7 @@ Japanese restaurant on the first floor of the Shangani Post Office building.
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Soy sauce often contains wheat, and nothing was found about it here. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.6 (578), Tripadvisor 4.5 (170); Not marked closed in a list updated June 2026
 - **Not sure of:** Hours and prices; Map point marks the Shangani area only
+- **Website:** http://www.masazanzibar.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores and address, 2026-06)
 - **Checked:** 2026-12-30
 
@@ -173,6 +179,7 @@ Indian restaurant by Chili and Lime on Soko Muhogo Street.
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.6 (587), Tripadvisor 4.5 (47); Not marked closed in a list updated June 2026
 - **Not sure of:** Hours and prices; Map point is approximate and not from a source
+- **Website:** https://www.harbourkitchen.co.tz/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores and address, 2026-06)
 - **Checked:** 2026-12-30
 
@@ -189,6 +196,7 @@ Ethiopian restaurant at the Vuga roundabout, next to the High Court.
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen says whether the injera is pure teff or mixed with wheat. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurant_Review-g488129-d3264221-Reviews-or15-Abyssinian_Maritim_Ethiopian_Traditional_Restaurant-Stone_Town_Zanzibar_City.html)
 - **Sure of:** Tripadvisor 4.2 (357), reviews up to July 2026; Google 4.4 (420)
 - **Not sure of:** What flour the injera uses; Prices; Map point is approximate and not from a source
+- **Website:** https://abyssinianmaritim1.wixsite.com/amer
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores, 2026-06), [tripadvisor.com](https://www.tripadvisor.com/Restaurant_Review-g488129-d3264221-Reviews-or15-Abyssinian_Maritim_Ethiopian_Traditional_Restaurant-Stone_Town_Zanzibar_City.html) (address, hours, recent reviews, 2026-07)
 - **Checked:** 2026-12-30
 
@@ -218,6 +226,7 @@ Italian restaurant and pizzeria on Benjamin Mkapa Road.
 - **Gluten:** Has gluten-free food, kitchen not confirmed. A Wanderlog listing says it offers gluten-free options. That is only a listing tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://wanderlog.com/list/geoCategory/34692/)
 - **Sure of:** Google 4.4 (972), Tripadvisor 4.5 (320); Not marked closed in a list updated June 2026
 - **Not sure of:** How gluten-free food is prepared; Map point is approximate and not from a source
+- **Website:** https://da-luigi-ristorante-pizzeria.mystrikingly.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores, address, gluten-free options, 2026-06)
 - **Checked:** 2026-12-30
 
@@ -230,10 +239,10 @@ Evening food stalls on the seafront in Forodhani Gardens, with grilled seafood, 
 - **Careful:** Gluten: shared frying oil and wheat batter. Reviews report overcharging, one about US$100 for skewers, and pushy sellers. Ask prices first; watch bags.
 - **Price:** Cheap; agree the price before ordering
 - **Reviews:** 3.8 from 1934 on Tripadvisor (Forodhani Gardens as a whole)
-- **Gluten:** **Not safe**. A gluten guide says shared fryers are the norm, batter is almost always wheat, pizza dough is wheat, and soup and marinades may contain wheat. [Source](https://globallysauced.com/gluten-free-zanzibar/)
+- **Gluten:** **Not safe**. A March 2026 gluten-free guide says the market fryers are shared, batter is almost always wheat, and Zanzibar pizza and urojo soup may contain wheat. [Source](https://globallysauced.com/gluten-free-zanzibar/)
 - **Sure of:** Tripadvisor 3.8 (1,934) for the gardens, reviews up to October 2026; A 2026 guide describes the market opening around sunset
 - **Not sure of:** Food hygiene, though no 2025 or 2026 review seen reports sickness; Map point marks the gardens roughly, not from a source
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g488129-d1936927-Reviews-Forodhani_Gardens-Stone_Town_Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html) (score, praise and complaints, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (what the market is, 2026), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten risks, 2026-03)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g488129-d1936927-Reviews-Forodhani_Gardens-Stone_Town_Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html) (score, praise and complaints, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (what the market is, 2026), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten risks, 2026-03), [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (map code R5QQ+QHJ for the night food market, 2026)
 - **Checked:** 2026-12-30
 
 ### Things to do
@@ -264,7 +273,7 @@ The cathedral built on the old slave market site, with holding chambers below th
 - **Reviews:** 4.3 from 341 on Google (Christ Church Cathedral), shown on Wanderlog
 - **Sure of:** Mkunazini Street; Cathedral: Google 4.3 (341), Tripadvisor 4.2 (219); Slave trade exhibition: Google 4.4 (1,533)
 - **Not sure of:** Entry price and opening hours; Map point marks the neighbourhood only and did not come from a source
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/143952) (ratings and address, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (what you see, 2026)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/143952) (ratings and address, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (what you see, 2026), [en.wikipedia.org](https://en.wikipedia.org/wiki/Christ_Church,_Zanzibar) (position of the cathedral, 2026)
 - **Checked:** 2026-12-30
 
 #### Darajani Market
@@ -348,13 +357,13 @@ A white sandbank off Stone Town reached by boat.
 Protected coral island with a guided day trip of snorkelling, walks and lunch.
 
 - **Why it made the list:** Scores 4.8 from 79 Tripadvisor reviews, with a day visitor praising it in February 2026.
-- **May and June:** It shuts for part of the rains: sources differ between reopening in early and mid-June. Do not plan on May.
+- **May and June:** Closed from April for upkeep. Its own site says it usually reopens in early June; plan no May visit. June is windy, so snorkelling can suffer.
 - **Careful:** Day places are limited, so ask early. Ask about gluten for the lunch.
 - **Price:** US$90 listed; a January 2026 visitor paid US$110 plus US$25 tax, plus taxi
 - **Reviews:** 4.8 from 79 on Tripadvisor
-- **Sure of:** Tripadvisor 4.8 (79), reviews up to August 2026; Day trip includes boat, lunch, snorkelling and walks
+- **Sure of:** Tripadvisor 4.8 (79), reviews up to August 2026; Day trip includes boat, lunch, snorkelling and walks; The island's own site says it closes in April and usually reopens at the start of June
 - **Not sure of:** 2027 reopening date and price; Map point is approximate, not from a source
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g482884-d8788273-Reviews-Chumbe_Island_Coral_Park-Zanzibar_Island_Zanzibar_Archipelago.html) (score, day price and recent reviews, 2026-08)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g482884-d8788273-Reviews-Chumbe_Island_Coral_Park-Zanzibar_Island_Zanzibar_Archipelago.html) (score, day price and recent reviews, 2026-08), [chumbeisland.com](https://chumbeisland.com/best-time-to-visit-chumbe/) (yearly closure, reopening and June wind)
 - **Checked:** 2026-12-30
 
 #### Prison Island (Changuu)
@@ -363,7 +372,7 @@ Small island off Stone Town, reached by dhow in about half an hour, with old qua
 
 - **Why it made the list:** An easy half day that visitors expect: 4.3 on Google from 1,460 reviews. Tripadvisor is lower at 3.9 from 4,631, partly over how tortoises are treated.
 - **May and June:** No season closure found. It is an open boat, so wait out rain or rough water, especially in May.
-- **Careful:** Boat: the sea can be choppy and no source read mentions life jackets, so ask for one before boarding and skip an overloaded boat. Tortoises: feed only the greens keepers give you; never sit on, lift or hold them, even if a guide suggests it for a photo. Watch your fingers.
+- **Careful:** Boat: the sea can be choppy and no source read mentions life jackets, so ask for one before boarding and skip an overloaded boat. Tortoises: feed only the greens keepers give you; never sit on, lift or hold them, even if a guide suggests it for a photo. Watch your fingers. It can be crowded around the tortoises.
 - **Hours:** Daily, 9 am to 4:15 pm
 - **Price:** US$22 per adult, plus about US$20 to 40 to hire a boat both ways
 - **Reviews:** 4.3 from 1460 on Google, shown on Wanderlog

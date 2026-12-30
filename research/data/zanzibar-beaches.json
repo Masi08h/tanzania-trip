@@ -257,7 +257,8 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://www.thezhotel.com/facilities/restaurants#Sexy-Fish"
   },
   {
    "name": "Passion & Thyme",
@@ -284,7 +285,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An unverified coeliac map also speaks well of it. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "note": "TripAdvisor lists it under gluten-free options, and an unverified coeliac map calls it suitable for gluten-free diners. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.atly.com/best/gluten-free/unverified-tanzania"
    },
    "sure": [
@@ -387,7 +388,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "note": "TripAdvisor lists it under gluten-free options. A March 2026 gluten-free guide says such items are marked, but to ask about cross-contamination. Not confirmed with the kitchen; nothing found on flour or fryers. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "website": "https://mrkahawa.com",
@@ -471,9 +472,9 @@
    "splurge": true,
    "what": "Restaurant on a lone rock off Pingwe beach; you wade out at low tide or take a boat at high tide.",
    "why": "The setting is the reason to go, and thousands of Google reviewers rate it well.",
-   "mayJune": "No May closure found. Rain or rough water could spoil the crossing and view.",
+   "mayJune": "No May or June closure found. Book ahead, above all for sunset. Rain or rough water could spoil the crossing and view.",
    "price": "About US$30 to 50 a person",
-   "hours": "Daily, 12 to 8:30 pm",
+   "hours": "Daily, noon to 8 pm (one listing says 8:30)",
    "at": [
     -6.1521,
     39.5194
@@ -494,11 +495,13 @@
    },
    "sure": [
     "Hours listed as of December 2026",
-    "Access depends on the tide"
+    "Access depends on the tide",
+    "Tripadvisor 4.1 from about 5,580 reviews, seen on a page stored in October 2026",
+    "Takes bookings; reviewers advise booking ahead"
    ],
    "unsure": [
-    "Booking rules and minimum spend not checked",
-    "Only 11 Tripadvisor reviews on the list seen, at 4.0"
+    "Minimum spend",
+    "Exact closing time: listings differ"
    ],
    "sources": [
     {
@@ -510,9 +513,15 @@
      "url": "https://joinpearl.co/restaurants/pingwe-michamvi/the-rock-restaurant-zanzibar",
      "shows": "price, hours, access, position",
      "date": "2026-12"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g482884-d16814845-Reviews-The_Rock-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "shows": "score, hours and booking",
+     "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "http://www.therockrestaurantzanzibar.com/"
   },
   {
    "name": "Nungwi Beach",
@@ -914,7 +923,8 @@
      "date": "2026-11"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "http://www.sharazadzanzibar.com/"
   },
   {
    "name": "Kuza Cave",
@@ -970,8 +980,8 @@
    "splurge": true,
    "what": "Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunch.",
    "why": "The classic sandbank and dhow day, rated 4.4 from about 1,200 Google ratings.",
-   "mayJune": "Go in June if you can: a guide advises against April and May for rough, murky seas. May running dates not confirmed.",
-   "price": "About US$70 to 100 a person, transport usually extra",
+   "mayJune": "A seller runs it in April and May unless weather cancels; a guide advises against those months for rough, murky seas. June is dry but breezier. Choose June if you can.",
+   "price": "About US$70 to 100 a person; one seller asks US$85 with hotel transfers",
    "hours": "About 9 am to 4:30 pm",
    "at": [
     -6.32,
@@ -989,11 +999,13 @@
    "caution": "Sandbanks can have 25 or more boats on busy days, and there are copycat operators. Ask how the trip behaves around dolphins.",
    "sure": [
     "Departs from Fumba",
-    "Not marked closed"
+    "Not marked closed",
+    "One seller lists April and May trips, moved to another day if weather cancels them"
    ],
    "unsure": [
     "Pin is approximate for Fumba",
-    "Lunch may include shared grills; gluten not checked"
+    "Lunch may include shared grills; gluten not checked",
+    "Whether every operator runs in May"
    ],
    "sources": [
     {
@@ -1005,6 +1017,10 @@
      "url": "https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide",
      "shows": "price, times, crowding, season",
      "date": "2026-05"
+    },
+    {
+     "url": "https://www.jaynevytours.com/safari-blue-tour-zanzibar.html",
+     "shows": "a seller: price, rainy season cancellations"
     }
    ],
    "checked": "2026-12-30"
@@ -1016,8 +1032,8 @@
    "icon": "boat",
    "what": "Boat trip from the north-east coast to snorkel the reef around Mnemba island.",
    "why": "The best-known reef off this coast, rated 4.6 from over 800 Google ratings.",
-   "mayJune": "Choose June: May is reported rough with poor visibility, June calm and clear.",
-   "price": "About US$45 half day, US$60 full day",
+   "mayJune": "Choose June over May: May is reported rough with poor visibility. June is reported calm and clear, but afternoons can be breezy, so go early.",
+   "price": "About US$45 half day, US$60 full; US$25 adult area fee may be extra",
    "at": [
     -5.8569,
     39.3501
@@ -1034,10 +1050,12 @@
    "caution": "Often very crowded. Some boats go to a dead reef instead. Do not join boats that chase or crowd dolphins. Go on a weekday morning.",
    "sure": [
     "Tripadvisor 4.3 from 484 reviews",
-    "The island itself is private"
+    "The island itself is private",
+    "Mnemba area fee is US$25 per non-East African adult"
    ],
    "unsure": [
-    "Pin is the Matemwe shore, not the reef"
+    "Pin is the Matemwe shore, not the reef",
+    "Whether tour prices include the area fee"
    ],
    "sources": [
     {
@@ -1049,6 +1067,10 @@
      "url": "https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide",
      "shows": "price, crowding, season",
      "date": "2026-05"
+    },
+    {
+     "url": "https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-revises-marine-conservation-entry-fees-5177588",
+     "shows": "Mnemba area fee"
     }
    ],
    "checked": "2026-12-30"
@@ -1148,7 +1170,8 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "http://www.lostsoleslodge.com/"
   },
   {
    "name": "Lustania",
@@ -1399,10 +1422,10 @@
    "mayJune": "No May closure found. Friday music in May and June not confirmed.",
    "price": "Not found",
    "at": [
-    -6.2659,
-    39.5364
+    -6.266563,
+    39.536313
    ],
-   "rough": true,
+   "rough": false,
    "best": [
     "evening"
    ],
@@ -1426,7 +1449,7 @@
    "sources": [
     {
      "url": "https://wanderlog.com/list/geoCategory/205522/restaurants",
-     "shows": "ratings and Friday music",
+     "shows": "ratings and Friday music, and map code PGMP+9GM",
      "date": "2026-12"
     },
     {
@@ -1693,7 +1716,8 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://zanzibella.com/en/restaurant/"
   },
   {
    "name": "Eciaa local restaurant",
@@ -1778,7 +1802,8 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://www.hotelmatlai.com/bar-restaurant"
   },
   {
    "name": "Zanzibar Sunrise",
@@ -1821,7 +1846,8 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://zanzibarsunrise.com/"
   },
   {
    "name": "Zanzi Barbar",
@@ -1995,7 +2021,8 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://www.baharibeachbungalows.com/"
   },
   {
    "name": "Mwani Zanzibar Seaweed Centre",

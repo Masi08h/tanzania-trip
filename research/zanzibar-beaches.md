@@ -40,6 +40,7 @@ Beachfront seafood and sushi restaurant mixing African and European cooking.
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Sushi sauces often contain wheat. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.2 from 400 reviews; Not marked closed on a list read in late 2026
 - **Not sure of:** No recent review dates seen; Prices and hours not found
+- **Website:** https://www.thezhotel.com/facilities/restaurants#Sexy-Fish
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings, open status, position code, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10)
 - **Checked:** 2026-12-30
 
@@ -51,7 +52,7 @@ Small casual spot near Nungwi House for local street food, coffee and sandwiches
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.8 from 448 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An unverified coeliac map also speaks well of it. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.atly.com/best/gluten-free/unverified-tanzania)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists it under gluten-free options, and an unverified coeliac map calls it suitable for gluten-free diners. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.atly.com/best/gluten-free/unverified-tanzania)
 - **Sure of:** Tripadvisor 4.9 from 107 reviews; Not marked closed on a list read in late 2026
 - **Not sure of:** No recent review dates seen; Prices and hours not found; Map pin is only for Nungwi village
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings and open status, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10)
@@ -194,6 +195,7 @@ Beach hotel restaurant at Matemwe, listed as Zanzibar Sunrise at Bandas.
 - **Gluten:** Nothing found
 - **Sure of:** Tripadvisor 4.5 from 163 reviews; Has a beachfront restaurant
 - **Not sure of:** Music days come from one review; Whether non-guests need to book; Pin is for Matemwe village
+- **Website:** https://zanzibarsunrise.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (ratings, live music, 2026-10)
 - **Checked:** 2026-12-30
 
@@ -218,13 +220,13 @@ Quiet north-east beach facing Mnemba, with a wide reef flat at low tide.
 Boat trip from the north-east coast to snorkel the reef around Mnemba island.
 
 - **Why it made the list:** The best-known reef off this coast, rated 4.6 from over 800 Google ratings.
-- **May and June:** Choose June: May is reported rough with poor visibility, June calm and clear.
+- **May and June:** Choose June over May: May is reported rough with poor visibility. June is reported calm and clear, but afternoons can be breezy, so go early.
 - **Careful:** Often very crowded. Some boats go to a dead reef instead. Do not join boats that chase or crowd dolphins. Go on a weekday morning.
-- **Price:** About US$45 half day, US$60 full day
+- **Price:** About US$45 half day, US$60 full; US$25 adult area fee may be extra
 - **Reviews:** 4.6 from 836 on Google
-- **Sure of:** Tripadvisor 4.3 from 484 reviews; The island itself is private
-- **Not sure of:** Pin is the Matemwe shore, not the reef
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (price, crowding, season, 2026-05)
+- **Sure of:** Tripadvisor 4.3 from 484 reviews; The island itself is private; Mnemba area fee is US$25 per non-East African adult
+- **Not sure of:** Pin is the Matemwe shore, not the reef; Whether tour prices include the area fee
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (price, crowding, season, 2026-05), [thecitizen.co.tz](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-revises-marine-conservation-entry-fees-5177588) (Mnemba area fee)
 - **Checked:** 2026-12-30
 
 ## Kiwengwa and Pongwe
@@ -293,6 +295,7 @@ Restaurant and bar in Kiwengwa.
 - **Gluten:** Nothing found
 - **Sure of:** Tripadvisor 4.7 from 48 reviews; Not marked closed
 - **Not sure of:** Menu, prices and hours not found
+- **Website:** https://zanzibella.com/en/restaurant/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, position code, 2026-10)
 - **Checked:** 2026-12-30
 
@@ -378,7 +381,7 @@ Beach cafe-restaurant with breakfast, juices, seafood and plenty of vegetarian d
 - **Hours:** Happy hour 5 to 7 pm
 - **Price:** Mid-range
 - **Reviews:** 4.4 from 1604 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists it under gluten-free options. A March 2026 gluten-free guide says such items are marked, but to ask about cross-contamination. Not confirmed with the kitchen; nothing found on flour or fryers. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Tripadvisor 4.4 from 743 reviews; In a Paje guide updated February 2026
 - **Not sure of:** Full opening hours not found; Map pin is only for Paje village
 - **Website:** https://mrkahawa.com
@@ -404,14 +407,15 @@ Food stalls on the road to Paje beach with seafood, Asian, Mexican and pizza.
 Restaurant on a lone rock off Pingwe beach; you wade out at low tide or take a boat at high tide.
 
 - **Why it made the list:** The setting is the reason to go, and thousands of Google reviewers rate it well.
-- **May and June:** No May closure found. Rain or rough water could spoil the crossing and view.
-- **Hours:** Daily, 12 to 8:30 pm
+- **May and June:** No May or June closure found. Book ahead, above all for sunset. Rain or rough water could spoil the crossing and view.
+- **Hours:** Daily, noon to 8 pm (one listing says 8:30)
 - **Price:** About US$30 to 50 a person
 - **Reviews:** 4.4 from 9432 on Google
 - **Gluten:** Nothing found. Nothing found. [Source](https://joinpearl.co/restaurants/pingwe-michamvi/the-rock-restaurant-zanzibar)
-- **Sure of:** Hours listed as of December 2026; Access depends on the tide
-- **Not sure of:** Booking rules and minimum spend not checked; Only 11 Tripadvisor reviews on the list seen, at 4.0
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, 2026-10), [joinpearl.co](https://joinpearl.co/restaurants/pingwe-michamvi/the-rock-restaurant-zanzibar) (price, hours, access, position, 2026-12)
+- **Sure of:** Hours listed as of December 2026; Access depends on the tide; Tripadvisor 4.1 from about 5,580 reviews, seen on a page stored in October 2026; Takes bookings; reviewers advise booking ahead
+- **Not sure of:** Minimum spend; Exact closing time: listings differ
+- **Website:** http://www.therockrestaurantzanzibar.com/
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, 2026-10), [joinpearl.co](https://joinpearl.co/restaurants/pingwe-michamvi/the-rock-restaurant-zanzibar) (price, hours, access, position, 2026-12), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g482884-d16814845-Reviews-The_Rock-Zanzibar_Island_Zanzibar_Archipelago.html) (score, hours and booking, 2026-10)
 - **Checked:** 2026-12-30
 
 #### Ocean Restaurant
@@ -425,7 +429,7 @@ Paje restaurant with live music on some Fridays.
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.4 from about 400 ratings
 - **Not sure of:** Music comes from a single review; Pin is only for Paje
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (ratings and Friday music, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/208511/restaurants) (ratings, open status, music, 2026-11)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (ratings and Friday music, and map code PGMP+9GM, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/208511/restaurants) (ratings, open status, music, 2026-11)
 - **Checked:** 2026-12-30
 
 #### Matlai Restaurant
@@ -439,6 +443,7 @@ Ocean-view restaurant at Michamvi Pingwe with seafood and bonfire evenings.
 - **Gluten:** Nothing found
 - **Sure of:** Tripadvisor 5.0 from 16 reviews; Offers vegan options
 - **Not sure of:** Prices and hours not found; No review dates seen
+- **Website:** https://www.hotelmatlai.com/bar-restaurant
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, position code, description, 2026-10)
 - **Checked:** 2026-12-30
 
@@ -525,6 +530,7 @@ Open-air beach restaurant at Kibigija with local and international dishes and, s
 - **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/list/geoCategory/205546/restaurants)
 - **Sure of:** Google 4.5 from 220 ratings; Not marked closed
 - **Not sure of:** Prices, hours and music nights not checked; Pin is only for Jambiani
+- **Website:** http://www.sharazadzanzibar.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings, open status, music, 2026-11)
 - **Checked:** 2026-12-30
 
@@ -553,6 +559,7 @@ Beachfront bar and restaurant with sea views, seafood and barbecue.
 - **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/explore/79503/jambiani)
 - **Sure of:** Google 4.7 from about 800 ratings
 - **Not sure of:** Pin is only for Jambiani; Prices and hours not checked
+- **Website:** http://www.lostsoleslodge.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings and open status, 2026-11), [wanderlog.com](https://wanderlog.com/explore/79503/jambiani) (food and setting, 2026)
 - **Checked:** 2026-12-30
 
@@ -610,6 +617,7 @@ Pizza restaurant in Jambiani.
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. It is a pizza kitchen, so flour is likely about. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Tripadvisor 4.5 from 545 reviews
 - **Not sure of:** How gluten-free food is prepared; Pin is for Jambiani village
+- **Website:** https://www.baharibeachbungalows.com/
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
 - **Checked:** 2026-12-30
 
@@ -662,14 +670,14 @@ Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkelin
 Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunch.
 
 - **Why it made the list:** The classic sandbank and dhow day, rated 4.4 from about 1,200 Google ratings.
-- **May and June:** Go in June if you can: a guide advises against April and May for rough, murky seas. May running dates not confirmed.
+- **May and June:** A seller runs it in April and May unless weather cancels; a guide advises against those months for rough, murky seas. June is dry but breezier. Choose June if you can.
 - **Careful:** Sandbanks can have 25 or more boats on busy days, and there are copycat operators. Ask how the trip behaves around dolphins.
 - **Hours:** About 9 am to 4:30 pm
-- **Price:** About US$70 to 100 a person, transport usually extra
+- **Price:** About US$70 to 100 a person; one seller asks US$85 with hotel transfers
 - **Reviews:** 4.4 from 1170 on Google
-- **Sure of:** Departs from Fumba; Not marked closed
-- **Not sure of:** Pin is approximate for Fumba; Lunch may include shared grills; gluten not checked
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1491671/) (rating and departure point, 2026), [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (price, times, crowding, season, 2026-05)
+- **Sure of:** Departs from Fumba; Not marked closed; One seller lists April and May trips, moved to another day if weather cancels them
+- **Not sure of:** Pin is approximate for Fumba; Lunch may include shared grills; gluten not checked; Whether every operator runs in May
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1491671/) (rating and departure point, 2026), [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (price, times, crowding, season, 2026-05), [jaynevytours.com](https://www.jaynevytours.com/safari-blue-tour-zanzibar.html) (a seller: price, rainy season cancellations)
 - **Checked:** 2026-12-30
 
 ## Left out

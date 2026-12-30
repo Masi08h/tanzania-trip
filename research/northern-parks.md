@@ -20,14 +20,14 @@ Sources: [footslopestours.com](https://footslopestours.com/when-to-go/serengeti-
 A one hour sunrise balloon flight over the plains followed by a bush breakfast.
 
 - **Why it made the list:** Both main operators are rated 4.9 and 5.0 from thousands of Tripadvisor reviews, with reviews from late 2026. The obvious splurge of the park.
-- **May and June:** June flights are listed in the Western Corridor, following the migration. We found nothing specific about May, so confirm dates and launch site. Weather can affect flights.
-- **Careful:** Minimum age is 7. Flights are at dawn and need a transfer in the dark.
+- **May and June:** Central Serengeti flies all year; Ndutu does not fly April or May. Western Corridor start is given as mid-May or June. Long rains can run to early June; weather can cancel.
+- **Careful:** Minimum age is 6 or 7, depending on the source. Flights are at dawn and need a transfer in the dark.
 - **Price:** About US$599 per person in 2026; one guide says US$660 from January 2027
 - **Reviews:** 4.9 from 3740 on Tripadvisor (one operator listing)
 - **Gluten:** Nothing found. Nothing found about the bush breakfast. Ask the operator ahead. [Source](https://www.dumaexplorer.com/blog/serengeti-balloon-safari-cost)
-- **Sure of:** Operating: reviews dated November and December 2026; Two operators: Serengeti Balloon Safaris and Miracle Experience
-- **Not sure of:** Whether flights run all through May; Exact launch site, which varies with the season; the map point is approximate and not taken from a source; Visitor praise was checked on Tripadvisor only; the second source is a safari company's price guide
-- **Sources:** [tripadvisor.ca](https://www.tripadvisor.ca/Attractions-g293751-Activities-c61-t213-Serengeti_National_Park.html) (ratings and recent review dates, 2026-12), [dumaexplorer.com](https://www.dumaexplorer.com/blog/serengeti-balloon-safari-cost) (2026 price, operators, inclusions, age limit)
+- **Sure of:** Operating: reviews dated November and December 2026; Two operators: Serengeti Balloon Safaris and Miracle Experience; Serengeti Balloon Safaris flies central Serengeti all year and refunds flights it cancels for weather
+- **Not sure of:** Exact launch site, which varies with the season; the map point is approximate and not taken from a source; Visitor praise was checked on Tripadvisor only; the second source is a safari company's price guide; Which launch site flies in May 2027
+- **Sources:** [tripadvisor.ca](https://www.tripadvisor.ca/Attractions-g293751-Activities-c61-t213-Serengeti_National_Park.html) (ratings and recent review dates, 2026-12), [dumaexplorer.com](https://www.dumaexplorer.com/blog/serengeti-balloon-safari-cost) (2026 price, operators, inclusions, age limit), [balloonsafaris.com](https://www.balloonsafaris.com/faqs) (operator: seasons, price, age, cancellation)
 - **Checked:** 2026-12-30
 
 #### Western Corridor game drive
@@ -37,11 +37,11 @@ Game drives along the Grumeti River in the west of the park.
 - **Why it made the list:** This is where the migration usually is in June, and the Serengeti is rated 4.9 from 596 visitor reviews.
 - **May and June:** Herds arrive in May and most gather here in June, with first river crossings possible. Black soil tracks can be muddy in May.
 - **Careful:** Tsetse flies occur in wooded western areas; avoid dark blue and black clothes.
-- **Price:** Not found
+- **Price:** Park fee US$82.60 an adult per 24 hours (2026), plus nightly fee if staying in
 - **Reviews:** 4.9 from 596 on SafariBookings (whole Serengeti)
 - **Sure of:** Grumeti crossings usually fall in June to early July
-- **Not sure of:** Herd timing shifts with the rains; The rating covers the whole park; Exact position; Map point is approximate and not taken from a source for this spot
-- **Sources:** [safaribookings.com](https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc) (park rating, reviews from late 2026, 2026-12), [footslopestours.com](https://footslopestours.com/when-to-go/serengeti-in-may) (May herds, roads, tsetse), [travel.africageographic.com](https://travel.africageographic.com/destinations/tanzania/serengeti-national-park/serengeti-month-by-month-guide) (June herds and crossings)
+- **Not sure of:** Herd timing shifts with the rains; The rating covers the whole park; Exact position; Map point is approximate and not taken from a source for this spot; 2027 fees
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc) (park rating, reviews from late 2026, 2026-12), [footslopestours.com](https://footslopestours.com/when-to-go/serengeti-in-may) (May herds, roads, tsetse), [travel.africageographic.com](https://travel.africageographic.com/destinations/tanzania/serengeti-national-park/serengeti-month-by-month-guide) (June herds and crossings), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (a safari company: 2026 park fees, 2026)
 - **Checked:** 2026-12-30
 
 #### Retina Hippo Pool
@@ -78,12 +78,12 @@ A full day game drive on the crater floor, reached by steep winding roads, takin
 - **Why it made the list:** The area is rated 4.8 out of 5 by visitors and the crater is the main reason people come.
 - **May and June:** May can still be rainy; June is in the dry season, with shorter grass.
 - **Careful:** Stay with your vehicle except at permitted stops. Birds at the picnic spot snatch food.
-- **Price:** Not found
+- **Price:** 2026: US$70.80 an adult per 24 hours, plus US$295 a vehicle per descent
 - **Reviews:** 4.8 from 649 on SafariBookings (whole Ngorongoro area)
 - **Gluten:** Nothing found
-- **Sure of:** Open: visitor review dated December 2026; Picnic spot at a hippo pool on the floor
-- **Not sure of:** Fees, gate times and any time limit on the floor; Map point is approximate and not taken from a source; The visitor rating covers the whole area, and the second source is a tour company's guide rather than visitor reviews
-- **Sources:** [safaribookings.com](https://safaribookings.com/ngorongoro) (visitor rating and December 2026 review, 2026-12), [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the drive involves, 2026-11)
+- **Sure of:** Open: visitor review dated December 2026; Picnic spot at a hippo pool on the floor; 2026 fees with VAT, as listed by a safari company
+- **Not sure of:** Map point is approximate and not taken from a source; The visitor rating covers the whole area, and the second source is a tour company's guide rather than visitor reviews; Gate times, time limit on the floor and 2027 fees
+- **Sources:** [safaribookings.com](https://safaribookings.com/ngorongoro) (visitor rating and December 2026 review, 2026-12), [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the drive involves, 2026-11), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (a safari company: 2026 park fees, 2026)
 - **Checked:** 2026-12-30
 
 #### Olduvai Gorge museum
@@ -141,11 +141,11 @@ Game drives among baobab trees, known for large numbers of elephants.
 
 - **Why it made the list:** Rated 4.6 from 415 visitor reviews, with many praising the elephants and baobabs.
 - **May and June:** June starts the dry season, when animals gather toward the river. May is at the end of the rains, so wildlife may be more spread out.
-- **Price:** Not found
+- **Price:** Park fee about US$59 an adult per 24 hours (2026), tour extra
 - **Reviews:** 4.6 from 415 on SafariBookings
 - **Sure of:** Reviews from visits in late 2026
-- **Not sure of:** What May is like on the ground; Fees; No May or June reviews were seen
-- **Sources:** [safaribookings.com](https://www.safaribookings.com/tarangire/user-reviews) (visitor rating and late 2026 reviews, 2026-11), [en.wikipedia.org](https://en.wikipedia.org/wiki/Tarangire_National_Park) (position and dry season wildlife)
+- **Not sure of:** What May is like on the ground; No May or June reviews were seen; 2027 fees
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/tarangire/user-reviews) (visitor rating and late 2026 reviews, 2026-11), [en.wikipedia.org](https://en.wikipedia.org/wiki/Tarangire_National_Park) (position and dry season wildlife), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (a safari company: 2026 park fees, 2026)
 - **Checked:** 2026-12-30
 
 ## Karatu and Lake Manyara
@@ -172,6 +172,7 @@ Cafe in central Karatu, next to Exim Bank on the main road, with coffee, juices,
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen describes them. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html)
 - **Sure of:** Open: reviewed in December 2026; TripAdvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** How gluten-free food is prepared; Map point is only the town; Only Tripadvisor was checked
+- **Website:** http://www.lilactanzania.com/
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html) (score, gluten-free option, hours, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/293017/best-coffee-shops-and-best-cafes-in-arusha-region) (4.4 from 306 Google reviews)
 - **Checked:** 2026-12-30
 
@@ -212,7 +213,7 @@ Working farm and lodge near Karatu where day visitors can have a buffet lunch fr
 
 Guided walk in Mto wa Mbu village, taking in banana farms, woodcarvers and the local market.
 
-- **Why it made the list:** A 2025 trip report found it really interesting, and Expert Africa travellers rated it 90% positive from 10 reviews.
+- **Why it made the list:** Travellers on Expert Africa rated it 90% positive from 10 reviews, and a trip report posted in December 2025 found it really interesting.
 - **May and June:** No May or June information found for this walk. The long rains often last into May.
 - **Price:** About €17 per person, from a tour company's 2025 listing
 - **Sure of:** About 2 to 3 hours; Banana farm, woodcarver and street market described in a trip report posted December 2025; A September 2026 article says village walks are offered by a community tourism initiative
@@ -282,4 +283,4 @@ A site near Lake Natron with hundreds of ancient human footprints preserved in h
 
 ## Still to do
 
-- Nothing required. If reopened: a second source for the Mto wa Mbu village walk, and gluten handling in Karatu kitchens (ask them directly).
+- Before booking, ask Karatu kitchens how they handle gluten, and ask the walk operator about May conditions

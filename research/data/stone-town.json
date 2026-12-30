@@ -126,7 +126,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "One gluten-free travel guide says it has several gluten-free options. Lonely Planet says it serves fresh naan, so expect wheat flour on the premises. Nothing found on cross-contact. Ask before ordering.",
+    "note": "A March 2026 gluten-free guide says it has a number of gluten-free options, and says nothing about labels or training. Lonely Planet was noted as listing fresh naan (not reopened in this check), so expect wheat flour on the premises. Ask before ordering.",
     "source": "https://globallysauced.com/gluten-free-zanzibar/"
    },
    "sure": [
@@ -159,7 +159,8 @@
      "date": "2026-03"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://lukmaanrestaurant.shop/"
   },
   {
    "name": "Beach House Zanzibar",
@@ -180,7 +181,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "A March 2026 gluten-free guide says choices are labelled and staff are trained on cross-contamination. TripAdvisor also tags it. This is not confirmed with the kitchen, and flour and fryers are not mentioned. Ask before ordering.",
+    "note": "A March 2026 gluten-free guide, which reports no visit of its own, says choices are labelled and staff are trained on cross-contamination. TripAdvisor also lists it under gluten-free options. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering.",
     "source": "https://globallysauced.com/gluten-free-zanzibar/"
    },
    "sure": [
@@ -262,7 +263,8 @@
     -6.162,
     39.187
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "http://www.6degreessouth.co.tz/"
   },
   {
    "name": "Taarab Restaurant",
@@ -325,7 +327,7 @@
    "mayJune": "A good choice for a wet day in part, though walking there is outdoors.",
    "price": "Not found",
    "hours": "Not found",
-   "rough": true,
+   "rough": false,
    "rating": {
     "score": 4.3,
     "count": 341,
@@ -351,11 +353,16 @@
      "url": "https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do",
      "shows": "what you see",
      "date": "2026"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Christ_Church,_Zanzibar",
+     "shows": "position of the cathedral",
+     "date": "2026"
     }
    ],
    "at": [
-    -6.163,
-    39.192
+    -6.1629,
+    39.1925
    ],
    "checked": "2026-12-30"
   },
@@ -457,7 +464,8 @@
      "date": "2026-05"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://www.emerson-on-hurumzi.com/"
   },
   {
    "name": "The Secret Garden at Emerson Spice",
@@ -482,7 +490,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "A March 2026 gluten-free guide says the menu is labelled, staff are trained on cross-contamination and dishes are changed on request. This is not confirmed with the kitchen, and flour and fryers are not mentioned. Ask before ordering.",
+    "note": "A March 2026 gluten-free guide, which reports no visit of its own, says the menu at \"The Secret Garden\" is labelled and staff are trained on cross-contamination. It does not name Emerson Spice. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering.",
     "source": "https://globallysauced.com/gluten-free-zanzibar/"
    },
    "sure": [
@@ -492,7 +500,8 @@
    "unsure": [
     "Dates of recent reviews",
     "Gluten handling rests on one guide",
-    "Price"
+    "Price",
+    "That the guide means this Secret Garden: it does not name Emerson Spice"
    ],
    "sources": [
     {
@@ -506,7 +515,8 @@
      "date": "2026-03"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://emersonzanzibar.com/emerson-spice-hotel-stone-town/"
   },
   {
    "name": "Zanzibar Coffee House",
@@ -551,7 +561,8 @@
      "date": "2026-11"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://www.utengule.com/zanzibar-coffee-house"
   },
   {
    "name": "Zanzibar Spice Tour & Cooking Class",
@@ -939,7 +950,8 @@
      "date": "2026-06"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "http://www.masazanzibar.com/"
   },
   {
    "name": "Harbour Indian Kitchen",
@@ -980,7 +992,8 @@
      "date": "2026-06"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://www.harbourkitchen.co.tz/"
   },
   {
    "name": "Abyssinian Maritim",
@@ -1029,7 +1042,8 @@
      "date": "2026-07"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://abyssinianmaritim1.wixsite.com/amer"
   },
   {
    "name": "Archipelago",
@@ -1112,7 +1126,8 @@
      "date": "2026-06"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://da-luigi-ristorante-pizzeria.mystrikingly.com/"
   },
   {
    "name": "Forodhani night market",
@@ -1127,10 +1142,10 @@
     "evening"
    ],
    "at": [
-    -6.1605,
-    39.1895
+    -6.160562,
+    39.188938
    ],
-   "rough": true,
+   "rough": false,
    "rating": {
     "score": 3.8,
     "count": 1934,
@@ -1138,7 +1153,7 @@
    },
    "gluten": {
     "level": "unsafe",
-    "note": "A gluten guide says shared fryers are the norm, batter is almost always wheat, pizza dough is wheat, and soup and marinades may contain wheat.",
+    "note": "A March 2026 gluten-free guide says the market fryers are shared, batter is almost always wheat, and Zanzibar pizza and urojo soup may contain wheat.",
     "source": "https://globallysauced.com/gluten-free-zanzibar/"
    },
    "caution": "Gluten: shared frying oil and wheat batter. Reviews report overcharging, one about US$100 for skewers, and pushy sellers. Ask prices first; watch bags.",
@@ -1165,6 +1180,11 @@
      "url": "https://globallysauced.com/gluten-free-zanzibar/",
      "shows": "gluten risks",
      "date": "2026-03"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/106173/",
+     "shows": "map code R5QQ+QHJ for the night food market",
+     "date": "2026"
     }
    ],
    "checked": "2026-12-30"
@@ -1220,7 +1240,7 @@
    "icon": "wildlife",
    "what": "Protected coral island with a guided day trip of snorkelling, walks and lunch.",
    "why": "Scores 4.8 from 79 Tripadvisor reviews, with a day visitor praising it in February 2026.",
-   "mayJune": "It shuts for part of the rains: sources differ between reopening in early and mid-June. Do not plan on May.",
+   "mayJune": "Closed from April for upkeep. Its own site says it usually reopens in early June; plan no May visit. June is windy, so snorkelling can suffer.",
    "price": "US$90 listed; a January 2026 visitor paid US$110 plus US$25 tax, plus taxi",
    "splurge": true,
    "at": [
@@ -1236,7 +1256,8 @@
    "caution": "Day places are limited, so ask early. Ask about gluten for the lunch.",
    "sure": [
     "Tripadvisor 4.8 (79), reviews up to August 2026",
-    "Day trip includes boat, lunch, snorkelling and walks"
+    "Day trip includes boat, lunch, snorkelling and walks",
+    "The island's own site says it closes in April and usually reopens at the start of June"
    ],
    "unsure": [
     "2027 reopening date and price",
@@ -1247,6 +1268,10 @@
      "url": "https://www.tripadvisor.com/Attraction_Review-g482884-d8788273-Reviews-Chumbe_Island_Coral_Park-Zanzibar_Island_Zanzibar_Archipelago.html",
      "shows": "score, day price and recent reviews",
      "date": "2026-08"
+    },
+    {
+     "url": "https://chumbeisland.com/best-time-to-visit-chumbe/",
+     "shows": "yearly closure, reopening and June wind"
     }
    ],
    "checked": "2026-12-30"
@@ -1276,7 +1301,7 @@
     "count": 1460,
     "where": "Google, shown on Wanderlog"
    },
-   "caution": "Boat: the sea can be choppy and no source read mentions life jackets, so ask for one before boarding and skip an overloaded boat. Tortoises: feed only the greens keepers give you; never sit on, lift or hold them, even if a guide suggests it for a photo. Watch your fingers.",
+   "caution": "Boat: the sea can be choppy and no source read mentions life jackets, so ask for one before boarding and skip an overloaded boat. Tortoises: feed only the greens keepers give you; never sit on, lift or hold them, even if a guide suggests it for a photo. Watch your fingers. It can be crowded around the tortoises.",
    "sure": [
     "Google 4.3 (1,460); Tripadvisor 3.9 (4,631) with reviews up to November 2026",
     "US$12 entry plus US$10 conservation fee per adult, checked December 2026",

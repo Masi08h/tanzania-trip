@@ -2,6 +2,21 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:35 PM · **Map positions** · Finished: three pins made exact, 120 still approximate. Most listings give only a street, so those stay approximate
+- Wed 30 Dec, 5:35 PM · **Map positions** · Fixed one map pin in Paje. Its listing gives a map code
+- Wed 30 Dec, 5:35 PM · **Map positions** · Fixed two map pins in Stone Town. Directions can now go to the exact spot
+- Wed 30 Dec, 5:35 PM · **Gluten sources** · Checked beach gluten tags. The listed places do appear on the filtered pages
+- Wed 30 Dec, 5:35 PM · **Gluten sources** · Matched Stone Town gluten notes to the guide. Some notes said more than the guide does
+- Wed 30 Dec, 5:35 PM · **Gluten sources** · Checked Arusha gluten tags and George's Tavern. Each note should match the page it links to
+- Wed 30 Dec, 5:35 PM · **Fact checking** · Finished: 8 popular places checked, several corrected. The web call limit is used up, so the rest of the list is unchecked
+- Wed 30 Dec, 5:35 PM · **Places** · Wrote orders to bring back seven near misses. Sights visitors come for now pass the new, fairer bar
+- Wed 30 Dec, 5:35 PM · **Places** · Checked the village walk entry and tidied its notes. The trip report gives no year for the visit
+- Wed 30 Dec, 5:34 PM · **Website finder** · Added restaurant websites. Shown on the listing pages in sources
+- Wed 30 Dec, 5:34 PM · **Fact checking** · Added park fees and checked balloon seasons. Fees were missing, and the balloon operator says where it flies in May
+- Wed 30 Dec, 5:34 PM · **Fact checking** · Corrected The Rock reviews and added sea trip fees. The Rock has thousands of reviews, and Mnemba charges an area fee
+- Wed 30 Dec, 5:34 PM · **Fact checking** · Checked when Chumbe Island reopens. Its own site gives early June and warns that June is windy
+- Wed 30 Dec, 5:34 PM · **Fact checking** · Comparing prices and May-June claims with new sources. Sea trips and park fees matter most for the family's budget and dates
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Added a crowding warning for Prison Island. Recent reviews mention crowds near the tortoises
 - Wed 30 Dec, 5:34 PM · **Coordinator** · Gave sights a slightly easier bar than restaurants. There is only one Prison Island or Naabi Hill, but always another restaurant
 - Wed 30 Dec, 5:34 PM · **Stone Town** · Finished the islands off Stone Town. Prison Island is settled; one Chumbe date is left for next time
 - Wed 30 Dec, 5:34 PM · **Stone Town** · Checking when Chumbe Island reopens for 2027. It shuts in the rains, which decides whether a May or June visit works

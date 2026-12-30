@@ -19,6 +19,7 @@ Ethiopian restaurant on Ursino Street serving injera, tibs, vegetable dishes and
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Two reviewers in early 2022 said the injera was made with rice, not teff. That is old and says nothing about wheat or cross-contact. Ask what flour is used that day. [Source](https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide
 - **Not sure of:** Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found; Whether the injera is pure teff, rice or mixed with wheat today; Sources give the street number as 17 or 35 Ursino Street; TripAdvisor shows it closed on Tuesdays
+- **Website:** http://www.addisindar.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options), [tripadvisor.com](https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html) (injera comments, gluten-free options, recent reviews, 2025-10)
 - **Checked:** 2026-12-30
 
@@ -34,6 +35,7 @@ Cafe-restaurant at the Sea Cliff Hotel on Toure Drive in Masaki, with a broad me
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide
 - **Not sure of:** Prices; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
+- **Website:** http://karambezicafe.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
 - **Checked:** 2026-12-30
 
@@ -49,6 +51,7 @@ Seafood restaurant by the water at the Slipway.
 - **Gluten:** Nothing found
 - **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide
 - **Not sure of:** Prices; Pin is the Slipway; Gluten-free options and kitchen handling: nothing found
+- **Website:** https://www.hotelslipway.com/waterfront/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants)
 - **Checked:** 2026-12-30
 
@@ -64,6 +67,7 @@ Cafe and bakery on Haile Selassie Road, Masaki, serving breakfast and light meal
 - **Gluten:** **Not safe**. TripAdvisor tags it for gluten-free options, but that is only a tag. It is a bakery, so expect wheat flour in the same space. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
+- **Website:** https://epidor.co.tz/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, bakery, not marked closed, 2026-07), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
 - **Checked:** 2026-12-30
 
@@ -78,6 +82,7 @@ Indian and Chinese restaurant on Samora Avenue in the city centre.
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
+- **Website:** http://www.grand.co.tz/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
 - **Checked:** 2026-12-30
 
@@ -120,6 +125,7 @@ Indian restaurant on Zambia Road serving vegetarian and meat thalis.
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
+- **Website:** http://www.305karafuu.co.tz/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
 - **Checked:** 2026-12-30
 
@@ -135,6 +141,7 @@ Seafood restaurant by the sea on Msasani Bay with a South African style menu, su
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide; One list names it as Dar Fish Market (Cape Town Fish Market), so they are one place
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
+- **Website:** http://www.ctfm.co.tz/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide naming it), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
 - **Checked:** 2026-12-30
 
@@ -149,6 +156,7 @@ Hotel restaurant on Tuari Road with Mediterranean food in a Swahili coast settin
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026
 - **Not sure of:** Prices and hours; Whether it is right on the water; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
+- **Website:** http://www.mediterraneotanzania.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
 - **Checked:** 2026-12-30
 

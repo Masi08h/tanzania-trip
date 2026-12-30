@@ -72,7 +72,7 @@
    "gluten": {
     "level": "food",
     "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html"
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
     "TripAdvisor tags it for gluten-free options (a tag only)",
@@ -128,7 +128,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "A Wanderlog listing reports gluten-free options, including rice-flour pizza, and one 2024 visitor who was catered for. An old report, not traced again, put flour near where that pizza was made. None of this shows the kitchen avoids cross-contact. Ask before ordering.",
+    "note": "An undated Wanderlog listing mentions gluten-free pizza made from rice flour, and TripAdvisor lists it under gluten-free options. An older report of flour near where that pizza is made has not been traced. Neither page says how the kitchen avoids cross-contact. Ask before ordering.",
     "source": "https://wanderlog.com/list/geoCategory/557572"
    },
    "caution": "If gluten matters, ask how and where the pizza is made: there is an older, untraced report of flour nearby.",
@@ -142,7 +142,8 @@
     "Opening time: one site says 10 am, another 11 am",
     "The old flour report",
     "A smaller vegetarian site rates it only 3 out of 5",
-    "The pin marks only Arusha town, not the restaurant"
+    "The pin marks only Arusha town, not the restaurant",
+    "The 2024 visitor account was not reopened in the gluten check"
    ],
    "sources": [
     {
@@ -171,7 +172,8 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "http://www.georges.co.tz/"
   },
   {
    "name": "Khan's Barbeque",
@@ -595,7 +597,8 @@
     "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "http://africafecoffee.com/"
   },
   {
    "name": "Jay's Kitchen",
@@ -645,7 +648,8 @@
     "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "https://www.jaystz.com/"
   },
   {
    "name": "Moshi Delight",
@@ -1260,7 +1264,8 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "http://rivertrees.com/"
   },
   {
    "name": "More Than A Drop",
@@ -1306,7 +1311,8 @@
      "date": "2026-12"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "http://bnb.morethanadrop.org/"
   },
   {
    "name": "Courage Cafe",
@@ -1654,7 +1660,8 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "website": "http://www.kitamucafe.com/"
   },
   {
    "name": "Via Via Cultural Cafe",

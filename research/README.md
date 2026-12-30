@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:34 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:35 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -16,13 +16,14 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
     - **Southern parks** (finished)
     - **Mafia, Pemba and Kilwa** (finished)
     - **The west** (finished)
+    - **Near misses** (working)
   - **Checks** (waiting)
-    - **Gluten sources** (working)
-    - **Map positions** (working)
-    - **Fact checking** (working)
+    - **Gluten sources** (finished)
+    - **Map positions** (finished)
+    - **Fact checking** (finished)
   - **Photos** (waiting)
     - **Photo finder** (working)
-    - **Website finder** (working)
+    - **Website finder** (finished)
   - **App** (working)
 
 ## What is happening now
@@ -43,6 +44,21 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Wed 30 Dec, 5:35 PM · **Map positions** · Finished: three pins made exact, 120 still approximate. Most listings give only a street, so those stay approximate
+- Wed 30 Dec, 5:35 PM · **Map positions** · Fixed one map pin in Paje. Its listing gives a map code
+- Wed 30 Dec, 5:35 PM · **Map positions** · Fixed two map pins in Stone Town. Directions can now go to the exact spot
+- Wed 30 Dec, 5:35 PM · **Gluten sources** · Checked beach gluten tags. The listed places do appear on the filtered pages
+- Wed 30 Dec, 5:35 PM · **Gluten sources** · Matched Stone Town gluten notes to the guide. Some notes said more than the guide does
+- Wed 30 Dec, 5:35 PM · **Gluten sources** · Checked Arusha gluten tags and George's Tavern. Each note should match the page it links to
+- Wed 30 Dec, 5:35 PM · **Fact checking** · Finished: 8 popular places checked, several corrected. The web call limit is used up, so the rest of the list is unchecked
+- Wed 30 Dec, 5:35 PM · **Places** · Wrote orders to bring back seven near misses. Sights visitors come for now pass the new, fairer bar
+- Wed 30 Dec, 5:35 PM · **Places** · Checked the village walk entry and tidied its notes. The trip report gives no year for the visit
+- Wed 30 Dec, 5:34 PM · **Website finder** · Added restaurant websites. Shown on the listing pages in sources
+- Wed 30 Dec, 5:34 PM · **Fact checking** · Added park fees and checked balloon seasons. Fees were missing, and the balloon operator says where it flies in May
+- Wed 30 Dec, 5:34 PM · **Fact checking** · Corrected The Rock reviews and added sea trip fees. The Rock has thousands of reviews, and Mnemba charges an area fee
+- Wed 30 Dec, 5:34 PM · **Fact checking** · Checked when Chumbe Island reopens. Its own site gives early June and warns that June is windy
+- Wed 30 Dec, 5:34 PM · **Fact checking** · Comparing prices and May-June claims with new sources. Sea trips and park fees matter most for the family's budget and dates
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Added a crowding warning for Prison Island. Recent reviews mention crowds near the tortoises
 - Wed 30 Dec, 5:34 PM · **Coordinator** · Gave sights a slightly easier bar than restaurants. There is only one Prison Island or Naabi Hill, but always another restaurant
 - Wed 30 Dec, 5:34 PM · **Stone Town** · Finished the islands off Stone Town. Prison Island is settled; one Chumbe date is left for next time
 - Wed 30 Dec, 5:34 PM · **Stone Town** · Checking when Chumbe Island reopens for 2027. It shuts in the rains, which decides whether a May or June visit works
@@ -68,21 +84,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:32 PM · **The west and Lake Victoria** · Closed the west
 - Wed 30 Dec, 5:32 PM · **Southern parks** · Moved the Iringa hotel restaurant back to still checking
 - Wed 30 Dec, 5:32 PM · **Stone Town** · Made one reason more specific
-- Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Tidied one reason
-- Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Made vague reasons on the beach pages specific
-- Wed 30 Dec, 5:32 PM · **Checks** · Fixed the gluten notes and wrote orders for three checkers. A listing tag is not proof. Next: check sources, map positions and May and June facts
-- Wed 30 Dec, 5:32 PM · **Photos** · Wrote orders for a photo finder and a website finder. Two workers are enough, since photos must be fetched one at a time
-- Wed 30 Dec, 5:32 PM · **Checks** · Made gluten notes say only what their source shows
-- Wed 30 Dec, 5:32 PM · **Photos** · Matching every place to free photo collections. So each of the saved places can get a preview picture
-- Wed 30 Dec, 5:31 PM · **App** · Reading the app's code for places, map pins and offline use. Six times more places are coming, so I need to know which parts that touches
-- Wed 30 Dec, 5:31 PM · **Checks** · Looking through all saved places for weak spots. Gluten notes, rough positions and one-source facts come first
-- Wed 30 Dec, 5:31 PM · **Places** · Reading all eight sections' saved places. Closing out the lists means checking every entry against the brief
-- Wed 30 Dec, 5:30 PM · **Coordinator** · Set up four managers: Places, Checks, Photos and App. Each one gives its workers their orders and checks what comes back, so I only decide direction
-- Wed 30 Dec, 5:30 PM · **Zanzibar's beaches** · Finished here. All six coasts are covered. The last round found the seaweed centre and no other new places
-- Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Closed out this round
-- Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Added the Kaole ruins and two well-scored places to eat in Bagamoyo
-- Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Added Kind Earth Eatery
-- Wed 30 Dec, 5:28 PM · **Stone Town** · Added the night market with a gluten warning, a sunset dhow and Chumbe Island
 
 Everything since the start is in the [full activity log](activity.md).
 

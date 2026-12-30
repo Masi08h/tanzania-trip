@@ -94,6 +94,7 @@ Italian restaurant in a former convent courtyard about 3 km from Iringa's centre
 - **Gluten:** Nothing found. No gluten-free information found. It is a pizza and pasta kitchen, so expect wheat flour in use. [Source](https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants)
 - **Sure of:** Reviewed within a few months of December 2026; Serves pizza, gnocchi, lasagne and salads
 - **Not sure of:** Whether any dish can be made without gluten; Current prices
+- **Website:** https://mamairinga.co.tz/
 - **Sources:** [restaurantguru.com](https://restaurantguru.com/Mama-Iringa-Iringa) (recent reviews, hours, position, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/208576/restaurants) (Google and TripAdvisor scores, 2026-10), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants) (setting and menu, undated)
 - **Checked:** 2026-12-30
 
