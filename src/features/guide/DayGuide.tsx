@@ -1,11 +1,11 @@
 import { useState, type ReactNode } from 'react';
 import { Icon } from '../../components/Icon';
 import { clock, localNow, onDay } from '../../lib/dates';
-import { isStay, suggestDay, type Gap, type GuideDay } from '../../lib/guide';
+import { suggestDay, type Gap, type GuideDay } from '../../lib/guide';
 import { startOf, type Entry } from '../../lib/slots';
 import { useTrip } from '../../state/TripContext';
-import { GlutenLabel } from '../gluten/GlutenLabel';
 import { useMe } from '../people/MeProvider';
+import { PlaceSummary } from './PlaceSummary';
 import { isAlone, useSuggest } from './useSuggest';
 
 interface DayGuideProps {
@@ -51,8 +51,7 @@ export function DayGuide({ day, picture, onOpen }: DayGuideProps) {
                   <span className="time">{clock(startOf(entry.slot, place)) || 'Any time'}</span>
                   <span className="entry-text">
                     <span className="entry-title">{place.name}</span>
-                    {(place.note || place.price) && <span className="sub">{[place.note, place.price].filter(Boolean).join(' ')}</span>}
-                    {place.kind === 'food' && !isStay(place) && <GlutenLabel place={place} />}
+                    <PlaceSummary place={place} stop={stop} />
                   </span>
                 </button>
                 {picks.length > 1 && <button className="btn swap" aria-label={`Swap ${place.name}`} onClick={() => setSwaps({ ...swaps, [entry.id]: (swaps[entry.id] ?? 0) + 1 })}><Icon name="swap" />Swap</button>}
