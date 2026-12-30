@@ -11,7 +11,33 @@
     "arusha"
    ],
    "state": "done",
-   "note": "Restaurants and live music covered; no coffee farm met the bar"
+   "note": "Restaurants and live music covered; no coffee farm met the bar",
+   "about": "A large, busy city and the main base for northern safaris, where people stop for its food, markets and museums.",
+   "tips": [
+    "Greet people before you ask for anything: a handshake and \"habari\" go down well.",
+    "The city is spread out, so plan on a taxi, tuk-tuk or motorbike taxi between places, and do not walk after dark."
+   ],
+   "sources": [
+    {
+     "url": "https://wearetanzania.nuxt.dev/plan/safety-practical-info/moshi-vs-arusha-tanzania-base",
+     "shows": "city size, safari base, getting around"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "museums and market",
+     "date": "2025-06"
+    },
+    {
+     "url": "https://www.milehacker.com/travel/tanzania/arusha/arusha-travel-tips-money-safety-culture/",
+     "shows": "greeting customs",
+     "date": "2026"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "avoid walking outside after dark",
+     "date": "2026-10-30"
+    }
+   ]
   },
   {
    "name": "Arusha National Park",
@@ -21,7 +47,28 @@
     "meru"
    ],
    "state": "done",
-   "note": "Walk and canoeing listed; May canoeing and fees unconfirmed"
+   "note": "Walk and canoeing listed; May canoeing and fees unconfirmed",
+   "about": "A park near Arusha where you can walk with a ranger and canoe, with giraffe, zebra and buffalo to see.",
+   "tips": [
+    "Park fees rise on 16 May: on the official 2023/24 list, with VAT added, an adult pays US$59 instead of US$53.10."
+   ],
+   "sources": [
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "walking with a ranger and wildlife",
+     "date": "2025-06"
+    },
+    {
+     "url": "https://kilimania.co.tz/arusha-national-park-day-trip-guide/",
+     "shows": "canoeing and ranger",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees and low season to 15 May, before VAT",
+     "date": "2023-07"
+    }
+   ]
   },
   {
    "name": "Moshi",
@@ -29,7 +76,23 @@
     "moshi"
    ],
    "state": "done",
-   "note": "Restaurants well covered; no market met the bar"
+   "note": "Restaurants well covered; no market met the bar",
+   "about": "A small, relaxed town near Kilimanjaro that people use as a base for the mountain and its foothills.",
+   "tips": [
+    "Look for Kilimanjaro on a clear morning. Cloud and rain make views less reliable in May, and the dry season starts in late June.",
+    "The town is easy to walk by day. After dark, take a taxi."
+   ],
+   "sources": [
+    {
+     "url": "https://wearetanzania.nuxt.dev/plan/safety-practical-info/moshi-vs-arusha-tanzania-base",
+     "shows": "town, mountain views, May and June, walkability"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "avoid walking outside after dark",
+     "date": "2026-10-30"
+    }
+   ]
   },
   {
    "name": "Kilimanjaro foothills",
@@ -41,7 +104,39 @@
     "chala"
    ],
    "state": "done",
-   "note": "Materuni, Mandara Hut and Ndoro waterfall listed; no score found for the Chagga caves"
+   "note": "Materuni, Mandara Hut and Ndoro waterfall listed; no score found for the Chagga caves",
+   "about": "The green lower slopes of the mountain, where people go on day walks to waterfalls, coffee farms and the first hut on the Marangu route.",
+   "tips": [
+    "Paths get slippery and muddy after rain, so wear hiking boots, especially in May.",
+    "Ask before you photograph anyone."
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania",
+     "shows": "waterfall and coffee day",
+     "date": "2024-04"
+    },
+    {
+     "url": "https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/",
+     "shows": "day walk to Mandara Hut",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://kilimania.co.tz/waterfalls-near-moshi/",
+     "shows": "walks and rain conditions",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317084-d19449068-Reviews-Materuni_Coffee_Waterfalls_Trail-Moshi_Kilimanjaro_Region.html",
+     "shows": "mud on the path, May 2026 reviews",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "ask permission before photographing people",
+     "date": "2026-10-30"
+    }
+   ]
   }
  ],
  "places": [

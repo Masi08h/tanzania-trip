@@ -2,6 +2,9 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:43 PM · **Photo finder** · Listing free photo categories on Wikimedia Commons. Parks, Stone Town and beaches first
+- Wed 30 Dec, 5:41 PM · **Area introductions** · Finished nine area introductions. Each tip has a source behind it
+- Wed 30 Dec, 5:41 PM · **Area introductions** · Added area introductions. Visitors need them on arrival
 - Wed 30 Dec, 5:41 PM · **Checks** · Finished the last review of the saved places. May closures now lead their line, and notes about who is travelling are gone
 - Wed 30 Dec, 5:41 PM · **Checks** · Reworded one gluten caution. Keep cautions about the kitchen, not about anyone
 - Wed 30 Dec, 5:41 PM · **Checks** · Made one price line clearer. It mixed a missing entry fee with a tour price

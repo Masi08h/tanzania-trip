@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:41 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:43 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -17,7 +17,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
     - **Mafia, Pemba and Kilwa** (finished)
     - **The west** (finished)
     - **Near misses** (finished)
-    - **Area introductions** (working)
+    - **Area introductions** (finished)
   - **Checks** (finished)
     - **Gluten sources** (finished)
     - **Map positions** (finished)
@@ -47,6 +47,9 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Wed 30 Dec, 5:43 PM · **Photo finder** · Listing free photo categories on Wikimedia Commons. Parks, Stone Town and beaches first
+- Wed 30 Dec, 5:41 PM · **Area introductions** · Finished nine area introductions. Each tip has a source behind it
+- Wed 30 Dec, 5:41 PM · **Area introductions** · Added area introductions. Visitors need them on arrival
 - Wed 30 Dec, 5:41 PM · **Checks** · Finished the last review of the saved places. May closures now lead their line, and notes about who is travelling are gone
 - Wed 30 Dec, 5:41 PM · **Checks** · Reworded one gluten caution. Keep cautions about the kitchen, not about anyone
 - Wed 30 Dec, 5:41 PM · **Checks** · Made one price line clearer. It mixed a missing entry fee with a tour price
@@ -84,9 +87,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:36 PM · **Checks** · Spot-checking what the three checkers changed. Every change should match what its source can show
 - Wed 30 Dec, 5:36 PM · **Photos** · Removed one unconfirmed website. The site would not open for checking, so it may show the wrong place
 - Wed 30 Dec, 5:36 PM · **Coordinator** · Kept George's Tavern marked not safe for gluten. An earlier check found a report of flour beside its gluten-free pizza, and nothing since then clears it
-- Wed 30 Dec, 5:35 PM · **Near misses** · Rechecking seven places that nearly made the list. The bar for things to do is now 4.0 from 50 reviews
-- Wed 30 Dec, 5:35 PM · **Map positions** · Finished: three pins made exact, 120 still approximate. Most listings give only a street, so those stay approximate
-- Wed 30 Dec, 5:35 PM · **Map positions** · Fixed one map pin in Paje. Its listing gives a map code
 
 Everything since the start is in the [full activity log](activity.md).
 

@@ -34,7 +34,7 @@ COORDINATOR = 'coordinator'
 # Short enough to read at a glance on the live page.
 LONGEST = {'what': 80, 'why': 130}
 # This folder is public, so nothing in it may be about the people going.
-PRIVATE = re.compile(r"\b(our|the) family\b|\bfamily's\b|\bfamily member", re.I)
+PRIVATE = re.compile(r"\b(our|the) family\b|\bfamily's\b|\bfamily member|\b(one|a) (traveller|person|of us)\b[^.]*\b(sick|gluten|celiac|allerg)", re.I)
 ORDER = ['arusha-kilimanjaro', 'northern-parks', 'stone-town', 'zanzibar-beaches', 'dar-coast', 'southern-parks', 'islands-south', 'west-lake-victoria']
 STATES = {'waiting': 'Waiting', 'working': '**Working**', 'checking': 'Being checked', 'finished': 'Finished', 'stopped': 'Stopped'}
 KINDS = {'food': 'Places to eat', 'todo': 'Things to do'}

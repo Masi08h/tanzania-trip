@@ -47,7 +47,33 @@
     "nakupenda"
    ],
    "state": "done",
-   "note": "Prison Island, Nakupenda and Chumbe are covered. Chumbe's 2027 reopening date is still unconfirmed."
+   "note": "Prison Island, Nakupenda and Chumbe are covered. Chumbe's 2027 reopening date is still unconfirmed.",
+   "about": "Small islands and a sandbank a boat ride from town, visited for giant tortoises, snorkelling and beach time.",
+   "tips": [
+    "The Nakupenda sandbank shows only at low tide, so have your boat trip timed to the tide.",
+    "Chumbe Island closes from April and usually reopens in early June, so do not plan it for May."
+   ],
+   "sources": [
+    {
+     "url": "https://pongwe.com/prison-island-changuu/",
+     "shows": "boat trip and tortoises",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://traveltheworldpages.com/?p=3547",
+     "shows": "Nakupenda trips and tide",
+     "date": "2026-03"
+    },
+    {
+     "url": "https://chumbeisland.com/best-time-to-visit-chumbe/",
+     "shows": "yearly closure and reopening"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g482884-d8788273-Reviews-Chumbe_Island_Coral_Park-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "shows": "snorkelling day trip",
+     "date": "2026-08"
+    }
+   ]
   },
   {
    "name": "Central Zanzibar",
@@ -57,7 +83,29 @@
     "kizimbani"
    ],
    "state": "done",
-   "note": "Forest, spice farm and palace ruins are covered. Mangapwani and Kidichi are minor and unproven."
+   "note": "Forest, spice farm and palace ruins are covered. Mangapwani and Kidichi are minor and unproven.",
+   "about": "The inland middle of the island, where people come to see monkeys in Jozani forest and to tour spice farms.",
+   "tips": [
+    "Dress modestly away from the beach resorts: women should cover their shoulders and not wear shorts.",
+    "Reach Jozani before 9 am to beat the crowds, and stay at least 3 m from the monkeys."
+   ],
+   "sources": [
+    {
+     "url": "https://altezzatravel.com/articles/jozani-forest-zanzibar",
+     "shows": "Jozani forest, crowd times and monkey distance",
+     "date": "2026-05"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-zanzibar/",
+     "shows": "spice farm visits",
+     "date": "2025-05"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "dress advice for Zanzibar",
+     "date": "2026-10-30"
+    }
+   ]
   }
  ],
  "places": [

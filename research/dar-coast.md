@@ -4,6 +4,13 @@ Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains. Bac
 
 ## Dar es Salaam
 
+Tanzania's biggest city, hot and busy, with markets, historic buildings, museums and boat trips to island beaches.
+
+- Use a ride app or a well-known cab firm and check the number plate. Never hail a taxi on the street or share one with a stranger.
+- Do not walk after dark. By day, walk facing traffic and carry no bag strapped across your body, because thieves snatch bags from passing vehicles.
+
+Sources: [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (what the city offers), [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (museums and markets, 2026), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (taxi, walking and bag-snatching advice, 2026-10-30)
+
 *Done. Gluten notes updated from TripAdvisor's list. Kitchen handling is still unknown everywhere.*
 
 ### Places to eat
@@ -297,6 +304,13 @@ Rooftop bar at the Hyatt Regency on Kivukoni Road, with live music and a harbour
 - **Checked:** 2026-12-30
 
 ## Bagamoyo
+
+An old Swahili town on the coast, visited for its history as the end of the slave and ivory caravan route and for the Kaole ruins.
+
+- For the ruins, about 6 km out, take a bajaji (tuk-tuk) or motorbike taxi and agree the price first.
+- Long rains run to May and can turn the track to the ruins muddy, with more mosquitoes by the mangroves.
+
+Sources: [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/) (history and sights), [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-kaole-ruins/) (transport to the ruins and rainy season, 2026-12)
 
 *Done. Kaole and two places to eat added.*
 

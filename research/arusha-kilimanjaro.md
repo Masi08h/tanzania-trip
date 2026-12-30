@@ -4,6 +4,13 @@ Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro. Back to
 
 ## Arusha
 
+A large, busy city and the main base for northern safaris, where people stop for its food, markets and museums.
+
+- Greet people before you ask for anything: a handshake and "habari" go down well.
+- The city is spread out, so plan on a taxi, tuk-tuk or motorbike taxi between places, and do not walk after dark.
+
+Sources: [wearetanzania.nuxt.dev](https://wearetanzania.nuxt.dev/plan/safety-practical-info/moshi-vs-arusha-tanzania-base) (city size, safari base, getting around), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (museums and market, 2025-06), [milehacker.com](https://www.milehacker.com/travel/tanzania/arusha/arusha-travel-tips-money-safety-culture/) (greeting customs, 2026), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (avoid walking outside after dark, 2026-10-30)
+
 *Done. Restaurants and live music covered; no coffee farm met the bar*
 
 ### Places to eat
@@ -329,6 +336,12 @@ Village walk with Meru guides, coffee made from bean to cup, a hike to Songota w
 
 ## Arusha National Park
 
+A park near Arusha where you can walk with a ranger and canoe, with giraffe, zebra and buffalo to see.
+
+- Park fees rise on 16 May: on the official 2023/24 list, with VAT added, an adult pays US$59 instead of US$53.10.
+
+Sources: [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (walking with a ranger and wildlife, 2025-06), [kilimania.co.tz](https://kilimania.co.tz/arusha-national-park-day-trip-guide/) (canoeing and ranger, 2026), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees and low season to 15 May, before VAT, 2023-07)
+
 *Done. Walk and canoeing listed; May canoeing and fees unconfirmed*
 
 ### Things to do
@@ -348,6 +361,13 @@ Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or 
 - **Checked:** 2026-12-30
 
 ## Moshi
+
+A small, relaxed town near Kilimanjaro that people use as a base for the mountain and its foothills.
+
+- Look for Kilimanjaro on a clear morning. Cloud and rain make views less reliable in May, and the dry season starts in late June.
+- The town is easy to walk by day. After dark, take a taxi.
+
+Sources: [wearetanzania.nuxt.dev](https://wearetanzania.nuxt.dev/plan/safety-practical-info/moshi-vs-arusha-tanzania-base) (town, mountain views, May and June, walkability), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (avoid walking outside after dark, 2026-10-30)
 
 *Done. Restaurants well covered; no market met the bar*
 
@@ -513,6 +533,13 @@ Deep crater lake on the Kenya border, for rim walks and views.
 - **Checked:** 2026-12-30
 
 ## Kilimanjaro foothills
+
+The green lower slopes of the mountain, where people go on day walks to waterfalls, coffee farms and the first hut on the Marangu route.
+
+- Paths get slippery and muddy after rain, so wear hiking boots, especially in May.
+- Ask before you photograph anyone.
+
+Sources: [safaribookings.com](https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania) (waterfall and coffee day, 2024-04), [kilimania.co.tz](https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/) (day walk to Mandara Hut, 2026-10), [kilimania.co.tz](https://kilimania.co.tz/waterfalls-near-moshi/) (walks and rain conditions, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g317084-d19449068-Reviews-Materuni_Coffee_Waterfalls_Trail-Moshi_Kilimanjaro_Region.html) (mud on the path, May 2026 reviews, 2026-07), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (ask permission before photographing people, 2026-10-30)
 
 *Done. Materuni, Mandara Hut and Ndoro waterfall listed; no score found for the Chagga caves*
 

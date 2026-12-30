@@ -163,6 +163,12 @@ Stone Age tool finds and tall eroded earth pillars about 22 km south of Iringa, 
 
 ## Southern highlands
 
+Cool hill country around Mbeya and Tukuyu, far from the usual routes, visited for tea country, hikes, markets and crater lakes.
+
+- Pack a warm layer: mornings and nights turn cool in May and June.
+
+Sources: [traveldojo.com](https://www.traveldojo.com/mbeya/) (what the area offers and May and June temperatures, 2026), [weather-and-climate.com](https://weather-and-climate.com/mbeya-tz-June-averages) (June temperatures), [en.wikipedia.org](https://en.wikipedia.org/wiki/Lake_Ngozi) (crater lake near Tukuyu, 2026)
+
 *Done. Far from the usual routes; Matema still lacks a score and safety facts*
 
 ### Places to eat

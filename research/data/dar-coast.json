@@ -12,7 +12,28 @@
     "kigamboni"
    ],
    "state": "done",
-   "note": "Gluten notes updated from TripAdvisor's list. Kitchen handling is still unknown everywhere."
+   "note": "Gluten notes updated from TripAdvisor's list. Kitchen handling is still unknown everywhere.",
+   "about": "Tanzania's biggest city, hot and busy, with markets, historic buildings, museums and boat trips to island beaches.",
+   "tips": [
+    "Use a ride app or a well-known cab firm and check the number plate. Never hail a taxi on the street or share one with a stranger.",
+    "Do not walk after dark. By day, walk facing traffic and carry no bag strapped across your body, because thieves snatch bags from passing vehicles."
+   ],
+   "sources": [
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "what the city offers"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "museums and markets",
+     "date": "2026"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "taxi, walking and bag-snatching advice",
+     "date": "2026-10-30"
+    }
+   ]
   },
   {
    "name": "Bagamoyo",
@@ -20,7 +41,23 @@
     "bagamoyo"
    ],
    "state": "done",
-   "note": "Kaole and two places to eat added."
+   "note": "Kaole and two places to eat added.",
+   "about": "An old Swahili town on the coast, visited for its history as the end of the slave and ivory caravan route and for the Kaole ruins.",
+   "tips": [
+    "For the ruins, about 6 km out, take a bajaji (tuk-tuk) or motorbike taxi and agree the price first.",
+    "Long rains run to May and can turn the track to the ruins muddy, with more mosquitoes by the mangroves."
+   ],
+   "sources": [
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/",
+     "shows": "history and sights"
+    },
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-kaole-ruins/",
+     "shows": "transport to the ruins and rainy season",
+     "date": "2026-12"
+    }
+   ]
   },
   {
    "name": "Saadani and Pangani",

@@ -334,6 +334,13 @@ Sunset sail on a wooden dhow from Stone Town. The Sultan Tours runs a private tr
 
 ## Islands off Stone Town
 
+Small islands and a sandbank a boat ride from town, visited for giant tortoises, snorkelling and beach time.
+
+- The Nakupenda sandbank shows only at low tide, so have your boat trip timed to the tide.
+- Chumbe Island closes from April and usually reopens in early June, so do not plan it for May.
+
+Sources: [pongwe.com](https://pongwe.com/prison-island-changuu/) (boat trip and tortoises, 2026-12), [traveltheworldpages.com](https://traveltheworldpages.com/?p=3547) (Nakupenda trips and tide, 2026-03), [chumbeisland.com](https://chumbeisland.com/best-time-to-visit-chumbe/) (yearly closure and reopening), [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g482884-d8788273-Reviews-Chumbe_Island_Coral_Park-Zanzibar_Island_Zanzibar_Archipelago.html) (snorkelling day trip, 2026-08)
+
 *Done. Prison Island, Nakupenda and Chumbe are covered. Chumbe's 2027 reopening date is still unconfirmed.*
 
 ### Things to do
@@ -382,6 +389,13 @@ Small island off Stone Town, reached by dhow in about half an hour, with old qua
 - **Checked:** 2026-12-30
 
 ## Central Zanzibar
+
+The inland middle of the island, where people come to see monkeys in Jozani forest and to tour spice farms.
+
+- Dress modestly away from the beach resorts: women should cover their shoulders and not wear shorts.
+- Reach Jozani before 9 am to beat the crowds, and stay at least 3 m from the monkeys.
+
+Sources: [altezzatravel.com](https://altezzatravel.com/articles/jozani-forest-zanzibar) (Jozani forest, crowd times and monkey distance, 2026-05), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-zanzibar/) (spice farm visits, 2025-05), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (dress advice for Zanzibar, 2026-10-30)
 
 *Done. Forest, spice farm and palace ruins are covered. Mangapwani and Kidichi are minor and unproven.*
 
