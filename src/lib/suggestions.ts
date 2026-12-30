@@ -58,7 +58,8 @@ export function howFar(stop: Stop | undefined, place: Suggestion | Idea): string
   if (!stop || km <= CLOSE || km === Infinity) return '';
   const research = researchOn(place);
   const area = research && areaOf.get(research);
-  return [area !== aboutPlace(stop) && area?.name, `about ${Math.round(km / 5) * 5} km away`].filter(Boolean).join(', ');
+  const away = `about ${Math.round(km / 5) * 5} km away`;
+  return area && area !== aboutPlace(stop) ? `${area.name}, ${away}` : away.replace('a', 'A');
 }
 
 /** Researched places for a destination that nobody has added yet. */

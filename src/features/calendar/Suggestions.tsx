@@ -2,8 +2,10 @@ import type { IdeaKind } from '../../data/types';
 import { addedIdeas, generalIdeasAt, isSaved, kindsFor, placesFor, stayIdea, type Place } from '../../lib/guide';
 import { stopOn } from '../../lib/itinerary';
 import { optionsOf, type Entry } from '../../lib/slots';
+import { keyOf } from '../../lib/suggestions';
 import { useTrip } from '../../state/TripContext';
 import { FilteredFood } from '../gluten/GlutenFilter';
+import { PlaceList } from '../guide/PlaceList';
 import { PlaceRow } from '../guide/PlaceRow';
 import { useGuide } from '../guide/useGuide';
 
@@ -23,28 +25,26 @@ export function Suggestions({ entry, onChoose, onOpen }: SuggestionsProps) {
   const gaps = useGuide().flatMap((day) => day.gaps);
   const stop = stopOn(trip, entry.date);
   const picks = gaps.find((gap) => gap.entry.id === entry.id)?.picks ?? [];
-  /** Already the guide's idea for some other slot. */
-  const promised = new Set(gaps.filter((gap) => gap.entry.id !== entry.id).map((gap) => gap.picks[0]?.name));
   const taken = new Set(optionsOf(trip, entry.id).map(({ id }) => id));
   const added = addedIdeas(trip);
   const isNew = (place: Place) => !(isSaved(place) && taken.has(place.id));
   const statusOf = (place: Place) => (isSaved(place) ? added.get(place.id) : undefined);
-  const spokenFor = (place: Place) => (statusOf(place) ? 2 : promised.has(place.name) ? 1 : 0);
-  const rank = (place: Place) => { const index = picks.findIndex((pick) => pick.name === place.name); return index < 0 ? picks.length : index; };
+  /** The guide's picks for this slot come first, then the rest, then what's already on the calendar. */
+  const order = new Map(picks.map((place, index) => [keyOf(place), index]));
+  const rank = (place: Place) => order.get(keyOf(place)) ?? (statusOf(place) ? Infinity : picks.length);
 
-  // The guide's picks, then places that aren't spoken for, then what's already on the calendar.
   const placesOf = (kind: IdeaKind) => (stop ? placesFor(trip, stop, { kind: kind === 'food' ? 'dinner' : 'activity', time: entry.slot.time }) : [])
     .filter(isNew)
-    .sort((a, b) => rank(a) - rank(b) || spokenFor(a) - spokenFor(b));
+    .sort((a, b) => (rank(a) === rank(b) ? 0 : rank(a) - rank(b)));
 
   const renderList = (places: Place[]) => (
-    <ul className="places">
-      {places.map((place) => (
-        <PlaceRow key={isSaved(place) ? place.id : place.name} place={place} status={statusOf(place)} onOpen={() => onOpen(place)}>
+    <PlaceList places={places}>
+      {(place, key) => (
+        <PlaceRow key={key} place={place} stop={stop} status={statusOf(place)} onOpen={() => onOpen(place)}>
           <button type="button" className="btn" aria-label={`Choose ${place.name}`} onClick={() => onChoose(place)}>Choose</button>
         </PlaceRow>
-      ))}
-    </ul>
+      )}
+    </PlaceList>
   );
 
   return (

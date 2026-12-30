@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { Idea } from '../../data/types';
+import { checkOf } from '../../lib/gluten';
 import { choose, hasBeen } from '../../lib/ideas';
 import { routeOf } from '../../lib/itinerary';
 import { useToast } from '../../state/ToastContext';
@@ -36,7 +37,7 @@ export function IdeaSheet({ ideaId, onClose, onShow, onPlace }: IdeaSheetProps) 
   if (ideas.isOpen) return <IdeaForm editor={{ ...ideas, close: onClose }} stops={routeOf(trip.stops)} />;
   if (planning) return <AddToDayForm place={idea} stop={stop} onClose={onClose} />;
 
-  if (checking) return <GlutenForm name={idea.name} current={idea.gluten} onClose={() => setChecking(false)} onSave={(gluten) => store.put('ideas', { ...idea, gluten })} />;
+  if (checking) return <GlutenForm name={idea.name} current={checkOf(idea)} onClose={() => setChecking(false)} onSave={(gluten) => store.put('ideas', { ...idea, gluten })} />;
 
   const openMap = () => { window.location.hash = `#map/${idea.id}`; };
   const been = hasBeen(trip, idea);

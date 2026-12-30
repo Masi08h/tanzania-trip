@@ -1,32 +1,30 @@
 import type { ReactNode } from 'react';
-import { Icon } from '../../components/Icon';
+import type { Stop } from '../../data/types';
 import type { Place } from '../../lib/guide';
-import { GlutenLabel } from '../gluten/GlutenLabel';
+import { PlaceSummary } from './PlaceSummary';
+import { PlaceThumb } from './PlacePicture';
 
 interface PlaceRowProps {
   place: Place;
+  /** Where we're staying, to say how far it is. */
+  stop?: Stop;
   /** Where it already is on the calendar. */
   status?: string;
   onOpen: () => void;
-  /** A button beside it. Without one, an arrow shows there's more. */
+  /** A button under its picture. */
   children?: ReactNode;
 }
 
 /** A place in a list: enough to choose by. Tapping it shows the rest. */
-export function PlaceRow({ place, status, onOpen, children }: PlaceRowProps) {
-  const { name, note, price, kind } = place;
+export function PlaceRow({ place, stop, status, onOpen, children }: PlaceRowProps) {
   return (
     <li>
-      <button className="place" onClick={onOpen}>
-        <span className="place-text">
-          <span className="idea-name">{name}</span>
-          {status && <span className="when">{status}</span>}
-          {(note || price) && <span className="sub">{[note, price].filter(Boolean).join(' ')}</span>}
-          {kind === 'food' && <GlutenLabel place={place} />}
-        </span>
-        {!children && <Icon name="right" />}
+      <button type="button" className="place" onClick={onOpen}>
+        <span className="idea-name">{place.name}</span>
+        {status && <span className="when">{status}</span>}
+        <PlaceSummary place={place} stop={stop} />
       </button>
-      {children}
+      <div className="place-side"><PlaceThumb place={place} />{children}</div>
     </li>
   );
 }

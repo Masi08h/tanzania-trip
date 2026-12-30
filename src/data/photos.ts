@@ -5,6 +5,7 @@ import stoneTownSmall from '../assets/photos/stone-town-small.webp';
 import sunrise from '../assets/photos/sunrise.webp';
 import sunriseSmall from '../assets/photos/sunrise-small.webp';
 import { matchPlace } from '../lib/matchPlace';
+import type { PlacePhoto } from './suggestions';
 
 export interface Photo {
   large: string;
@@ -45,12 +46,11 @@ export function photoForPlace(name = ''): Photo | undefined {
   return Object.values(photos).find((photo) => matchPlace(name, photo.places));
 }
 
-/**
- * The picture for a plan: its own if we have one, or one from the area.
- * For now there are only a few photos, so the area's stands in for most places.
- */
-export function pictureFor(title = '', stopName = ''): Photo {
-  const all: Photo[] = Object.values(photos);
-  const ofArea = all.filter((photo) => matchPlace(stopName, photo.places));
-  return photoForPlace(title) ?? ofArea.find((photo) => photo !== photoForPlace(stopName)) ?? ofArea[0] ?? photos.sunrise;
+/** A picture of the area, for a card without its own. Not the one that's already behind the page, if there's another. */
+export function pictureFor(stopName = ''): Photo {
+  const ofArea = Object.values<Photo>(photos).filter((photo) => matchPlace(stopName, photo.places));
+  return ofArea.find((photo) => photo !== photoForPlace(stopName)) ?? ofArea[0] ?? photos.sunrise;
 }
+
+/** The photos of researched places aren't part of the app itself. Each one loads when it's needed. */
+export const photoUrl = ({ file }: PlacePhoto) => `${import.meta.env.BASE_URL}places/${file}`;

@@ -1,5 +1,5 @@
 import { Screen } from '../../components/Screen';
-import { photoForPlace, photos, pictureFor } from '../../data/photos';
+import { photoForPlace, photos } from '../../data/photos';
 import { addDays, count, localNow } from '../../lib/dates';
 import { dayToPlan } from '../../lib/guide';
 import { startDay } from '../../lib/here';
@@ -11,6 +11,7 @@ import type { Trip } from '../../data/types';
 import { EntryRow } from '../calendar/EntryRow';
 import { AboutPlace } from '../guide/AboutPlace';
 import { DayGuide } from '../guide/DayGuide';
+import { PlacePicture } from '../guide/PlacePicture';
 import { useGuide } from '../guide/useGuide';
 import { useCalendar } from '../calendar/useCalendar';
 import { useVotesWaiting } from '../calendar/useVotesWaiting';
@@ -45,12 +46,11 @@ export function HomePage() {
   // Planning where we are comes before a plan further along the route.
   const isElsewhere = next && stopOn(trip, next.date)?.id !== stop?.id;
   const guideFirst = day && (!next || (isElsewhere && day.date <= next.date));
-  const picture = <img src={pictureFor('', stop?.name).large} alt="" />;
 
   return (
     <>
       <Screen title={stop?.name ?? 'Tanzania'} titleHref={stop && '#where'} photo={photoForPlace(stop?.name) ?? photos.sunrise} layout="split">
-        {guideFirst ? <DayGuide key={day.date} day={day} picture={picture} onOpen={calendar.openEntry} /> : <NextPlan entry={next} now={now} stop={next ? stopOn(trip, next.date) : stop} hasDates={Boolean(start)} onOpen={() => next && calendar.openEntry(next)} />}
+        {guideFirst ? <DayGuide key={day.date} day={day} picture={<PlacePicture stop={stop} />} onOpen={calendar.openEntry} /> : <NextPlan entry={next} now={now} stop={next ? stopOn(trip, next.date) : stop} hasDates={Boolean(start)} onOpen={() => next && calendar.openEntry(next)} />}
         <div className="panels">
           {waiting.length > 0 && (
             <button className="btn primary" onClick={() => asMe(() => calendar.openEntry(waiting[0]))}>{count(waiting.length, 'thing')} {waiting.length === 1 ? 'needs' : 'need'} your vote</button>
