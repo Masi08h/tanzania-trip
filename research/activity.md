@@ -2,6 +2,7 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:59 PM · **App** · Cards show a picture and the short facts, and details have the rest. Lists of up to 44 places stay quick to read: the best eight first, then the rest on request
 - Wed 30 Dec, 5:54 PM · **App** · The app now runs on all 172 places, and every test passes. Next come the cards, the details and the map, which were built for 27 places
 - Wed 30 Dec, 5:52 PM · **Photo finder** · Writing photo shortlists for the picker. A second worker now downloads and crops
 - Wed 30 Dec, 5:50 PM · **Coordinator** · Put version 1.8.0 of the app live. It was tested and waiting. The new places follow once the App team finishes
