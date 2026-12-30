@@ -22,6 +22,7 @@
   --r-tick: 7px;
 
   --hero: clamp(120px, 21vh, 220px);           /* height of the clear photo strip */
+  --photo: 90vh;                               /* height of the photo, before it flips */
   --gutter: max(16px, calc(50% - 284px));      /* side margin, keeps content 568px wide at most */
   --slow: 1.1s;                                /* changing page */
   --medium: .6s;                               /* opening, ticking, messages */

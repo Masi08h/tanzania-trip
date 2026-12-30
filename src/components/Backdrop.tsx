@@ -3,7 +3,18 @@ import type { Photo } from '../data/photos';
 
 const BackdropContext = createContext<(photo: Photo) => void>(() => {});
 
-/** Shows the page's photo behind everything. A new photo fades in over the last one. */
+/** The photo, then the same photo flipped, so it carries on smoothly to the bottom of the page. */
+function Scene({ photo, alt = '' }: { photo: Photo; alt?: string }) {
+  return (
+    <div className="scene">
+      <img src={photo.large} alt={alt} />
+      <img className="flipped" src={photo.large} alt="" />
+    </div>
+  );
+}
+
+/** Shows the page's photo behind everything, clear at the top and blurred under the glass.
+ *  A new photo fades in over the last one. */
 export function BackdropProvider({ children }: { children: ReactNode }) {
   const [shown, setShown] = useState<Photo[]>([]); // the last photo, then the current one
   const show = useCallback((photo: Photo) => {
@@ -13,9 +24,9 @@ export function BackdropProvider({ children }: { children: ReactNode }) {
   return (
     <BackdropContext value={show}>
       <div className="backdrop">
-        {shown.map((photo) => <img key={photo.large} className="photo" src={photo.large} alt={photo === shown.at(-1) ? photo.alt : ''} />)}
+        {shown.map((photo) => <Scene key={photo.large} photo={photo} alt={photo === shown.at(-1) ? photo.alt : ''} />)}
         <div className="sheet">
-          {shown.map((photo) => <img key={photo.large} className="photo-soft" src={photo.large} alt="" />)}
+          {shown.map((photo) => <Scene key={photo.large} photo={photo} />)}
         </div>
       </div>
       {children}
