@@ -16,6 +16,8 @@ export function localNow(now = new Date()) {
 export const addDays = (date: string, days: number) => new Date(toUtc(date) + days * DAY).toISOString().slice(0, 10);
 export const daysBetween = (from: string, to: string) => Math.round((toUtc(to) - toUtc(from)) / DAY);
 
+export const minutesOf = (time: string) => Number(time.slice(0, 2)) * 60 + Number(time.slice(3));
+
 /** '3 June' */
 export const shortDate = (date: string) => format(date, { day: 'numeric', month: 'long' });
 /** 'Friday 4 June' */
@@ -29,5 +31,14 @@ export function dateRange(from: string, to: string) {
   const sameMonth = from.slice(0, 7) === to.slice(0, 7);
   return `${sameMonth ? Number(from.slice(8)) : shortDate(from)} to ${shortDate(to)}`;
 }
+
+/** 'Today', 'Tomorrow' or 'Fri 4 June' */
+export const dayName = (date: string, today: string) => (date === today ? 'Today' : date === addDays(today, 1) ? 'Tomorrow' : mediumDate(date));
+
+/** Short enough for a row of days: 'Today' or 'Fri 4' */
+export const shortDayName = (date: string, today: string) => (date === today ? 'Today' : format(date, { weekday: 'short', day: 'numeric' }).replace(',', ''));
+
+/** True for a real 'YYYY-MM-DD' date. */
+export const isDate = (text: string) => /^\d{4}-\d{2}-\d{2}$/.test(text) && !Number.isNaN(toUtc(text));
 
 export const count = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;

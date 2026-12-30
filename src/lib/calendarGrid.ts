@@ -1,5 +1,5 @@
 import type { Trip } from '../data/types';
-import { addDays } from './dates';
+import { addDays, minutesOf } from './dates';
 import { groupDays } from './itinerary';
 
 /** 0 for Monday to 6 for Sunday. */
@@ -15,8 +15,6 @@ export function tripWeeks(trip: Trip): string[][] {
   }
   return weeks;
 }
-
-export const minutesOf = (time: string) => Number(time.slice(0, 2)) * 60 + Number(time.slice(3));
 
 /** Places things an hour long side by side when they overlap. */
 export function inLanes<T extends { time: string }>(events: T[]) {

@@ -1,5 +1,5 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { useState, type CSSProperties, type FormEvent } from 'react';
+import { useState, type FormEvent } from 'react';
 import { BackdropProvider, useBackdrop } from '../components/Backdrop';
 import { Card } from '../components/Card';
 import { photos } from '../data/photos';
@@ -16,7 +16,7 @@ const problems = {
 /** Signs in with a code sent by email. No password needed. */
 export function SignIn({ client }: { client: SupabaseClient }) {
   return (
-    <div className="app sign-in" style={{ '--accent': '#0b6e70' } as CSSProperties}>
+    <div className="app sign-in">
       <BackdropProvider><SignInForm client={client} /></BackdropProvider>
     </div>
   );

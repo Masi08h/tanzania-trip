@@ -16,7 +16,6 @@
 /* Picked, as opposed to a button that does the main thing, which is solid. */
 .btn.on, .btn.on:hover, .nav [aria-current='page'], .nav [aria-current='page']:hover { border-color: var(--accent); background: var(--picked); box-shadow: none; color: var(--on-picked); }
 .btn.icon { flex: none; width: 44px; padding: 0; }
-.btn.vote { flex: none; gap: 4px; min-width: 60px; padding: 0 10px; font-variant-numeric: tabular-nums; }
 .btn.wide { justify-content: space-between; width: 100%; text-align: left; overflow-wrap: anywhere; }
 
 .field {

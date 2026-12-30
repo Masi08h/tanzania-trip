@@ -76,7 +76,7 @@ export function AddToDayForm({ idea, stop, day, onClose }: AddToDayFormProps) {
           <button className="btn primary">Add to this day</button>
         </form>
       ) : (
-        <p>{stop ? `Set the dates for ${stop.name} on Plan first.` : "This place's destination was deleted."}</p>
+        <p>{stop ? `Set the dates for ${stop.name} first, under Week, then the whole trip.` : "This place's destination was deleted."}</p>
       )}
       <button className="btn quiet" onClick={onClose}>Cancel</button>
     </Dialog>

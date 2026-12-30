@@ -5,8 +5,8 @@ import { beenTo, plannedFor, rankedIdeas, voteSummary, type RankedIdea } from '.
 import { useTrip } from '../../state/TripContext';
 import { FilteredFood } from '../gluten/GlutenFilter';
 import { GlutenLabel } from '../gluten/GlutenLabel';
+import { Faces } from '../people/Faces';
 import { ideaKinds } from './ideaKinds';
-import { VoteButton } from './VoteButton';
 
 interface IdeaListProps {
   stop: Stop;
@@ -14,6 +14,7 @@ interface IdeaListProps {
   onOpen: (idea: Idea) => void;
 }
 
+/** A destination's places of one kind, most loved first, with the initials of whoever wants to go. */
 export function IdeaList({ stop, kind, onOpen }: IdeaListProps) {
   const trip = useTrip();
   const { label, empty } = ideaKinds.find((item) => item.value === kind)!;
@@ -25,15 +26,14 @@ export function IdeaList({ stop, kind, onOpen }: IdeaListProps) {
       {(idea) => {
         const planned = plannedFor(trip, idea.id);
         return (
-          <div className="idea">
-            <VoteButton idea={idea} />
-            <button className="idea-text" onClick={() => onOpen(idea)}>
+          <button className="idea" onClick={() => onOpen(idea)}>
+            <span className="idea-text">
               <span className="idea-name">{idea.name}</span>
-              <span className="sub">{voteSummary(idea)}</span>
               {kind === 'food' && <GlutenLabel place={idea} />}
-              {planned[0] && <span className="pill">{planned[0]}</span>}
-            </button>
-          </div>
+              {planned[0] && <span className="sub">Planned: {planned[0]}</span>}
+            </span>
+            <Faces people={[...idea.lovers, ...idea.happy]} label={voteSummary(idea)} />
+          </button>
         );
       }}
     </SlidingList>
@@ -41,12 +41,12 @@ export function IdeaList({ stop, kind, onOpen }: IdeaListProps) {
 
   return (
     <section aria-label={`${label} in ${stop.name}`}>
-      <h3>{label}</h3>
+      <h2 className="not-on-phone">{label}</h2>
       {!ideas.length && !been.length && <p className="sub">{empty}</p>}
       {kind === 'food' ? <FilteredFood places={ideas}>{renderList}</FilteredFood> : renderList(ideas)}
       {been.length > 0 && (
         <More label={`Visited (${been.length})`}>
-          {been.map((idea) => <button key={idea.id} className="idea-text" onClick={() => onOpen(idea)}>{idea.name}</button>)}
+          {been.map((idea) => <button key={idea.id} className="menu-row" onClick={() => onOpen(idea)}>{idea.name}</button>)}
         </More>
       )}
     </section>

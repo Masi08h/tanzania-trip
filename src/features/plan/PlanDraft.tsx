@@ -36,8 +36,8 @@ export function PlanDraft({ onClose }: { onClose: () => void }) {
 
   if (!rows.length) {
     return (
-      <Dialog title="Plan our days" onClose={onClose}>
-        <p>{leftOut.length ? 'There are no free days left for the places you voted for.' : "There's nothing to plan from yet. Vote on some things to do on Places, then try again."}</p>
+      <Dialog title="Fill the gaps" onClose={onClose}>
+        <p>{leftOut.length ? 'There are no free days left for the places you voted for.' : "There's nothing to plan from yet. Vote on some things to do first, then try again."}</p>
         <button className="btn primary" onClick={onClose}>OK</button>
       </Dialog>
     );

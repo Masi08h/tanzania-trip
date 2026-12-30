@@ -1,6 +1,6 @@
 # Tanzania Trip
 
-Our family's trip planner: a map of places to vote on and where everyone is, and the plan for each day. Works offline once opened.
+Our family's trip planner: what's coming up where you are, places to vote on, and a map of where everyone is. Works offline once opened.
 
 ## Run it
 
@@ -17,8 +17,8 @@ Pushing to `main` puts the new version live at <https://tanzania-trip.pages.dev>
 
 | Folder | What's in it |
 | --- | --- |
-| `src/app` | The app frame and the list of pages (`tabs.ts`) |
-| `src/features` | `places`, `plan`, `family` and `now` are the pages. `ideas`, `gluten`, `map` and `people` are the parts they use. The code calls a destination a `Stop` and a place an `Idea` |
+| `src/app` | The app frame and the list of pages (`pages.ts`) |
+| `src/features` | `home`, `vote` and `map` are the tabs. `plan` has the week and the whole trip, and `where` asks which place to show. `ideas`, `gluten`, `family` and `people` are the parts they use. The code calls a destination a `Stop` and a place an `Idea` |
 | `src/components` | Parts shared by the pages, such as the form dialog |
 | `src/state` | The trip itself: saving, changing and undoing |
 | `src/shared` | Signing in and keeping everyone's phones the same |
@@ -28,16 +28,18 @@ Pushing to `main` puts the new version live at <https://tanzania-trip.pages.dev>
 
 ## Common changes
 
-- **Add a page:** make a folder in `src/features`, then add it to `src/app/tabs.ts`.
+- **Add a page:** make a folder in `src/features`, then add it to `src/app/pages.ts`. Give it a `tab` name to make it a tab.
 - **Add a photo:** follow the note in `src/data/photos.ts`. Stops pick up a photo by name.
 - **Add researched suggestions:** add them to `src/data/suggestions.ts`.
 - **Put a new place on the map:** the app looks it up once, or people tap its spot on the map. For places we use often, add a position to `src/data/places.ts`.
 - **The plain map** (`outlineMap.json` and `towns.json` in `src/data`) comes from Natural Earth's public-domain data, simplified to about 1 km.
 - **How stops, plans and meals move together** when dates change is in `src/lib/moveRoute.ts`.
 - **What you can do with one idea** (details, add it to a day, mark it as visited) is in `src/features/ideas/IdeaSheet.tsx`, which any page can open.
-- **How "Plan our days" decides** is in `src/lib/planDays.ts`, with a test for each rule.
+- **How "Fill the gaps from our votes" decides** is in `src/lib/planDays.ts`, with a test for each rule.
 - **Gluten checks:** `src/lib/gluten.ts` has the levels. Research can only ever set `food` or `unsafe`. `kitchen` needs someone to ask about the fryer and prep area.
-- **Now** only shows from the day before the trip until it ends (`isShown` in `src/app/tabs.ts`).
+- **Which place the app shows** is decided in `src/lib/here.ts`. Someone picks it or uses their location, which stays on their phone. During the trip a choice lasts for the day, then the app follows our dates.
+- **Who's going:** everyone is, until they say they're not (`src/lib/coming.ts`).
+- **Directions** open Google Maps through a plain link (`src/lib/googleMaps.ts`). That's free and needs no key.
 - **Change who can see or edit what:** edit the rules in `supabase/schema.sql`, run `npm test`, then run the file in Supabase.
 
 ## What's kept on the phone

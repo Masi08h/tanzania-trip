@@ -16,7 +16,6 @@ import { GlutenLabel } from '../gluten/GlutenLabel';
 import { SuggestionRow } from '../ideas/SuggestionRow';
 import { useMe } from '../people/MeProvider';
 import { AddToCalendar } from './AddToCalendar';
-import { Coming } from './Coming';
 
 interface MealDialogProps {
   date: string;
@@ -79,7 +78,6 @@ export function MealDialog({ date, slot, onClose }: MealDialogProps) {
 
   return (
     <Dialog title={`${label}, ${longDate(date)}`} onClose={onClose}>
-      {event && <Coming eventId={id} />}
       <FilteredFood places={ideas}>{renderOptions}</FilteredFood>
       {!ideas.length && <p className="sub">{stop ? `No places to eat in ${stop.name} yet.` : 'No destination on this day.'}</p>}
       {stop && (

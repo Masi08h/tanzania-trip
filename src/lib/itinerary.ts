@@ -1,5 +1,5 @@
-import { addDays } from './dates';
-import type { Meal, MealSlot, Stop, Trip } from '../data/types';
+import { addDays, minutesOf } from './dates';
+import type { Idea, Meal, MealSlot, Stop, Trip } from '../data/types';
 
 export interface DayEvent {
   id: string;
@@ -68,6 +68,17 @@ export function eventsOn(trip: Trip, date: string): DayEvent[] {
   });
   const shown = stopOn(trip, date) ? meals : meals.filter((event) => event.meal);
   return [...planned, ...shown].sort((a, b) => byDate(a.time, b.time));
+}
+
+/** Something picked, rather than a meal slot still to fill. */
+export const isPicked = (event: DayEvent) => event.kind === 'plan' || event.meal !== undefined;
+
+/** What's left of a day. Things stay for an hour after they start, so directions don't vanish on the way. */
+export const stillToCome = (events: DayEvent[], time: string) => events.filter((event) => !event.time || minutesOf(event.time) + 60 >= minutesOf(time));
+
+/** Where it happens, for directions: the idea it came from, where we're staying, or whatever was typed. */
+export function placeOf({ ideas }: Trip, { ideaId, meal, title }: DayEvent, stop?: Stop): Pick<Idea, 'name' | 'lat' | 'lng'> {
+  return ideas.find((idea) => idea.id === ideaId) ?? (meal?.atStay ? stop : undefined) ?? { name: title };
 }
 
 /** One id per slot, so two people choosing at once fill the same slot. */

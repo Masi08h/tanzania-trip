@@ -4,8 +4,8 @@ import { useEffect, useRef } from 'react';
 import { positionOf } from '../../data/places';
 import outline from '../../data/outlineMap.json';
 import towns from '../../data/towns.json';
-import type { Idea, Stop } from '../../data/types';
-import { initial, type Whereabouts } from '../../lib/family';
+import type { Idea, Person, Stop } from '../../data/types';
+import { colourOf, initial, type Whereabouts } from '../../lib/family';
 
 const TANZANIA: L.LatLngBoundsExpression = [[-11.8, 29.3], [-0.9, 40.5]];
 /** How many map-widths to draw past each edge, so dragging never uncovers an empty area. */
@@ -34,6 +34,8 @@ interface TripMapProps {
   /** In route order. */
   stops: Stop[];
   everyone: Whereabouts[];
+  /** For each person's own colour. */
+  people: Person[];
   ideas?: Idea[];
   /** Set to move the map. A new object moves it again. */
   focus: MapFocus | null;
@@ -46,7 +48,7 @@ interface TripMapProps {
 }
 
 /** The route and everyone's pins. Without signal it falls back to a plain map kept in the app (Natural Earth, public domain). */
-export function TripMap({ stops, ideas = NO_IDEAS, everyone, focus, onTap, picking, spot, onOpenIdea }: TripMapProps) {
+export function TripMap({ stops, ideas = NO_IDEAS, everyone, people, focus, onTap, picking, spot, onOpenIdea }: TripMapProps) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map>(null);
   const hasStreets = useRef(false);
@@ -169,9 +171,9 @@ export function TripMap({ stops, ideas = NO_IDEAS, everyone, focus, onTap, picki
   useEffect(() => {
     const layer = peopleLayer.current!.clearLayers();
     everyone.forEach(({ person, share }) => {
-      if (share) L.marker([share.lat, share.lng], { icon: icon('pin', initial(person.name), person.name), interactive: false, keyboard: false, zIndexOffset: 1000 }).addTo(layer);
+      if (share) L.marker([share.lat, share.lng], { icon: icon('pin', initial(person.name), person.name, colourOf(people, person.id)), interactive: false, keyboard: false, zIndexOffset: 1000 }).addTo(layer);
     });
-  }, [everyone]);
+  }, [everyone, people]);
 
   useEffect(() => {
     if (!focus) return;
@@ -213,11 +215,12 @@ function tidyTowns(view: L.Map) {
 }
 
 /** A round marker with a name under it. Names are added as text, never as HTML. */
-function icon(className: string, letter: string, name: string) {
+function icon(className: string, letter: string, name: string, colour = '') {
   const html = document.createElement('div');
   const dot = document.createElement('span');
   dot.className = className;
   dot.textContent = letter;
+  if (colour) dot.style.setProperty('--colour', colour);
   const label = document.createElement('span');
   label.className = 'marker-name';
   label.textContent = name;

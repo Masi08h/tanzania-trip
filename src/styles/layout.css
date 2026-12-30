@@ -32,8 +32,14 @@ ol, ul { list-style: none; }
 
 /* Page: title on the photo, scrolling content, main button. */
 .screen { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px; padding-bottom: 10px; }
-.head { flex: none; display: flex; align-items: flex-end; box-sizing: border-box; height: var(--hero); padding: 0 var(--gutter) 14px; }
+.head { flex: none; display: flex; align-items: flex-end; gap: 4px; box-sizing: border-box; height: var(--hero); padding: 0 var(--gutter) 14px; }
 .title { color: #fff; font: 600 min(3rem, 14vw)/1.05 var(--title); letter-spacing: .04em; text-transform: uppercase; animation: rise var(--slow) var(--settle) both; }
+.title.long { font-size: min(2.25rem, 8.4vw); }
+.title a { display: flex; align-items: center; gap: 8px; min-height: 44px; color: inherit; text-decoration: none; }
+.title svg { width: 24px; height: 24px; }
+.title a:focus-visible, .head .back:focus-visible { outline-color: #fff; }
+.head .btn.back { margin: 0 0 2px -12px; color: #fff; }
+.head .back svg { width: 24px; height: 24px; }
 .scroll { flex: 1; min-height: 0; overflow: auto; padding: 12px var(--gutter) 20px; -webkit-mask-image: var(--ends); mask-image: var(--ends); --ends: linear-gradient(transparent, #000 12px calc(100% - 20px), transparent); }
 .panels { display: flex; flex-direction: column; gap: 12px; }
 .credit { width: fit-content; margin-top: 12px; padding: 6px 14px; color: var(--muted); font-size: .8125rem; }
@@ -43,7 +49,8 @@ ol, ul { list-style: none; }
   position: relative; flex: none; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px;
   width: calc(100% - 24px); max-width: 576px; margin: 0 auto calc(14px + env(safe-area-inset-bottom)); padding: 5px;
 }
-.nav .btn { border-radius: calc(var(--r-panel) - 6px); flex-direction: column; gap: 2px; min-height: 52px; padding: 4px 0; font-size: min(.75rem, 4.2vw); white-space: nowrap; }
+.nav .btn { border-radius: calc(var(--r-panel) - 6px); gap: 6px; min-height: 48px; padding: 4px 0; color: var(--text); font-weight: 600; white-space: nowrap; }
+.badge { min-width: 1.25rem; box-sizing: border-box; padding: 0 .3125rem; border-radius: .625rem; background: var(--accent); color: #fff; font: 600 .8125rem/1.25rem var(--ui); text-align: center; }
 
 /* Phone held sideways: a slim title, and the tabs share a row with the main button. */
 @media (max-height: 480px) {
@@ -62,21 +69,24 @@ ol, ul { list-style: none; }
 @media (min-width: 56em) and (min-height: 481px) {
   .app { --hero: clamp(170px, 26vh, 280px); --gutter: max(32px, calc(50% - 580px)); font-size: 1rem; }
   .title { font-size: 4rem; }
+  .title.long { font-size: 3.25rem; }
+  .head .btn.back { margin-bottom: 8px; }
+  .title svg { width: 32px; height: 32px; }
   .head { padding-bottom: 20px; }
   .screen { padding-bottom: 0; }
   .screen > .primary { position: absolute; right: var(--gutter); top: calc(var(--hero) - 78px); min-width: 200px; margin: 0; }
   .scroll { padding-top: 14px; padding-bottom: 24px; }
   .nav.glass { position: absolute; top: 20px; right: var(--gutter); width: auto; max-width: none; margin: 0; grid-auto-columns: auto; background: rgba(255, 255, 255, .84); }
-  .nav .btn { flex-direction: row; gap: 8px; min-height: 44px; padding: 0 16px; font-size: .9375rem; }
+  .nav .btn { min-height: 44px; padding: 0 20px; font-size: .9375rem; }
 
   .panels { display: grid; gap: 16px; align-items: start; }
+  .panels.narrow { max-width: 560px; }
   .panels.split { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
-  .panels.grid { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); align-items: stretch; }
   .panels > .full { grid-column: 1 / -1; }
   .card:not(.map-card) { padding: 24px; }
   .map-card { position: sticky; top: 0; }
-  .places-map { order: -1; }
   .screen .phone-only { display: none; }
+  .screen .idea-lists, .screen .week-days { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
   .screen .tools > .btn { flex: none; }
   .map { height: clamp(320px, calc(100vh - var(--hero) - 90px), 760px); }
 }

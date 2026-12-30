@@ -50,7 +50,7 @@ export function FilteredFood<T extends Pick<Idea, 'gluten'>>({ places, children 
           {confirmed.length ? children(confirmed) : <p className="sub">No kitchens confirmed yet. Open a place to record what they tell you.</p>}
           {askFirst.length > 0 && (
             <section className="ask-first">
-              <h4>Ask first</h4>
+              <h3>Ask first</h3>
               <p className="sub">These have gluten-free food, but nobody has asked about the fryer.</p>
               {children(askFirst)}
             </section>

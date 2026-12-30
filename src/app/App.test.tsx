@@ -1,7 +1,8 @@
-import { act, cleanup, render, screen, within } from '@testing-library/react';
+import { act, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, expect, test, vi } from 'vitest';
 import type { Idea } from '../data/types';
+import type { SavedPlace } from '../lib/here';
 import { createTripStore } from '../state/tripStore';
 import { TripProvider } from '../state/TripContext';
 import { App } from './App';
@@ -10,9 +11,12 @@ afterEach(() => void vi.useRealTimers());
 
 const idea: Idea = { id: 'i1', stopId: 's1', kind: 'food', name: 'Spice cafe', note: '', price: '', link: '', addedBy: '' };
 
-function open(page = 'places') {
+/** Opens a page as someone who has already said where they are. Pass null to be new. */
+function open(page = 'vote', stopId: string | null = 's1') {
   window.location.hash = `#${page}`;
   localStorage.clear();
+  const place: SavedPlace = { stopId: stopId ?? '', date: '2026-01-01', follow: false };
+  if (stopId) localStorage.setItem('tanzania-trip/place', JSON.stringify(place));
   const store = createTripStore({ storage: { load: () => null, save: () => {} } });
   render(<TripProvider store={store}><App /></TripProvider>);
   return { store, user: userEvent.setup() };
@@ -20,13 +24,33 @@ function open(page = 'places') {
 const button = (name: string) => screen.getByRole('button', { name });
 const type = (label: string, text: string) => userEvent.type(screen.getByLabelText(label), text);
 
-test('opens on Places and moves between pages', async () => {
-  open('');
-  expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Places');
-  await goTo('plan');
-  expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Plan');
-  expect(screen.getByRole('link', { name: 'Plan' }).getAttribute('aria-current')).toBe('page');
+test('asks where you are first, then opens on that place', async () => {
+  const { user } = open('', null);
+  expect(title()).toBe('Where are you?');
+  expect(screen.queryByRole('navigation')).toBeNull();
+  await user.click(button('Serengeti'));
+  await goTo('home');
+  expect(title()).toContain('Serengeti');
+  expect(button('Sun 30 May')).toBeTruthy();
+  await goTo('vote');
+  expect(title()).toMatch(/^Vote: Serengeti/);
+  expect(screen.getByRole('link', { name: 'Vote' }).getAttribute('aria-current')).toBe('page');
 });
+
+test('finds the place from the phone, and says so when it is far from all of them', async () => {
+  phoneLocation((ok) => ok({ coords: { latitude: -6.16, longitude: 39.19 } } as GeolocationPosition));
+  const { user, store } = open('', null);
+  await user.click(button('Use my location'));
+  await goTo('home');
+  expect(title()).toContain('Zanzibar');
+  expect(store.get().shares).toEqual([]);
+  phoneLocation((ok) => ok({ coords: { latitude: 53.5, longitude: -113.5 } } as GeolocationPosition));
+  await goTo('where');
+  await user.click(button('Use my location'));
+  expect(screen.getByText(/not near one of our stops yet/)).toBeTruthy();
+});
+
+const title = () => screen.getByRole('heading', { level: 1 }).textContent;
 
 async function goTo(page: string) {
   await act(async () => { window.location.hash = `#${page}`; window.dispatchEvent(new HashChangeEvent('hashchange')); });
@@ -44,7 +68,7 @@ test('asks for a name once, adds an idea, then undoes it', async () => {
   await user.click(button('Add place'));
   expect(screen.getByRole('alert').textContent).toBe('Type a name first.');
   await type('Name', 'Coffee tour');
-  await user.click(button('Things to do'));
+  await user.click(within(screen.getByRole('dialog')).getByRole('button', { name: 'Things to do' }));
   await user.click(button('Add place'));
   expect(store.get().ideas[0]).toMatchObject({ name: 'Coffee tour', kind: 'todo', stopId: 's1', addedBy: store.get().people[0].id });
   await user.click(button('Undo'));
@@ -54,18 +78,21 @@ test('asks for a name once, adds an idea, then undoes it', async () => {
 test('votes once per person, and taking a vote back works', async () => {
   const { user, store } = open();
   await act(async () => void store.put('ideas', idea));
-  await user.click(button('Love Spice cafe, 0 votes'));
+  await user.click(button('Vote on 1 place'));
   await sayWho(user, 'Ana');
-  expect(button('Love Spice cafe, 1 vote').getAttribute('aria-pressed')).toBe('true');
-  await goTo('family');
+  await user.click(button('Love it'));
+  await user.click(button('Done'));
+  expect(screen.getByRole('img', { name: 'Ana loves it.' }).textContent).toBe('A');
+  await goTo('map');
   await user.click(button('Change'));
   await type('Someone else', 'Ben');
   await user.click(button('Continue'));
-  await goTo('places');
-  await user.click(button('Love Spice cafe, 1 vote'));
+  await goTo('vote');
+  await user.click(screen.getByRole('button', { name: /^Spice cafe/ }));
+  await user.click(button('Love it'));
   expect(screen.getByText('Ana and Ben love it.')).toBeTruthy();
-  await user.click(button('Love Spice cafe, 2 votes'));
-  expect(button('Love Spice cafe, 1 vote').getAttribute('aria-pressed')).toBe('false');
+  await user.click(button('Love it'));
+  expect(screen.getByText('Ana loves it.')).toBeTruthy();
 });
 
 test('adds a thing to do to a day', async () => {
@@ -75,24 +102,24 @@ test('adds a thing to do to a day', async () => {
   await user.click(button('Add to the plan'));
   await user.click(button('Add to this day'));
   expect(store.get().dayPlans.at(-1)).toMatchObject({ title: 'Coffee tour', date: '2027-05-28', ideaId: 'i1' });
-  expect(screen.getByText('28 May')).toBeTruthy();
+  expect(screen.getByText('Planned: 28 May')).toBeTruthy();
 });
 
 test('chooses dinner from the food ideas, then clears it', async () => {
-  const { user, store } = open('plan');
+  const { user, store } = open('home');
   await act(async () => void store.put('ideas', idea));
   await user.click(button('Pick dinner for Fri 28 May'));
   await user.click(screen.getByRole('button', { name: /^Spice cafe/ }));
   await sayWho(user, 'Ana');
   expect(store.get().meals).toMatchObject([{ id: '2027-05-28:dinner', title: 'Spice cafe', ideaId: 'i1' }]);
-  expect(screen.getByText('Picked by Ana')).toBeTruthy();
-  await user.click(button('Change dinner for Fri 28 May'));
+  await user.click(button('Spice cafe'));
+  await user.click(button('Change or remove'));
   await user.click(button('Clear dinner'));
   expect(button('Pick dinner for Fri 28 May')).toBeTruthy();
 });
 
 test('removes the sample but keeps what we added or changed', async () => {
-  const { user, store } = open('plan');
+  const { user, store } = open('trip');
   store.put('ideas', idea);
   store.put('stops', { ...store.get().stops[0], leave: '2027-05-31' });
   await user.click(await screen.findByRole('button', { name: 'Remove the sample' }));
@@ -102,7 +129,7 @@ test('removes the sample but keeps what we added or changed', async () => {
 });
 
 test('rejects a stop that ends before it starts', async () => {
-  const { user, store } = open('plan');
+  const { user, store } = open('trip');
   await user.click(button('Add a destination'));
   await type('Place', 'Tarangire');
   await type('Arrive', '2027-06-05');
@@ -117,7 +144,7 @@ test('browses suggestions, adds one, then takes it back', async () => {
   await user.click(button('Suggest a place'));
   await sayWho(user, 'Ana');
   await user.click(button('See suggestions for Arusha'));
-  await user.click(button('Things to do'));
+  await user.click(within(screen.getByRole('dialog')).getByRole('button', { name: 'Things to do' }));
   await user.click(button('Add Shanga workshop'));
   expect(store.get().ideas).toMatchObject([{ name: 'Shanga workshop', kind: 'todo', stopId: 's1', addedBy: store.get().people[0].id }]);
   await user.click(button('Remove Shanga workshop'));
@@ -125,7 +152,7 @@ test('browses suggestions, adds one, then takes it back', async () => {
 });
 
 test('picks a suggestion for lunch, and Undo removes the place too', async () => {
-  const { user, store } = open('plan');
+  const { user, store } = open('home');
   await user.click(button('Pick lunch for Fri 28 May'));
   await user.click(button("Pick George's Tavern"));
   await sayWho(user, 'Ana');
@@ -141,7 +168,7 @@ function phoneLocation(answer: (ok: PositionCallback, fail: PositionErrorCallbac
 
 test('shares the phone\'s location, then stops', async () => {
   phoneLocation((ok) => ok({ coords: { latitude: -6.16, longitude: 39.19 } } as GeolocationPosition));
-  const { user, store } = open('family');
+  const { user, store } = open('map');
   await user.click(button('Share where I am'));
   await sayWho(user, 'Ana');
   await user.click(button('Use my location'));
@@ -153,7 +180,7 @@ test('shares the phone\'s location, then stops', async () => {
 
 test('explains when location is blocked', async () => {
   phoneLocation((_, fail) => fail({ code: 1, PERMISSION_DENIED: 1 } as GeolocationPositionError));
-  const { user, store } = open('family');
+  const { user, store } = open('map');
   await user.click(button('Share where I am'));
   await sayWho(user, 'Ana');
   await user.click(button('Use my location'));
@@ -162,7 +189,7 @@ test('explains when location is blocked', async () => {
 });
 
 test('says where I\'m going, using one of our ideas', async () => {
-  const { user, store } = open('family');
+  const { user, store } = open('map');
   await act(async () => void store.put('ideas', idea));
   await user.click(button("Say where I'm going"));
   await sayWho(user, 'Ana');
@@ -172,7 +199,7 @@ test('says where I\'m going, using one of our ideas', async () => {
   expect(screen.getByText('Going to Spice cafe, back by 18:00')).toBeTruthy();
 });
 
-test('chooses a food idea for lunch from Places', async () => {
+test('chooses a food idea for lunch from Vote', async () => {
   const { user, store } = open();
   await act(async () => void store.put('ideas', idea));
   await user.click(screen.getByRole('button', { name: /^Spice cafe/ }));
@@ -182,18 +209,29 @@ test('chooses a food idea for lunch from Places', async () => {
   await user.click(button('Add to this day'));
   await sayWho(user, 'Ana');
   expect(store.get().meals).toMatchObject([{ id: '2027-05-29:lunch', ideaId: 'i1', chosenBy: store.get().people[0].id }]);
-  expect(screen.getByText('Lunch, 29 May')).toBeTruthy();
+  expect(screen.getByText('Planned: Lunch, 29 May')).toBeTruthy();
 });
 
-test('opens the details of a chosen meal from Plan', async () => {
-  const { user, store } = open('plan');
+test('a plan shows the way there, its notes and who is going', async () => {
+  const { user, store } = open('home');
   await act(async () => {
+    store.put('people', { id: 'a', name: 'Ana' });
+    store.put('people', { id: 'b', name: 'Ben' });
     store.put('ideas', { ...idea, note: 'Book ahead.', lat: -3.37, lng: 36.69 });
     store.put('meals', { id: '2027-05-28:dinner', date: '2027-05-28', slot: 'dinner', title: 'Spice cafe', ideaId: 'i1', chosenBy: '' });
   });
+  expect(screen.getByRole('link', { name: 'Directions to Spice cafe, in Google Maps' }).getAttribute('href')).toContain('destination=-3.37,36.69');
+  expect(screen.getByRole('img', { name: 'Going: Ana and Ben' }).textContent).toBe('AB');
   await user.click(button('Spice cafe'));
   expect(screen.getByText('Book ahead.')).toBeTruthy();
-  expect(screen.getByRole('link', { name: 'Directions' }).getAttribute('href')).toContain('destination=-3.37,36.69');
+  await user.click(button("I'm not going"));
+  await user.click(button('Ana'));
+  expect(screen.getByText(/Not going: Ana/)).toBeTruthy();
+  await user.click(button('Close'));
+  expect(screen.getByRole('img', { name: 'Going: Ben' })).toBeTruthy();
+  await user.click(button('Spice cafe'));
+  await user.click(button("I'm going after all"));
+  expect(store.get().absences).toEqual([]);
 });
 
 test('marks a place as been there, and puts it back', async () => {
@@ -204,11 +242,11 @@ test('marks a place as been there, and puts it back', async () => {
   expect(store.get().ideas[0].done).toBe(true);
   expect(screen.getByText('Visited (1)')).toBeTruthy();
   await user.click(button('Undo'));
-  expect(button('Love Spice cafe, 0 votes')).toBeTruthy();
+  expect(screen.queryByText('Visited (1)')).toBeNull();
 });
 
 test('a longer stop moves the ones after it, unless we say not to', async () => {
-  const { user, store } = open('plan');
+  const { user, store } = open('trip');
   const arrivals = () => store.get().stops.map((stop) => stop.arrive);
   await user.click(button('Edit Arusha'));
   await userEvent.clear(screen.getByLabelText('Leave'));
@@ -228,9 +266,9 @@ test('a longer stop moves the ones after it, unless we say not to', async () => 
 });
 
 test('adds an idea at a time on the day it was opened from', async () => {
-  const { user, store } = open('plan');
+  const { user, store } = open('home');
   await act(async () => void store.put('ideas', { ...idea, kind: 'todo', name: 'Coffee tour' }));
-  await user.click(screen.getAllByRole('button', { name: 'Add Coffee tour to this day' })[0]);
+  await user.click(button('Add Coffee tour to this day'));
   await type('Time (optional)', '09:30');
   await user.click(button('Add to this day'));
   expect(store.get().dayPlans).toMatchObject([{ title: 'Coffee tour', date: '2027-05-28', time: '09:30', ideaId: 'i1' }]);
@@ -281,8 +319,8 @@ test('a kitchen only counts as confirmed once both things are ticked', async () 
 });
 
 test('warns about a picked meal until the kitchen is confirmed', async () => {
-  const { store } = open('plan');
-  const warnings = () => screen.queryAllByText('Kitchen not confirmed for gluten').length;
+  const { store } = open('home');
+  const warnings = () => screen.queryAllByText('Gluten: ask first').length;
   await act(async () => {
     store.put('ideas', idea);
     store.put('meals', { id: '2027-05-28:dinner', date: '2027-05-28', slot: 'dinner', title: 'Spice cafe', ideaId: 'i1', chosenBy: '' });
@@ -292,8 +330,8 @@ test('warns about a picked meal until the kitchen is confirmed', async () => {
   expect(warnings()).toBe(0);
 });
 
-test('plans our days from the votes, and one Undo removes it all', async () => {
-  const { user, store } = open('plan');
+test('fills the gaps from the votes, and one Undo removes it all', async () => {
+  const { user, store } = open('week');
   await act(async () => {
     store.put('people', { id: 'a', name: 'Ana' });
     for (const [id, name] of [['w', 'Coffee tour'], ['x', 'Museum']]) {
@@ -301,7 +339,7 @@ test('plans our days from the votes, and one Undo removes it all', async () => {
       store.put('votes', { id: `${id}:a`, ideaId: id, personId: 'a', choice: 'love' });
     }
   });
-  await user.click(button('Plan our days'));
+  await user.click(button('Fill the gaps from our votes'));
   expect(screen.getByText("Didn't fit: Museum.")).toBeTruthy();
   expect(store.get().dayPlans).toEqual([]);
   await user.click(button('Use this plan'));
@@ -312,8 +350,7 @@ test('plans our days from the votes, and one Undo removes it all', async () => {
 });
 
 test('the calendar opens a day hour by hour, and adds a plan at the hour tapped', async () => {
-  const { user, store } = open('plan');
-  await user.click(button('Show calendar'));
+  const { user, store } = open('trip');
   await user.click(screen.getByRole('button', { name: /^Saturday 29 May\. Arusha/ }));
   await user.click(button('Add a plan at 09:00'));
   await type('What are we doing?', 'Market');
@@ -323,49 +360,49 @@ test('the calendar opens a day hour by hour, and adds a plan at the hour tapped'
   expect(screen.getByRole('heading', { name: /Sun 30 May/ })).toBeTruthy();
 });
 
-test('Now appears from the day before we leave, and shows what is next', async () => {
-  const at = (day: number, hour: number) => vi.useFakeTimers({ now: new Date(2027, day > 20 ? 4 : 5, day, hour), toFake: ['Date'] });
-  at(26, 12);
-  open('');
-  expect(screen.queryByRole('link', { name: 'Now' })).toBeNull();
-  cleanup();
-
-  at(4, 12);
-  const { user, store } = open('');
+test('today starts with what is next, and leaves out what is over', async () => {
+  vi.useFakeTimers({ now: new Date(2027, 5, 4, 15), toFake: ['Date'] });
+  const { user, store } = open('home');
   await act(async () => {
-    store.put('people', { id: 'a', name: 'Ana' });
     store.put('dayPlans', { id: 'd1', date: '2027-06-04', time: '16:30', title: 'Dhow sail' });
+    store.put('dayPlans', { id: 'd2', date: '2027-06-04', time: '09:00', title: 'Swim' });
+    store.put('dayPlans', { id: 'd3', date: '2027-06-04', time: '14:30', title: 'Market' });
   });
-  expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Now');
-  const next = within(screen.getByRole('heading', { name: 'Next' }).closest('section')!);
-  expect(next.getByText('Dhow sail')).toBeTruthy();
-  await user.click(next.getByRole('button', { name: 'Not coming' }));
-  await user.click(button('Ana'));
-  expect(next.getByText('Going: nobody. Not coming: Ana.')).toBeTruthy();
-  expect(button('Pick dinner')).toBeTruthy();
+  // The place saved in January no longer counts: the trip has moved on to Zanzibar.
+  expect(title()).toContain('Zanzibar');
+  expect(screen.getByRole('link', { name: /^Directions to Market/ })).toBeTruthy();
+  expect(screen.getByRole('button', { name: /Dhow sail/ })).toBeTruthy();
+  expect(screen.queryByText('Swim')).toBeNull();
+  await user.click(button('Tomorrow'));
+  expect(screen.getByRole('heading', { name: 'Nothing planned' })).toBeTruthy();
+});
+
+test('the week shows every plan, and opens a day on Home', async () => {
+  const { user, store } = open('week');
+  await act(async () => void store.put('dayPlans', { id: 'd1', date: '2027-05-31', time: '06:00', title: 'Game drive' }));
+  expect(screen.getByRole('heading', { name: '28 May to 3 June' })).toBeTruthy();
+  await user.click(screen.getByRole('button', { name: /Game drive/ }));
+  expect(screen.getByRole('link', { name: 'Directions in Google Maps' }).getAttribute('href')).toContain('Game%20drive%2C%20Serengeti');
+  await user.click(button('Close'));
+  expect(screen.getByRole('link', { name: /^Mon 31 May/ }).getAttribute('href')).toBe('#home/2027-05-31');
+  await goTo('home/2027-05-31');
+  expect(screen.getByText('In Serengeti')).toBeTruthy();
+});
+
+test('typing the name of one of our places links the plan to it', async () => {
+  const { user, store } = open('week');
+  await act(async () => void store.put('ideas', { ...idea, kind: 'todo', name: 'Coffee tour' }));
+  await user.click(button('Add a plan'));
+  await user.click(button('Coffee tour'));
+  await user.click(button('Add plan'));
+  expect(store.get().dayPlans).toMatchObject([{ title: 'Coffee tour', date: '2027-05-28', ideaId: 'i1' }]);
 });
 
 test('the calendar warns about a meal whose kitchen nobody has confirmed', async () => {
-  const { user, store } = open('plan');
+  const { user, store } = open('trip');
   await act(async () => void store.put('meals', { id: '2027-05-29:dinner', date: '2027-05-29', slot: 'dinner', title: 'Night market', ideaId: '', chosenBy: '' }));
-  await user.click(button('Show calendar'));
   await user.click(screen.getByRole('button', { name: /^Saturday 29 May.*Kitchen not confirmed for gluten/ }));
   expect(screen.getByRole('button', { name: /Night market.*Kitchen not confirmed/ })).toBeTruthy();
-});
-
-test('Now shows directions to what is next, and only what comes after it below', async () => {
-  vi.useFakeTimers({ now: new Date(2027, 5, 4, 15), toFake: ['Date'] });
-  const { store } = open('');
-  await act(async () => {
-    store.put('ideas', { ...idea, stopId: 's3', kind: 'todo', name: 'Dhow sail', lat: -6.1, lng: 39.2 });
-    store.put('dayPlans', { id: 'd1', date: '2027-06-04', time: '16:30', title: 'Dhow sail', ideaId: 'i1' });
-    store.put('dayPlans', { id: 'd2', date: '2027-06-04', time: '09:00', title: 'Swim' });
-    store.put('dayPlans', { id: 'd3', date: '2027-06-04', time: '21:00', title: 'Stargazing' });
-  });
-  expect(screen.getByRole('link', { name: 'Directions' }).getAttribute('href')).toContain('destination=-6.1,39.2');
-  expect(screen.getAllByText('Dhow sail')).toHaveLength(1);
-  expect(screen.queryByText('Swim')).toBeNull();
-  expect(screen.getByText('Stargazing')).toBeTruthy();
 });
 
 test('a place reported unsafe says so, and the gluten filter leaves it out', async () => {

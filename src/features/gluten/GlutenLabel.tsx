@@ -11,5 +11,5 @@ export function GlutenLabel({ place }: { place?: Pick<Idea | Stop, 'gluten'> }) 
 /** Shown with any picked meal that isn't from a confirmed kitchen. */
 export function GlutenWarning({ level }: { level: GlutenLevel | 'none' }) {
   if (level === 'unsafe') return <GlutenLabel place={{ gluten: { level, by: '', date: '' } }} />;
-  return <span className="gluten food"><Icon name="warn" />Kitchen not confirmed for gluten</span>;
+  return <span className="gluten food"><Icon name="warn" />Gluten: ask first</span>;
 }

@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import type { Suggestion } from '../../data/suggestions';
 import type { Stop } from '../../data/types';
-import { mapsLink } from '../../lib/ideas';
+import { mapsLink } from '../../lib/googleMaps';
 import { GlutenLabel } from '../gluten/GlutenLabel';
 
 /** One researched place, with links to look into it. */

@@ -23,7 +23,14 @@ export function ago(then: number, now: number) {
   return minutes < 60 ? `${count(minutes, 'minute')} ago` : `${count(Math.floor(minutes / 60), 'hour')} ago`;
 }
 
-export const directionsLink = ({ lat, lng }: Pick<Share, 'lat' | 'lng'>) => `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`;
+/** Dark enough for white letters. */
+const colours = ['#0b6e70', '#a8430a', '#1e4e9c', '#7a2e6e', '#2b6a3d', '#8a2434'];
+
+/** Someone's own colour. It's the same on every phone, because it goes by everyone's ids. */
+export function colourOf(people: Person[], id: string) {
+  const ids = people.map((person) => person.id).sort();
+  return colours[Math.max(0, ids.indexOf(id)) % colours.length];
+}
 
 /** The letter shown on someone's pin. */
 export const initial = (name: string) => name.trim().charAt(0).toUpperCase();

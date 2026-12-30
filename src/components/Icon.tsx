@@ -14,6 +14,7 @@ const paths = {
   food: 'M7 3v7a2 2 0 0 1-4 0V3M5 12v9M17 21v-7M17 14c-3 0-4-2-4-5s2-6 4-6v11',
   mountain: 'M2 19l7-12 4 7 2-3 7 8z',
   down: 'M6 9l6 6 6-6',
+  out: 'M8 16L18 6M10 6h8v8',
 };
 export type IconName = keyof typeof paths;
 

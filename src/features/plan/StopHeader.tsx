@@ -4,9 +4,8 @@ import type { Stop } from '../../data/types';
 import { GlutenLabel } from '../gluten/GlutenLabel';
 import { count, dateRange, daysBetween } from '../../lib/dates';
 
-/** The place a group of days belongs to. Without a stop, these days have nowhere to stay yet. */
-export function StopHeader({ stop, onEdit, onGluten }: { stop?: Stop; onEdit: () => void; onGluten: () => void }) {
-  if (!stop) return <h2 className="name">Nowhere to stay yet</h2>;
+/** Somewhere we stay: when, and what its kitchen said about gluten. */
+export function StopHeader({ stop, onEdit, onGluten }: { stop: Stop; onEdit: () => void; onGluten: () => void }) {
   const photo = photoForPlace(stop.name);
   return (
     <>

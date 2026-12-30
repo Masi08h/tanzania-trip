@@ -2,7 +2,7 @@ import { expect, test } from 'vitest';
 import { sampleTrip } from '../data/sampleTrip';
 import type { Idea, Trip } from '../data/types';
 import { applyChanges } from '../state/tripStore';
-import { beenTo, choiceOf, choose, hasBeen, mapsLink, plannedFor, rankedIdeas, voteSummary, webLink, withVotes } from './ideas';
+import { beenTo, choiceOf, choose, hasBeen, plannedFor, rankedIdeas, voteSummary, webLink, withVotes } from './ideas';
 
 const idea = (id: string, stopId = 's3'): Idea => ({ id, stopId, kind: 'food', name: id, note: '', price: '', link: '', addedBy: 'a' });
 const vote = (ideaId: string, personId: string) => ({ id: `${ideaId}:${personId}`, ideaId, personId });
@@ -29,10 +29,6 @@ test('web links are tidied, and unsafe ones refused', () => {
   expect(webLink('')).toBe('');
   expect(webLink('javascript:alert(1)')).toBeNull();
   expect(webLink('not a link')).toBeNull();
-});
-
-test('maps link searches near the stop', () => {
-  expect(mapsLink(idea('Café & Bar'), sampleTrip.stops[2])).toContain('Caf%C3%A9%20%26%20Bar%2C%20Zanzibar%2C%20Tanzania');
 });
 
 test('places we have been leave the list to vote on', () => {

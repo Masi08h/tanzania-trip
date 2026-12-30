@@ -14,7 +14,7 @@ import { AddToDayForm } from './AddToDayForm';
 interface IdeaSheetProps {
   ideaId: string;
   onClose: () => void;
-  /** Pages with a map pass these two. */
+  /** The Map page passes these two. From anywhere else, the place opens on the Map page. */
   onShow?: (idea: Idea) => void;
   onPlace?: (idea: Idea) => void;
 }
@@ -38,6 +38,7 @@ export function IdeaSheet({ ideaId, onClose, onShow, onPlace }: IdeaSheetProps) 
 
   if (checking) return <GlutenForm name={idea.name} current={idea.gluten} onClose={() => setChecking(false)} onSave={(gluten) => store.put('ideas', { ...idea, gluten })} />;
 
+  const openMap = () => { window.location.hash = `#map/${idea.id}`; };
   const been = hasBeen(trip, idea);
   function toggleBeen() {
     toast(been ? 'Back on the list' : 'Marked as visited', store.put('ideas', { ...idea!, done: !been }));
@@ -55,8 +56,8 @@ export function IdeaSheet({ ideaId, onClose, onShow, onPlace }: IdeaSheetProps) 
       onPlan={() => setPlanning(true)}
       onToggleBeen={toggleBeen}
       onEdit={() => ideas.edit(idea)}
-      onShow={onShow && (() => onShow(idea))}
-      onPlace={onPlace && (() => onPlace(idea))}
+      onShow={() => (onShow ? onShow(idea) : openMap())}
+      onPlace={onPlace ? () => onPlace(idea) : idea.lat === undefined ? openMap : undefined}
     />
   );
 }

@@ -91,10 +91,6 @@ export function plannedFor({ dayPlans, meals }: Trip, ideaId: string): string[] 
   return uses.sort((a, b) => byDate(a.date, b.date)).map((use) => use.text);
 }
 
-/** Finds an idea in Google Maps by name, which also shows its hours, photos and reviews. */
-export const mapsLink = (idea: Pick<Idea, 'name'>, stop?: Stop) =>
-  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([idea.name, stop?.name, 'Tanzania'].filter(Boolean).join(', '))}`;
-
 /** Tidies a typed web address. Returns null if it isn't one. */
 export function webLink(text: string): string | null {
   if (!text) return '';

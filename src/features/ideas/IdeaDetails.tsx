@@ -1,9 +1,10 @@
 import { Dialog } from '../../components/Dialog';
 import { More } from '../../components/More';
 import type { Idea, Stop } from '../../data/types';
-import { directionsLink } from '../../lib/family';
+import { Icon } from '../../components/Icon';
+import { directionsLink, mapsLink } from '../../lib/googleMaps';
 import { shortDate } from '../../lib/dates';
-import { choiceOf, mapsLink, nameOf, plannedFor, voteSummary, webLink, withVotes, type Choice } from '../../lib/ideas';
+import { choiceOf, nameOf, plannedFor, voteSummary, webLink, withVotes, type Choice } from '../../lib/ideas';
 import { useTrip } from '../../state/TripContext';
 import { GlutenLabel } from '../gluten/GlutenLabel';
 import { useMe } from '../people/MeProvider';
@@ -20,7 +21,7 @@ interface IdeaDetailsProps {
   onToggleBeen: () => void;
   onEdit: () => void;
   /** Moves our map to it. */
-  onShow?: () => void;
+  onShow: () => void;
   /** Starts choosing its spot on our map. */
   onPlace?: () => void;
   onClose: () => void;
@@ -31,8 +32,7 @@ export function IdeaDetails({ idea, stop, been, onVote, onGluten, onPlan, onTogg
   const mine = choiceOf(trip, idea.id, useMe().me?.id);
   const planned = plannedFor(trip, idea.id);
   const addedBy = nameOf(trip, idea.addedBy);
-  const { lat, lng } = idea;
-  const isPlaced = lat !== undefined && lng !== undefined;
+  const isPlaced = idea.lat !== undefined;
 
   // Checked again here, because it may have come from someone else's device.
   const link = webLink(idea.link);
@@ -55,15 +55,15 @@ export function IdeaDetails({ idea, stop, been, onVote, onGluten, onPlan, onTogg
       <p className="sub">{voteSummary(withVotes(trip, idea))}</p>
       {planned.length > 0 && <p>Planned: {planned.join('; ')}</p>}
       {!been && <button className="btn primary" onClick={onPlan}>Add to the plan</button>}
-      <div className="choices roomy">
-        <a className="btn" href={isPlaced ? directionsLink({ lat, lng }) : mapsLink(idea, stop)} target="_blank" rel="noreferrer">{isPlaced ? 'Directions' : 'Find on Google Maps'}</a>
-        {isPlaced && <a className="btn" href={mapsLink(idea, stop)} target="_blank" rel="noreferrer">Hours and reviews</a>}
-        <button className="btn" onClick={onToggleBeen}>{been ? 'Not visited yet' : 'Mark as visited'}</button>
-      </div>
+      <ul className="menu">
+        <li><a className="menu-row" href={directionsLink(idea, stop)} target="_blank" rel="noreferrer">Directions in Google Maps<Icon name="out" /></a></li>
+        <li><a className="menu-row" href={mapsLink(idea, stop)} target="_blank" rel="noreferrer">Hours, photos and reviews<Icon name="out" /></a></li>
+      </ul>
       <More label="More">
         <div className="choices roomy">
+          <button className="btn" onClick={onToggleBeen}>{been ? 'Not visited yet' : 'Mark as visited'}</button>
           {link && <a className="btn" href={link} target="_blank" rel="noreferrer">More info</a>}
-          {isPlaced && onShow && <button className="btn" onClick={onShow}>Show on our map</button>}
+          {isPlaced && <button className="btn" onClick={onShow}>Show on our map</button>}
           {onPlace && <button className="btn" onClick={onPlace}>{isPlaced ? 'Move on our map' : 'Put on our map'}</button>}
           <button className="btn" onClick={onEdit}>Edit place</button>
         </div>
