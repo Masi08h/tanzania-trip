@@ -2,6 +2,7 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:44 PM · **App** · Writing the script that turns the research into the app's places. Then the research is the only place anyone types this, and the app can't drift from it
 - Wed 30 Dec, 5:43 PM · **Photo finder** · Listing free photo categories on Wikimedia Commons. Parks, Stone Town and beaches first
 - Wed 30 Dec, 5:41 PM · **Area introductions** · Finished nine area introductions. Each tip has a source behind it
 - Wed 30 Dec, 5:41 PM · **Area introductions** · Added area introductions. Visitors need them on arrival

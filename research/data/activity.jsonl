@@ -588,3 +588,4 @@
 {"at": "2026-12-30T17:41:34-06:00", "who": "area-guides", "text": "Added area introductions", "why": "Visitors need them on arrival"}
 {"at": "2026-12-30T17:41:39-06:00", "who": "area-guides", "text": "Finished nine area introductions", "why": "Each tip has a source behind it"}
 {"at": "2026-12-30T17:43:05-06:00", "who": "photo-finder", "text": "Listing free photo categories on Wikimedia Commons", "why": "Parks, Stone Town and beaches first"}
+{"at": "2026-12-30T17:44:59-06:00", "who": "app-manager", "text": "Writing the script that turns the research into the app's places", "why": "Then the research is the only place anyone types this, and the app can't drift from it"}

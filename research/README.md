@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:43 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:44 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -47,6 +47,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Wed 30 Dec, 5:44 PM · **App** · Writing the script that turns the research into the app's places. Then the research is the only place anyone types this, and the app can't drift from it
 - Wed 30 Dec, 5:43 PM · **Photo finder** · Listing free photo categories on Wikimedia Commons. Parks, Stone Town and beaches first
 - Wed 30 Dec, 5:41 PM · **Area introductions** · Finished nine area introductions. Each tip has a source behind it
 - Wed 30 Dec, 5:41 PM · **Area introductions** · Added area introductions. Visitors need them on arrival
@@ -86,7 +87,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:36 PM · **Checks** · Marked George's Tavern not safe for gluten. An earlier check found a 2019 report of flour beside the gluten-free pizza
 - Wed 30 Dec, 5:36 PM · **Checks** · Spot-checking what the three checkers changed. Every change should match what its source can show
 - Wed 30 Dec, 5:36 PM · **Photos** · Removed one unconfirmed website. The site would not open for checking, so it may show the wrong place
-- Wed 30 Dec, 5:36 PM · **Coordinator** · Kept George's Tavern marked not safe for gluten. An earlier check found a report of flour beside its gluten-free pizza, and nothing since then clears it
 
 Everything since the start is in the [full activity log](activity.md).
 
