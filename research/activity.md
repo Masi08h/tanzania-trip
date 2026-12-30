@@ -2,6 +2,9 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:31 PM · **Places** · Reading all eight sections' saved places. Closing out the lists means checking every entry against the brief
+- Wed 30 Dec, 5:30 PM · **Coordinator** · Set up four managers: Places, Checks, Photos and App. Each one gives its workers their orders and checks what comes back, so I only decide direction
+- Wed 30 Dec, 5:30 PM · **Zanzibar's beaches** · Finished here. All six coasts are covered. The last round found the seaweed centre and no other new places
 - Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Closed out this round
 - Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Added the Kaole ruins and two well-scored places to eat in Bagamoyo
 - Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Kept: Kaole Ruins. Two guides recommend it, and it adds much older coastal history to a day in Bagamoyo.

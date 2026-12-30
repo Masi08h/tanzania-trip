@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:30 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:31 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -27,17 +27,20 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | **Working** | Looking for a coffee farm tour and a Marangu day out | 23 | 11 | 10 | 3 | 0 of 4 |
 | [Northern parks](northern-parks.md) | Finished | Finished here | 3 | 10 | 0 | 12 | 6 of 6 |
 | [Stone Town](stone-town.md) | Waiting | Added the night market with a gluten warning, a sunset dhow and Chumbe Island | 15 | 11 | 6 | 4 | 2 of 3 |
-| [Zanzibar's beaches](zanzibar-beaches.md) | Finished | Finished the last round and closed all areas | 29 | 12 | 0 | 13 | 6 of 6 |
+| [Zanzibar's beaches](zanzibar-beaches.md) | Finished | Finished here | 29 | 12 | 0 | 13 | 6 of 6 |
 | [Dar es Salaam and the coast near it](dar-coast.md) | Waiting | Closed out this round | 14 | 19 | 12 | 4 | 5 of 5 |
 | [Southern parks](southern-parks.md) | Finished | Finished here | 5 | 6 | 4 | 2 | 6 of 6 |
 | [Mafia, Pemba and Kilwa](islands-south.md) | Finished | Finished here | 1 | 2 | 2 | 7 | 4 of 4 |
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Finished here | 2 | 3 | 3 | 3 | 3 of 6 |
 | **All of Tanzania** | | | **92** | **74** | **37** | **48** | |
 
-**Coordinator:** Sent Arusha, the beaches and Dar es Salaam out again. Each came back with a short list of gaps worth filling: coffee farms and live music, May closures, and gluten in Dar
+**Coordinator:** Set up four managers: Places, Checks, Photos and App. Each one gives its workers their orders and checks what comes back, so I only decide direction
 
 ## Latest activity
 
+- Wed 30 Dec, 5:31 PM · **Places** · Reading all eight sections' saved places. Closing out the lists means checking every entry against the brief
+- Wed 30 Dec, 5:30 PM · **Coordinator** · Set up four managers: Places, Checks, Photos and App. Each one gives its workers their orders and checks what comes back, so I only decide direction
+- Wed 30 Dec, 5:30 PM · **Zanzibar's beaches** · Finished here. All six coasts are covered. The last round found the seaweed centre and no other new places
 - Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Closed out this round
 - Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Added the Kaole ruins and two well-scored places to eat in Bagamoyo
 - Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Added Kind Earth Eatery
@@ -75,9 +78,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Added seven Dar restaurants: Indian, seafood, cafe and local
 - Wed 30 Dec, 5:22 PM · **Northern parks** · Checking Serengeti sights. One list may score the visitor centre, hippo pool and Naabi Hill
 - Wed 30 Dec, 5:22 PM · **Northern parks** · Added a Mto wa Mbu cafe and the Gibbs Farm lunch
-- Wed 30 Dec, 5:22 PM · **Southern parks** · Kept the Sanje waterfall hike
-- Wed 30 Dec, 5:22 PM · **Southern parks** · Checking Matema Beach and Dodoma restaurants. The last gaps with only a few web calls left
-- Wed 30 Dec, 5:22 PM · **Southern parks** · Kept the Sanje waterfall hike
 
 Everything since the start is in the [full activity log](activity.md).
 
