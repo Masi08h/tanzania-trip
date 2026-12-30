@@ -1,0 +1,131 @@
+import { expect, test } from 'vitest';
+import { sampleTrip } from '../data/sampleTrip';
+import type { Idea, Trip } from '../data/types';
+import { applyChanges, type Change } from '../state/tripStore';
+import { choose, type Choice } from './ideas';
+import { entriesOn, keepAnswers, needsMe, optionsOf, pickTime, removeSlot, reopen, suggestPlace, suggestTime, timesOf, turnout, upkeep, votesWaiting } from './slots';
+
+const DAY = '2027-06-04';
+const LONG_BEFORE = '2027-01-10';
+/** Noon on a day, so it's that date in any time zone the tests run in. */
+const at = (date: string, minute = 0) => new Date(`${date}T12:${String(minute).padStart(2, '0')}:00`).getTime();
+const idea = (id: string): Idea => ({ id, stopId: 's3', kind: 'food', name: id, note: '', price: '', link: '', addedBy: 'a' });
+const start: Trip = { ...sampleTrip, people: [{ id: 'a', name: 'Ana' }, { id: 'b', name: 'Ben' }, { id: 'c', name: 'Cara' }], ideas: [idea('Grill'), idea('Cafe'), idea('Market')] };
+
+/** A trip with small helpers, where everyone's phone keeps the calendar up to date. */
+function family(trip = start, today = LONG_BEFORE) {
+  let minute = 0;
+  const self = {
+    get trip() { return trip; },
+    today,
+    dinner: () => entriesOn(trip, DAY).find(({ kind }) => kind === 'dinner')!,
+    do(changes: Change[]) { trip = applyChanges(trip, changes); return self.keepUp(); },
+    keepUp() {
+      minute++;
+      for (let round = 0; round < 3; round++) for (const { id } of trip.people) trip = applyChanges(trip, upkeep(trip, self.today, id, at(self.today, minute)));
+      return self;
+    },
+    suggest: (person: string, name: string) => self.do(suggestPlace(trip, self.dinner().slot, idea(name), person, at(self.today, ++minute))),
+    answer: (person: string, name: string, choice: Choice) => self.do(choose(name, person, choice)),
+    time: (person: string, time: string) => self.do(suggestTime(trip, self.dinner().slot, person, time, at(self.today, ++minute))),
+    pick: (person: string, time: string) => self.do(pickTime(self.dinner().slot, person, time, at(self.today, ++minute))),
+    now: () => at(self.today, ++minute),
+  };
+  return self;
+}
+
+test('every day of the trip starts with a lunch and a dinner to fill', () => {
+  expect(entriesOn(start, DAY).map(({ time, title, phase }) => [time, title, phase])).toEqual([['12:30', 'Lunch', 'empty'], ['19:00', 'Dinner', 'empty']]);
+  expect(entriesOn(start, '2027-07-01')).toEqual([]);
+});
+
+test('the place in front leads, and settles once everyone has answered', () => {
+  const us = family().suggest('a', 'Grill');
+  expect(us.dinner()).toMatchObject({ title: 'Grill', phase: 'leading' });
+  us.suggest('b', 'Cafe').answer('b', 'Grill', 'skip').answer('a', 'Cafe', 'ok');
+  expect(turnout(us.trip, us.dinner().slot)).toEqual({ answered: 2, of: 3 });
+  expect(us.dinner()).toMatchObject({ title: 'Cafe', phase: 'leading' });
+  us.answer('c', 'Grill', 'love').answer('c', 'Cafe', 'skip');
+  expect(us.dinner()).toMatchObject({ title: 'Grill', phase: 'settled', slot: { choice: { ideaId: 'Grill' } } });
+});
+
+test("on a tie, more 'Love it' wins, then whichever was suggested first", () => {
+  const us = family().suggest('a', 'Grill').suggest('b', 'Cafe').answer('b', 'Grill', 'skip');
+  expect(us.dinner().title).toBe('Grill');
+  us.answer('a', 'Grill', 'ok').answer('c', 'Grill', 'ok');
+  expect(optionsOf(us.trip, us.dinner().id).map(({ name, score }) => [name, score])).toEqual([['Cafe', 2], ['Grill', 2]]);
+});
+
+test('without everyone, it settles the day before', () => {
+  const us = family().suggest('a', 'Grill');
+  us.today = '2027-06-02';
+  expect(us.keepUp().dinner().phase).toBe('leading');
+  us.today = '2027-06-03';
+  expect(us.keepUp().dinner().phase).toBe('settled');
+});
+
+test('something suggested on the day itself still gives everyone a chance to answer', () => {
+  const us = family(start, DAY).suggest('a', 'Grill');
+  expect(us.dinner().phase).toBe('leading');
+  expect(us.answer('b', 'Grill', 'ok').answer('c', 'Grill', 'ok').dinner().phase).toBe('settled');
+});
+
+test('nothing wins if everyone skips it', () => {
+  const us = family().suggest('a', 'Grill').answer('a', 'Grill', 'skip').answer('b', 'Grill', 'skip').answer('c', 'Grill', 'skip');
+  expect(us.dinner()).toMatchObject({ title: 'Dinner', phase: 'voting' });
+  expect(needsMe(us.trip, us.dinner(), 'a')).toBe(false);
+});
+
+test('a time nobody questions just stands, and another one is voted on before the place', () => {
+  const us = family().suggest('a', 'Grill').time('b', '18:00');
+  expect(us.dinner().phase).toBe('time');
+  expect(timesOf(us.trip, us.dinner().id).map(({ time, voters }) => [time, voters.map(({ name }) => name)])).toEqual([['18:00', ['Ben']], ['19:00', []]]);
+  us.pick('a', '19:00').pick('c', '18:00');
+  expect(us.dinner()).toMatchObject({ time: '18:00', phase: 'leading', title: 'Grill' });
+  expect(us.trip.times).toEqual([]);
+  // An old pick doesn't count when the time comes up again.
+  us.time('a', '20:00');
+  expect(timesOf(us.trip, us.dinner().id).map(({ time, voters }) => [time, voters.length])).toEqual([['18:00', 0], ['20:00', 1]]);
+});
+
+test('if the time is still open two days before, the most picked one stands', () => {
+  const us = family().time('a', '18:00');
+  us.today = '2027-06-01';
+  expect(us.keepUp().dinner().phase).toBe('time');
+  us.today = '2027-06-02';
+  expect(us.keepUp().dinner()).toMatchObject({ time: '18:00', phase: 'empty' });
+});
+
+test('reopening keeps the answers, but waits for each of us to confirm them', () => {
+  const us = family().suggest('a', 'Grill').answer('b', 'Grill', 'ok').answer('c', 'Grill', 'ok');
+  expect(us.dinner().phase).toBe('settled');
+  us.do(reopen(us.dinner().slot, us.now()));
+  expect(us.dinner().phase).toBe('leading');
+  expect(votesWaiting(us.trip, LONG_BEFORE, 'a')).toHaveLength(1);
+  for (const person of ['a', 'b', 'c']) us.do(keepAnswers(us.dinner().slot, person, us.now()));
+  expect(us.dinner().phase).toBe('settled');
+});
+
+test('a new suggestion opens a settled slot again', () => {
+  const us = family().suggest('a', 'Grill').answer('b', 'Grill', 'ok').answer('c', 'Grill', 'ok').suggest('b', 'Cafe');
+  expect(us.dinner().phase).toBe('leading');
+  expect(votesWaiting(us.trip, LONG_BEFORE, 'a').map(({ label }) => label)).toEqual(['Dinner']);
+  expect(votesWaiting(us.trip, LONG_BEFORE, 'b')).toEqual([]);
+});
+
+test('an answer for a place counts wherever it is suggested', () => {
+  const us = family().suggest('a', 'Grill').answer('b', 'Grill', 'ok');
+  const lunch = () => entriesOn(us.trip, DAY).find(({ kind }) => kind === 'lunch')!;
+  us.do(suggestPlace(us.trip, lunch().slot, idea('Grill'), 'c', us.now()));
+  expect(lunch().phase).toBe('settled');
+});
+
+test('a lunch or dinner taken off stays off, and one that moved leaves room for another', () => {
+  const us = family().suggest('a', 'Grill');
+  const moved = { ...us.dinner().slot, date: '2027-06-05' };
+  us.do([{ collection: 'slots', id: moved.id, item: moved }]);
+  expect(us.dinner()).toMatchObject({ id: `${DAY}:dinner+`, phase: 'empty' });
+  expect(entriesOn(us.trip, '2027-06-05').filter(({ kind }) => kind === 'dinner')).toHaveLength(1);
+  us.do(removeSlot(us.trip, us.dinner().slot));
+  expect(entriesOn(us.trip, DAY).map(({ label }) => label)).toEqual(['Lunch']);
+});

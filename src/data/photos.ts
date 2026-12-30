@@ -30,17 +30,27 @@ export const photos = {
     small: nungwiSmall,
     alt: 'Nungwi beach, Zanzibar',
     credit: 'ObonyoML, CC BY-SA 4.0, Wikimedia Commons',
-    places: ['zanzibar', 'nungwi'],
+    places: ['nungwi', 'zanzibar'],
   },
   stoneTown: {
     large: stoneTown,
     small: stoneTownSmall,
     alt: 'Carved doorway in Stone Town',
     credit: 'Richard Mortel, CC BY 2.0, Wikimedia Commons',
-    places: ['stone town'],
+    places: ['stone town', 'zanzibar'],
   },
 } satisfies Record<string, Photo>;
 
 export function photoForPlace(name = ''): Photo | undefined {
   return Object.values(photos).find((photo) => matchPlace(name, photo.places));
+}
+
+/**
+ * The picture for a plan: its own if we have one, or one from the area.
+ * For now there are only a few photos, so the area's stands in for most places.
+ */
+export function pictureFor(title = '', stopName = ''): Photo {
+  const all: Photo[] = Object.values(photos);
+  const ofArea = all.filter((photo) => matchPlace(stopName, photo.places));
+  return photoForPlace(title) ?? ofArea.find((photo) => photo !== photoForPlace(stopName)) ?? ofArea[0] ?? photos.sunrise;
 }

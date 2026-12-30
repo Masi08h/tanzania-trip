@@ -1,77 +1,59 @@
-import { useState } from 'react';
-import type { PageProps } from '../../app/pages';
-import { Card } from '../../components/Card';
 import { Screen } from '../../components/Screen';
 import { photoForPlace, photos } from '../../data/photos';
-import { dayName, isDate, localNow, shortDayName } from '../../lib/dates';
-import { daysFrom, startDay } from '../../lib/here';
-import { eventsOn, isPicked, stillToCome, stopOn } from '../../lib/itinerary';
+import { addDays, count, localNow } from '../../lib/dates';
+import { startDay } from '../../lib/here';
+import { stopOn, tripDates } from '../../lib/itinerary';
+import { entriesOn, hasPlan, stillToCome, type Entry } from '../../lib/slots';
 import { useNow } from '../../lib/useNow';
 import { useTrip } from '../../state/TripContext';
-import { IdeasForDay } from '../plan/IdeasForDay';
-import { usePlanActions } from '../plan/usePlanActions';
+import type { Trip } from '../../data/types';
+import { EntryRow } from '../calendar/EntryRow';
+import { useCalendar } from '../calendar/useCalendar';
+import { useVotesWaiting } from '../calendar/useVotesWaiting';
+import { useMe } from '../people/MeProvider';
 import { useHere } from '../where/HereProvider';
-import { MealsToPick } from './MealsToPick';
 import { NextPlan } from './NextPlan';
-import { PlanRow } from './PlanRow';
 
-const DAYS_SHOWN = 3;
+/** The plans on the first day from here on that has any, soonest first. */
+function nextPlans(trip: Trip, from: string, now: { date: string; time: string }): Entry[] {
+  const end = tripDates(trip)?.end ?? from;
+  for (let date = from; date <= end; date = addDays(date, 1)) {
+    const plans = entriesOn(trip, date).filter(hasPlan);
+    const left = date === now.date ? stillToCome(plans, now.time) : plans;
+    if (left.length) return left;
+  }
+  return [];
+}
 
-/** What's coming up where you are, one day at a time. `param` is a day to start from, when it was opened from the week. */
-export function HomePage({ param }: PageProps) {
+/** What's on now or next where you are, and any votes waiting. */
+export function HomePage() {
   const trip = useTrip();
   const { stop } = useHere();
+  const { asMe } = useMe();
   const now = localNow(new Date(useNow()));
-  const actions = usePlanActions();
-  const [picked, setPicked] = useState('');
+  const calendar = useCalendar();
+  const waiting = useVotesWaiting();
 
-  const photo = photoForPlace(stop?.name) ?? photos.sunrise;
-  const start = isDate(param) ? param : stop ? startDay(trip, stop, now.date) : '';
-
-  if (!stop || !start) {
-    return (
-      <Screen title={stop?.name ?? 'Tanzania'} titleHref={stop && '#where'} photo={photo} layout="narrow">
-        <Card title={stop ? `No dates for ${stop.name} yet` : 'No places yet'}>
-          <p>{stop ? 'Add them, and its days show up here.' : "Add the first place you'll stay, and its days show up here."}</p>
-          <a className="btn primary" href="#trip">{stop ? 'Set the dates' : 'Plan the route'}</a>
-        </Card>
-      </Screen>
-    );
-  }
-
-  const days = daysFrom(trip, start, DAYS_SHOWN);
-  const date = days.includes(picked) ? picked : days[0];
-  const isToday = date === now.date;
-  const there = stopOn(trip, date);
-  const all = eventsOn(trip, date);
-  const events = isToday ? stillToCome(all, now.time) : all;
-  const [next, ...later] = events.filter(isPicked);
-  const toPick = events.filter((event) => !isPicked(event));
-  const isFree = !all.some((event) => event.kind === 'plan');
+  const start = stop && startDay(trip, stop, now.date);
+  const [next, ...later] = start ? nextPlans(trip, start, now) : [];
 
   return (
     <>
-      <Screen title={stop.name} titleHref="#where" photo={photo} layout="split">
-        <div className="full day-tabs" role="group" aria-label="Day">
-          {days.map((day) => (
-            <button key={day} className={`btn ${day === date ? 'on' : ''}`} aria-pressed={day === date} aria-label={dayName(day, now.date)} onClick={() => setPicked(day)}>{shortDayName(day, now.date)}</button>
-          ))}
-          <a className="btn quiet" href={`#week/${start}`}>Week</a>
-        </div>
-        {there && there.id !== stop.id && <p className="full elsewhere">In {there.name}</p>}
-        {next && <NextPlan key={next.id} event={next} date={date} stop={there} pagePhoto={photo} onOpen={() => actions.openEvent(date, next)} />}
+      <Screen title={stop?.name ?? 'Tanzania'} titleHref={stop && '#where'} photo={photoForPlace(stop?.name) ?? photos.sunrise} layout="split">
+        <NextPlan entry={next} now={now} stop={next ? stopOn(trip, next.date) : stop} hasDates={Boolean(start)} onOpen={() => next && calendar.openEntry(next)} />
         <div className="panels">
-          {later.map((event) => <PlanRow key={event.id} event={event} date={date} onOpen={() => actions.openEvent(date, event)} />)}
-          {!next && (
-            <Card title={isToday && all.some(isPicked) ? "That's everything for today" : 'Nothing planned'}>
-              {there && isFree && <IdeasForDay stop={there} onAdd={(idea) => actions.addIdea(date, idea)} />}
-              <button className="btn" onClick={() => actions.addPlan(date)}>Add a plan</button>
-            </Card>
+          {waiting.length > 0 && (
+            <button className="btn primary" onClick={() => asMe(() => calendar.openEntry(waiting[0]))}>{count(waiting.length, 'thing')} {waiting.length === 1 ? 'needs' : 'need'} your vote</button>
           )}
-          <MealsToPick meals={toPick} date={date} onPick={(event) => actions.openEvent(date, event)} />
+          {later.length > 0 && (
+            <section className="glass card">
+              <h2>Later that day</h2>
+              {later.map((entry) => <EntryRow key={entry.id} entry={entry} onOpen={() => calendar.openEntry(entry)} />)}
+            </section>
+          )}
         </div>
       </Screen>
-      {actions.dialogs}
+      {calendar.dialogs}
     </>
   );
 }

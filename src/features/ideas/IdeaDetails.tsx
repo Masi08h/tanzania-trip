@@ -6,6 +6,7 @@ import { directionsLink, mapsLink } from '../../lib/googleMaps';
 import { shortDate } from '../../lib/dates';
 import { choiceOf, nameOf, plannedFor, voteSummary, webLink, withVotes, type Choice } from '../../lib/ideas';
 import { useTrip } from '../../state/TripContext';
+import { checkedPlace } from '../../lib/gluten';
 import { GlutenLabel } from '../gluten/GlutenLabel';
 import { useMe } from '../people/MeProvider';
 import { Answers } from './Answers';
@@ -44,17 +45,17 @@ export function IdeaDetails({ idea, stop, been, onVote, onGluten, onPlan, onTogg
       {idea.kind === 'food' && (
         <div className="section">
           <div>
-            <GlutenLabel place={idea} />
+            <GlutenLabel place={checkedPlace(trip, idea)} />
             {idea.gluten?.note && <p>{idea.gluten.note}</p>}
             {idea.gluten && <p className="sub">{idea.gluten.by ? `${nameOf(trip, idea.gluten.by) || 'Someone'} checked on ${shortDate(idea.gluten.date)}` : `From research on ${shortDate(idea.gluten.date)}`}</p>}
           </div>
-          <button className="btn" aria-label="Update the gluten check" onClick={onGluten}>Update</button>
+          {!idea.atStay && <button className="btn" aria-label="Update the gluten check" onClick={onGluten}>Update</button>}
         </div>
       )}
-      <Answers mine={mine} onAnswer={(choice) => onVote(choice === mine ? undefined : choice)} />
+      <Answers about={idea.name} mine={mine} onAnswer={(choice) => onVote(choice === mine ? undefined : choice)} />
       <p className="sub">{voteSummary(withVotes(trip, idea))}</p>
-      {planned.length > 0 && <p>Planned: {planned.join('; ')}</p>}
-      {!been && <button className="btn primary" onClick={onPlan}>Add to the plan</button>}
+      {planned.length > 0 && <p>On the calendar: {planned.join('; ')}</p>}
+      {!been && <button className="btn primary" onClick={onPlan}>Suggest it for a day</button>}
       <ul className="menu">
         <li><a className="menu-row" href={directionsLink(idea, stop)} target="_blank" rel="noreferrer">Directions in Google Maps<Icon name="out" /></a></li>
         <li><a className="menu-row" href={mapsLink(idea, stop)} target="_blank" rel="noreferrer">Hours, photos and reviews<Icon name="out" /></a></li>

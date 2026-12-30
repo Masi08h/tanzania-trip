@@ -17,6 +17,7 @@ export interface Change {
 export function applyChanges(trip: Trip, changes: Change[]): Trip {
   const next = { ...trip } as Record<Collection, ItemOf<Collection>[]>;
   for (const { collection, id, item, at } of changes) {
+    if (!next[collection]) continue; // From a newer or older version of the app.
     const list = [...next[collection]];
     const index = list.findIndex((other) => other.id === id);
     if (index >= 0) list.splice(index, 1, ...(item ? [item] : []));

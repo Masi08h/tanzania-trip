@@ -37,8 +37,8 @@ export function StopForm({ editor }: { editor: Editor<'stops'> }) {
 
   function save(values: Record<StopField, string>) {
     const stop = stopFrom(values);
-    const { changes, movedStops, movedPlans } = moveRoute(trip, current, stop, moveLater ?? later(values).needed);
-    const moved = [movedStops && count(movedStops, 'later destination'), movedPlans && count(movedPlans, 'plan')].filter(Boolean).join(' and ');
+    const { changes, movedStops, movedSlots } = moveRoute(trip, current, stop, moveLater ?? later(values).needed);
+    const moved = [movedStops && count(movedStops, 'later destination'), movedSlots && count(movedSlots, 'plan')].filter(Boolean).join(' and ');
     toast(`Destination ${current ? 'saved' : 'added'}${moved && `. ${moved} moved too`}`, store.change(changes));
     void putStopOnMap(store, stop);
   }

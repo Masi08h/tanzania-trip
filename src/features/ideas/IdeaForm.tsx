@@ -7,7 +7,6 @@ import { putIdeaOnMap } from '../../lib/locate';
 import { useTripStore } from '../../state/TripContext';
 import type { Editor } from '../../state/useEditor';
 import { ideaKinds } from './ideaKinds';
-import { Suggestions } from './Suggestions';
 
 type IdeaField = 'name' | 'note' | 'price' | 'link';
 const blank: Record<IdeaField, string> = { name: '', note: '', price: '', link: '' };
@@ -28,20 +27,15 @@ export function IdeaForm({ editor, stops }: { editor: Editor<'ideas'>; stops: St
   const addedBy = start?.addedBy ?? '';
 
   const stop = stops.find((item) => item.id === stopId);
-  const [browsing, setBrowsing] = useState(false);
-  // Suggestions have places of their own, so they don't fit a spot picked on the map.
-  const canBrowse = stop && !editor.current && start?.lat === undefined;
 
   function save(values: Record<IdeaField, string> & { lat?: number; lng?: number }) {
     const idea = editor.save({ ...values, kind, stopId, addedBy });
     if (!editor.current) void putIdeaOnMap(store, idea, stop);
   }
 
-  if (browsing && stop) return <Suggestions stop={stop} startKind={kind} addedBy={addedBy} onBack={() => setBrowsing(false)} onClose={editor.close} />;
-
   return (
     <FormDialog
-      title={editor.current ? 'Edit place' : stop ? `Suggest a place in ${stop.name}` : 'Suggest a place'}
+      title={editor.current ? 'Edit place' : stop ? `Add a place in ${stop.name}` : 'Add a place'}
       fields={fields}
       initial={{ ...blank, ...start }}
       saveLabel={editor.current ? 'Save place' : 'Add place'}
@@ -60,7 +54,6 @@ export function IdeaForm({ editor, stops }: { editor: Editor<'ideas'>; stops: St
       )}
     >
       <Choices label="Type of place" value={kind} options={ideaKinds} onChange={setKind} />
-      {canBrowse && <button type="button" className="btn" onClick={() => setBrowsing(true)}>See suggestions for {stop.name}</button>}
     </FormDialog>
   );
 }

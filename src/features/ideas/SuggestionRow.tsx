@@ -1,11 +1,11 @@
 import type { ReactNode } from 'react';
 import type { Suggestion } from '../../data/suggestions';
-import type { Stop } from '../../data/types';
+import type { Idea, Stop } from '../../data/types';
 import { mapsLink } from '../../lib/googleMaps';
 import { GlutenLabel } from '../gluten/GlutenLabel';
 
-/** One researched place, with links to look into it. */
-export function SuggestionRow({ suggestion, stop, children }: { suggestion: Suggestion; stop: Stop; children: ReactNode }) {
+/** One place to consider, with links to look into it. */
+export function SuggestionRow({ suggestion, stop, children }: { suggestion: Pick<Suggestion, 'name' | 'note' | 'price' | 'link' | 'kind'> & Pick<Idea, 'gluten'>; stop?: Stop; children: ReactNode }) {
   const { name, note, price, link, kind } = suggestion;
   return (
     <li className="idea">

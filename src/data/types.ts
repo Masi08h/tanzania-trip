@@ -56,6 +56,8 @@ export interface Idea {
   done?: boolean;
   /** For food. No check means nobody has asked. */
   gluten?: GlutenCheck;
+  /** True for eating where we're staying, which goes by that kitchen's gluten check. */
+  atStay?: boolean;
   /** Person id. */
   addedBy: string;
 }
@@ -76,36 +78,69 @@ export interface Skip {
   personId: string;
 }
 
-export type MealSlot = 'lunch' | 'dinner';
+export type SlotKind = 'lunch' | 'dinner' | 'activity';
 
-/** What we chose for a meal. No item means nothing is chosen yet. */
-export interface Meal {
-  id: string;
-  date: string;
-  slot: MealSlot;
-  title: string;
-  /** The food idea it came from, or empty. */
-  ideaId: string;
-  /** True when we're eating where we're staying. */
-  atStay?: boolean;
-  /** Person id. */
-  chosenBy: string;
-}
-
-/** Something planned for a day that isn't a meal. */
-export interface DayPlan {
+/**
+ * A time on the shared calendar to fill, such as Friday's dinner. The family votes on its time if
+ * anyone suggests another, then on what fills it. Every day has a lunch and a dinner without one of
+ * these being saved, until someone does something with it.
+ */
+export interface Slot {
   id: string;
   date: string;
   time: string;
+  kind: SlotKind;
+  /** What it's called. For something that was never up for a vote, such as a flight, this is the whole plan. */
   title: string;
-  /** The idea it came from, if any. */
-  ideaId?: string;
+  /** What fills it, once that's settled. Without an idea, the title says it all. */
+  choice?: { ideaId: string };
+  /** When someone asked to vote again. Answers from before that need confirming. */
+  reopenedAt?: number;
+  /** True for a lunch or dinner that someone took off the calendar. */
+  off?: boolean;
 }
 
-/** Someone not coming to a plan or meal. Everyone else is. */
+/** A place suggested for a slot. People vote on the idea itself, so one answer counts wherever it's suggested. */
+export interface Option {
+  id: string;
+  slotId: string;
+  ideaId: string;
+  /** Person id. */
+  addedBy: string;
+  /** Milliseconds, as from Date.now(). */
+  at: number;
+}
+
+/** Another time suggested for a slot. While there are any, that's what the family votes on first. */
+export interface TimeOption {
+  id: string;
+  slotId: string;
+  time: string;
+  /** Milliseconds, as from Date.now(). */
+  at: number;
+}
+
+/** The time one person picked. */
+export interface TimeVote {
+  id: string;
+  slotId: string;
+  personId: string;
+  time: string;
+  at: number;
+}
+
+/** Says that someone has answered for every place in a slot, without saying what they skipped. */
+export interface Ballot {
+  id: string;
+  slotId: string;
+  personId: string;
+  at: number;
+}
+
+/** Someone not coming to a slot. Everyone else is. */
 export interface Absence {
   id: string;
-  /** Id of the plan or meal. */
+  /** Id of the slot. */
   eventId: string;
   personId: string;
 }
@@ -137,8 +172,11 @@ export interface Trip {
   ideas: Idea[];
   votes: Vote[];
   skips: Skip[];
-  meals: Meal[];
-  dayPlans: DayPlan[];
+  slots: Slot[];
+  options: Option[];
+  times: TimeOption[];
+  timeVotes: TimeVote[];
+  ballots: Ballot[];
   absences: Absence[];
   shares: Share[];
   outings: Outing[];

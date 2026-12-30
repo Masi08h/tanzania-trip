@@ -1,6 +1,6 @@
 # Tanzania Trip
 
-Our family's trip planner: what's coming up where you are, places to vote on, and a map of where everyone is. Works offline once opened.
+Our family's trip planner: a shared calendar we fill in together by voting, what's on now or next, and a map of where everyone is. Works offline once opened.
 
 ## Run it
 
@@ -18,7 +18,7 @@ Pushing to `main` puts the new version live at <https://tanzania-trip.pages.dev>
 | Folder | What's in it |
 | --- | --- |
 | `src/app` | The app frame and the list of pages (`pages.ts`) |
-| `src/features` | `home`, `vote` and `map` are the tabs. `plan` has the week and the whole trip, and `where` asks which place to show. `ideas`, `gluten`, `family` and `people` are the parts they use. The code calls a destination a `Stop` and a place an `Idea` |
+| `src/features` | `home`, `calendar` and `map` are the tabs. `route` has the places and dates, and `where` asks which place to show. `ideas`, `gluten`, `family` and `people` are the parts they use. The code calls a destination a `Stop`, a place an `Idea` and a line on the calendar a `Slot` |
 | `src/components` | Parts shared by the pages, such as the form dialog |
 | `src/state` | The trip itself: saving, changing and undoing |
 | `src/shared` | Signing in and keeping everyone's phones the same |
@@ -33,9 +33,9 @@ Pushing to `main` puts the new version live at <https://tanzania-trip.pages.dev>
 - **Add researched suggestions:** add them to `src/data/suggestions.ts`.
 - **Put a new place on the map:** the app looks it up once, or people tap its spot on the map. For places we use often, add a position to `src/data/places.ts`.
 - **The plain map** (`outlineMap.json` and `towns.json` in `src/data`) comes from Natural Earth's public-domain data, simplified to about 1 km.
-- **How stops, plans and meals move together** when dates change is in `src/lib/moveRoute.ts`.
-- **What you can do with one idea** (details, add it to a day, mark it as visited) is in `src/features/ideas/IdeaSheet.tsx`, which any page can open.
-- **How "Fill the gaps from our votes" decides** is in `src/lib/planDays.ts`, with a test for each rule.
+- **How a vote is decided** is in `src/lib/slots.ts`, with a test for each rule. A slot's time is voted on only if someone suggests another one. Then its place is, and the leader is settled once everyone has answered, or the day before.
+- **How stops and slots move together** when dates change is in `src/lib/moveRoute.ts`.
+- **What you can do with one idea** (details, gluten check, suggest it for a day) is in `src/features/ideas/IdeaSheet.tsx`, which any page can open.
 - **Gluten checks:** `src/lib/gluten.ts` has the levels. Research can only ever set `food` or `unsafe`. `kitchen` needs someone to ask about the fryer and prep area.
 - **Which place the app shows** is decided in `src/lib/here.ts`. Someone picks it or uses their location, which stays on their phone. During the trip a choice lasts for the day, then the app follows our dates.
 - **Who's going:** everyone is, until they say they're not (`src/lib/coming.ts`).
@@ -56,4 +56,5 @@ The first visit saves the app, photos, fonts, suggestions and a plain map of Tan
 
 ## Not done yet
 
+- Real photos of each place. The ones on plans are stand-ins from `pictureFor` in `src/data/photos.ts`.
 - A photo for Arusha.

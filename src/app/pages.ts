@@ -1,13 +1,12 @@
 import type { ComponentType } from 'react';
 import { HomePage } from '../features/home/HomePage';
 import { MapPage } from '../features/map/MapPage';
-import { TripPage } from '../features/plan/TripPage';
-import { WeekPage } from '../features/plan/WeekPage';
-import { VotePage } from '../features/vote/VotePage';
+import { CalendarPage } from '../features/calendar/CalendarPage';
+import { RoutePage } from '../features/route/RoutePage';
 import { WherePage } from '../features/where/WherePage';
 
 export interface PageProps {
-  /** The part of the address after the page, such as the date in #week/2027-06-04. Empty if there isn't one. */
+  /** The part of the address after the page, such as the date in #calendar/2027-06-04. Empty if there isn't one. */
   param: string;
 }
 
@@ -24,10 +23,9 @@ export interface Page {
 /** Every page. The first one opens by default. */
 export const pages: Page[] = [
   { id: 'home', tab: 'Home', Page: HomePage },
-  { id: 'vote', tab: 'Vote', Page: VotePage },
+  { id: 'calendar', tab: 'Calendar', Page: CalendarPage },
   { id: 'map', tab: 'Map', Page: MapPage },
-  { id: 'week', under: 'home', Page: WeekPage },
-  { id: 'trip', under: 'home', Page: TripPage },
+  { id: 'trip', under: 'calendar', Page: RoutePage },
   { id: 'where', Page: WherePage },
 ];
 export const tabs = pages.filter((page) => page.tab);

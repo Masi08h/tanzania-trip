@@ -1,9 +1,9 @@
-import type { Idea, IdeaKind, Person, Stop, Trip, Vote } from '../data/types';
+import type { Idea, IdeaKind, Person, Trip, Vote } from '../data/types';
 import type { Suggestion } from '../data/suggestions';
 import { newId } from './newId';
 import { localNow, shortDate } from './dates';
 import type { Change } from '../state/tripStore';
-import { byDate, mealSlots } from './itinerary';
+import { byDate, meals } from './itinerary';
 
 export type Choice = 'love' | 'ok' | 'skip';
 
@@ -59,14 +59,10 @@ export function voteSummary({ lovers, happy }: RankedIdea) {
   ].filter(Boolean).join(' ') || 'No votes yet';
 }
 
-/** Ideas this person hasn't said anything about, in route order. */
-export const toVoteOn = (trip: Trip, route: Stop[], personId?: string, today?: string) =>
-  route.flatMap((stop) => trip.ideas.filter((idea) => idea.stopId === stop.id && !hasBeen(trip, idea, today) && !choiceOf(trip, idea.id, personId)));
-
 /** True once someone says we've been, or once every day we planned it for has passed. */
-export function hasBeen({ dayPlans, meals }: Trip, idea: Idea, today = localNow().date) {
+export function hasBeen({ slots }: Trip, idea: Idea, today = localNow().date) {
   if (idea.done !== undefined) return idea.done;
-  const dates = [...dayPlans, ...meals].filter((item) => item.ideaId === idea.id).map((item) => item.date);
+  const dates = slots.filter((slot) => slot.choice?.ideaId === idea.id).map((slot) => slot.date);
   return dates.length > 0 && dates.every((date) => date < today);
 }
 
@@ -78,18 +74,12 @@ export function rankedIdeas(trip: Trip, stopId: string, kind: IdeaKind, today?: 
     .sort((a, b) => b.score - a.score);
 }
 
-/** A stop's ideas of one kind that we've been to. */
-export const beenTo = (trip: Trip, stopId: string, kind: IdeaKind, today?: string) =>
-  trip.ideas.filter((idea) => idea.stopId === stopId && idea.kind === kind && hasBeen(trip, idea, today));
-
-/** When we're doing an idea, such as ['Dinner, 4 June']. */
-export function plannedFor({ dayPlans, meals }: Trip, ideaId: string): string[] {
-  const uses = [
-    ...dayPlans.filter((plan) => plan.ideaId === ideaId).map(({ date }) => ({ date, text: shortDate(date) })),
-    ...meals.filter((meal) => meal.ideaId === ideaId).map(({ date, slot }) => ({ date, text: `${mealSlots.find((item) => item.slot === slot)!.label}, ${shortDate(date)}` })),
-  ];
-  return uses.sort((a, b) => byDate(a.date, b.date)).map((use) => use.text);
-}
+/** When we're doing an idea, such as ['Dinner, 4 June']. Only counts slots it has won. */
+export const plannedFor = ({ slots }: Trip, ideaId: string): string[] =>
+  slots
+    .filter((slot) => slot.choice?.ideaId === ideaId)
+    .sort((a, b) => byDate(a.date, b.date))
+    .map(({ kind, date }) => [meals.find((meal) => meal.kind === kind)?.label, shortDate(date)].filter(Boolean).join(', '));
 
 /** Tidies a typed web address. Returns null if it isn't one. */
 export function webLink(text: string): string | null {

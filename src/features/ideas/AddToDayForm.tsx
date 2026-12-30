@@ -1,82 +1,77 @@
 import { useId, useState, type FormEvent } from 'react';
 import { Choices } from '../../components/Choices';
 import { Dialog } from '../../components/Dialog';
-import type { Idea, MealSlot, Stop } from '../../data/types';
+import type { Idea, Slot, SlotKind, Stop } from '../../data/types';
 import { localNow, mediumDate, shortDate } from '../../lib/dates';
-import { levelOf } from '../../lib/gluten';
-import { daysAt, mealId, mealSlots } from '../../lib/itinerary';
+import { daysAt } from '../../lib/itinerary';
 import { newId } from '../../lib/newId';
+import { entriesOn, suggestPlace } from '../../lib/slots';
 import { useToast } from '../../state/ToastContext';
 import { useTrip, useTripStore } from '../../state/TripContext';
-import { GlutenWarning } from '../gluten/GlutenLabel';
 import { useMe } from '../people/MeProvider';
 
-type When = MealSlot | 'time';
-const times: { value: When; label: string }[] = [...mealSlots.map(({ slot, label }) => ({ value: slot, label })), { value: 'time', label: 'Other' }];
+const kinds: { value: SlotKind; label: string }[] = [{ value: 'lunch', label: 'Lunch' }, { value: 'dinner', label: 'Dinner' }, { value: 'activity', label: 'Other' }];
 
-interface AddToDayFormProps {
-  idea: Idea;
-  stop?: Stop;
-  /** The day to start on. Otherwise the next one that suits. */
-  day?: string;
-  onClose: () => void;
-}
-
-/** Puts an idea on a day: for lunch, for dinner or at another time. */
-export function AddToDayForm({ idea, stop, day, onClose }: AddToDayFormProps) {
+/** Suggests a place for a day: for lunch, for dinner, or for something else that day. The family still votes on it. */
+export function AddToDayForm({ idea, stop, onClose }: { idea: Idea; stop?: Stop; onClose: () => void }) {
   const trip = useTrip();
   const store = useTripStore();
   const toast = useToast();
   const { asMe } = useMe();
   const dayFieldId = useId();
+  const slotFieldId = useId();
 
-  const mealOn = (date: string, slot: MealSlot) => trip.meals.find((meal) => meal.id === mealId(date, slot));
   const all = stop ? daysAt(trip, stop) : [];
   const upcoming = all.filter((date) => date >= localNow().date);
   const days = upcoming.length ? upcoming : all;
-  if (day && !days.includes(day)) days.unshift(day);
-
-  const isFood = idea.kind === 'food';
-  const [date, setDate] = useState(() => day ?? (isFood ? days.find((item) => !mealOn(item, 'dinner')) : undefined) ?? days[0] ?? '');
-  const [when, setWhen] = useState<When>(isFood ? 'dinner' : 'time');
+  const [date, setDate] = useState(days[0] ?? '');
+  const [kind, setKind] = useState<SlotKind>(idea.kind === 'food' ? 'dinner' : 'activity');
+  const [slotId, setSlotId] = useState('');
   const [time, setTime] = useState('');
-  const replaces = when === 'time' || !date ? undefined : mealOn(date, when);
+
+  const entries = date ? entriesOn(trip, date) : [];
+  // Something already fixed, such as a flight, has nothing to vote on.
+  const activities = entries.filter((entry) => entry.kind === 'activity' && !(entry.slot.choice && !entry.idea));
+  const existing = kind === 'activity' ? activities.find(({ id }) => id === slotId) : entries.find((entry) => entry.kind === kind);
 
   function submit(event: FormEvent) {
     event.preventDefault();
-    const base = { date, title: idea.name, ideaId: idea.id };
-    if (when === 'time') {
-      toast(`Added to ${shortDate(date)}`, store.put('dayPlans', { ...base, id: newId(), time }));
-    } else {
-      const { label } = mealSlots.find(({ slot }) => slot === when)!;
-      asMe((me) => toast(`${label} on ${shortDate(date)} picked`, store.put('meals', { ...base, id: mealId(date, when), slot: when, chosenBy: me.id })));
-    }
+    const slot: Slot = existing?.slot ?? { id: newId(), date, time: kind === 'activity' ? time : '', kind, title: '' };
+    asMe((me) => toast(`Suggested for ${shortDate(date)}`, store.change(suggestPlace(trip, slot, idea, me.id))));
     onClose();
   }
 
   return (
-    <Dialog title={`Add ${idea.name} to the plan`} onClose={onClose}>
+    <Dialog title={`Suggest ${idea.name}`} onClose={onClose}>
       {days.length > 0 ? (
         <form className="form" onSubmit={submit}>
           <div className="form-label">
             <label htmlFor={dayFieldId}>Day</label>
-            <select id={dayFieldId} className="field" value={date} onChange={(event) => setDate(event.target.value)}>
+            <select id={dayFieldId} className="field" value={date} onChange={(event) => { setDate(event.target.value); setSlotId(''); }}>
               {days.map((item) => <option key={item} value={item}>{mediumDate(item)}</option>)}
             </select>
           </div>
-          <Choices label="When" value={when} options={times} onChange={setWhen} />
-          {when === 'time' && (
+          <Choices label="When" value={kind} options={kinds} onChange={setKind} />
+          {kind === 'activity' && activities.length > 0 && (
+            <div className="form-label">
+              <label htmlFor={slotFieldId}>For</label>
+              <select id={slotFieldId} className="field" value={slotId} onChange={(event) => setSlotId(event.target.value)}>
+                <option value="">Something new</option>
+                {activities.map((entry) => <option key={entry.id} value={entry.id}>{entry.label}</option>)}
+              </select>
+            </div>
+          )}
+          {kind === 'activity' && !existing && (
             <label className="form-label">
               Time (optional)
               <input className="field" type="time" value={time} onChange={(event) => setTime(event.target.value)} />
             </label>
           )}
-          {replaces && <p>{replaces.ideaId === idea.id ? 'Already picked for this meal.' : `This replaces ${replaces.title}.`}</p>}
-          {when !== 'time' && levelOf(idea) !== 'kitchen' && <GlutenWarning level={levelOf(idea)} />}
-          <button className="btn primary">Add to this day</button>
+          <p className="sub">It goes on the calendar for everyone to vote on.</p>
+          <button className="btn primary">Suggest it</button>
         </form>
       ) : (
-        <p>{stop ? `Set the dates for ${stop.name} first, under Week, then the whole trip.` : "This place's destination was deleted."}</p>
+        <p>{stop ? `Set the dates for ${stop.name} first, under Calendar, then Places and dates.` : "This place's destination was deleted."}</p>
       )}
       <button className="btn quiet" onClick={onClose}>Cancel</button>
     </Dialog>

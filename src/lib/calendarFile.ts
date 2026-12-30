@@ -1,6 +1,7 @@
 import type { Stop, Trip } from '../data/types';
 import { addDays } from './dates';
-import { eventsOn, groupDays, routeOf, stopOn, type DayEvent } from './itinerary';
+import { groupDays, routeOf, stopOn } from './itinerary';
+import { entriesOn, type Entry } from './slots';
 
 export interface CalendarItem {
   id: string;
@@ -58,17 +59,16 @@ export function googleCalendarLink({ title, date, time, until, place = '' }: Cal
   return `https://calendar.google.com/calendar/render?${new URLSearchParams({ action: 'TEMPLATE', text: title, dates, location: place })}`;
 }
 
-/** One plan or picked meal. */
-export function itemFor(event: DayEvent, date: string, stop?: Stop): CalendarItem {
-  const title = event.label ? `${event.label}: ${event.title}` : event.title;
-  return { id: event.id, title, date, time: event.time, place: stop && `${stop.name}, Tanzania` };
+/** One settled plan. */
+export function itemFor({ id, date, time, kind, label, title }: Entry, stop?: Stop): CalendarItem {
+  return { id, title: kind === 'activity' || label === title ? title : `${label}: ${title}`, date, time, place: stop && `${stop.name}, Tanzania` };
 }
 
-/** Everything picked for a day. */
+/** Everything settled for a day. */
 export const itemsOn = (trip: Trip, date: string) =>
-  eventsOn(trip, date).filter((event) => event.kind === 'plan' || event.meal).map((event) => itemFor(event, date, stopOn(trip, date)));
+  entriesOn(trip, date).filter(({ phase }) => phase === 'settled').map((entry) => itemFor(entry, stopOn(trip, date)));
 
-/** Every destination as an all-day item, then everything picked. */
+/** Every destination as an all-day item, then everything settled. */
 export function wholeTrip(trip: Trip): CalendarItem[] {
   const route = routeOf(trip.stops).filter((stop) => stop.arrive);
   // Each stay ends as the next begins, so only the last one shows its leaving day.

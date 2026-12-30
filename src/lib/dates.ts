@@ -35,8 +35,8 @@ export function dateRange(from: string, to: string) {
 /** 'Today', 'Tomorrow' or 'Fri 4 June' */
 export const dayName = (date: string, today: string) => (date === today ? 'Today' : date === addDays(today, 1) ? 'Tomorrow' : mediumDate(date));
 
-/** Short enough for a row of days: 'Today' or 'Fri 4' */
-export const shortDayName = (date: string, today: string) => (date === today ? 'Today' : format(date, { weekday: 'short', day: 'numeric' }).replace(',', ''));
+/** The same, for the middle of a sentence: 'today', 'tomorrow' or 'Fri 4 June' */
+export const onDay = (date: string, today: string) => dayName(date, today).replace(/^To/, 'to');
 
 /** True for a real 'YYYY-MM-DD' date. */
 export const isDate = (text: string) => /^\d{4}-\d{2}-\d{2}$/.test(text) && !Number.isNaN(toUtc(text));

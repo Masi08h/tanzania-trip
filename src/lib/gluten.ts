@@ -1,5 +1,5 @@
-import type { GlutenLevel, Idea, Meal, Stop, Trip } from '../data/types';
-import { stopOn, type DayEvent } from './itinerary';
+import type { GlutenLevel, Idea, Stop, Trip } from '../data/types';
+import { hasPlan, type Entry } from './slots';
 
 export const glutenLabels: Record<GlutenLevel | 'none', string> = {
   kitchen: 'Kitchen confirmed: separate fryer and prep',
@@ -19,10 +19,13 @@ export function glutenFree<T extends Pick<Idea, 'gluten'>>(places: T[]) {
   return { confirmed: at('kitchen'), askFirst: at('food') };
 }
 
-/** How safe a chosen meal is. Anything typed in counts as not checked. */
-export function mealLevel(trip: Trip, meal: Meal, stop?: Stop) {
-  return levelOf(meal.atStay ? stop : trip.ideas.find((idea) => idea.id === meal.ideaId));
-}
+/** A place's own check, or the one for where we're staying if that's where we'd eat. */
+export const checkedPlace = ({ stops }: Trip, idea: Idea) => (idea.atStay ? stops.find((stop) => stop.id === idea.stopId) : idea);
 
-/** True for a picked meal that needs a warning, wherever it's shown. */
-export const isUnconfirmed = (trip: Trip, { meal }: DayEvent, date: string) => meal !== undefined && mealLevel(trip, meal, stopOn(trip, date)) !== 'kitchen';
+/** How safe the food in a slot is, or undefined if there's nothing to warn about. Anything typed in counts as not checked. */
+export function warningFor(trip: Trip, entry: Entry): GlutenLevel | 'none' | undefined {
+  const { idea, kind } = entry;
+  if (!hasPlan(entry) || (kind === 'activity' && idea?.kind !== 'food')) return undefined;
+  const level = levelOf(idea && checkedPlace(trip, idea));
+  return level === 'kitchen' ? undefined : level;
+}

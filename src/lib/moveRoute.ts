@@ -1,9 +1,7 @@
 import type { Stop, Trip } from '../data/types';
 import type { Change } from '../state/tripStore';
-import { absenceId } from './coming';
-import { newId } from './newId';
 import { addDays, daysBetween } from './dates';
-import { mealId, mealSlots, routeOf, stopOn } from './itinerary';
+import { routeOf, stopOn } from './itinerary';
 
 const hasDates = (stop?: Stop): stop is Stop => Boolean(stop?.arrive && stop.leave);
 
@@ -20,8 +18,8 @@ export function laterStops(trip: Trip, before: Stop | undefined, after: Stop) {
 }
 
 /**
- * Saves a stop. If its whole stay moved, its plans and meals move with it. If only one end changed,
- * they keep their dates. With `moveLater`, the stops after it move too, with everything planned there.
+ * Saves a stop. If its whole stay moved, its slots move with it, votes and all. If only one end changed,
+ * they keep their dates. With `moveLater`, the stops after it move too, with everything on them.
  */
 export function moveRoute(trip: Trip, before: Stop | undefined, after: Stop, moveLater: boolean) {
   const shifts = new Map<string, number>();
@@ -29,37 +27,15 @@ export function moveRoute(trip: Trip, before: Stop | undefined, after: Stop, mov
   const later = moveLater ? laterStops(trip, before, after) : { stops: [], days: 0 };
   later.stops.forEach((stop) => shifts.set(stop.id, later.days));
 
-  // Keyed by item, so one that is both cleared and filled again ends up as a single change.
-  const changes = new Map<string, Change>();
-  const change = (collection: Change['collection'], id: string, item: Change['item']) => changes.set(`${collection}/${id}`, { collection, id, item });
+  const changes: Change[] = [];
+  const change = (collection: Change['collection'], id: string, item: Change['item']) => changes.push({ collection, id, item });
   const shiftOn = (date: string) => shifts.get(stopOn(trip, date)?.id ?? '') ?? 0;
 
   change('stops', after.id, after);
   later.stops.forEach((stop) => change('stops', stop.id, { ...stop, arrive: addDays(stop.arrive, later.days), leave: addDays(stop.leave, later.days) }));
 
-  const plans = trip.dayPlans.filter(({ date }) => shiftOn(date));
-  plans.forEach((plan) => change('dayPlans', plan.id, { ...plan, date: addDays(plan.date, shiftOn(plan.date)) }));
+  const slots = trip.slots.filter(({ date }) => shiftOn(date));
+  slots.forEach((slot) => change('slots', slot.id, { ...slot, date: addDays(slot.date, shiftOn(slot.date)) }));
 
-  /** A moved meal gets a new id, so whoever wasn't coming still isn't. */
-  function keepAbsences(from: string, to: string) {
-    trip.absences.filter(({ eventId }) => eventId === from).forEach((absence) => {
-      const id = absenceId(to, absence.personId);
-      change('absences', id, { ...absence, id, eventId: to });
-    });
-  }
-
-  const meals = trip.meals.filter(({ date }) => shiftOn(date));
-  const staying = new Set(trip.meals.filter(({ date }) => !shiftOn(date)).map(({ id }) => id));
-  meals.forEach(({ id }) => change('meals', id, null));
-  meals.forEach((meal) => {
-    const date = addDays(meal.date, shiftOn(meal.date));
-    const id = mealId(date, meal.slot);
-    if (!staying.has(id)) { change('meals', id, { ...meal, id, date }); return keepAbsences(meal.id, id); }
-    // Something is already chosen there, so keep both by making this one an ordinary plan.
-    const plan = { id: newId(), date, time: mealSlots.find(({ slot }) => slot === meal.slot)!.time, title: meal.title, ideaId: meal.ideaId };
-    change('dayPlans', plan.id, plan);
-    keepAbsences(meal.id, plan.id);
-  });
-
-  return { changes: [...changes.values()], movedStops: later.stops.length, movedPlans: plans.length + meals.length };
+  return { changes, movedStops: later.stops.length, movedSlots: slots.length };
 }

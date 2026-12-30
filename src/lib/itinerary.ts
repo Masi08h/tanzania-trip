@@ -1,25 +1,10 @@
-import { addDays, minutesOf } from './dates';
-import type { Idea, Meal, MealSlot, Stop, Trip } from '../data/types';
+import { addDays } from './dates';
+import type { Stop, Trip } from '../data/types';
 
-export interface DayEvent {
-  id: string;
-  kind: 'plan' | 'meal';
-  /** Used for order and for working out what's next. */
-  time: string;
-  /** Shown in place of the time, for meals. */
-  label?: string;
-  title: string;
-  /** Set for meal slots. `meal` is missing until someone picks. */
-  slot?: MealSlot;
-  meal?: Meal;
-  /** The idea it came from, if any. */
-  ideaId?: string;
-}
-
-/** Every day of the trip gets these. The times only place them among the day's other plans. */
-export const mealSlots: { slot: MealSlot; label: string; time: string }[] = [
-  { slot: 'lunch', label: 'Lunch', time: '12:30' },
-  { slot: 'dinner', label: 'Dinner', time: '19:00' },
+/** Every day of the trip gets these. */
+export const meals: { kind: 'lunch' | 'dinner'; label: string; time: string }[] = [
+  { kind: 'lunch', label: 'Lunch', time: '12:30' },
+  { kind: 'dinner', label: 'Dinner', time: '19:00' },
 ];
 
 /** Dates sort as text. Undecided ones go last. */
@@ -57,33 +42,6 @@ export function daysAt(trip: Trip, stop: Stop): string[] {
   return days;
 }
 
-/** Everything on a date, in time order. Days with a stop always include the meal slots. */
-export function eventsOn(trip: Trip, date: string): DayEvent[] {
-  const planned: DayEvent[] = trip.dayPlans
-    .filter((plan) => plan.date === date)
-    .map(({ id, time, title, ideaId }) => ({ id, kind: 'plan', time, title, ideaId }));
-  const meals: DayEvent[] = mealSlots.map(({ slot, label, time }) => {
-    const meal = trip.meals.find((item) => item.date === date && item.slot === slot);
-    return { id: mealId(date, slot), kind: 'meal', time, label, slot, meal, title: meal?.title ?? 'Nothing picked yet', ideaId: meal?.ideaId };
-  });
-  const shown = stopOn(trip, date) ? meals : meals.filter((event) => event.meal);
-  return [...planned, ...shown].sort((a, b) => byDate(a.time, b.time));
-}
-
-/** Something picked, rather than a meal slot still to fill. */
-export const isPicked = (event: DayEvent) => event.kind === 'plan' || event.meal !== undefined;
-
-/** What's left of a day. Things stay for an hour after they start, so directions don't vanish on the way. */
-export const stillToCome = (events: DayEvent[], time: string) => events.filter((event) => !event.time || minutesOf(event.time) + 60 >= minutesOf(time));
-
-/** Where it happens, for directions: the idea it came from, where we're staying, or whatever was typed. */
-export function placeOf({ ideas }: Trip, { ideaId, meal, title }: DayEvent, stop?: Stop): Pick<Idea, 'name' | 'lat' | 'lng'> {
-  return ideas.find((idea) => idea.id === ideaId) ?? (meal?.atStay ? stop : undefined) ?? { name: title };
-}
-
-/** One id per slot, so two people choosing at once fill the same slot. */
-export const mealId = (date: string, slot: MealSlot) => `${date}:${slot}`;
-
 export interface DayGroup {
   stop?: Stop;
   days: string[];
@@ -92,7 +50,7 @@ export interface DayGroup {
 /** Every day of the trip, grouped by where we are, plus any other day with something planned. Stops without dates come last, with no days. */
 export function groupDays(trip: Trip): DayGroup[] {
   const groups: DayGroup[] = [];
-  const days = new Set([...trip.dayPlans, ...trip.meals].map(({ date }) => date));
+  const days = new Set(trip.slots.filter((slot) => !slot.off).map(({ date }) => date));
   const dates = tripDates(trip);
   if (dates) for (let date = dates.start; date <= dates.end; date = addDays(date, 1)) days.add(date);
   for (const date of [...days].sort()) {
@@ -103,14 +61,4 @@ export function groupDays(trip: Trip): DayGroup[] {
   }
   const undated = trip.stops.filter((stop) => !groups.some((group) => group.stop?.id === stop.id));
   return [...groups, ...undated.map((stop) => ({ stop, days: [] }))];
-}
-
-/** What a closed day says, such as 'Dhow sail, Lukmaan' and 'Lunch to pick'. */
-export function daySummary(events: DayEvent[]) {
-  const isMissing = (event: DayEvent) => event.kind === 'meal' && !event.meal;
-  const missing = events.filter(isMissing).map((event) => event.label!);
-  return {
-    planned: events.filter((event) => !isMissing(event)).map((event) => event.title).join(', '),
-    missing: missing.length ? `${missing.join(' and ').replace('and D', 'and d')} to pick` : '',
-  };
 }

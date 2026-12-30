@@ -1,35 +1,54 @@
-import { photoForPlace, type Photo } from '../../data/photos';
+import { pictureFor } from '../../data/photos';
 import type { Stop } from '../../data/types';
+import { dayName, minutesOf } from '../../lib/dates';
 import { directionsLink } from '../../lib/googleMaps';
-import { placeOf, type DayEvent } from '../../lib/itinerary';
-import { useTrip } from '../../state/TripContext';
-import { Going } from '../plan/Going';
-import { MealWarning } from '../plan/MealWarning';
+import { placeOf, type Entry } from '../../lib/slots';
+import { FoodWarning } from '../calendar/FoodWarning';
+import { Going } from '../calendar/Going';
 
 interface NextPlanProps {
-  event: DayEvent;
-  date: string;
-  /** Where we are that day. */
+  /** Missing while nothing is decided yet. */
+  entry?: Entry;
+  now: { date: string; time: string };
+  /** Where we are for it. */
   stop?: Stop;
-  /** Already at the top of the page, so it isn't shown again here. */
-  pagePhoto: Photo;
+  hasDates: boolean;
   onOpen: () => void;
 }
 
-/** The next thing we're doing, with the way there. Tapping anywhere else on it shows the details. */
-export function NextPlan({ event, date, stop, pagePhoto, onOpen }: NextPlanProps) {
-  const photo = photoForPlace(event.title);
+/** What we're doing now or next, with its photo and the way there. Tapping anywhere else on it shows the details. */
+export function NextPlan({ entry, now, stop, hasDates, onOpen }: NextPlanProps) {
+  const picture = <img src={pictureFor(entry?.title, stop?.name).large} alt="" />;
+
+  if (!entry) {
+    return (
+      <article className="glass next-plan">
+        {picture}
+        <div className="next-text">
+          <h2 className="name">{hasDates ? 'Nothing decided yet' : 'No dates yet'}</h2>
+          <p>{hasDates ? 'Suggest something on the calendar, and what wins shows up here.' : "Add the places you'll stay and when to get started."}</p>
+          <a className="btn primary" href={hasDates ? '#calendar' : '#trip'}>{hasDates ? 'Open the calendar' : 'Add places and dates'}</a>
+        </div>
+      </article>
+    );
+  }
+
+  const { date, time, label, title, phase, id } = entry;
+  const isOn = date === now.date && time !== '' && minutesOf(time) <= minutesOf(now.time);
+  const when = isOn ? 'Now' : [dayName(date, now.date), time].filter(Boolean).join(', ');
+
   return (
     <article className="glass next-plan">
-      {photo && photo !== pagePhoto && <img src={photo.large} alt="" />}
+      {picture}
       <div className="next-text">
         <div className="section">
-          <span className="time">{event.label ?? (event.time || 'Any time')}</span>
-          <Going event={event} />
+          <span className="when">{when}</span>
+          <Going slotId={id} />
         </div>
-        <h2 className="name"><button className="cover" onClick={onOpen}>{event.title}</button></h2>
-        <MealWarning event={event} date={date} />
-        <a className="btn primary" href={directionsLink(placeOf(useTrip(), event, stop), stop)} target="_blank" rel="noreferrer" aria-label={`Directions to ${event.title}, in Google Maps`}>Directions</a>
+        <h2 className="name"><button className="cover" onClick={onOpen}>{title}</button></h2>
+        {(label !== title || phase === 'leading') && <p className="sub">{[label !== title && label, phase === 'leading' && 'still being voted on'].filter(Boolean).join(', ')}</p>}
+        <FoodWarning entry={entry} />
+        <a className="btn primary" href={directionsLink(placeOf(entry, stop), stop)} target="_blank" rel="noreferrer" aria-label={`Directions to ${title}, in Google Maps`}>Directions</a>
       </div>
     </article>
   );

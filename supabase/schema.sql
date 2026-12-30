@@ -40,19 +40,36 @@ create table if not exists public.items (
   primary key (collection, id)
 );
 alter table public.items drop constraint if exists items_collection_check;
+-- Meals and plans from before the shared calendar become settled slots (src/state/tripStorage.ts does the same on a phone).
+-- The originals move to items_before_calendar, which the app can't see.
+create table if not exists public.items_before_calendar (like public.items);
+alter table public.items_before_calendar enable row level security;
+revoke all on public.items_before_calendar from anon, authenticated;
+insert into public.items (collection, id, data, created_at)
+select 'slots', id, jsonb_build_object(
+    'id', id, 'date', data ->> 'date', 'title', data ->> 'title',
+    'kind', coalesce(data ->> 'slot', 'activity'),
+    'time', coalesce(data ->> 'time', case data ->> 'slot' when 'lunch' then '12:30' when 'dinner' then '19:00' end, ''),
+    'choice', jsonb_build_object('ideaId', coalesce(data ->> 'ideaId', ''))
+  ), created_at
+from public.items where collection in ('meals', 'dayPlans')
+on conflict do nothing;
+with moved as (delete from public.items where collection in ('meals', 'dayPlans') returning *)
+insert into public.items_before_calendar select * from moved;
 alter table public.items add constraint items_collection_check
-  check (collection in ('stops', 'people', 'ideas', 'votes', 'skips', 'meals', 'dayPlans', 'absences', 'shares', 'outings'));
+  check (collection in ('stops', 'people', 'ideas', 'votes', 'skips', 'slots', 'options', 'times', 'timeVotes', 'ballots', 'absences', 'shares', 'outings'));
 alter table public.items enable row level security;
 revoke all on public.items from anon;
 grant select, insert, update, delete on public.items to authenticated;
 
--- A person's name, votes, skips, location and outing are theirs alone to change. The rest is everyone's.
+-- A person's name, votes, skips, ballots, location and outing are theirs alone to change. The rest is everyone's.
 create or replace function public.may_change(collection text, id text, data jsonb) returns boolean
 language sql stable set search_path = ''
 as $$
   select public.is_member() and case
     when collection in ('people', 'shares', 'outings') then id = auth.uid()::text
     when collection in ('votes', 'skips') then data ->> 'personId' = auth.uid()::text and id = (data ->> 'ideaId') || ':' || auth.uid()::text
+    when collection in ('timeVotes', 'ballots') then data ->> 'personId' = auth.uid()::text and id = (data ->> 'slotId') || ':' || auth.uid()::text
     else true
   end
 $$;

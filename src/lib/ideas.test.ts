@@ -1,8 +1,8 @@
 import { expect, test } from 'vitest';
 import { sampleTrip } from '../data/sampleTrip';
-import type { Idea, Trip } from '../data/types';
+import type { Idea, Slot, Trip } from '../data/types';
 import { applyChanges } from '../state/tripStore';
-import { beenTo, choiceOf, choose, hasBeen, plannedFor, rankedIdeas, voteSummary, webLink, withVotes } from './ideas';
+import { choiceOf, choose, hasBeen, plannedFor, rankedIdeas, voteSummary, webLink, withVotes } from './ideas';
 
 const idea = (id: string, stopId = 's3'): Idea => ({ id, stopId, kind: 'food', name: id, note: '', price: '', link: '', addedBy: 'a' });
 const vote = (ideaId: string, personId: string) => ({ id: `${ideaId}:${personId}`, ideaId, personId });
@@ -20,8 +20,8 @@ test('most votes come first, and only for that stop', () => {
 });
 
 test('shows when an idea is planned', () => {
-  const meals = [{ id: 'm', date: '2027-06-04', slot: 'dinner' as const, title: 'Grill', ideaId: 'Grill', chosenBy: 'a' }];
-  expect(plannedFor({ ...trip, meals }, 'Grill')).toEqual(['Dinner, 4 June']);
+  const slots: Slot[] = [{ id: 'm', date: '2027-06-04', time: '19:00', kind: 'dinner', title: '', choice: { ideaId: 'Grill' } }, { id: 'n', date: '2027-06-05', time: '', kind: 'dinner', title: '' }];
+  expect(plannedFor({ ...trip, slots }, 'Grill')).toEqual(['Dinner, 4 June']);
 });
 
 test('web links are tidied, and unsafe ones refused', () => {
@@ -34,12 +34,11 @@ test('web links are tidied, and unsafe ones refused', () => {
 test('places we have been leave the list to vote on', () => {
   const after = { ...trip, ideas: trip.ideas.map((item) => item.id === 'Grill' ? { ...item, done: true } : item) };
   expect(rankedIdeas(after, 's3', 'food').map((item) => item.name)).toEqual(['Cafe', 'Market']);
-  expect(beenTo(after, 's3', 'food').map((item) => item.name)).toEqual(['Grill']);
 });
 
 test('a planned place counts as visited once its last day has passed, unless we say otherwise', () => {
-  const plan = (date: string) => ({ id: date, date, time: '', title: 'Grill', ideaId: 'Grill' });
-  const planned = { ...trip, dayPlans: [plan('2027-06-04'), plan('2027-06-06')] };
+  const plan = (date: string): Slot => ({ id: date, date, time: '', kind: 'activity', title: 'Grill', choice: { ideaId: 'Grill' } });
+  const planned = { ...trip, slots: [plan('2027-06-04'), plan('2027-06-06')] };
   const grill = trip.ideas[2];
   expect(hasBeen(trip, grill, '2027-07-01')).toBe(false);
   expect(hasBeen(planned, grill, '2027-06-05')).toBe(false);

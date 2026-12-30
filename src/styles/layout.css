@@ -46,10 +46,10 @@ ol, ul { list-style: none; }
 .screen > .primary { margin: 0 var(--gutter); animation: fade var(--slow) ease both; }
 
 .nav {
-  position: relative; flex: none; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px;
+  position: relative; flex: none; display: flex; gap: 4px;
   width: calc(100% - 24px); max-width: 576px; margin: 0 auto calc(14px + env(safe-area-inset-bottom)); padding: 5px;
 }
-.nav .btn { border-radius: calc(var(--r-panel) - 6px); gap: 6px; min-height: 48px; padding: 4px 0; color: var(--text); font-weight: 600; white-space: nowrap; }
+.nav .btn { flex: 1 1 0; min-width: min-content; border-radius: calc(var(--r-panel) - 6px); gap: 6px; min-height: 48px; padding: 4px 0; color: var(--text); font-weight: 600; white-space: nowrap; }
 .badge { min-width: 1.25rem; box-sizing: border-box; padding: 0 .3125rem; border-radius: .625rem; background: var(--accent); color: #fff; font: 600 .8125rem/1.25rem var(--ui); text-align: center; }
 
 /* Phone held sideways: a slim title, and the tabs share a row with the main button. */
@@ -61,9 +61,6 @@ ol, ul { list-style: none; }
   .nav { width: calc(var(--inner) * .64); max-width: none; margin: 0 auto 8px var(--gutter); }
   .screen > .primary { position: absolute; right: var(--gutter); bottom: -58px; width: calc(var(--inner) * .34); margin: 0; }
 }
-
-/* Phones and small tablets show one thing at a time where a computer has room for both. */
-@media (max-width: 55.99em), (max-height: 480px) { .screen .not-on-phone { display: none; } }
 
 /* Computer: tabs at the top, main button beside the title, panels in columns. */
 @media (min-width: 56em) and (min-height: 481px) {
@@ -85,8 +82,7 @@ ol, ul { list-style: none; }
   .panels > .full { grid-column: 1 / -1; }
   .card:not(.map-card) { padding: 24px; }
   .map-card { position: sticky; top: 0; }
-  .screen .phone-only { display: none; }
-  .screen .idea-lists, .screen .week-days { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+  .week-days { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
   .screen .tools > .btn { flex: none; }
   .map { height: clamp(320px, calc(100vh - var(--hero) - 90px), 760px); }
 }

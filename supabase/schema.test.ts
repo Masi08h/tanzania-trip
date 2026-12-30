@@ -63,10 +63,33 @@ test('only the person who skipped something can see that', async () => {
   await expect(ben(add, ['skips', `i2:${ANA}`, { id: `i2:${ANA}`, ideaId: 'i2', personId: ANA }])).rejects.toThrow(/row-level security/);
 });
 
+test("nobody can pick a time or finish a vote for someone else", async () => {
+  for (const list of ['timeVotes', 'ballots']) {
+    const item = (person: string) => ({ id: `d1:${person}`, slotId: 'd1', personId: person, at: 1 });
+    await ana(add, [list, `d1:${ANA}`, item(ANA)]);
+    await expect(ben(add, [list, `d2:${ANA}`, { ...item(ANA), id: `d2:${ANA}`, slotId: 'd2' }])).rejects.toThrow(/row-level security/);
+  }
+});
+
+test('meals and plans from before the calendar become settled slots', async () => {
+  await db.exec('alter table public.items drop constraint items_collection_check');
+  await db.exec(`insert into public.items (collection, id, data) values
+    ('meals', 'm1', '{"id":"m1","date":"2027-06-04","slot":"dinner","title":"Lukmaan","ideaId":"i1","chosenBy":"a"}'),
+    ('dayPlans', 'd1', '{"id":"d1","date":"2027-06-04","time":"16:30","title":"Dhow sail"}')`);
+  await db.exec(read('./schema.sql'));
+  expect((await ana<{ data: object }>('select data from public.items order by id')).map((row) => row.data)).toEqual([
+    { id: 'd1', date: '2027-06-04', time: '16:30', kind: 'activity', title: 'Dhow sail', choice: { ideaId: '' } },
+    { id: 'm1', date: '2027-06-04', time: '19:00', kind: 'dinner', title: 'Lukmaan', choice: { ideaId: 'i1' } },
+  ]);
+  // The originals are kept, out of the app's reach.
+  expect((await db.query('select id from public.items_before_calendar order by id')).rows).toEqual([{ id: 'd1' }, { id: 'm1' }]);
+  await expect(ana('select * from public.items_before_calendar')).rejects.toThrow(/permission denied/);
+});
+
 test('every list in the app is allowed in the database', async () => {
-  const mine = { ideaId: 'i1', personId: ANA, expiresAt: 0 };
+  const mine = { ideaId: 'i1', slotId: 'i1', personId: ANA, expiresAt: 0 };
   for (const list of Object.keys(emptyTrip)) {
-    const id = ['votes', 'skips'].includes(list) ? `i1:${ANA}` : ANA;
+    const id = ['votes', 'skips', 'timeVotes', 'ballots'].includes(list) ? `i1:${ANA}` : ANA;
     await ana(add, [list, id, { ...mine, id }]);
   }
 });

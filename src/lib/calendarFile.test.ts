@@ -19,9 +19,9 @@ test('no line is longer than 75 bytes, even with accents', () => {
   expect(file.replaceAll('\r\n ', '')).toContain('Café '.repeat(40));
 });
 
-test('the whole trip has every stay, without overlapping, and only meals already picked', () => {
-  const meals = [{ id: '2027-06-04:dinner', date: '2027-06-04', slot: 'dinner' as const, title: 'Lukmaan', ideaId: '', chosenBy: '' }];
-  expect(wholeTrip({ ...sampleTrip, meals }).map(({ title, date, until }) => [title, date, until])).toEqual([
+test("the whole trip has every stay, without overlapping, and only what's settled", () => {
+  const slots = [{ id: 'd', date: '2027-06-04', time: '19:00', kind: 'dinner' as const, title: 'Lukmaan', choice: { ideaId: '' } }];
+  expect(wholeTrip({ ...sampleTrip, slots }).map(({ title, date, until }) => [title, date, until])).toEqual([
     ['Arusha', '2027-05-28', '2027-05-30'], ['Serengeti', '2027-05-30', '2027-06-03'], ['Zanzibar', '2027-06-03', '2027-06-10'], ['Dinner: Lukmaan', '2027-06-04', undefined],
   ]);
 });

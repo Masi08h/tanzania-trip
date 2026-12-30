@@ -1,7 +1,8 @@
 import { BackdropProvider } from '../components/Backdrop';
+import { useUpkeep } from '../features/calendar/useUpkeep';
+import { useVotesWaiting } from '../features/calendar/useVotesWaiting';
 import { SharingProvider } from '../features/family/SharingProvider';
 import { MeProvider } from '../features/people/MeProvider';
-import { useUnvoted } from '../features/vote/useUnvoted';
 import { HereProvider, useHere } from '../features/where/HereProvider';
 import { WherePage } from '../features/where/WherePage';
 import { count } from '../lib/dates';
@@ -30,7 +31,8 @@ export function App() {
 function Pages() {
   const { page, param } = usePage();
   const { isNew } = useHere();
-  const unvoted = useUnvoted().length;
+  const waiting = useVotesWaiting().length;
+  useUpkeep();
 
   // The first thing anyone is asked is where they are. The trip page stays open, for setting the route.
   if (isNew && page.id !== 'trip') return <WherePage param="" />;
@@ -42,7 +44,7 @@ function Pages() {
         {tabs.map(({ id, tab }) => (
           <a key={id} className="btn quiet" href={`#${id}`} aria-current={id === page.id ? 'page' : id === page.under ? 'true' : undefined}>
             {tab}
-            {id === 'vote' && unvoted > 0 && <span className="badge"><span aria-hidden="true">{unvoted}</span><span className="only-read">, {count(unvoted, 'place')} to vote on</span></span>}
+            {id === 'calendar' && waiting > 0 && <span className="badge"><span aria-hidden="true">{waiting}</span><span className="only-read">, {count(waiting, 'vote')} waiting</span></span>}
           </a>
         ))}
       </nav>

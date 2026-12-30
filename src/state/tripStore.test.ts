@@ -43,3 +43,10 @@ test('removing the sample keeps a sample stop that has ideas', () => {
   expect(store.get().stops.map((stop) => stop.name)).toEqual(['Serengeti']);
   expect(hasSample(store.get())).toBe(false);
 });
+
+test("changes to a list this version doesn't know are ignored", () => {
+  const store = createTripStore({ storage: { load: () => null, save: () => {} } });
+  const before = store.get();
+  store.receive([{ collection: 'meals' as never, id: 'm1', item: { id: 'm1' } as never }]);
+  expect(store.get()).toEqual(before);
+});
