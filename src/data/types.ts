@@ -38,6 +38,8 @@ export interface Person {
   name: string;
 }
 
+export type Position = [lat: number, lng: number];
+
 export type IdeaKind = 'food' | 'todo';
 
 /** A place to eat or something to do at one stop. If the stop is deleted, its ideas are kept but not shown. */
@@ -56,6 +58,8 @@ export interface Idea {
   done?: boolean;
   /** For food. No check means nobody has asked. */
   gluten?: GlutenCheck;
+  /** Which suggestion it came from, as slug.ts writes its name. Its photo and details stay even if someone renames it. */
+  from?: string;
   /** True for eating where we're staying, which goes by that kitchen's gluten check. */
   atStay?: boolean;
   /** Person id. */

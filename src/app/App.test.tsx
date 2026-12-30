@@ -197,10 +197,10 @@ test('suggestions put food first at a mealtime, and choosing some fills that mea
 
 test('somewhere with no research still gets suggestions, marked as general', async () => {
   const { user, store } = open('calendar');
-  await act(async () => void store.put('stops', { ...store.get().stops[0], name: 'Mbeya' }));
+  await act(async () => void store.put('stops', { ...store.get().stops[0], name: 'Dodoma' }));
   tapGrid('2027-05-29', 15);
   await user.click(button('Suggestions'));
-  expect(dialog().getByText('Nothing is researched for Mbeya yet. These work anywhere.')).toBeTruthy();
+  expect(dialog().getByText('Nothing is researched for Dodoma yet. These work anywhere.')).toBeTruthy();
   await user.click(button('Choose Watch the sunset'));
   await user.click(dialog().getByRole('button', { name: 'Add' }));
   await sayWho(user, 'Ana');
@@ -278,7 +278,7 @@ test('Home plans a day, and one tap puts it all to the vote', async () => {
 
 test('Ideas says what a place is like, and suggests from there', async () => {
   const { user, store } = open('ideas');
-  expect(screen.getByText(/below Mount Meru/)).toBeTruthy();
+  expect(screen.getByText(/main base for northern safaris/)).toBeTruthy();
   expect(screen.getByRole('link', { name: 'Back' }).getAttribute('href')).toBe('#calendar');
   await user.click(row(/^Lake Duluti canoeing/));
   expect(screen.getByRole('link', { name: 'More info' })).toBeTruthy();
@@ -393,7 +393,7 @@ test('gluten shows while voting but never decides who wins', async () => {
   const { user, store } = open('calendar');
   await user.click(row(/^Fri 28 May.*Dinner/));
   await user.click(button('Suggestions'));
-  expect(dialog().getByText('Not safe: shared fryer or prep')).toBeTruthy();
+  expect(dialog().getAllByText('Not safe: shared fryer or prep').length).toBeGreaterThan(0);
   await user.click(screen.getByRole('checkbox', { name: 'Gluten-free only' }));
   expect(dialog().queryByText("George's Tavern")).toBeNull();
   expect(dialog().getByText('Five Chutneys')).toBeTruthy();
@@ -560,7 +560,7 @@ test('the map has every researched place, and tapping one offers the way there a
   await user.click(card().getByRole('button', { name: 'Suggest' }));
   await user.click(button('Suggest it'));
   await sayWho(user, 'Ana');
-  expect(store.get().ideas).toMatchObject([{ name: 'Lake Duluti canoeing', lat: -3.386 }]);
+  expect(store.get().ideas).toMatchObject([{ name: 'Lake Duluti canoeing', from: 'lake-duluti-canoeing' }]);
   // It's one of ours now, and its card is still open.
   expect(card().getByText('On the calendar, 29 May')).toBeTruthy();
 });

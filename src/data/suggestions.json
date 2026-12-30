@@ -1,0 +1,4687 @@
+{
+ "readme": "Made by `npm run places` from the research. Change it there, not here.",
+ "areas": [
+  {
+   "name": "Arusha",
+   "words": [
+    "arusha"
+   ],
+   "about": "A large, busy city and the main base for northern safaris, where people stop for its food, markets and museums.",
+   "tips": [
+    "Greet people before you ask for anything: a handshake and \"habari\" go down well.",
+    "The city is spread out, so plan on a taxi, tuk-tuk or motorbike taxi between places, and do not walk after dark."
+   ],
+   "items": [
+    {
+     "kind": "food",
+     "name": "The Blue Heron",
+     "icon": "food",
+     "at": [
+      -3.37,
+      36.69
+     ],
+     "rough": true,
+     "note": "Garden restaurant known for pizza, with a small workshop and clothes boutique on site.",
+     "price": "",
+     "link": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html",
+     "best": [
+      "afternoon",
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Well rated on TripAdvisor and Google, with reviews through late 2026. A relaxed garden meal in town.",
+     "mayJune": "Ask for a covered table if it rains.",
+     "rating": {
+      "score": 4.3,
+      "count": 486,
+      "where": "TripAdvisor"
+     },
+     "hours": "Sunday to Friday 10 am to 10 pm, Saturday 9 am to 10 pm"
+    },
+    {
+     "kind": "food",
+     "name": "George's Tavern",
+     "icon": "food",
+     "at": [
+      -3.37,
+      36.69
+     ],
+     "rough": true,
+     "note": "Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.",
+     "price": "",
+     "link": "http://www.georges.co.tz/",
+     "best": [
+      "afternoon",
+      "evening"
+     ],
+     "gluten": {
+      "level": "unsafe",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "A 2019 report of flour beside the gluten-free pizza was found in an earlier check. It stands, though nobody could open the review again. An undated Wanderlog listing mentions rice-flour pizza, and TripAdvisor tags gluten-free options."
+     },
+     "why": "Highly rated on TripAdvisor and Google, with reviews as recent as November 2026.",
+     "mayJune": "An indoor or covered table is worth asking for on a wet evening.",
+     "rating": {
+      "score": 4.7,
+      "count": 799,
+      "where": "TripAdvisor"
+     },
+     "hours": "Closed Monday. Tuesday to Sunday, about 10 or 11 am to 11 pm",
+     "caution": "Not safe for a strict gluten-free diet: a 2019 report put flour beside the gluten-free pizza.",
+     "website": "http://www.georges.co.tz/"
+    },
+    {
+     "kind": "food",
+     "name": "Khan's Barbeque",
+     "icon": "food",
+     "at": [
+      -3.37,
+      36.69
+     ],
+     "rough": true,
+     "note": "Street barbecue on Mosque Street, a motor-parts shop by day, serving chicken, kebabs and salads in the evening.",
+     "price": "",
+     "link": "https://khansbbq.com",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.6 from over 1,000 TripAdvisor reviews and 4.4 to 4.5 on Google; a lively, cheap taste of Arusha street barbecue.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.6,
+      "count": 1075,
+      "where": "TripAdvisor"
+     },
+     "website": "https://khansbbq.com"
+    },
+    {
+     "kind": "food",
+     "name": "Five Chutneys",
+     "icon": "food",
+     "at": [
+      -3.37,
+      36.69
+     ],
+     "rough": true,
+     "note": "Small vegetarian and vegan Indian eatery on Azimio Street with dosas and other street food.",
+     "price": "",
+     "link": "https://fivechutneys.com",
+     "best": [
+      "afternoon"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.8 from about 300 TripAdvisor reviews and 4.7 from 642 on Google, and it is cheap.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.8,
+      "count": 302,
+      "where": "TripAdvisor"
+     },
+     "hours": "About 8:30 am to 8:30 pm, Sunday 9 am to 5 pm",
+     "website": "https://fivechutneys.com"
+    },
+    {
+     "kind": "food",
+     "name": "Chinese Whispers",
+     "icon": "food",
+     "at": [
+      -3.37,
+      36.69
+     ],
+     "rough": true,
+     "note": "Chinese and international restaurant upstairs at Njiro Complex.",
+     "price": "",
+     "link": "https://chinesewhispers.co.tz",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.8 from 710 TripAdvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.8,
+      "count": 710,
+      "where": "TripAdvisor"
+     },
+     "website": "https://chinesewhispers.co.tz"
+    },
+    {
+     "kind": "food",
+     "name": "Africafe",
+     "icon": "coffee",
+     "at": [
+      -3.37,
+      36.69
+     ],
+     "rough": true,
+     "note": "Cafe and restaurant on Boma Road with a mixed menu.",
+     "price": "",
+     "link": "http://africafecoffee.com/",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.2 from about 500 TripAdvisor reviews and 4.3 from over 800 on Google; handy near the museums.",
+     "rating": {
+      "score": 4.2,
+      "count": 521,
+      "where": "TripAdvisor"
+     },
+     "website": "http://africafecoffee.com/"
+    },
+    {
+     "kind": "todo",
+     "name": "Cultural Heritage Centre",
+     "icon": "info",
+     "at": [
+      -3.376312,
+      36.659813
+     ],
+     "note": "Large privately owned gallery of African art and crafts, with a cafe.",
+     "price": "",
+     "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "why": "Scores 4.5 from over 3,000 Google reviews and 4.2 from 1,200 on TripAdvisor; good for an hour or two of art.",
+     "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
+     "rating": {
+      "score": 4.5,
+      "count": 3406,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "todo",
+     "name": "Shanga workshop",
+     "icon": "shop",
+     "at": [
+      -3.374313,
+      36.644063
+     ],
+     "note": "Craft workshop that employs people with disabilities and uses recycled materials.",
+     "price": "",
+     "link": "https://shanga.org",
+     "why": "Scores 4.6 from 179 Google reviews; you can see things being made, with a social purpose.",
+     "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
+     "rating": {
+      "score": 4.6,
+      "count": 179,
+      "where": "Google"
+     },
+     "website": "https://shanga.org"
+    },
+    {
+     "kind": "todo",
+     "name": "National Natural History Museum",
+     "icon": "info",
+     "at": [
+      -3.369563,
+      36.696063
+     ],
+     "note": "Museum in the old German fort, with human origins exhibits.",
+     "price": "",
+     "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "why": "Scores 4.2 from 284 Google reviews; the best short history stop in town.",
+     "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
+     "rating": {
+      "score": 4.2,
+      "count": 284,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "todo",
+     "name": "Arusha Declaration Museum",
+     "icon": "info",
+     "at": [
+      -3.368938,
+      36.687938
+     ],
+     "note": "Small museum on independence and the 1967 Arusha Declaration.",
+     "price": "",
+     "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "why": "Scores 4.2 from 128 Google reviews; adds the modern political history of Tanzania.",
+     "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
+     "rating": {
+      "score": 4.2,
+      "count": 128,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "todo",
+     "name": "Arusha Central Market",
+     "icon": "shop",
+     "at": [
+      -3.370937,
+      36.687438
+     ],
+     "note": "Large, busy public market for produce, spices and household goods.",
+     "price": "",
+     "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "why": "A real local market rather than a souvenir one; scores 4.2 on Google and is in an independent guide.",
+     "mayJune": "Open-air parts can be muddy in May.",
+     "rating": {
+      "score": 4.2,
+      "count": 193,
+      "where": "Google"
+     },
+     "caution": "Busy and crowded: keep valuables out of sight."
+    },
+    {
+     "kind": "todo",
+     "name": "Lake Duluti canoeing",
+     "icon": "boat",
+     "at": [
+      -3.39,
+      36.79
+     ],
+     "rough": true,
+     "note": "Paddling on a small crater lake just east of Arusha.",
+     "price": "",
+     "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "why": "A calm half day with birdlife, scoring 4.3 on TripAdvisor and listed by Rough Guides.",
+     "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
+     "rating": {
+      "score": 4.3,
+      "count": 77,
+      "where": "TripAdvisor"
+     },
+     "caution": "Fresh water can carry schistosomiasis."
+    },
+    {
+     "kind": "food",
+     "name": "Themi Living Garden",
+     "icon": "leaf",
+     "at": [
+      -3.37389,
+      36.696093
+     ],
+     "note": "Daytime garden restaurant with an outdoor gallery on Old Moshi Road, by the Themi bridge.",
+     "price": "",
+     "link": "https://wanderlog.com/place/details/3228553/themi-living-garden",
+     "best": [
+      "afternoon"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.5 from 232 Google reviews and 4.7 from 19 on TripAdvisor, and HappyCow tags it gluten-free.",
+     "mayJune": "It is a garden spot, so expect to want cover on a wet day.",
+     "rating": {
+      "score": 4.5,
+      "count": 232,
+      "where": "Google"
+     },
+     "hours": "Monday to Saturday about 9 am to 4 pm, closed Sunday"
+    },
+    {
+     "kind": "food",
+     "name": "Rivertrees Restaurant",
+     "icon": "leaf",
+     "at": [
+      -3.37,
+      36.85
+     ],
+     "rough": true,
+     "note": "Restaurant at Usa River, east of Arusha.",
+     "price": "",
+     "link": "http://rivertrees.com/",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.6 from 333 TripAdvisor reviews; a lunch stop on the way to Arusha National Park.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.6,
+      "count": 333,
+      "where": "TripAdvisor"
+     },
+     "website": "http://rivertrees.com/"
+    },
+    {
+     "kind": "food",
+     "name": "The Baobab Restaurant",
+     "icon": "food",
+     "at": [
+      -3.37,
+      36.69
+     ],
+     "rough": true,
+     "note": "Restaurant at the African Tulip hotel on Serengeti Road.",
+     "price": "",
+     "link": "https://www.atly.com/best/gluten-free/unverified-tanzania",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.5 from 171 TripAdvisor reviews.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.5,
+      "count": 171,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Artisan Coffee and Patissier",
+     "icon": "coffee",
+     "at": [
+      -3.37,
+      36.69
+     ],
+     "rough": true,
+     "note": "Coffee and pastry shop in Arusha.",
+     "price": "",
+     "link": "",
+     "gluten": {
+      "level": "unsafe",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options, but that is only a tag. It is a pastry shop, so expect wheat flour in the kitchen. Nothing found on how food is kept apart."
+     },
+     "why": "Scores 4.9 from 155 TripAdvisor reviews.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.9,
+      "count": 155,
+      "where": "TripAdvisor"
+     },
+     "caution": "A pastry shop. Ask about flour before eating here on a gluten-free diet."
+    },
+    {
+     "kind": "food",
+     "name": "Kitamu Picasso",
+     "icon": "food",
+     "at": [
+      -3.37,
+      36.69
+     ],
+     "rough": true,
+     "note": "Cafe and restaurant in Arusha.",
+     "price": "",
+     "link": "",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.5 from 353 TripAdvisor reviews.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.5,
+      "count": 353,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Machweo Fine Dining at Onsea House",
+     "icon": "food",
+     "at": [
+      -3.37,
+      36.69
+     ],
+     "rough": true,
+     "note": "Fine dining restaurant at Onsea House, Arusha.",
+     "price": "",
+     "link": "",
+     "splurge": true,
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.6 from 232 TripAdvisor reviews; one for a special dinner.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.6,
+      "count": 232,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Tandoori Bites",
+     "icon": "food",
+     "at": [
+      -3.37,
+      36.69
+     ],
+     "rough": true,
+     "note": "Indian restaurant in Arusha.",
+     "price": "",
+     "link": "",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.7 from 77 TripAdvisor reviews.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.7,
+      "count": 77,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Kitamu Coffee",
+     "icon": "coffee",
+     "at": [
+      -3.37,
+      36.69
+     ],
+     "rough": true,
+     "note": "Coffee shop on Goliondoi Avenue.",
+     "price": "",
+     "link": "http://www.kitamucafe.com/",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.6 from 163 TripAdvisor reviews.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.6,
+      "count": 163,
+      "where": "TripAdvisor"
+     },
+     "website": "http://www.kitamucafe.com/"
+    },
+    {
+     "kind": "todo",
+     "name": "Via Via Cultural Cafe",
+     "icon": "todo",
+     "at": [
+      -3.3696,
+      36.6961
+     ],
+     "rough": true,
+     "note": "Cultural cafe beside the history museum in the old German fort, with live Tanzanian music.",
+     "price": "",
+     "link": "https://thebeastofafrica.co.tz/guides/arusha-nightlife-bars/",
+     "best": [
+      "evening"
+     ],
+     "why": "Two 2026 guides single it out for live music; Thursday is the main night.",
+     "mayJune": "Evenings can be wet in May, so ask about covered seating.",
+     "caution": "Arrange a taxi both ways after dark."
+    },
+    {
+     "kind": "todo",
+     "name": "Tengeru Cultural Tourism Programme",
+     "icon": "walk",
+     "at": [
+      -3.367,
+      36.7808
+     ],
+     "rough": true,
+     "note": "Village walk with Meru guides, coffee made from bean to cup, a hike to Songota waterfall and a local lunch.",
+     "price": "",
+     "link": "https://airial.travel/attractions/tanzania/arusha/tengeru-cultural-tourism-3i1s8RXF",
+     "why": "Scored 4.4 from 93 reviews, and combines coffee, village life and a short hike in one outing.",
+     "mayJune": "The long rains often last into May, so paths may be muddy.",
+     "rating": {
+      "score": 4.4,
+      "count": 93,
+      "where": "Airial"
+     },
+     "caution": "Do not swim or wade at the waterfall without checking: fresh water can carry schistosomiasis. Lunch is included, so ask about gluten first."
+    }
+   ]
+  },
+  {
+   "name": "Arusha National Park",
+   "words": [
+    "arusha national park",
+    "momella",
+    "meru"
+   ],
+   "about": "A park near Arusha where you can walk with a ranger and canoe, with giraffe, zebra and buffalo to see.",
+   "tips": [
+    "Park fees rise on 16 May: on the official 2023/24 list, with VAT added, an adult pays US$59 instead of US$53.10."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Arusha National Park walk and canoeing",
+     "formerly": [
+      "Arusha National Park"
+     ],
+     "icon": "wildlife",
+     "at": [
+      -3.23,
+      36.88
+     ],
+     "rough": true,
+     "note": "Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or so from Arusha.",
+     "price": "Tours US$215 to 340; park fee US$53.10 to 15 May, US$59 from 16 May",
+     "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "splurge": true,
+     "why": "One of the few parks where you can walk and paddle among wildlife; Momella Lakes score 4.8 on TripAdvisor.",
+     "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
+     "rating": {
+      "score": 4.8,
+      "count": 19,
+      "where": "TripAdvisor"
+     },
+     "caution": "Hippos live in the lakes: canoe only with a guide."
+    }
+   ]
+  },
+  {
+   "name": "Moshi",
+   "words": [
+    "moshi"
+   ],
+   "about": "A small, relaxed town near Kilimanjaro that people use as a base for the mountain and its foothills.",
+   "tips": [
+    "Look for Kilimanjaro on a clear morning. Cloud and rain make views less reliable in May, and the dry season starts in late June.",
+    "The town is easy to walk by day. After dark, take a taxi."
+   ],
+   "items": [
+    {
+     "kind": "food",
+     "name": "Kuonana",
+     "icon": "food",
+     "at": [
+      -3.35,
+      37.34
+     ],
+     "rough": true,
+     "note": "African and European restaurant on Kibongoto Road.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "why": "Scores 4.8 from about 350 TripAdvisor reviews and 4.4 from 422 on Google.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.8,
+      "count": 353,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Jackfruit Cafe",
+     "icon": "coffee",
+     "at": [
+      -3.336813,
+      37.317313
+     ],
+     "note": "Cafe on Peter's Road known for Italian food and pizza.",
+     "price": "",
+     "link": "https://www.happycow.net/africa/tanzania/moshi/print",
+     "best": [
+      "afternoon"
+     ],
+     "why": "Scores 4.9 on TripAdvisor and 4.7 from 459 on Google, one of the best liked in Moshi.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.9,
+      "count": 113,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Milan's",
+     "icon": "food",
+     "at": [
+      -3.35,
+      37.34
+     ],
+     "rough": true,
+     "note": "Cheap Indian restaurant on Mawenzi Road that also does pizza.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.7 from over 700 TripAdvisor reviews and 4.3 on Google, at low prices.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.7,
+      "count": 765,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Union Coffee",
+     "icon": "coffee",
+     "at": [
+      -3.354187,
+      37.339063
+     ],
+     "note": "Coffee house linked to the local coffee growers' cooperative, on Arusha Road.",
+     "price": "",
+     "link": "https://wanderlog.com/explore/79312/moshi",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "why": "Scores 4.2 from about 1,500 Google and 600 TripAdvisor reviews; an easy coffee stop with a local story.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.2,
+      "count": 1485,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Jay's Kitchen",
+     "icon": "food",
+     "at": [
+      -3.35,
+      37.34
+     ],
+     "rough": true,
+     "note": "Korean and Asian food with a coffee shop, on Boma Road.",
+     "price": "",
+     "link": "https://www.jaystz.com/",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.7 from about 160 TripAdvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.",
+     "rating": {
+      "score": 4.7,
+      "count": 161,
+      "where": "TripAdvisor"
+     },
+     "website": "https://www.jaystz.com/"
+    },
+    {
+     "kind": "food",
+     "name": "Moshi Delight",
+     "icon": "food",
+     "at": [
+      -3.35,
+      37.34
+     ],
+     "rough": true,
+     "note": "Italian and Indian restaurant on Boma Road.",
+     "price": "",
+     "link": "https://moshidelightrestaurant.com",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.9 on TripAdvisor and 4.6 from 268 on Google.",
+     "rating": {
+      "score": 4.6,
+      "count": 268,
+      "where": "Google"
+     },
+     "website": "https://moshidelightrestaurant.com"
+    },
+    {
+     "kind": "todo",
+     "name": "Kikuletwa hot springs",
+     "icon": "leaf",
+     "at": [
+      -3.44,
+      37.19
+     ],
+     "rough": true,
+     "note": "Clear, warm spring pools under trees, about an hour from Moshi, also called Chemka.",
+     "price": "Entry about US$15 (one undated guide)",
+     "link": "https://www.tripadvisor.com/Attraction_Review-g317084-d3860235-Reviews-Kikuletwa_Hotsprings-Moshi_Kilimanjaro_Region.html",
+     "why": "Scores 4.6 from 517 TripAdvisor reviews; an easy swim day.",
+     "mayJune": "Rain can make paths slippery, and May water may be less clear.",
+     "rating": {
+      "score": 4.6,
+      "count": 517,
+      "where": "TripAdvisor"
+     },
+     "caution": "Current and deep spots, no lifeguards, reports of pushy sellers. Fresh water can carry schistosomiasis."
+    },
+    {
+     "kind": "todo",
+     "name": "Lake Chala",
+     "icon": "view",
+     "at": [
+      -3.32,
+      37.7
+     ],
+     "rough": true,
+     "note": "Deep crater lake on the Kenya border, for rim walks and views.",
+     "price": "",
+     "link": "https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania",
+     "why": "Scores 4.4 from 196 TripAdvisor reviews and appears in an independent guide.",
+     "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
+     "rating": {
+      "score": 4.4,
+      "count": 196,
+      "where": "TripAdvisor"
+     },
+     "caution": "Do not swim: crocodiles may be present. Fresh water can carry schistosomiasis."
+    },
+    {
+     "kind": "food",
+     "name": "More Than A Drop",
+     "icon": "food",
+     "at": [
+      -3.35,
+      37.34
+     ],
+     "rough": true,
+     "note": "Restaurant and small hotel in Moshi.",
+     "price": "",
+     "link": "http://bnb.morethanadrop.org/",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.8 from 170 TripAdvisor reviews and 4.7 from 160 on Google.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.8,
+      "count": 170,
+      "where": "TripAdvisor"
+     },
+     "website": "http://bnb.morethanadrop.org/"
+    },
+    {
+     "kind": "food",
+     "name": "Courage Cafe",
+     "icon": "coffee",
+     "at": [
+      -3.35,
+      37.34
+     ],
+     "rough": true,
+     "note": "Cafe on Lema Road in Moshi.",
+     "price": "",
+     "link": "",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.6 from 322 Google reviews and 4.7 from 68 on TripAdvisor.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.6,
+      "count": 322,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Indoitaliano",
+     "icon": "food",
+     "at": [
+      -3.35,
+      37.34
+     ],
+     "rough": true,
+     "note": "Indian and Italian restaurant on Lindi Street in Moshi.",
+     "price": "",
+     "link": "",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.2 from 616 TripAdvisor reviews.",
+     "mayJune": "Ask for a covered table if the rains are still going.",
+     "rating": {
+      "score": 4.2,
+      "count": 616,
+      "where": "TripAdvisor"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Kilimanjaro foothills",
+   "words": [
+    "kilimanjaro",
+    "marangu",
+    "machame",
+    "materuni",
+    "chala"
+   ],
+   "about": "The green lower slopes of the mountain, where people go on day walks to waterfalls, coffee farms and the first hut on the Marangu route.",
+   "tips": [
+    "Paths get slippery and muddy after rain, so wear hiking boots, especially in May.",
+    "Ask before you photograph anyone."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Materuni waterfall and coffee",
+     "icon": "walk",
+     "at": [
+      -3.25,
+      37.4
+     ],
+     "rough": true,
+     "note": "Village walk on Kilimanjaro's slopes to a tall waterfall, with coffee making and lunch.",
+     "price": "Private tours from about US$85 to 130 a person",
+     "link": "https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania",
+     "why": "Very well reviewed: a combined tour scores 5.0 from over 800 TripAdvisor reviews.",
+     "mayJune": "Reviewed in May 2026. The path can be muddy, so bring hiking boots.",
+     "rating": {
+      "score": 4.8,
+      "count": 33,
+      "where": "TripAdvisor"
+     },
+     "caution": "Slick rocks. Fresh water can carry schistosomiasis."
+    },
+    {
+     "kind": "todo",
+     "name": "Mandara Hut day walk",
+     "icon": "mountain",
+     "at": [
+      -3.23,
+      37.52
+     ],
+     "rough": true,
+     "note": "Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi Crater.",
+     "price": "Tours about US$100 to 275; park fee US$82.60 an adult (check if included)",
+     "link": "https://www.tripadvisor.com/AttractionProductReview-g317084-d26723541-6_Hours_Kilimanjaro_Day_Hike_to_Mandara_Hut_and_Maundi_Crater-Moshi_Kilimanjaro_Re.html",
+     "why": "A real taste of Kilimanjaro in one day; day-hike tours score 5.0 from about 90 reviews.",
+     "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier. Take a rain jacket.",
+     "rating": {
+      "score": 5,
+      "count": 90,
+      "where": "TripAdvisor"
+     },
+     "caution": "Tell the guide at once if you feel unwell at height."
+    },
+    {
+     "kind": "todo",
+     "name": "Ndoro waterfall",
+     "icon": "walk",
+     "at": [
+      -3.29,
+      37.52
+     ],
+     "rough": true,
+     "note": "A waterfall at Marangu, on the lower slopes of Kilimanjaro, that can be part of a village day.",
+     "price": "",
+     "link": "https://www.tripadvisor.in/Attraction_Review-g1155109-d15748285-Reviews-Marangu_Falls-Marangu_Kilimanjaro_Region.html",
+     "why": "Scored 4.0 from 55 Tripadvisor reviews, which just meets the bar for things to do.",
+     "mayJune": "The long rains often last into May, so paths may be slippery.",
+     "rating": {
+      "score": 4,
+      "count": 55,
+      "where": "Tripadvisor"
+     },
+     "caution": "Fresh water can carry schistosomiasis, so think twice before swimming or wading."
+    }
+   ]
+  },
+  {
+   "name": "Dar es Salaam",
+   "words": [
+    "dar es salaam",
+    "kigamboni"
+   ],
+   "about": "Tanzania's biggest city, hot and busy, with markets, historic buildings, museums and boat trips to island beaches.",
+   "tips": [
+    "Use a ride app or a well-known cab firm and check the number plate. Never hail a taxi on the street or share one with a stranger.",
+    "Do not walk after dark. By day, walk facing traffic and carry no bag strapped across your body, because thieves snatch bags from passing vehicles."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Mbudya Island",
+     "icon": "beach",
+     "at": [
+      -6.67,
+      39.25
+     ],
+     "rough": true,
+     "note": "Uninhabited island off Dar with sandy beaches, snorkelling and grilled seafood, about half an hour by boat.",
+     "price": "Reserve entry about US$17 (one undated guide); boat extra",
+     "link": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "best": [
+      "morning"
+     ],
+     "why": "Scores 4.5 on Google and 4.3 from about 500 TripAdvisor reviews: the best-reviewed easy beach day from the city.",
+     "mayJune": "Boats may be rough or cancelled on rainy May days. June is a better bet.",
+     "rating": {
+      "score": 4.5,
+      "count": 242,
+      "where": "Google"
+     },
+     "caution": "At low tide you may wade barefoot to the boat. Ask for life jackets. Canada warns of strong currents along the coast."
+    },
+    {
+     "kind": "todo",
+     "name": "Bongoyo Island",
+     "icon": "beach",
+     "at": [
+      -6.7,
+      39.27
+     ],
+     "rough": true,
+     "note": "Small uninhabited island with a white sand beach and clear water, reached by boat from the Slipway.",
+     "price": "Reviews mention about US$10 to 18 for boat and entry",
+     "link": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "best": [
+      "morning"
+     ],
+     "why": "Scores 4.5 on Google, and a guide recommends it for a simple swim and seafood lunch away from the city.",
+     "mayJune": "Check that boats are running on rainy May days. June is a better bet.",
+     "rating": {
+      "score": 4.5,
+      "count": 96,
+      "where": "Google"
+     },
+     "caution": "Ask for life jackets. Canada warns of strong currents along the coast."
+    },
+    {
+     "kind": "todo",
+     "name": "Village Museum",
+     "icon": "info",
+     "at": [
+      -6.775188,
+      39.246313
+     ],
+     "note": "Open-air museum of traditional homesteads from many Tanzanian peoples, with traditional dance.",
+     "price": "A review cites about 46,000 shillings (about US$18) with a guide",
+     "link": "",
+     "best": [
+      "afternoon"
+     ],
+     "why": "Scores 4.4 from over 2,400 Google reviews, and gives a quick, lively view of the country's cultures.",
+     "mayJune": "Mostly outdoors, so bring rain cover in May.",
+     "rating": {
+      "score": 4.4,
+      "count": 2427,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "todo",
+     "name": "National Museum and House of Culture",
+     "icon": "info",
+     "at": [
+      -6.815,
+      39.291
+     ],
+     "rough": true,
+     "note": "Central museum covering human origins, colonial and independence history, and Tanzanian art.",
+     "price": "Foreigners about US$6 or 16,000 shillings, cash only",
+     "link": "https://www.cestee.com/destination/tanzania/dar-es-salaam/national-museum",
+     "best": [
+      "morning"
+     ],
+     "why": "Scores 4.3 from about 2,000 Google reviews and was recommended in a December 2026 review. TripAdvisor is cooler at 3.3.",
+     "mayJune": "Mostly a good rainy-day choice.",
+     "rating": {
+      "score": 4.3,
+      "count": 2078,
+      "where": "Google"
+     },
+     "hours": "Daily, 9:30 am to 6 pm (one guide)"
+    },
+    {
+     "kind": "todo",
+     "name": "Nafasi Art Space",
+     "icon": "todo",
+     "at": [
+      -6.766,
+      39.245
+     ],
+     "rough": true,
+     "note": "Contemporary art centre in Mikocheni with studios, exhibitions and concerts.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "why": "Scores 4.7 on Google and 4.6 on TripAdvisor, praised in November 2026, and it is a non-club place to hear music.",
+     "mayJune": "Check what is on before going; rain may affect outdoor events.",
+     "rating": {
+      "score": 4.7,
+      "count": 92,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "todo",
+     "name": "Mzizima (Kivukoni) Fish Market",
+     "icon": "todo",
+     "at": [
+      -6.817813,
+      39.292813
+     ],
+     "rough": true,
+     "note": "Busy waterfront fish market with daily auctions.",
+     "price": "Free to look",
+     "link": "",
+     "best": [
+      "morning"
+     ],
+     "why": "Scores 4.2 from over 1,100 Google reviews: a real working market, close to the old city centre.",
+     "mayJune": "Works as a short visit between showers. Wear shoes that can get wet.",
+     "rating": {
+      "score": 4.2,
+      "count": 1144,
+      "where": "Google"
+     },
+     "caution": "Watch belongings, especially after dark. Strong smell."
+    },
+    {
+     "kind": "todo",
+     "name": "Pugu Hills Forest Reserve",
+     "icon": "walk",
+     "at": [
+      -6.910313,
+      39.093688
+     ],
+     "note": "Old coastal forest about 20 km from the city, with walks, birds, monkeys and a city viewpoint.",
+     "price": "A guided day tour is listed from US$99 per adult",
+     "link": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "best": [
+      "morning"
+     ],
+     "why": "A guide recommends it, it scores 4.4 on Google and 4.8 on TripAdvisor, and it is a real hike near Dar.",
+     "mayJune": "Trails are likely muddy in May. June should be easier.",
+     "rating": {
+      "score": 4.4,
+      "count": 59,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Addis in Dar",
+     "icon": "food",
+     "at": [
+      -6.77,
+      39.25
+     ],
+     "rough": true,
+     "note": "Ethiopian restaurant on Ursino Street serving injera, tibs, vegetable dishes and coffee.",
+     "price": "",
+     "link": "http://www.addisindar.com/",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Two reviewers in early 2022 said the injera was made with rice, not teff. That is old and says nothing about wheat or cross-contact. Ask what flour is used that day."
+     },
+     "why": "Scores 4.5 on Google and 4.4 on TripAdvisor, each from hundreds of reviews.",
+     "mayJune": "Ask for a covered table on rainy May days.",
+     "rating": {
+      "score": 4.5,
+      "count": 634,
+      "where": "Google"
+     },
+     "website": "http://www.addisindar.com/"
+    },
+    {
+     "kind": "food",
+     "name": "Karambezi Cafe",
+     "icon": "food",
+     "at": [
+      -6.74,
+      39.28
+     ],
+     "rough": true,
+     "note": "Cafe-restaurant at the Sea Cliff Hotel on Toure Drive in Masaki, with a broad menu.",
+     "price": "",
+     "link": "http://karambezicafe.com/",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.5 on Google from over 4,000 reviews and 4.3 on TripAdvisor from about 1,000.",
+     "mayJune": "Ask for a covered table on rainy May days.",
+     "rating": {
+      "score": 4.5,
+      "count": 4240,
+      "where": "Google"
+     },
+     "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
+     "website": "http://karambezicafe.com/"
+    },
+    {
+     "kind": "food",
+     "name": "The Waterfront",
+     "icon": "food",
+     "at": [
+      -6.752437,
+      39.272813
+     ],
+     "note": "Seafood restaurant by the water at the Slipway.",
+     "price": "",
+     "link": "https://www.hotelslipway.com/waterfront/",
+     "best": [
+      "evening"
+     ],
+     "why": "Scores 4.3 on Google and 4.0 on TripAdvisor, and sits where the Bongoyo boats leave.",
+     "mayJune": "Ask for a covered table on rainy May days.",
+     "rating": {
+      "score": 4.3,
+      "count": 1839,
+      "where": "Google"
+     },
+     "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
+     "website": "https://www.hotelslipway.com/waterfront/"
+    },
+    {
+     "kind": "food",
+     "name": "Epi d'or",
+     "icon": "coffee",
+     "at": [
+      -6.755,
+      39.28
+     ],
+     "rough": true,
+     "note": "Cafe and bakery on Haile Selassie Road, Masaki, serving breakfast and light meals.",
+     "price": "",
+     "link": "https://epidor.co.tz/",
+     "best": [
+      "morning"
+     ],
+     "gluten": {
+      "level": "unsafe",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options, but that is only a tag. It is a bakery, so expect wheat flour in the same space."
+     },
+     "why": "Scores 4.5 on Google from about 2,700 reviews and 4.1 on TripAdvisor.",
+     "mayJune": "Ask for a covered table on rainy May days.",
+     "rating": {
+      "score": 4.5,
+      "count": 2666,
+      "where": "Google"
+     },
+     "caution": "Canada advises a high degree of caution in Masaki. Take a taxi door to door.",
+     "website": "https://epidor.co.tz/"
+    },
+    {
+     "kind": "food",
+     "name": "Grand Restaurant",
+     "icon": "food",
+     "at": [
+      -6.816,
+      39.288
+     ],
+     "rough": true,
+     "note": "Indian and Chinese restaurant on Samora Avenue in the city centre.",
+     "price": "",
+     "link": "http://www.grand.co.tz/",
+     "best": [
+      "afternoon",
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.5 on Google from about 1,750 reviews and 4.4 on TripAdvisor, and is handy for the National Museum.",
+     "mayJune": "Ask for a covered table on rainy May days.",
+     "rating": {
+      "score": 4.5,
+      "count": 1749,
+      "where": "Google"
+     },
+     "website": "http://www.grand.co.tz/"
+    },
+    {
+     "kind": "food",
+     "name": "Chili and Lime",
+     "icon": "food",
+     "at": [
+      -6.815,
+      39.284
+     ],
+     "rough": true,
+     "note": "Street-food style restaurant with local flavours on Kisutu Street in the city centre.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "why": "Scores 4.5 on Google from about 300 reviews and 4.6 on TripAdvisor.",
+     "mayJune": "Ask for a covered table on rainy May days.",
+     "rating": {
+      "score": 4.5,
+      "count": 302,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Chef's Pride Restaurant",
+     "icon": "food",
+     "at": [
+      -6.815,
+      39.283
+     ],
+     "rough": true,
+     "note": "Budget East African eatery on Chagga Street in the city centre, good for breakfast and brunch.",
+     "price": "Budget",
+     "link": "",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "why": "A cheap central stop scoring 4.4 on Google from about 2,500 reviews, though TripAdvisor is lower at 3.8.",
+     "mayJune": "Ask for an indoor table on rainy May days.",
+     "rating": {
+      "score": 4.4,
+      "count": 2520,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "305 Karafuu Restaurant",
+     "icon": "food",
+     "at": [
+      -6.757,
+      39.263
+     ],
+     "rough": true,
+     "note": "Indian restaurant on Zambia Road serving vegetarian and meat thalis.",
+     "price": "",
+     "link": "http://www.305karafuu.co.tz/",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "A strong Indian dinner choice: 4.4 on Google from about 600 reviews and 4.6 on TripAdvisor from about 340.",
+     "mayJune": "Ask for a covered table on rainy May days.",
+     "rating": {
+      "score": 4.4,
+      "count": 618,
+      "where": "Google"
+     },
+     "website": "http://www.305karafuu.co.tz/"
+    },
+    {
+     "kind": "food",
+     "name": "Cape Town Fish Market",
+     "icon": "food",
+     "at": [
+      -6.75,
+      39.272
+     ],
+     "rough": true,
+     "note": "Seafood restaurant by the sea on Msasani Bay with a South African style menu, suited to families.",
+     "price": "",
+     "link": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.4 on Google from about 6,800 reviews and 4.1 on TripAdvisor, and an independent guide names it.",
+     "mayJune": "Ask for a covered table on rainy May days.",
+     "rating": {
+      "score": 4.4,
+      "count": 6806,
+      "where": "Google"
+     },
+     "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay. Take a taxi door to door."
+    },
+    {
+     "kind": "food",
+     "name": "Mediterraneo Hotel and Restaurant",
+     "icon": "food",
+     "at": [
+      -6.73,
+      39.235
+     ],
+     "rough": true,
+     "note": "Hotel restaurant on Tuari Road with Mediterranean food in a Swahili coast setting.",
+     "price": "",
+     "link": "http://www.mediterraneotanzania.com/",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "A coastal dinner spot scoring 4.4 on Google from about 2,600 reviews and 4.0 on TripAdvisor.",
+     "mayJune": "Ask for a covered table on rainy May days.",
+     "rating": {
+      "score": 4.4,
+      "count": 2583,
+      "where": "Google"
+     },
+     "website": "http://www.mediterraneotanzania.com/"
+    },
+    {
+     "kind": "todo",
+     "name": "Jumatano Groove at Alliance Française",
+     "icon": "todo",
+     "at": [
+      -6.812,
+      39.285
+     ],
+     "rough": true,
+     "note": "Weekly Wednesday evening concert with musicians from the region, held at the French cultural centre.",
+     "price": "Free for the March 2026 concert",
+     "link": "https://www.musicinafrica.net/node/322146",
+     "best": [
+      "evening"
+     ],
+     "why": "A regular, relaxed, non-club music night, still running in March 2026.",
+     "mayJune": "Held in the centre's garden in March 2026, so ask what happens if it rains in May."
+    },
+    {
+     "kind": "todo",
+     "name": "Level 8 Rooftop Bar",
+     "icon": "view",
+     "at": [
+      -6.815,
+      39.292
+     ],
+     "rough": true,
+     "note": "Rooftop bar at the Hyatt Regency on Kivukoni Road, with live music and a harbour-side city setting.",
+     "price": "Expect hotel prices",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "why": "Scores 4.5 on Google from 122 reviews and is listed as having live music through the week.",
+     "mayJune": "An open rooftop, so go on a dry evening.",
+     "rating": {
+      "score": 4.5,
+      "count": 122,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Kind Earth Eatery",
+     "icon": "food",
+     "at": [
+      -6.753993,
+      39.277781
+     ],
+     "note": "Plant-leaning eatery on Kahama Road.",
+     "price": "",
+     "link": "https://wanderlog.com/place/details/2800853",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores very highly on TripAdvisor.",
+     "mayJune": "Check hours before going in the long rains.",
+     "rating": {
+      "score": 4.9,
+      "count": 43,
+      "where": "TripAdvisor"
+     },
+     "hours": "Monday to Saturday, 1 to 10 pm; closed Sunday"
+    }
+   ]
+  },
+  {
+   "name": "Bagamoyo",
+   "words": [
+    "bagamoyo"
+   ],
+   "about": "An old Swahili town on the coast, visited for its history as the end of the slave and ivory caravan route and for the Kaole ruins.",
+   "tips": [
+    "For the ruins, about 6 km out, take a bajaji (tuk-tuk) or motorbike taxi and agree the price first.",
+    "Long rains run to May and can turn the track to the ruins muddy, with more mosquitoes by the mangroves."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Bagamoyo old town and museums",
+     "icon": "walk",
+     "at": [
+      -6.44,
+      38.9
+     ],
+     "rough": true,
+     "note": "Old Swahili and German-era streets with carved doors, the Caravan Serai museum and the Catholic mission museum.",
+     "price": "",
+     "link": "https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/",
+     "best": [
+      "morning"
+     ],
+     "why": "Two independent guides recommend it for the history of the caravan and slave trade on this coast.",
+     "mayJune": "Long rains can last into May and leave lanes muddy. June is easier.",
+     "caution": "Arrange transport after dark."
+    },
+    {
+     "kind": "food",
+     "name": "Poa Poa Restaurant",
+     "icon": "food",
+     "at": [
+      -6.44,
+      38.9
+     ],
+     "rough": true,
+     "note": "Swahili and continental food in a garden setting in Bagamoyo.",
+     "price": "",
+     "link": "",
+     "why": "Well scored on both Google and TripAdvisor from plenty of visitors.",
+     "mayJune": "Ask locally in the long rains, which can last into May.",
+     "rating": {
+      "score": 4.5,
+      "count": 317,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Nashe's Café",
+     "icon": "food",
+     "at": [
+      -6.44,
+      38.9
+     ],
+     "rough": true,
+     "note": "Cafe with coffee and rooftop seating in Bagamoyo.",
+     "price": "",
+     "link": "",
+     "why": "One of the best scored places to eat in town on both Google and TripAdvisor.",
+     "mayJune": "Ask locally in the long rains, which can last into May.",
+     "rating": {
+      "score": 4.6,
+      "count": 231,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "todo",
+     "name": "Kaole Ruins",
+     "icon": "info",
+     "at": [
+      -6.4634,
+      38.9468
+     ],
+     "note": "Remains of two 13th-century mosques and a group of pillar tombs near Bagamoyo, with a small museum.",
+     "price": "Entry about US$3 to 10 (the guide gives two ranges)",
+     "link": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-bagamoyo/",
+     "best": [
+      "morning"
+     ],
+     "why": "Two guides recommend it, and it adds much older coastal history to a day in Bagamoyo.",
+     "mayJune": "Go in the morning. Expect wet ground if the long rains run into May."
+    }
+   ]
+  },
+  {
+   "name": "Saadani and Pangani",
+   "words": [
+    "saadani",
+    "pangani",
+    "ushongo"
+   ],
+   "about": "Quiet beaches, an old river town and a national park that meets the sea.",
+   "tips": [
+    "One guide advises against the coast road through Saadani park, even if a map app suggests it."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Ushongo Beach",
+     "icon": "beach",
+     "at": [
+      -5.52,
+      38.99
+     ],
+     "rough": true,
+     "note": "Long, quiet white-sand beach with coconut palms near Pangani, reached over the Pangani River ferry.",
+     "price": "Free; the ferry is about US$3 a car and US$0.15 a person",
+     "link": "https://www.dumaexplorer.com/blog/pangani-tanzania-beaches-history-saadani-guide",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "why": "A calm beach stop, far less busy than Zanzibar's.",
+     "mayJune": "May is in the long rains. June starts the dry season.",
+     "caution": "Canada warns of strong currents along the coast. The last ferry leaves around 6:00 to 6:30 pm. Avoid walking alone at night."
+    },
+    {
+     "kind": "todo",
+     "name": "Maziwe Island boat trip",
+     "icon": "boat",
+     "at": [
+      -5.5,
+      39.0667
+     ],
+     "note": "Boat trip of about an hour from Pangani to a small sandbar in a marine reserve, for snorkelling and swimming.",
+     "price": "",
+     "link": "https://www.dumaexplorer.com/blog/pangani-tanzania-beaches-history-saadani-guide",
+     "best": [
+      "morning"
+     ],
+     "why": "Clear-water snorkelling off a bare sandbank, with a chance of dolphins.",
+     "mayJune": "One guide says long rains cut some boat trips in April and May. June is a better bet.",
+     "caution": "Ask about life jackets. Do not let the boat chase dolphins. A bare sandbank has little shade."
+    }
+   ]
+  },
+  {
+   "name": "Usambara Mountains",
+   "words": [
+    "usambara",
+    "lushoto",
+    "amani",
+    "mambo"
+   ],
+   "about": "Cool, green highlands above the coast, best known for walking between villages, forests and cliff-edge viewpoints.",
+   "tips": [
+    "The long rains run from March into May and bring heavy downpours and mud, so ask locally about trails before a May hike.",
+    "Hire a guide for forest walks, since paths branch and mist comes in fast, and agree the price first."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Shambaa Eco Tours",
+     "icon": "walk",
+     "at": [
+      -4.7951,
+      38.2905
+     ],
+     "rough": true,
+     "note": "Lushoto guiding outfit for day walks to waterfalls, forest and viewpoints, and longer village-to-village hikes towards Mambo.",
+     "price": "",
+     "link": "https://www.tripadvisor.com/Attraction_Review-g1152711-d20065765-Reviews-Shambaa_Eco_Tours-Lushoto_Tanga_Region.html",
+     "best": [
+      "morning"
+     ],
+     "why": "Recent walkers rate it very highly and praise what the guides know about plants and birds.",
+     "mayJune": "May can be very muddy. June is in the dry season and a better bet.",
+     "rating": {
+      "score": 4.9,
+      "count": 41,
+      "where": "TripAdvisor"
+     },
+     "caution": "Some routes are steep. One 2024 review reported trouble arranging meals, so settle food before setting out, especially for a gluten-free diet."
+    },
+    {
+     "kind": "todo",
+     "name": "Irente Viewpoint walk",
+     "icon": "view",
+     "at": [
+      -4.7951,
+      38.2905
+     ],
+     "rough": true,
+     "note": "Walk from Lushoto to a cliff edge looking far down over the Maasai plains, about 3 to 4 hours there and back.",
+     "price": "Entry about US$2 to 4; a guide US$10 to 15",
+     "link": "https://safarani.co.tz/guides/usambara",
+     "best": [
+      "morning"
+     ],
+     "why": "The easiest big view in the area, and all three Lushoto guides checked include it.",
+     "mayJune": "Go early, as cloud often hides the view later in the day. Expect mud in May.",
+     "caution": "There is a steep drop at the viewpoint."
+    },
+    {
+     "kind": "food",
+     "name": "Irente Farm",
+     "icon": "food",
+     "at": [
+      -4.7951,
+      38.2905
+     ],
+     "rough": true,
+     "note": "Working farm and lodge near the viewpoint, serving lunches built on its own cheese, bread, jam and juice.",
+     "price": "About US$5 to 10 a lunch",
+     "link": "https://www.tripadvisor.com/Hotel_Review-g1152711-d3701228-Reviews-Irente_Farm_Lodge_Biodiversity_Reserve-Lushoto_Tanga_Region.html",
+     "best": [
+      "afternoon"
+     ],
+     "why": "A natural lunch stop on the viewpoint walk, with good marks for the cheese. Reviews of the rest of the food are mixed.",
+     "mayJune": "The walk there can be muddy in May.",
+     "rating": {
+      "score": 4.4,
+      "count": 138,
+      "where": "TripAdvisor"
+     },
+     "hours": "Book lunch ahead, especially at weekends"
+    },
+    {
+     "kind": "todo",
+     "name": "Amani Nature Forest Reserve",
+     "icon": "leaf",
+     "at": [
+      -5.083,
+      38.667
+     ],
+     "note": "Rainforest reserve in the East Usambaras with short forest paths, night walks, waterfalls, a botanical garden and hundreds of bird species.",
+     "price": "",
+     "link": "https://www.thecitizen.co.tz/tanzania/news/national/amani-emerges-as-global-eco-tourism-gem-as-visitor-numbers-rise-5467770",
+     "best": [
+      "morning",
+      "evening"
+     ],
+     "why": "Chameleons, rare plants and birds in an old forest, with visitor numbers rising in 2025 and 2026.",
+     "mayJune": "The East Usambaras are wet. Expect mud and slow roads in May; June should be easier.",
+     "caution": "Swimming at the waterfalls is in fresh water, which can carry schistosomiasis."
+    },
+    {
+     "kind": "todo",
+     "name": "Magamba Forest Reserve",
+     "icon": "leaf",
+     "at": [
+      -4.7951,
+      38.2905
+     ],
+     "rough": true,
+     "note": "Cool mountain forest near Lushoto with trails, colobus monkeys and chameleons, about half a day.",
+     "price": "A guide is about US$10 to 20, plus the reserve fee",
+     "link": "https://roadtripafrica.com/en/tanzania/travel-notes/lushoto/",
+     "best": [
+      "morning"
+     ],
+     "why": "Two guides recommend it as the forest walk near Lushoto.",
+     "mayJune": "Trails are muddy in the long rains; June is better.",
+     "caution": "Take a guide: trails branch and mist comes in fast."
+    }
+   ]
+  },
+  {
+   "name": "Tanga",
+   "words": [
+    "tanga",
+    "amboni"
+   ],
+   "about": "A quiet port city with caves, ruins and boat trips nearby.",
+   "tips": [],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Amboni Caves",
+     "icon": "mountain",
+     "at": [
+      -5,
+      39.05
+     ],
+     "rough": true,
+     "note": "Large limestone cave system a few kilometres north of Tanga, seen on a guided torch-lit tour.",
+     "price": "",
+     "link": "https://wanderlog.com/tp/90895/tanga-region-trip-planner",
+     "best": [
+      "morning"
+     ],
+     "why": "Scores 4.4 on Google from about 400 reviews, and a guide recommends it.",
+     "mayJune": "Expect mud and slippery ground after May rain; June should be easier.",
+     "rating": {
+      "score": 4.4,
+      "count": 411,
+      "where": "Google"
+     },
+     "caution": "Cave floors can be slippery. Wear shoes with grip and stay with the guide."
+    },
+    {
+     "kind": "todo",
+     "name": "Tanga town and Ndumi Village Market",
+     "icon": "walk",
+     "at": [
+      -5.07,
+      39.1
+     ],
+     "rough": true,
+     "note": "A quiet port city to stroll, with a local market for spices, baskets, fresh juice and grilled meat skewers.",
+     "price": "Free to walk around",
+     "link": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-tanga/",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "why": "Two independent guides describe it as a relaxed stop, and it has the local market the area otherwise lacks.",
+     "mayJune": "Long rains can last into May. June is easier for walking."
+    }
+   ]
+  },
+  {
+   "name": "Mafia",
+   "words": [
+    "mafia",
+    "chole",
+    "utende",
+    "kilindoni"
+   ],
+   "about": "A quiet island south of Dar es Salaam, visited for its marine park, Chole island and turtles.",
+   "tips": [
+    "Whale sharks are generally a November to March sight, so do not plan a May or June trip around them. Turtle hatchings on Juani usually start in June, with better odds from mid-June.",
+    "Fly from Dar es Salaam (about 30 to 45 minutes). Canada warns that boat routes other than the main Dar to Zanzibar ferries are less reliable and often overloaded."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Snorkelling in Mafia Island Marine Park",
+     "icon": "boat",
+     "at": [
+      -7.969645,
+      39.74207
+     ],
+     "rough": true,
+     "note": "Boat trips to reefs and sandbanks inside the protected marine park around Chole Bay.",
+     "price": "Park fee about US$23 to 25 per person per day (2025 and 2026 reviews), plus the boat trip",
+     "link": "https://www.tripadvisor.com/Attraction_Review-g317083-d609920-Reviews-Mafia_Marine_National_Park-Mafia_Island_Pwani_Region.html",
+     "best": [
+      "morning"
+     ],
+     "why": "The main reason to come to Mafia, with a fair overall rating, though recent reviews are mixed.",
+     "mayJune": "Chole Bay is dived all year; outer sites are best October to March. Expect June to be better than May, when rain may cut visibility.",
+     "rating": {
+      "score": 4.3,
+      "count": 278,
+      "where": "Tripadvisor"
+     },
+     "caution": "Recent reviews report litter and boats anchoring on coral. Pick an operator that uses moorings or keeps its anchor off the reef, and check for life jackets."
+    },
+    {
+     "kind": "food",
+     "name": "Swahili Local Restaurants",
+     "icon": "food",
+     "at": [
+      -7.969645,
+      39.74207
+     ],
+     "note": "Cheap local restaurant in Utende serving fresh seafood, grilled fish and vegetarian and chicken dishes.",
+     "price": "Cheap by reviewers' accounts",
+     "link": "https://www.tripadvisor.com.my/Restaurant_Review-g12858825-d23590982-Reviews-Swahili_Local_Restaurants-Utende_Mafia_Island_Pwani_Region.html",
+     "why": "Rated 4.9 from 58 Tripadvisor reviews, reviewed into August 2026, and close to the Chole Bay boats.",
+     "mayJune": "A review is dated May 2025. Check locally that it is serving.",
+     "rating": {
+      "score": 4.9,
+      "count": 58,
+      "where": "Tripadvisor"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Pemba",
+   "words": [
+    "pemba",
+    "chake chake",
+    "kigomasha"
+   ],
+   "about": "A green, little-visited island north of Zanzibar with coral reefs, Ngezi forest and Misali island.",
+   "tips": [
+    "Some lodges close in April and May; Manta Resort does, and Fundu Lagoon stays shut until mid-June.",
+    "May often brings heavy rain and storms. June is drier but the windiest month. Fly in rather than take a small boat."
+   ],
+   "items": []
+  },
+  {
+   "name": "Kilwa",
+   "words": [
+    "kilwa",
+    "songo mnara"
+   ],
+   "about": "The south coast base for the ruined Swahili trading city on Kilwa Kisiwani and nearby Songo Mnara.",
+   "tips": [
+    "The short boat crossing and walks on the island can depend on the tide, so ask the guide about timing."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Kilwa Kisiwani ruins",
+     "icon": "walk",
+     "at": [
+      -8.96,
+      39.5128
+     ],
+     "note": "Boat trip to a ruined medieval Swahili port with a mosque, palace and fort. Songo Mnara can be added: about US$148 for one or US$247 for two for both.",
+     "price": "From about US$40 per person with guide, boat and entry (year not given)",
+     "link": "https://allafrica.com/stories/202601160271.html",
+     "best": [
+      "morning"
+     ],
+     "why": "A UNESCO site that visitors rate very highly for its ruins, local guides and lack of crowds.",
+     "mayJune": "The long rains may linger into May; it is hot, so carry water.",
+     "rating": {
+      "score": 4.8,
+      "count": 26,
+      "where": "Tripadvisor"
+     },
+     "caution": "Take a boat in good condition with life jackets, and do not cross in an overloaded one."
+    }
+   ]
+  },
+  {
+   "name": "Lindi and Mikindani",
+   "words": [
+    "lindi",
+    "mikindani",
+    "mtwara"
+   ],
+   "about": "Far south coast towns, with Mikindani known for its old Swahili port quarter.",
+   "tips": [
+    "Canada's advice (30 October 2026): high caution in Mtwara city, avoid non-essential travel between the A19 highway and the Mozambique border, and avoid all travel within 10 km of the border in Mtwara Region. Check where any outing goes."
+   ],
+   "items": []
+  },
+  {
+   "name": "Serengeti",
+   "words": [
+    "serengeti",
+    "seronera",
+    "grumeti",
+    "kogatende",
+    "ndutu"
+   ],
+   "about": "Tanzania's best known park, reached mostly for game drives and the wildebeest migration.",
+   "tips": [
+    "In May the herds are usually in the centre and moving northwest; by June many are in the Western Corridor, with first Grumeti River crossings possible.",
+    "Early May can still be rainy, with muddy black soil tracks and some seasonal camps closed or moving, mainly in the south. Tsetse flies occur in wooded western areas; avoid dark blue and black clothes."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Hot air balloon safari",
+     "icon": "balloon",
+     "at": [
+      -2.333,
+      34.833
+     ],
+     "rough": true,
+     "note": "A one hour sunrise balloon flight over the plains followed by a bush breakfast.",
+     "price": "About US$599 per person in 2026; one guide says US$660 from January 2027",
+     "link": "https://www.dumaexplorer.com/blog/serengeti-balloon-safari-cost",
+     "best": [
+      "morning"
+     ],
+     "start": "05:00",
+     "splurge": true,
+     "why": "Both main operators are rated 4.9 and 5.0 from thousands of Tripadvisor reviews, with reviews from late 2026. The obvious splurge of the park.",
+     "mayJune": "Central Serengeti flies all year; Ndutu does not fly April or May. Western Corridor start is given as mid-May or June. Long rains can run to early June; weather can cancel.",
+     "rating": {
+      "score": 4.9,
+      "count": 3740,
+      "where": "Tripadvisor (one operator listing)"
+     },
+     "caution": "Minimum age is 6 or 7, depending on the source. Flights are at dawn and need a transfer in the dark."
+    },
+    {
+     "kind": "todo",
+     "name": "Western Corridor game drive",
+     "icon": "wildlife",
+     "at": [
+      -2.2,
+      34.2
+     ],
+     "rough": true,
+     "note": "Game drives along the Grumeti River in the west of the park.",
+     "price": "Adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h; lodging fee extra",
+     "link": "https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc",
+     "start": "06:30",
+     "why": "This is where the migration usually is in June, and the Serengeti is rated 4.9 from 596 visitor reviews.",
+     "mayJune": "Herds arrive in May and most gather here in June, with first river crossings possible. Black soil tracks can be muddy in May.",
+     "rating": {
+      "score": 4.9,
+      "count": 596,
+      "where": "SafariBookings (whole Serengeti)"
+     },
+     "caution": "Tsetse flies occur in wooded western areas; avoid dark blue and black clothes."
+    },
+    {
+     "kind": "todo",
+     "name": "Retina Hippo Pool",
+     "icon": "wildlife",
+     "at": [
+      -2.43,
+      34.86
+     ],
+     "rough": true,
+     "note": "A pool in the Serengeti where crowds of hippos can be watched from the bank on a game drive.",
+     "price": "",
+     "link": "",
+     "why": "Tripadvisor's Serengeti hippo pool listing scores 4.6 from 1,299 reviews, and a 2026-updated guide praises Retina pool.",
+     "mayJune": "A stop on a game drive. Black soil tracks can be muddy in early May.",
+     "rating": {
+      "score": 4.6,
+      "count": 1299,
+      "where": "Tripadvisor (listed as Serengeti Hippo Pool)"
+     },
+     "caution": "Hippos are dangerous. Stay where your guide tells you."
+    },
+    {
+     "kind": "todo",
+     "name": "Naabi Hill viewpoint",
+     "icon": "view",
+     "at": [
+      -2.83,
+      34.99
+     ],
+     "rough": true,
+     "note": "Rocky hill at the entrance from Ngorongoro, with views over the plains, picnic tables and toilets.",
+     "price": "",
+     "link": "",
+     "why": "Scored 4.1 from 199 Tripadvisor reviews, and it is an easy stop on the way in from Ngorongoro.",
+     "rating": {
+      "score": 4.1,
+      "count": 199,
+      "where": "Tripadvisor"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Ngorongoro",
+   "words": [
+    "ngorongoro",
+    "olduvai",
+    "empakaai"
+   ],
+   "about": "A huge volcanic crater with dense wildlife, inside a conservation area that also holds Olduvai Gorge and smaller craters.",
+   "tips": [
+    "June falls in the dry season, when shorter grass makes smaller animals easier to see. May is counted in the wet season, so pack a rain jacket.",
+    "A parent reported in January 2024 that guide and lodges handled their celiac teenager's food well on a route including Tarangire, Ngorongoro and central Serengeti, arranged ahead with the operator. One account only."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Ngorongoro Crater floor game drive",
+     "icon": "wildlife",
+     "at": [
+      -3.17,
+      35.59
+     ],
+     "rough": true,
+     "note": "A full day game drive on the crater floor, reached by steep winding roads, taking in Lake Magadi and Lerai Forest.",
+     "price": "US$70.80 an adult, US$23.60 age 5 to 15, per 24h; US$295 a vehicle per descent",
+     "link": "https://safaribookings.com/ngorongoro",
+     "best": [
+      "morning"
+     ],
+     "why": "The area is rated 4.8 out of 5 by visitors and the crater is the main reason people come.",
+     "mayJune": "May can still be rainy; June is in the dry season, with shorter grass.",
+     "rating": {
+      "score": 4.8,
+      "count": 649,
+      "where": "SafariBookings (whole Ngorongoro area)"
+     },
+     "hours": "Descent from 6 am, last entry 4 pm, out by 6 pm (one guide)",
+     "caution": "Stay with your vehicle except at permitted stops. Birds at the picnic spot snatch food."
+    },
+    {
+     "kind": "todo",
+     "name": "Olduvai Gorge museum",
+     "icon": "info",
+     "at": [
+      -2.9936,
+      35.3512
+     ],
+     "rough": true,
+     "note": "A museum on the rim of the gorge with fossils and exhibits on early human finds.",
+     "price": "",
+     "link": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "why": "One of the key sites for human origins; two guides describe the museum as modern and very good.",
+     "mayJune": "The museum is a short stop on the way between the crater and the Serengeti side."
+    },
+    {
+     "kind": "todo",
+     "name": "Empakaai crater hike",
+     "icon": "mountain",
+     "at": [
+      -2.9126,
+      35.7871
+     ],
+     "rough": true,
+     "note": "A full day outing to walk down into a smaller crater with a lake, with an armed ranger and a Maasai guide.",
+     "price": "",
+     "link": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "best": [
+      "morning"
+     ],
+     "why": "A real hike in the highlands that few day visitors make; guides call it scenic and good for walking.",
+     "mayJune": "The road in can take hours and May may still be wet, so bring boots and a rain jacket.",
+     "caution": "Steep path at altitude. Wear hiking boots."
+    },
+    {
+     "kind": "todo",
+     "name": "Olmoti crater walk",
+     "icon": "walk",
+     "at": [
+      -3.01,
+      35.65
+     ],
+     "rough": true,
+     "note": "A one to two hour walk with a Maasai guide and armed ranger, less than 20 km from the main crater.",
+     "price": "",
+     "link": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "why": "An easier highland walk than Empakaai that fits around a crater visit.",
+     "mayJune": "Expect mud if the rains run late."
+    }
+   ]
+  },
+  {
+   "name": "Tarangire",
+   "words": [
+    "tarangire"
+   ],
+   "about": "A park of baobabs and elephants along the Tarangire River.",
+   "tips": [
+    "The June to November dry season draws large herds to the river, so June should be better for animals than May."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Tarangire game drive",
+     "icon": "wildlife",
+     "at": [
+      -3.833,
+      36
+     ],
+     "rough": true,
+     "note": "Game drives among baobab trees, known for large numbers of elephants.",
+     "price": "Adult park fee US$53.10 to 15 May, US$59 from 16 May, per 24h; tour extra",
+     "link": "https://www.safaribookings.com/tarangire/user-reviews",
+     "best": [
+      "morning"
+     ],
+     "why": "Rated 4.6 from 415 visitor reviews, with many praising the elephants and baobabs.",
+     "mayJune": "June starts the dry season, when animals gather toward the river. May is at the end of the rains, so wildlife may be more spread out.",
+     "rating": {
+      "score": 4.6,
+      "count": 415,
+      "where": "SafariBookings"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Karatu and Lake Manyara",
+   "words": [
+    "karatu",
+    "manyara",
+    "mto wa mbu"
+   ],
+   "about": "Highland town and lakeside village on the road to Ngorongoro, with cafes, farm visits and Lake Manyara park.",
+   "tips": [
+    "At Lake Manyara, May is still in the wet season and June starts the dry months that are better for spotting animals. High water has removed the lake shore game-drive track."
+   ],
+   "items": [
+    {
+     "kind": "food",
+     "name": "Lilac Cafe",
+     "icon": "coffee",
+     "at": [
+      -3.34,
+      35.67
+     ],
+     "rough": true,
+     "note": "Cafe in central Karatu, next to Exim Bank on the main road, with coffee, juices, pizza, burgers and local rice dishes.",
+     "price": "Budget; one visitor put a large main and a drink at about GBP 12",
+     "link": "http://www.lilactanzania.com/",
+     "best": [
+      "afternoon"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen describes them. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Rated 4.9 from 139 Tripadvisor reviews, with one from December 2026, and ranked first for restaurants in Karatu.",
+     "mayJune": "A town cafe, so an easy stop between the crater and Lake Manyara.",
+     "rating": {
+      "score": 4.9,
+      "count": 139,
+      "where": "Tripadvisor"
+     },
+     "hours": "Sunday to Wednesday 8 am to 7 pm, Thursday to Saturday 8 am to 10 pm",
+     "website": "http://www.lilactanzania.com/"
+    },
+    {
+     "kind": "food",
+     "name": "Cafe Kabisa",
+     "icon": "coffee",
+     "at": [
+      -3.37,
+      35.85
+     ],
+     "rough": true,
+     "note": "Coffee stop on the main road in Mto wa Mbu, serving espresso drinks and iced coffee and selling beans.",
+     "price": "",
+     "link": "http://www.cafekabisa.com/",
+     "why": "Rated 4.9 from 91 Tripadvisor reviews and 4.5 from 162 on Google, a handy stop on the Manyara road.",
+     "mayJune": "A village cafe on the main road.",
+     "rating": {
+      "score": 4.9,
+      "count": 91,
+      "where": "Tripadvisor"
+     },
+     "website": "http://www.cafekabisa.com/"
+    },
+    {
+     "kind": "food",
+     "name": "Gibbs Farm coffee tour and lunch",
+     "icon": "leaf",
+     "at": [
+      -3.31,
+      35.64
+     ],
+     "rough": true,
+     "note": "Working farm and lodge near Karatu where day visitors can have a buffet lunch from the garden and tour the farm and coffee.",
+     "price": "",
+     "link": "https://www.gibbsfarm.com",
+     "best": [
+      "afternoon"
+     ],
+     "splurge": true,
+     "why": "Rated 4.8 from 1,033 Tripadvisor reviews, and visitors in August and September 2026 who only came for the day praised the lunch and tours.",
+     "mayJune": "Lodge rates cover the whole year with no closed season. Expect possible rain in early May on the farm walk.",
+     "rating": {
+      "score": 4.8,
+      "count": 1033,
+      "where": "Tripadvisor (whole property)"
+     },
+     "caution": "Lunch is a buffet, so ask about shared serving spoons and flour before going.",
+     "website": "https://www.gibbsfarm.com"
+    },
+    {
+     "kind": "todo",
+     "name": "Mto wa Mbu village and market walk",
+     "icon": "walk",
+     "at": [
+      -3.37,
+      35.85
+     ],
+     "rough": true,
+     "note": "Guided walk in Mto wa Mbu village, taking in banana farms, woodcarvers and the local market.",
+     "price": "About €17 per person, from a tour company's 2025 listing",
+     "link": "https://missknikki.blogspot.com/2025/12/tanzania-part-four-lake-manyara-arusha.html",
+     "why": "Travellers on Expert Africa rated it 90% positive from 10 reviews, and a trip report posted in December 2025 found it really interesting.",
+     "mayJune": "The long rains often last into May."
+    },
+    {
+     "kind": "todo",
+     "name": "Lake Manyara game drive",
+     "icon": "wildlife",
+     "at": [
+      -3.4,
+      35.83
+     ],
+     "rough": true,
+     "note": "Game drive in a compact, green park beside Lake Manyara, with monkeys, baboons, elephants and many birds.",
+     "price": "",
+     "link": "https://www.safaribookings.com/manyara",
+     "why": "Praised in a 2025 trip report and a December 2026 review; SafariBookings visitors average 3.97 from 323.",
+     "mayJune": "SafariBookings puts March to May in the rains, with March and April very wet. June is dry, with cool early mornings.",
+     "rating": {
+      "score": 3.97,
+      "count": 323,
+      "where": "SafariBookings"
+     },
+     "caution": "Expect less than in bigger parks: high water removed the shore track, there are no rhinos, and it can be crowded in the afternoon."
+    }
+   ]
+  },
+  {
+   "name": "Lake Natron",
+   "words": [
+    "natron",
+    "lengai"
+   ],
+   "about": "A remote, very hot soda lake below Ol Doinyo Lengai, known for flamingos, a gorge walk and ancient footprints.",
+   "tips": [
+    "May still has the long rains, with hard roads early in the month and few flamingos. June is drier, the roads firm up and flamingos start to build.",
+    "It is very hot: one guide gives low to mid 30s C in the dry season, another says midday can pass 40C. Go out early or near sunset. The drive from Arusha takes up to 5 hours."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Ngare Sero waterfall walk",
+     "icon": "walk",
+     "at": [
+      -2.417,
+      36
+     ],
+     "rough": true,
+     "note": "A guided walk of about 5 km return up a narrow river gorge to waterfalls, wading the river several times.",
+     "price": "Park fees and a permit apply",
+     "link": "https://www.journeyera.com/ngare-sero-waterfall/",
+     "best": [
+      "morning"
+     ],
+     "why": "A recent trip report and a July 2026 guide both describe a rewarding walk to a natural pool below the falls.",
+     "mayJune": "June is drier and roads firm up. In early May the long rains can make the road hard.",
+     "caution": "Very hot at midday. Slippery rocks and strong flow under the upper falls. Fresh water can carry schistosomiasis. Never swim in the lake itself, which is caustic and can be scalding."
+    },
+    {
+     "kind": "todo",
+     "name": "Engare Sero footprints",
+     "icon": "walk",
+     "at": [
+      -2.45,
+      35.89
+     ],
+     "rough": true,
+     "note": "A site near Lake Natron with hundreds of ancient human footprints preserved in hardened volcanic ash.",
+     "price": "",
+     "link": "https://www.safaribookings.com/blog/guide-to-visiting-lake-natron",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "why": "A rare piece of human history beside the waterfall walk, described in a 2026 guide and scored 4.2 on Tripadvisor.",
+     "mayJune": "June is drier with firmer roads; early May can have heavy rain. Go early or late in the day.",
+     "rating": {
+      "score": 4.2,
+      "count": 16,
+      "where": "Tripadvisor"
+     },
+     "caution": "Very hot and exposed. Carry water. The exposed prints are eroding, so keep to where the guide allows."
+    }
+   ]
+  },
+  {
+   "name": "Nyerere",
+   "words": [
+    "nyerere",
+    "selous",
+    "rufiji"
+   ],
+   "about": "A big river park with boat safaris; only the national park side counts.",
+   "tips": [
+    "Many camps shut from about mid-March to mid-May and reopen around June, so ask each camp for its 2027 date."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Nyerere boat safari",
+     "icon": "boat",
+     "at": [
+      -7.8,
+      38.2
+     ],
+     "rough": true,
+     "note": "Wildlife viewing by boat on the Rufiji River and nearby lakes, inside Nyerere National Park.",
+     "price": "",
+     "link": "https://www.safaribookings.com/nyerere",
+     "splurge": true,
+     "closed": "Many camps are closed in May",
+     "why": "Hippos, crocodiles and birds seen from the water; the park scores 4.6 from 105 SafariBookings reviews and June suits boating",
+     "mayJune": "Many camps are closed in May: they shut from about mid-March and reopen between mid-May and June. Go in June.",
+     "rating": {
+      "score": 4.6,
+      "count": 105,
+      "where": "SafariBookings (whole park)"
+     },
+     "caution": "Crocodiles and hippos live in the water. Do not swim, and keep to the boat guide's rules. Book the national park side, not the hunting reserve."
+    }
+   ]
+  },
+  {
+   "name": "Mikumi and Udzungwa",
+   "words": [
+    "mikumi",
+    "udzungwa",
+    "mang'ula"
+   ],
+   "about": "A savanna park reachable by way of the new railway to Morogoro, and rainforest hiking beside it.",
+   "tips": [
+    "May is the tail of the wettest season in Udzungwa; June is the start of the better hiking months."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Mikumi National Park",
+     "icon": "wildlife",
+     "at": [
+      -7.35,
+      37.15
+     ],
+     "rough": true,
+     "note": "Savanna park near Morogoro with game drives, crossed by the main road; tour firms run visits using the new railway.",
+     "price": "",
+     "link": "https://www.tripadvisor.com/Attraction_Review-g608449-d4790606-Reviews-Mikumi_National_Park-Mikumi_National_Park_Morogoro_Region.html",
+     "why": "4.6 from 836 TripAdvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro",
+     "mayJune": "Reviews include a June 2026 visit with some rain.",
+     "rating": {
+      "score": 4.6,
+      "count": 836,
+      "where": "TripAdvisor"
+     },
+     "caution": "The highway crosses the park, so drivers should watch for animals."
+    },
+    {
+     "kind": "todo",
+     "name": "Sanje Waterfall hike, Udzungwa",
+     "icon": "walk",
+     "at": [
+      -7.768302,
+      36.902412
+     ],
+     "note": "Guided rainforest hike to the Sanje falls in Udzungwa Mountains National Park, with pools to swim in near the top.",
+     "price": "Park fee about US$30 plus VAT per adult; guide about US$20 a day per group",
+     "link": "https://www.tripadvisor.co.uk/Attraction_Review-g806325-d7106692-Reviews-Udzungwa_Mountains_National_Park-Morogoro_Morogoro_Region.html",
+     "best": [
+      "morning"
+     ],
+     "why": "Visitors score the park 4.6 from 80 reviews, and a September 2026 hiker described the falls hike and a swim",
+     "mayJune": "May ends the wettest season, so expect slippery paths. June starts the better hiking months.",
+     "rating": {
+      "score": 4.6,
+      "count": 80,
+      "where": "TripAdvisor (whole park)"
+     },
+     "hours": "About 4 to 5 hours return",
+     "caution": "Steep, and tiring if you are not used to long walks. The pools are fresh water, which can carry schistosomiasis; swimming is your own call."
+    }
+   ]
+  },
+  {
+   "name": "Ruaha and Iringa",
+   "words": [
+    "ruaha",
+    "iringa",
+    "isimila"
+   ],
+   "about": "A highland town with good food and Stone Age history, and the road to the large, quiet Ruaha park.",
+   "tips": [
+    "Plan Ruaha for June: in May most camps are shut and some tracks can be impassable.",
+    "The road from Iringa to the park's Msembe gate takes about 3 to 4 hours, so allow an overnight rather than a day trip."
+   ],
+   "items": [
+    {
+     "kind": "food",
+     "name": "Mama Iringa Pizzeria and Italian Restaurant",
+     "icon": "food",
+     "at": [
+      -7.771508,
+      35.677036
+     ],
+     "note": "Italian restaurant in a former convent courtyard about 3 km from Iringa's centre.",
+     "price": "About 40,000 to 50,000 shillings a person (our estimate: roughly US$15 to 20)",
+     "link": "https://mamairinga.co.tz/",
+     "best": [
+      "afternoon",
+      "evening"
+     ],
+     "why": "4.7 from 139 TripAdvisor reviews and 4.5 from 514 on Google for Italian food in a convent courtyard",
+     "rating": {
+      "score": 4.7,
+      "count": 139,
+      "where": "TripAdvisor (shown on Wanderlog)"
+     },
+     "hours": "Tuesday to Sunday, noon to 9:30 pm; closed Monday",
+     "website": "https://mamairinga.co.tz/"
+    },
+    {
+     "kind": "todo",
+     "name": "Ruaha National Park",
+     "icon": "wildlife",
+     "at": [
+      -7.5,
+      35
+     ],
+     "rough": true,
+     "note": "Large park along the Great Ruaha River, visited on game drives and, from some camps, on foot.",
+     "price": "Park fee about US$35 per adult per day with tax; vehicle and camp extra",
+     "link": "https://www.thetanzanianguide.com/destinations/ruaha-national-park/",
+     "splurge": true,
+     "closed": "Mostly closed in May",
+     "why": "Guests rate camps inside the park very highly, and in June animals gather toward the river with fairly few visitors",
+     "mayJune": "Mostly closed in May: most camps shut, the river floods and some roads can be impassable. Go in June."
+    },
+    {
+     "kind": "food",
+     "name": "Neema Crafts Cafe",
+     "icon": "coffee",
+     "at": [
+      -7.77,
+      35.69
+     ],
+     "rough": true,
+     "note": "Daytime cafe at the Neema Crafts centre in Iringa, serving European and Swahili dishes, coffee and baking.",
+     "price": "",
+     "link": "https://neemacrafts.com/cafe",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "why": "4.4 from more than 400 Google reviews, and an easy coffee or lunch stop in Iringa town",
+     "rating": {
+      "score": 4.4,
+      "count": 428,
+      "where": "Google (shown on Wanderlog)"
+     },
+     "hours": "Monday to Saturday, 8 am to 6:30 pm",
+     "website": "https://neemacrafts.com/cafe"
+    },
+    {
+     "kind": "todo",
+     "name": "Isimila Stone Age Site",
+     "icon": "walk",
+     "at": [
+      -7.9,
+      35.6
+     ],
+     "rough": true,
+     "note": "Stone Age tool finds and tall eroded earth pillars about 22 km south of Iringa, seen on a guided walk of about an hour.",
+     "price": "25,000 shillings entry for foreign visitors (roughly US$10, our estimate); transport extra",
+     "link": "https://cycloscope.net/isimila-stone-age-site/",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "why": "Human history and odd natural pillars in one short walk near Iringa, scored 4.4 from 207 Google reviews",
+     "mayJune": "Reachable from Iringa.",
+     "rating": {
+      "score": 4.4,
+      "count": 207,
+      "where": "Google (shown on Wanderlog)"
+     },
+     "hours": "8 am to 6 pm"
+    },
+    {
+     "kind": "food",
+     "name": "Clock Tower Cafe",
+     "icon": "coffee",
+     "at": [
+      -7.77,
+      35.69
+     ],
+     "rough": true,
+     "note": "Small cafe near the clock tower in central Iringa for coffee and light meals.",
+     "price": "",
+     "link": "",
+     "why": "4.2 from 285 Google reviews, and a handy central stop with long daily hours",
+     "rating": {
+      "score": 4.2,
+      "count": 285,
+      "where": "Google (shown on Wanderlog)"
+     },
+     "hours": "Daily, 8 am to 9 pm"
+    }
+   ]
+  },
+  {
+   "name": "Southern highlands",
+   "words": [
+    "mbeya",
+    "tukuyu",
+    "kitulo",
+    "matema"
+   ],
+   "about": "Cool hill country around Mbeya and Tukuyu, far from the usual routes, visited for tea country, hikes, markets and crater lakes.",
+   "tips": [
+    "Pack a warm layer: mornings and nights turn cool in May and June."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Lake Ngozi",
+     "icon": "mountain",
+     "at": [
+      -9.008,
+      33.553
+     ],
+     "note": "Forested crater lake in the Poroto Mountains near Tukuyu, in Mbeya Region.",
+     "price": "",
+     "link": "https://wanderlog.com/tp/90967/mbeya-region-trip-planner",
+     "why": "One of Africa's largest crater lakes, ringed by forest and scored 4.6 from 68 Google reviews",
+     "mayJune": "The long rains may still affect the access road and path in May.",
+     "rating": {
+      "score": 4.6,
+      "count": 68,
+      "where": "Google (shown on Wanderlog)"
+     },
+     "caution": "High steep crater walls. Scientists suggest a risk of sudden gas release from the lake. Do not swim without local advice; fresh water can carry schistosomiasis."
+    },
+    {
+     "kind": "food",
+     "name": "Maua Cafe",
+     "icon": "coffee",
+     "at": [
+      -8.909,
+      33.461
+     ],
+     "rough": true,
+     "note": "Cafe in Mbeya, also listed as Maua Cafe and Activities.",
+     "price": "",
+     "link": "",
+     "why": "Top of TripAdvisor's Mbeya restaurant list, 4.7 from 32 reviews",
+     "rating": {
+      "score": 4.7,
+      "count": 32,
+      "where": "TripAdvisor"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stone Town",
+   "words": [
+    "stone town",
+    "zanzibar town",
+    "zanzibar city",
+    "zanzibar"
+   ],
+   "about": "The old stone quarter of Zanzibar City, visited for its history, music, food and lanes.",
+   "tips": [
+    "Rain can flood lanes until May. Eid al-Adha, about 16 May 2027, shortens Stone Town hours.",
+    "Dress modestly, and watch bags and phones in crowds and after dark."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Dhow Countries Music Academy",
+     "icon": "todo",
+     "at": [
+      -6.163089,
+      39.189474
+     ],
+     "note": "Music school for taarab and other Indian Ocean styles that has put on evening concerts.",
+     "price": "About US$7 in an older review",
+     "link": "https://wanderlog.com/place/details/238659",
+     "best": [
+      "evening"
+     ],
+     "why": "The chance to hear local musicians and students up close. Highly rated, though the reviews seen are old.",
+     "mayJune": "Ask ahead whether concerts are running on your dates.",
+     "rating": {
+      "score": 4.7,
+      "count": 73,
+      "where": "Tripadvisor, shown on Wanderlog"
+     },
+     "hours": "Office: Monday to Friday 9 am to 5 pm, Saturday 9 am to 3 pm. Concerts have been around 8 pm."
+    },
+    {
+     "kind": "food",
+     "name": "Lukmaan Restaurant",
+     "icon": "food",
+     "at": [
+      -6.170438,
+      39.195188
+     ],
+     "note": "Busy local eatery where you pick Zanzibari dishes at the counter: biryani, coconut curries, fried fish and grilled skewers.",
+     "price": "Cheap",
+     "link": "https://altezzatravel.com/articles/restaurants-in-zanzibar",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "Only one guide vouches for it: a March 2026 gluten-free guide says there are a number of gluten-free options, with nothing on labels or training. Ask about bread: Lonely Planet was noted as listing fresh naan (not reopened). Ask before ordering."
+     },
+     "why": "Very large numbers of visitor ratings, and they are good on two review sites. Guides call it cheap and filling.",
+     "rating": {
+      "score": 4.2,
+      "count": 5753,
+      "where": "Google, shown on Wanderlog"
+     },
+     "hours": "8 am to 10 pm, per a tour company's guide"
+    },
+    {
+     "kind": "food",
+     "name": "Beach House Zanzibar",
+     "icon": "food",
+     "at": [
+      -6.162,
+      39.187
+     ],
+     "rough": true,
+     "note": "Restaurant on Shangani Street in the old town's waterfront quarter.",
+     "price": "",
+     "link": "https://globallysauced.com/gluten-free-zanzibar/",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "A March 2026 gluten-free guide, which reports no visit of its own, says choices are labelled and staff are trained on cross-contamination. TripAdvisor also lists it under gluten-free options. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering."
+     },
+     "why": "Well rated on two review sites. A gluten-free guide reports labelled choices and trained staff; not confirmed with the kitchen.",
+     "mayJune": "Check how much seating is under cover.",
+     "rating": {
+      "score": 4.4,
+      "count": 1689,
+      "where": "Google, shown on Wanderlog"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "6 Degrees South",
+     "icon": "food",
+     "at": [
+      -6.162,
+      39.187
+     ],
+     "rough": true,
+     "note": "Waterfront restaurant at Shangani serving Zanzibari dishes with a modern turn, plus burgers and steaks.",
+     "price": "Higher than local eateries",
+     "link": "http://www.6degreessouth.co.tz/",
+     "best": [
+      "evening"
+     ],
+     "splurge": true,
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Consistently well rated across a large number of reviews, in a sea-front setting.",
+     "rating": {
+      "score": 4.3,
+      "count": 2028,
+      "where": "Google, shown on Wanderlog"
+     },
+     "hours": "Noon to midnight",
+     "website": "http://www.6degreessouth.co.tz/"
+    },
+    {
+     "kind": "food",
+     "name": "Taarab Restaurant",
+     "icon": "food",
+     "at": [
+      -6.162688,
+      39.186937
+     ],
+     "note": "Zanzibari and Arabic food at the Spice Tree Hotel in Shangani, with live taarab music.",
+     "price": "",
+     "link": "https://altezzatravel.com/articles/restaurants-in-zanzibar",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Dinner and the island's own music in one sitting, with good ratings.",
+     "mayJune": "Ask which nights have musicians.",
+     "rating": {
+      "score": 4.5,
+      "count": 811,
+      "where": "Tripadvisor, shown on Wanderlog"
+     },
+     "hours": "7 am to 10:30 pm, per a tour company's guide"
+    },
+    {
+     "kind": "todo",
+     "name": "Former slave market and Anglican Cathedral",
+     "icon": "info",
+     "at": [
+      -6.1629,
+      39.1925
+     ],
+     "note": "The cathedral built on the old slave market site, with holding chambers below that you can visit and an exhibition.",
+     "price": "",
+     "link": "https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do",
+     "why": "The most important history stop in town, well rated by many visitors.",
+     "mayJune": "A good choice for a wet day in part, though walking there is outdoors.",
+     "rating": {
+      "score": 4.3,
+      "count": 341,
+      "where": "Google (Christ Church Cathedral), shown on Wanderlog"
+     },
+     "caution": "Dress modestly. The subject is heavy."
+    },
+    {
+     "kind": "todo",
+     "name": "Darajani Market",
+     "icon": "shop",
+     "at": [
+      -6.162,
+      39.193
+     ],
+     "rough": true,
+     "note": "The town's everyday market for fish, produce and spices.",
+     "price": "Free to walk through",
+     "link": "https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do",
+     "best": [
+      "morning"
+     ],
+     "why": "A real local market rather than a souvenir strip, with many visitor ratings.",
+     "mayJune": "Expect wet, muddy going after rain.",
+     "rating": {
+      "score": 4.2,
+      "count": 2630,
+      "where": "Google, shown on Wanderlog"
+     },
+     "hours": "No fixed hours; liveliest early morning to mid-afternoon",
+     "caution": "Crowded: keep valuables out of reach."
+    },
+    {
+     "kind": "food",
+     "name": "Emerson on Hurumzi Tea House",
+     "icon": "food",
+     "at": [
+      -6.161013,
+      39.191056
+     ],
+     "note": "Rooftop dinner in an old merchant house, with Persian, Omani and East African dishes and live Zanzibari music.",
+     "price": "Set three-course dinner",
+     "link": "https://www.emerson-on-hurumzi.com/",
+     "best": [
+      "evening"
+     ],
+     "splurge": true,
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A 2026 guide advises naming dietary needs when booking. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Rooftop views and live local music over dinner, scoring 4.6 on Tripadvisor from 648 reviews.",
+     "mayJune": "It is a rooftop, so ask what happens in rain.",
+     "rating": {
+      "score": 4.6,
+      "count": 648,
+      "where": "Tripadvisor, shown on Wanderlog"
+     },
+     "hours": "Lunch 12 to 4 pm; dinner seating from 6 pm, meal at 7 pm",
+     "website": "https://www.emerson-on-hurumzi.com/"
+    },
+    {
+     "kind": "food",
+     "name": "The Secret Garden at Emerson Spice",
+     "icon": "food",
+     "at": [
+      -6.16116,
+      39.192074
+     ],
+     "note": "Garden restaurant belonging to the Emerson Spice hotel.",
+     "price": "",
+     "link": "https://emersonzanzibar.com/emerson-spice-hotel-stone-town/",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "A March 2026 gluten-free guide, which reports no visit of its own, says the menu at \"The Secret Garden\" is labelled and staff are trained on cross-contamination. It does not name Emerson Spice. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering."
+     },
+     "why": "Well scored from 667 Google reviews. A gluten-free guide praises a 'Secret Garden', which may not be this one; not confirmed.",
+     "mayJune": "Ask about cover if it rains.",
+     "rating": {
+      "score": 4.4,
+      "count": 667,
+      "where": "Google, shown on Wanderlog"
+     },
+     "hours": "Daily, noon to 10 pm",
+     "website": "https://emersonzanzibar.com/emerson-spice-hotel-stone-town/"
+    },
+    {
+     "kind": "food",
+     "name": "Zanzibar Coffee House",
+     "icon": "coffee",
+     "at": [
+      -6.163,
+      39.19
+     ],
+     "rough": true,
+     "note": "Coffee house on Mkunazini Street.",
+     "price": "",
+     "link": "https://www.utengule.com/zanzibar-coffee-house",
+     "why": "Among the best scored places in town: 4.6 on Google from 1,435 reviews.",
+     "rating": {
+      "score": 4.6,
+      "count": 1435,
+      "where": "Google, shown on Wanderlog"
+     },
+     "website": "https://www.utengule.com/zanzibar-coffee-house"
+    },
+    {
+     "kind": "food",
+     "name": "Zanzibar Spice Tour & Cooking Class",
+     "icon": "food",
+     "at": [
+      -6.163,
+      39.19
+     ],
+     "rough": true,
+     "note": "Small-group spice tour and hands-on cooking class booked through Airbnb, up to 10 people.",
+     "price": "",
+     "link": "https://www.airbnb.com/experiences/1048613",
+     "why": "A cooking class rated 4.82 from 315 reviews, pairing spices with a meal you make.",
+     "mayJune": "Ask whether the spice walk runs in heavy rain.",
+     "rating": {
+      "score": 4.82,
+      "count": 315,
+      "where": "Airbnb"
+     }
+    },
+    {
+     "kind": "todo",
+     "name": "Stone Town walking tour",
+     "icon": "walk",
+     "at": [
+      -6.163,
+      39.192
+     ],
+     "rough": true,
+     "note": "Guided walk of about three hours through the lanes and the former slave market. The rated listing is called Gos tour.",
+     "price": "",
+     "link": "https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do",
+     "best": [
+      "morning"
+     ],
+     "why": "A guide makes sense of the maze of lanes; this tour scores 4.3 from 771 Tripadvisor reviews.",
+     "mayJune": "Go early; lanes can flood briefly in heavy rain.",
+     "rating": {
+      "score": 4.3,
+      "count": 771,
+      "where": "Tripadvisor, shown on Wanderlog"
+     },
+     "caution": "Dress modestly and watch bags."
+    },
+    {
+     "kind": "todo",
+     "name": "Princess Salme Museum",
+     "icon": "info",
+     "at": [
+      -6.161013,
+      39.191056
+     ],
+     "note": "Small museum about a sultan's daughter who eloped with a German merchant, shown with a guided talk.",
+     "price": "",
+     "link": "https://www.lonelyplanet.com/tanzania/zanzibar-archipelago/attractions",
+     "why": "A personal story of old Zanzibar, scoring 4.7 from 63 Google reviews.",
+     "mayJune": "Indoors, so a good rainy-hour stop.",
+     "rating": {
+      "score": 4.7,
+      "count": 63,
+      "where": "Google, shown on Wanderlog"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Lazuli Cafe",
+     "icon": "coffee",
+     "at": [
+      -6.163062,
+      39.187938
+     ],
+     "note": "Cafe on Shangani Street in the old town.",
+     "price": "",
+     "link": "",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Well liked on two review sites: 4.6 on Google from 286 and 4.4 on Tripadvisor from 424.",
+     "rating": {
+      "score": 4.6,
+      "count": 286,
+      "where": "Google, shown on Wanderlog"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Masa Japanese Restaurant",
+     "icon": "food",
+     "at": [
+      -6.163,
+      39.187
+     ],
+     "rough": true,
+     "note": "Japanese restaurant on the first floor of the Shangani Post Office building.",
+     "price": "",
+     "link": "http://www.masazanzibar.com/",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Soy sauce often contains wheat, and nothing was found about it here. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "A change from Swahili food, scoring 4.6 on Google from 578 reviews.",
+     "rating": {
+      "score": 4.6,
+      "count": 578,
+      "where": "Google, shown on Wanderlog"
+     },
+     "caution": "Japanese sauces often contain wheat: ask about soy sauce.",
+     "website": "http://www.masazanzibar.com/"
+    },
+    {
+     "kind": "food",
+     "name": "Harbour Indian Kitchen",
+     "icon": "food",
+     "at": [
+      -6.164,
+      39.188
+     ],
+     "rough": true,
+     "note": "Indian restaurant by Chili and Lime on Soko Muhogo Street.",
+     "price": "",
+     "link": "https://www.harbourkitchen.co.tz/",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "An Indian meal scoring 4.6 on Google from 587 reviews and 4.5 on Tripadvisor from 47.",
+     "rating": {
+      "score": 4.6,
+      "count": 587,
+      "where": "Google, shown on Wanderlog"
+     },
+     "website": "https://www.harbourkitchen.co.tz/"
+    },
+    {
+     "kind": "food",
+     "name": "Abyssinian Maritim",
+     "icon": "food",
+     "at": [
+      -6.167,
+      39.192
+     ],
+     "rough": true,
+     "note": "Ethiopian restaurant at the Vuga roundabout, next to the High Court.",
+     "price": "",
+     "link": "https://abyssinianmaritim1.wixsite.com/amer",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen says whether the injera is pure teff or mixed with wheat. Ask before ordering."
+     },
+     "why": "Scores 4.4 on Google from 420 reviews, with five-star reviews as recent as July 2026.",
+     "rating": {
+      "score": 4.4,
+      "count": 420,
+      "where": "Google, shown on Wanderlog"
+     },
+     "hours": "12 to 3 pm and 6 to 10 pm, closed Tuesdays",
+     "caution": "Injera can be mixed with wheat flour: do not eat it without confirming it is pure teff.",
+     "website": "https://abyssinianmaritim1.wixsite.com/amer"
+    },
+    {
+     "kind": "food",
+     "name": "Archipelago",
+     "icon": "food",
+     "at": [
+      -6.1625,
+      39.187
+     ],
+     "rough": true,
+     "note": "Waterfront cafe-restaurant on Shangani Street.",
+     "price": "",
+     "link": "",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "By the water, scoring 4.4 on Google from 692 reviews.",
+     "rating": {
+      "score": 4.4,
+      "count": 692,
+      "where": "Google, shown on Wanderlog"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Da Luigi Ristorante - Pizzeria",
+     "icon": "food",
+     "at": [
+      -6.17,
+      39.195
+     ],
+     "rough": true,
+     "note": "Italian restaurant and pizzeria on Benjamin Mkapa Road.",
+     "price": "",
+     "link": "https://da-luigi-ristorante-pizzeria.mystrikingly.com/",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "A Wanderlog listing says it offers gluten-free options. That is only a listing tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.4 on Google from 972 reviews.",
+     "rating": {
+      "score": 4.4,
+      "count": 972,
+      "where": "Google, shown on Wanderlog"
+     },
+     "caution": "A pizzeria: ask about flour in the kitchen and oven before ordering.",
+     "website": "https://da-luigi-ristorante-pizzeria.mystrikingly.com/"
+    },
+    {
+     "kind": "food",
+     "name": "Forodhani night market",
+     "icon": "food",
+     "at": [
+      -6.160562,
+      39.188938
+     ],
+     "note": "Evening food stalls on the seafront in Forodhani Gardens, with grilled seafood, Zanzibar pizza and sugarcane juice.",
+     "price": "Cheap; agree the price before ordering",
+     "link": "https://www.tripadvisor.com/Attraction_Review-g488129-d1936927-Reviews-Forodhani_Gardens-Stone_Town_Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "unsafe",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "A March 2026 gluten-free guide says the market fryers are shared, batter is almost always wheat, and Zanzibar pizza and urojo soup may contain wheat."
+     },
+     "why": "The town's best-known evening, praised for cheap, lively eating in October 2026. Scores are only middling: go to see it, not as a safe meal.",
+     "mayJune": "Outdoor stalls: a downpour ends the evening early, so go on a dry one.",
+     "rating": {
+      "score": 3.8,
+      "count": 1934,
+      "where": "Tripadvisor (Forodhani Gardens as a whole)"
+     },
+     "hours": "Daily, about 6 to 9 pm",
+     "caution": "Gluten: shared frying oil and wheat batter. Reviews report overcharging, one about US$100 for skewers, and pushy sellers. Ask prices first; watch bags."
+    },
+    {
+     "kind": "todo",
+     "name": "Sunset dhow cruise",
+     "icon": "boat",
+     "at": [
+      -6.162,
+      39.187
+     ],
+     "rough": true,
+     "note": "Sunset sail on a wooden dhow from Stone Town. The Sultan Tours runs a private trip of about two and a half hours.",
+     "price": "From US$89 an adult for the private trip",
+     "link": "https://www.tripadvisor.com/AttractionProductReview-g488129-d23454999-Private_Sunset_Dhow_Cruise_in_Stone_Town_Zanzibar-Stone_Town_Zanzibar_City_Zanziba.html",
+     "best": [
+      "evening"
+     ],
+     "start": "17:00",
+     "why": "The classic evening on the water; this operator scores 4.2 from 214 Tripadvisor reviews across its trips.",
+     "mayJune": "Depends on wind and rain, more so in May. Agree cancellation terms.",
+     "rating": {
+      "score": 4.2,
+      "count": 214,
+      "where": "Tripadvisor (The Sultan Tours, all trips)"
+     },
+     "caution": "Ask for life jackets for everyone before boarding."
+    }
+   ]
+  },
+  {
+   "name": "Islands off Stone Town",
+   "words": [
+    "prison island",
+    "changuu",
+    "chumbe",
+    "bawe",
+    "nakupenda"
+   ],
+   "about": "Small islands and a sandbank a boat ride from town, visited for giant tortoises, snorkelling and beach time.",
+   "tips": [
+    "The Nakupenda sandbank shows only at low tide, so have your boat trip timed to the tide.",
+    "Chumbe Island closes from April and usually reopens in early June, so do not plan it for May."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Nakupenda sandbank",
+     "icon": "beach",
+     "at": [
+      -6.197,
+      39.15
+     ],
+     "rough": true,
+     "note": "A white sandbank off Stone Town reached by boat.",
+     "price": "Shared trip about US$45 to 55 a person; private for two about US$70 each (2026)",
+     "link": "https://traveltheworldpages.com/?p=3547",
+     "why": "Very highly scored: 4.7 on Tripadvisor from 1,464 reviews.",
+     "mayJune": "Above water only at low tide, so time the boat by the tide. May running not confirmed: agree cancellation terms.",
+     "rating": {
+      "score": 4.7,
+      "count": 1464,
+      "where": "Tripadvisor, shown on Wanderlog"
+     },
+     "caution": "Use an operator with life jackets. Expect strong sun."
+    },
+    {
+     "kind": "todo",
+     "name": "Chumbe Island",
+     "icon": "wildlife",
+     "at": [
+      -6.277,
+      39.175
+     ],
+     "rough": true,
+     "note": "Protected coral island with a guided day trip of snorkelling, walks and lunch.",
+     "price": "US$90 listed; a January 2026 visitor paid US$110 plus US$25 tax, plus taxi",
+     "link": "https://www.tripadvisor.com/Attraction_Review-g482884-d8788273-Reviews-Chumbe_Island_Coral_Park-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "splurge": true,
+     "closed": "Closed in May",
+     "why": "Scores 4.8 from 79 Tripadvisor reviews, with a day visitor praising it in February 2026.",
+     "mayJune": "Closed in May: shut from April for upkeep, and usually reopens in early June, per its own site. June is windy, so snorkelling can suffer.",
+     "rating": {
+      "score": 4.8,
+      "count": 79,
+      "where": "Tripadvisor"
+     },
+     "caution": "Day places are limited, so ask early. Ask about gluten for the lunch."
+    },
+    {
+     "kind": "todo",
+     "name": "Prison Island (Changuu)",
+     "icon": "boat",
+     "at": [
+      -6.119532,
+      39.166397
+     ],
+     "note": "Small island off Stone Town, reached by dhow in about half an hour, with old quarantine-era buildings, giant tortoises and a small beach.",
+     "price": "US$22 per adult, plus about US$20 to 40 to hire a boat both ways",
+     "link": "https://www.tripadvisor.com/Attraction_Review-g488129-d669382-Reviews-Prison_Island_Changuu_Private_Island-Stone_Town_Zanzibar_City_Zanzibar_Island_Zanz.html",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "why": "An easy half day that visitors expect: 4.3 on Google from 1,460 reviews. Tripadvisor is lower at 3.9 from 4,631, partly over how tortoises are treated.",
+     "mayJune": "It is an open boat, so wait out rain or rough water, especially in May.",
+     "rating": {
+      "score": 4.3,
+      "count": 1460,
+      "where": "Google, shown on Wanderlog"
+     },
+     "hours": "Daily, 9 am to 4:15 pm",
+     "caution": "Boat: the sea can be choppy and no source read mentions life jackets, so ask for one before boarding and skip an overloaded boat. Tortoises: feed only the greens keepers give you; never sit on, lift or hold them, even if a guide suggests it for a photo. Watch your fingers. It can be crowded around the tortoises."
+    }
+   ]
+  },
+  {
+   "name": "Central Zanzibar",
+   "words": [
+    "jozani",
+    "mangapwani",
+    "kizimbani"
+   ],
+   "about": "The inland middle of the island, where people come to see monkeys in Jozani forest and to tour spice farms.",
+   "tips": [
+    "Dress modestly away from the beach resorts: women should cover their shoulders and not wear shorts.",
+    "Reach Jozani before 9 am to beat the crowds, and stay at least 3 m from the monkeys."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Jozani Chwaka Bay National Park",
+     "icon": "wildlife",
+     "at": [
+      -6.265,
+      39.42
+     ],
+     "rough": true,
+     "note": "Guided forest and mangrove boardwalk walks to see the Zanzibar red colobus monkey, found only on Zanzibar.",
+     "price": "About US$10 to 15 an adult, with ranger guide and boardwalk",
+     "link": "https://altezzatravel.com/articles/jozani-forest-zanzibar",
+     "best": [
+      "morning"
+     ],
+     "why": "The island's main wildlife walk, flat and short, with a monkey you cannot see elsewhere.",
+     "mayJune": "Dry season starts in June. In May, check the forecast and avoid walking while it rains.",
+     "rating": {
+      "score": 4.2,
+      "count": 3578,
+      "where": "Google, shown on Wanderlog"
+     },
+     "hours": "Daily, 7:30 am to 5 pm, last entry 4:30",
+     "caution": "Stay at least 3 m from the monkeys. Bring repellent, long sleeves and water."
+    },
+    {
+     "kind": "todo",
+     "name": "Spice farm tour",
+     "icon": "leaf",
+     "at": [
+      -6.09,
+      39.24
+     ],
+     "rough": true,
+     "note": "Walk a small farm smelling and tasting spices, often with a Swahili lunch. Spice & Stone Town Tour, based at Tunguu, is one rated operator.",
+     "price": "",
+     "link": "https://www.roughguides.com/tanzania/things-to-do-zanzibar/",
+     "why": "Zanzibar's classic half day inland; this operator scores 4.4 on Google from 107 reviews.",
+     "mayJune": "Farm paths are likely muddy in the rains.",
+     "rating": {
+      "score": 4.4,
+      "count": 107,
+      "where": "Google (Spice & Stone Town Tour), shown on Wanderlog"
+     },
+     "caution": "If lunch is included, ask ahead about gluten; nothing was found on how it is handled."
+    },
+    {
+     "kind": "todo",
+     "name": "Mtoni Palace Ruins",
+     "icon": "info",
+     "at": [
+      -6.125,
+      39.212
+     ],
+     "rough": true,
+     "note": "Ruins of a sultan's palace of the 1830s just north of town, seen with a guide.",
+     "price": "About 12,000 shillings in older reviews",
+     "link": "",
+     "why": "A quieter history stop, scoring 4.5 from 96 Tripadvisor reviews.",
+     "mayJune": "Outdoor ruins; pick a dry spell.",
+     "rating": {
+      "score": 4.5,
+      "count": 96,
+      "where": "Tripadvisor, shown on Wanderlog"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Mwanza",
+   "words": [
+    "mwanza",
+    "saanane",
+    "bujora",
+    "ukerewe",
+    "musoma"
+   ],
+   "about": "Lake Victoria city with granite rocks, a small island national park and the Sukuma cultural centre at Bujora nearby.",
+   "tips": [
+    "The Bulabo Sukuma dance festival at Bujora is listed for June around Corpus Christi; confirm the 2027 dates before planning around it.",
+    "Canada warns that ferries away from the Zanzibar route are less reliable and often overcrowded; check for life jackets."
+   ],
+   "items": [
+    {
+     "kind": "food",
+     "name": "Salma Cone",
+     "icon": "food",
+     "at": [
+      -2.517938,
+      32.900563
+     ],
+     "note": "Casual Italian and American food on Bantu Street in central Mwanza.",
+     "price": "Mid-range",
+     "link": "https://synara.ar/en/business-directory/company/salma-cone-60965166",
+     "why": "Scores 4.8 from 67 Tripadvisor reviews and 4.0 from 1,010 in a business directory, with nothing seen suggesting it has closed.",
+     "rating": {
+      "score": 4.8,
+      "count": 67,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Mo & Pragz Kitchen",
+     "icon": "food",
+     "at": [
+      -2.52,
+      32.9
+     ],
+     "rough": true,
+     "note": "Lakeside restaurant by the yacht club with a long menu including Chinese, Indian and Italian dishes.",
+     "price": "Mid-range",
+     "link": "https://app.ioverlander.com/places/158589-mo-pragz-kitchen",
+     "why": "Scores 4.9 from 54 Tripadvisor reviews, and travellers on iOverlander like the lake view and food, with mixed word on prawns.",
+     "rating": {
+      "score": 4.9,
+      "count": 54,
+      "where": "TripAdvisor"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Rubondo Island",
+   "words": [
+    "rubondo"
+   ],
+   "about": "Forested island park in southwestern Lake Victoria with chimpanzee tracking, forest walks and boat safaris.",
+   "tips": [
+    "Rubondo Island Camp shuts in April and May and reopens in June.",
+    "The camp asks chimp trekkers to be 12 or older and to stay at least two nights; the park permit is extra."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Rubondo Island chimpanzee and forest walks",
+     "icon": "wildlife",
+     "at": [
+      -2.338,
+      31.859
+     ],
+     "rough": true,
+     "note": "Guided chimpanzee tracking and forest walks on a forested island in Lake Victoria, with boat safaris.",
+     "price": "Camp about US$690 to 940 a person a night; permit, park fees, flights extra",
+     "link": "https://www.safaribookings.com/rubondo-island/user-reviews",
+     "best": [
+      "morning"
+     ],
+     "splurge": true,
+     "closed": "Closed in May",
+     "why": "Guidebook writers rate the island 4, 4 and 3 out of 5, and an April 2025 visitor gave 5, though the chimps can be wary.",
+     "mayJune": "Closed in May: the main camp shuts in April and May. June works.",
+     "caution": "Tracking can mean pushing through dense undergrowth. The lake is fresh water, so swimming carries a schistosomiasis risk."
+    }
+   ]
+  },
+  {
+   "name": "Gombe and Kigoma",
+   "words": [
+    "gombe",
+    "kigoma",
+    "ujiji"
+   ],
+   "about": "Chimpanzee forest on Lake Tanganyika, reached by flying to Kigoma and then taking a boat.",
+   "tips": [
+    "Trekkers must be 15 or older. A lake taxi takes about four hours and a private speedboat one to two.",
+    "Canada advises a high degree of caution near refugee camps around Kigoma, and caution near the lake's Congo border because of a kidnapping risk."
+   ],
+   "items": []
+  },
+  {
+   "name": "Mahale",
+   "words": [
+    "mahale"
+   ],
+   "about": "Remote mountain park on Lake Tanganyika known for chimpanzee treks.",
+   "tips": [
+    "One lodge checked is closed from March to May and opens 1 June, with flights only on Mondays and Thursdays.",
+    "Treks can be long, hot and steep; the lodge asks trekkers to be 12 or older."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Mahale chimpanzee trek",
+     "icon": "wildlife",
+     "at": [
+      -6.267,
+      29.933
+     ],
+     "rough": true,
+     "note": "Guided forest treks to see wild chimpanzees in a remote mountain park on Lake Tanganyika, with boat outings on the lake.",
+     "price": "",
+     "link": "https://en.wikipedia.org/wiki/Mahale_Mountains_National_Park",
+     "best": [
+      "morning"
+     ],
+     "splurge": true,
+     "closed": "Closed in May at the lodge checked",
+     "why": "Visitors in April, September and November 2025 rated it highly, with time near the chimpanzees the main draw.",
+     "mayJune": "Closed in May at the lodge checked: shut March to May, opens 1 June. Plan for June.",
+     "rating": {
+      "score": 4.3,
+      "count": 13,
+      "where": "SafariBookings"
+     },
+     "caution": "Canada advises caution around Lake Tanganyika near the Congo border because of a kidnapping risk. Treks can be long, hot and steep. The lake is fresh water, so swimming carries a schistosomiasis risk."
+    }
+   ]
+  },
+  {
+   "name": "Katavi and Kipili",
+   "words": [
+    "katavi",
+    "mpanda",
+    "kipili"
+   ],
+   "about": "Very remote safari park in the far southwest with few camps and few visitors.",
+   "tips": [
+    "Visitors report bush flights only twice a week and three camps, so plan the dates around the flights."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Katavi National Park safari",
+     "icon": "wildlife",
+     "at": [
+      -6.833,
+      31.25
+     ],
+     "rough": true,
+     "note": "Game viewing in a large, remote and little visited national park.",
+     "price": "A recent visitor calls it expensive",
+     "link": "https://www.safaribookings.com/katavi/user-reviews",
+     "splurge": true,
+     "why": "Recent visitors praised the wild, uncrowded feel, in reviews from 2025 and September 2026.",
+     "mayJune": "Aim for June. Older visitor reviews include June trips. May is unconfirmed.",
+     "rating": {
+      "score": 4.6,
+      "count": 27,
+      "where": "SafariBookings"
+     },
+     "caution": "One September 2026 visitor reports fewer lion sightings, which they put down to illegal fishing pushing lions into remote areas."
+    }
+   ]
+  },
+  {
+   "name": "Nungwi and Kendwa",
+   "words": [
+    "nungwi",
+    "kendwa"
+   ],
+   "about": "North-tip beaches where the tide moves little, so you can usually swim at any hour.",
+   "tips": [
+    "In May rain is still likely; June is drier and beach lodges reopen. Drift seaweed is said to be slight here.",
+    "Canada advises extra care about petty crime in Nungwi and warns of strong currents."
+   ],
+   "items": [
+    {
+     "kind": "food",
+     "name": "Maisha Beach",
+     "icon": "food",
+     "at": [
+      -5.7306,
+      39.2915
+     ],
+     "rough": true,
+     "note": "Beach restaurant on Aluna Road serving seafood and cocktails with sunset views.",
+     "price": "",
+     "link": "https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An unverified coeliac map says staff help with gluten-free needs. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Seafood with a sunset view: 4.9 on Tripadvisor from 560 reviews and 4.6 on Google from 501.",
+     "rating": {
+      "score": 4.9,
+      "count": 560,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Sexy Fish",
+     "icon": "food",
+     "at": [
+      -5.7306,
+      39.2915
+     ],
+     "note": "Beachfront seafood and sushi restaurant mixing African and European cooking.",
+     "price": "",
+     "link": "https://www.thezhotel.com/facilities/restaurants#Sexy-Fish",
+     "best": [
+      "evening"
+     ],
+     "closed": "Expect it closed in May",
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Sushi sauces often contain wheat. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Seafood and sushi on the beach: 4.8 on Tripadvisor from 1,740 reviews, though Google is lower at 4.2 from 400.",
+     "mayJune": "Expect it closed in May: its hotel shut its restaurants 1 April to 31 May 2026. 2027 dates not posted. Plan on June.",
+     "rating": {
+      "score": 4.8,
+      "count": 1740,
+      "where": "TripAdvisor"
+     },
+     "hours": "Daily, 12 to 3 pm and 6:30 to 10:30 pm, when not closed for the rains",
+     "website": "https://www.thezhotel.com/facilities/restaurants#Sexy-Fish"
+    },
+    {
+     "kind": "food",
+     "name": "Passion & Thyme",
+     "icon": "coffee",
+     "at": [
+      -5.7306,
+      39.2915
+     ],
+     "rough": true,
+     "note": "Small casual spot near Nungwi House for local street food, coffee and sandwiches.",
+     "price": "",
+     "link": "https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor lists it under gluten-free options, and an unverified coeliac map speaks well of it. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Street food, coffee and sandwiches: 4.8 on Google from 448 reviews and 4.9 on Tripadvisor from 107.",
+     "rating": {
+      "score": 4.8,
+      "count": 448,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "todo",
+     "name": "Nungwi Beach",
+     "icon": "beach",
+     "at": [
+      -5.7306,
+      39.2915
+     ],
+     "rough": true,
+     "note": "Lively north-tip beach for swimming, snorkelling and sunsets.",
+     "price": "Free",
+     "link": "https://travelzanzibar.io/beaches/",
+     "best": [
+      "morning",
+      "afternoon",
+      "evening"
+     ],
+     "why": "You can usually swim at any tide, and it scores 4.4 on Google from 1,400 ratings.",
+     "mayJune": "Little tide movement and little drift seaweed. June is drier than May.",
+     "rating": {
+      "score": 4.4,
+      "count": 1411,
+      "where": "Google"
+     },
+     "caution": "Sellers can be persistent. Canada advises care about petty crime here and warns of strong currents. Some visitors report seaweed."
+    },
+    {
+     "kind": "todo",
+     "name": "Kendwa Beach",
+     "icon": "beach",
+     "at": [
+      -5.750812,
+      39.287688
+     ],
+     "note": "North-coast beach known for calm swimming.",
+     "price": "Free",
+     "link": "https://tanzaniafrontier.com/guides/zanzibar-tides/",
+     "best": [
+      "morning",
+      "afternoon",
+      "evening"
+     ],
+     "why": "The easiest swimming for any time of day, rated 4.6 on Tripadvisor from 845 reviews.",
+     "mayJune": "Tides barely matter and seaweed is slight. June is drier than May.",
+     "rating": {
+      "score": 4.6,
+      "count": 845,
+      "where": "TripAdvisor"
+     },
+     "caution": "Visitors mention pushy sellers and some jellyfish."
+    },
+    {
+     "kind": "food",
+     "name": "Fisherman's Seafood & Grill",
+     "icon": "food",
+     "at": [
+      -5.7306,
+      39.2915
+     ],
+     "rough": true,
+     "note": "Seafood and grill restaurant in Nungwi.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "A seafood dinner in Nungwi, scoring 4.9 on Tripadvisor from 2,885 reviews.",
+     "rating": {
+      "score": 4.9,
+      "count": 2885,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Cinnamon And Rooftops Restaurant",
+     "icon": "food",
+     "at": [
+      -5.7306,
+      39.2915
+     ],
+     "rough": true,
+     "note": "Rooftop restaurant in Nungwi.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "One review shown on TripAdvisor mentions gluten-free options. That is not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Very highly rated by nearly 1,900 people.",
+     "rating": {
+      "score": 4.7,
+      "count": 1888,
+      "where": "TripAdvisor"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Matemwe and Mnemba",
+   "words": [
+    "matemwe",
+    "mnemba",
+    "muyuni"
+   ],
+   "about": "A quieter north-east shore facing Mnemba atoll; the sea goes far out at low tide, leaving a wide reef flat.",
+   "tips": [
+    "Plan swims around high tide. Sources rate May as poor for snorkelling, with rough seas, and June as much better."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Matemwe Beach",
+     "icon": "beach",
+     "at": [
+      -5.8569,
+      39.3501
+     ],
+     "rough": true,
+     "note": "Quiet north-east beach facing Mnemba, with a wide reef flat at low tide.",
+     "price": "Free",
+     "link": "https://www.safaribookings.com/zanzibar/beaches",
+     "best": [
+      "morning"
+     ],
+     "why": "Best for a quiet base and for snorkelling and diving trips to Mnemba.",
+     "mayJune": "June is among the cleaner months for drift seaweed and is windier. May seas are reported rough.",
+     "rating": {
+      "score": 4.3,
+      "count": 54,
+      "where": "Google"
+     },
+     "caution": "Visitors mention seaweed, plastic litter, sea urchins and persistent sellers."
+    },
+    {
+     "kind": "todo",
+     "name": "Mnemba atoll snorkelling",
+     "icon": "boat",
+     "at": [
+      -5.8569,
+      39.3501
+     ],
+     "rough": true,
+     "note": "Boat trip from the north-east coast to snorkel the reef around Mnemba island.",
+     "price": "About US$45 half day, US$60 full; US$25 adult area fee may be extra",
+     "link": "https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide",
+     "best": [
+      "morning"
+     ],
+     "why": "The best-known reef off this coast, rated 4.6 from over 800 Google ratings.",
+     "mayJune": "Choose June over May: May is reported rough with poor visibility. June is reported calm and clear, but afternoons can be breezy, so go early.",
+     "rating": {
+      "score": 4.6,
+      "count": 836,
+      "where": "Google"
+     },
+     "caution": "Often very crowded. Some boats go to a dead reef instead. Do not join boats that chase or crowd dolphins. Go on a weekday morning."
+    },
+    {
+     "kind": "food",
+     "name": "Bin Jabir Restaurant",
+     "icon": "food",
+     "at": [
+      -5.8569,
+      39.3501
+     ],
+     "rough": true,
+     "note": "Beach-side African and seafood cooking with large portions.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "4.8 on Tripadvisor from 343 reviews, the most reviewed local table found in Matemwe.",
+     "rating": {
+      "score": 4.8,
+      "count": 343,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Garden Bob Swahili Restaurant",
+     "icon": "food",
+     "at": [
+      -5.874188,
+      39.351313
+     ],
+     "note": "Swahili dishes, octopus, grilled fish and vegetarian choices.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "why": "4.7 on Google from about 300 ratings, with good choice for non-fish eaters.",
+     "rating": {
+      "score": 4.7,
+      "count": 306,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Makuti Beach Restaurant",
+     "icon": "food",
+     "at": [
+      -5.866313,
+      39.354188
+     ],
+     "note": "Fresh seafood and curries with sea views.",
+     "price": "",
+     "link": "",
+     "best": [
+      "afternoon",
+      "evening"
+     ],
+     "why": "4.6 on Google from over 150 ratings and 4.9 on Tripadvisor.",
+     "rating": {
+      "score": 4.6,
+      "count": 158,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Furaha Local Restaurant",
+     "icon": "food",
+     "at": [
+      -5.8569,
+      39.3501
+     ],
+     "rough": true,
+     "note": "Low-cost local food at Kinazini; no alcohol served.",
+     "price": "Low-cost",
+     "link": "",
+     "best": [
+      "afternoon",
+      "evening"
+     ],
+     "why": "4.8 on Tripadvisor from 144 reviews at local prices.",
+     "rating": {
+      "score": 4.8,
+      "count": 144,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Zanzibar Sunrise",
+     "icon": "food",
+     "at": [
+      -5.8569,
+      39.3501
+     ],
+     "rough": true,
+     "note": "Beach hotel restaurant at Matemwe, listed as Zanzibar Sunrise at Bandas.",
+     "price": "",
+     "link": "https://zanzibarsunrise.com/",
+     "best": [
+      "evening"
+     ],
+     "why": "Well scored, and reviews mention live music on Tuesdays and Fridays.",
+     "mayJune": "Ask before going.",
+     "rating": {
+      "score": 4.6,
+      "count": 465,
+      "where": "Google"
+     },
+     "website": "https://zanzibarsunrise.com/"
+    }
+   ]
+  },
+  {
+   "name": "Kiwengwa and Pongwe",
+   "words": [
+    "kiwengwa",
+    "pongwe",
+    "uroa"
+   ],
+   "about": "East-coast beaches where the sea draws back at low tide, so swimming depends on the tide.",
+   "tips": [
+    "Check the tide table before planning a swim."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Kiwengwa Beach",
+     "icon": "beach",
+     "at": [
+      -5.987688,
+      39.378438
+     ],
+     "note": "East-coast beach with Italian restaurants and a very big tide.",
+     "price": "Free",
+     "link": "https://www.safaribookings.com/zanzibar/beaches",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "why": "Best for long low-tide walks, with 4.4 on Google from about 200 ratings.",
+     "mayJune": "June is among the cleaner months for drift seaweed and is windier.",
+     "rating": {
+      "score": 4.4,
+      "count": 195,
+      "where": "Google"
+     },
+     "caution": "At low tide almost 1 km of seabed can be exposed. Watch for sea urchins; vendors are persistent."
+    },
+    {
+     "kind": "todo",
+     "name": "Pongwe Beach",
+     "icon": "beach",
+     "at": [
+      -6.0508,
+      39.4094
+     ],
+     "note": "Small quiet east-coast beach.",
+     "price": "Free",
+     "link": "https://travelzanzibar.io/beaches/",
+     "best": [
+      "morning"
+     ],
+     "why": "Best for a slow, quiet day if you time the swim for high tide.",
+     "mayJune": "June is among the cleaner months for drift seaweed and is windier.",
+     "rating": {
+      "score": 4.4,
+      "count": 30,
+      "where": "Google"
+     },
+     "caution": "Swim at high tide; expect seaweed at low tide and some litter."
+    },
+    {
+     "kind": "food",
+     "name": "The Island - Pongwe Restaurant",
+     "icon": "food",
+     "at": [
+      -6.0508,
+      39.4094
+     ],
+     "rough": true,
+     "note": "Restaurant at Pongwe.",
+     "price": "",
+     "link": "",
+     "best": [
+      "afternoon",
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "The most reviewed well-scored meal found at Pongwe: 4.8 on Tripadvisor from 504 reviews.",
+     "rating": {
+      "score": 4.8,
+      "count": 504,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "La Capannina",
+     "icon": "food",
+     "at": [
+      -5.987688,
+      39.378438
+     ],
+     "rough": true,
+     "note": "Restaurant at the Lapili residence in Kairo village, Kiwengwa.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "why": "A Kiwengwa meal scoring 5.0 on Tripadvisor from 205 reviews and 4.9 on Google from 264.",
+     "rating": {
+      "score": 5,
+      "count": 205,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Poa Poa",
+     "icon": "food",
+     "at": [
+      -5.982062,
+      39.376812
+     ],
+     "note": "Restaurant on Kiwengwa beach with live music on some nights.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "why": "Well scored, and a review reports live music on Mondays and Thursdays.",
+     "rating": {
+      "score": 4.7,
+      "count": 52,
+      "where": "Google"
+     },
+     "hours": "Music reported Mondays and Thursdays, 7:30 pm"
+    },
+    {
+     "kind": "food",
+     "name": "MOYO Restaurant & Bar",
+     "icon": "food",
+     "at": [
+      -6.003187,
+      39.384062
+     ],
+     "note": "Restaurant and bar in Kiwengwa.",
+     "price": "",
+     "link": "https://zanzibella.com/en/restaurant/",
+     "best": [
+      "evening"
+     ],
+     "why": "Scores 4.7 on both Google and Tripadvisor.",
+     "rating": {
+      "score": 4.7,
+      "count": 132,
+      "where": "Google"
+     },
+     "website": "https://zanzibella.com/en/restaurant/"
+    },
+    {
+     "kind": "food",
+     "name": "Eciaa local restaurant",
+     "icon": "food",
+     "at": [
+      -5.987688,
+      39.378438
+     ],
+     "rough": true,
+     "note": "Local restaurant in Kiwengwa.",
+     "price": "",
+     "link": "",
+     "best": [
+      "afternoon",
+      "evening"
+     ],
+     "why": "A local table in Kiwengwa: 4.7 on Tripadvisor from 62 reviews and 4.4 on Google from 98.",
+     "rating": {
+      "score": 4.7,
+      "count": 62,
+      "where": "TripAdvisor"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Paje and Michamvi",
+   "words": [
+    "paje",
+    "bwejuu",
+    "michamvi",
+    "dongwe"
+   ],
+   "about": "Paje is a lively kitesurfing village with a shallow lagoon; the Michamvi peninsula to the north is quieter.",
+   "tips": [
+    "The tide goes out hundreds of metres at Paje, so swim near high tide. Trade winds from about June make the sea choppier.",
+    "Canada advises extra care about petty crime in Paje and warns of strong currents."
+   ],
+   "items": [
+    {
+     "kind": "food",
+     "name": "Hello Capitano",
+     "icon": "food",
+     "at": [
+      -6.2659,
+      39.5364
+     ],
+     "note": "Affordable beachfront cafe with local dishes and seafood; no alcohol.",
+     "price": "Breakfast buffet about US$10",
+     "link": "https://hellocapitanozanzibar.com",
+     "best": [
+      "morning",
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A breakfast buffet brings a cross-contact risk. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Very highly rated by a lot of people, and a review mentions a Swahili night with live music on Thursdays.",
+     "rating": {
+      "score": 4.8,
+      "count": 2561,
+      "where": "Google"
+     },
+     "hours": "Breakfast buffet 8 to 11 am",
+     "website": "https://hellocapitanozanzibar.com"
+    },
+    {
+     "kind": "food",
+     "name": "Mr. Kahawa",
+     "icon": "coffee",
+     "at": [
+      -6.2659,
+      39.5364
+     ],
+     "rough": true,
+     "note": "Beach cafe-restaurant with breakfast, juices, seafood and plenty of vegetarian dishes.",
+     "price": "Mid-range",
+     "link": "https://mrkahawa.com",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor lists it under gluten-free options. A March 2026 gluten-free guide says such items are marked, but to ask about cross-contamination. Not confirmed with the kitchen; nothing found on flour or fryers. Ask before ordering."
+     },
+     "why": "A favourite with well over a thousand Google reviews.",
+     "rating": {
+      "score": 4.4,
+      "count": 1604,
+      "where": "Google"
+     },
+     "hours": "Happy hour 5 to 7 pm",
+     "website": "https://mrkahawa.com"
+    },
+    {
+     "kind": "food",
+     "name": "Bento Paje Food Court",
+     "icon": "food",
+     "at": [
+      -6.2659,
+      39.5364
+     ],
+     "rough": true,
+     "note": "Food stalls on the road to Paje beach with seafood, Asian, Mexican and pizza.",
+     "price": "Mid-range",
+     "link": "https://worldoflina.com/?p=32006",
+     "best": [
+      "evening"
+     ],
+     "why": "Well liked, gives everyone a different choice, and has live music at weekends.",
+     "rating": {
+      "score": 4.6,
+      "count": 896,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "The Rock Restaurant",
+     "icon": "food",
+     "at": [
+      -6.1521,
+      39.5194
+     ],
+     "note": "Restaurant on a lone rock off Pingwe beach; you wade out at low tide or take a boat at high tide.",
+     "price": "About US$30 to 50 a person",
+     "link": "http://www.therockrestaurantzanzibar.com/",
+     "best": [
+      "afternoon"
+     ],
+     "splurge": true,
+     "why": "The setting is the reason to go, and thousands of Google reviewers rate it well.",
+     "mayJune": "Book ahead, above all for sunset. Rain or rough water could spoil the crossing and view.",
+     "rating": {
+      "score": 4.4,
+      "count": 9432,
+      "where": "Google"
+     },
+     "hours": "Daily, noon to 8 pm (one listing says 8:30)",
+     "website": "http://www.therockrestaurantzanzibar.com/"
+    },
+    {
+     "kind": "todo",
+     "name": "Paje Beach",
+     "icon": "beach",
+     "at": [
+      -6.2659,
+      39.5364
+     ],
+     "rough": true,
+     "note": "Wide south-east beach with a shallow lagoon, the island's kitesurfing spot.",
+     "price": "Free",
+     "link": "https://travelzanzibar.io/beaches/",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "why": "Best for watching or trying kitesurfing, with 4.5 on both Google and Tripadvisor.",
+     "mayJune": "Trade winds from about June bring kiting and choppier water. June is among the cleaner months for drift seaweed.",
+     "rating": {
+      "score": 4.5,
+      "count": 1200,
+      "where": "TripAdvisor"
+     },
+     "caution": "Swim near high tide; at low tide the sea is far out. Vendors are frequent. Canada advises care about petty crime in Paje."
+    },
+    {
+     "kind": "todo",
+     "name": "Michamvi Sunset Beach",
+     "icon": "beach",
+     "at": [
+      -6.1446,
+      39.5163
+     ],
+     "rough": true,
+     "note": "Beach on the Michamvi peninsula known for sunsets.",
+     "price": "Free",
+     "link": "https://tanzaniafrontier.com/guides/zanzibar-tides/",
+     "best": [
+      "evening"
+     ],
+     "why": "The place on these eastern shores to watch the sun go down, rated 4.6 on Google.",
+     "mayJune": "Tide matters and varies by cove.",
+     "rating": {
+      "score": 4.6,
+      "count": 112,
+      "where": "Google"
+     },
+     "caution": "Some visitors mention sellers and new building work."
+    },
+    {
+     "kind": "food",
+     "name": "Ocean Restaurant",
+     "icon": "food",
+     "at": [
+      -6.266563,
+      39.536313
+     ],
+     "note": "Paje restaurant with live music on some Fridays.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "4.5 on Tripadvisor from 561 reviews, plus a chance of Friday music.",
+     "rating": {
+      "score": 4.5,
+      "count": 561,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Matlai Restaurant",
+     "icon": "food",
+     "at": [
+      -6.144563,
+      39.516313
+     ],
+     "note": "Ocean-view restaurant at Michamvi Pingwe with seafood and bonfire evenings.",
+     "price": "",
+     "link": "https://www.hotelmatlai.com/bar-restaurant",
+     "best": [
+      "evening"
+     ],
+     "closed": "Expect it closed until mid-May",
+     "why": "A highly rated Michamvi meal with sea views; the prawns are recommended.",
+     "mayJune": "Expect it closed until mid-May: a guide says its hotel shuts mid-April to mid-May 2027. Ask whether the restaurant shuts too.",
+     "rating": {
+      "score": 4.8,
+      "count": 188,
+      "where": "Google"
+     },
+     "website": "https://www.hotelmatlai.com/bar-restaurant"
+    },
+    {
+     "kind": "food",
+     "name": "Blue Pontile Dongwe",
+     "icon": "food",
+     "at": [
+      -6.1521,
+      39.5194
+     ],
+     "rough": true,
+     "note": "Restaurant at Dongwe, on the way up the Michamvi peninsula.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Scores 4.9 on Tripadvisor from over 400 reviews.",
+     "rating": {
+      "score": 4.9,
+      "count": 416,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "todo",
+     "name": "Mwani Zanzibar Seaweed Centre",
+     "icon": "leaf",
+     "at": [
+      -6.259464,
+      39.533955
+     ],
+     "note": "Seaweed farm and skincare workshop on Paje's tidal flats, with tours about the women farmers' work.",
+     "price": "About US$15 a visit",
+     "link": "https://www.mwanizanzibar.com/",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "why": "Rated 4.7 from 281 Google reviews, and shows village life and the sea farms up close.",
+     "mayJune": "Tours follow the tides, so the time changes daily. May running dates not confirmed: book ahead.",
+     "rating": {
+      "score": 4.7,
+      "count": 281,
+      "where": "Google"
+     },
+     "hours": "Daily, 9 am to 5 pm",
+     "website": "https://www.mwanizanzibar.com/"
+    }
+   ]
+  },
+  {
+   "name": "Jambiani and Makunduchi",
+   "words": [
+    "jambiani",
+    "makunduchi"
+   ],
+   "about": "A long village shore with seaweed farming; at low tide the sea leaves sandbars, seagrass and seaweed plots.",
+   "tips": [
+    "Swim near high tide. Heaviest drift seaweed is usually December to March, and June to October is said to be cleanest.",
+    "Canada advises extra care about petty crime in Jambiani and warns of strong currents."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Jambiani Beach",
+     "icon": "beach",
+     "at": [
+      -6.317563,
+      39.546938
+     ],
+     "note": "Long, wide and quieter village beach with seaweed farms.",
+     "price": "Free",
+     "link": "https://www.safaribookings.com/zanzibar/beaches",
+     "best": [
+      "morning",
+      "afternoon"
+     ],
+     "why": "Best for a calm village stay and low-tide walks, rated 4.6 on Tripadvisor from nearly 700 reviews.",
+     "mayJune": "June is among the cleaner months for drift seaweed and is windier, so expect some chop.",
+     "rating": {
+      "score": 4.6,
+      "count": 696,
+      "where": "TripAdvisor"
+     },
+     "caution": "Big tide swing: swim near high tide. Watch for sea urchins. Canada advises care about petty crime here."
+    },
+    {
+     "kind": "food",
+     "name": "Sharazad The View",
+     "icon": "food",
+     "at": [
+      -6.3034,
+      39.534
+     ],
+     "rough": true,
+     "note": "Open-air beach restaurant at Kibigija with local and international dishes and, some visitors say, musicians.",
+     "price": "",
+     "link": "http://www.sharazadzanzibar.com/",
+     "best": [
+      "evening"
+     ],
+     "why": "4.9 on Tripadvisor from 147 reviews and 4.5 on Google from 220.",
+     "mayJune": "Open-air, so check in rainy May.",
+     "rating": {
+      "score": 4.9,
+      "count": 147,
+      "where": "TripAdvisor"
+     },
+     "website": "http://www.sharazadzanzibar.com/"
+    },
+    {
+     "kind": "todo",
+     "name": "Kuza Cave",
+     "icon": "walk",
+     "at": [
+      -6.3034,
+      39.534
+     ],
+     "note": "Coral cave with a freshwater pool to swim in, plus drumming and music sessions.",
+     "price": "US$5 to 15 a person on its own site",
+     "link": "https://www.kuzacave.com/",
+     "best": [
+      "afternoon"
+     ],
+     "why": "A swim that does not depend on the tide, with drumming some evenings, rated 4.3 from nearly 1,300 Google ratings.",
+     "mayJune": "Rocks can be slippery, more so when wet.",
+     "rating": {
+      "score": 4.3,
+      "count": 1286,
+      "where": "Google"
+     },
+     "hours": "Daily, 7:30 am to 8:30 pm, per its own site",
+     "caution": "Fresh water in Tanzania can carry schistosomiasis. Rocks are slippery. Some visitors find the fee high for a small cave.",
+     "website": "https://www.kuzacave.com/"
+    },
+    {
+     "kind": "food",
+     "name": "Fadhil Restaurant",
+     "icon": "food",
+     "at": [
+      -6.317563,
+      39.546938
+     ],
+     "rough": true,
+     "note": "Local seafood spot with grilled fish, curries and chapati, a little back from the beach.",
+     "price": "",
+     "link": "https://wanderlog.com/explore/79503/jambiani",
+     "best": [
+      "evening"
+     ],
+     "why": "4.7 on both Google and Tripadvisor, from about 500 and 290 reviews.",
+     "rating": {
+      "score": 4.7,
+      "count": 498,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Lost Soles Bar and Lodge",
+     "icon": "food",
+     "at": [
+      -6.317563,
+      39.546938
+     ],
+     "rough": true,
+     "note": "Beachfront bar and restaurant with sea views, seafood and barbecue.",
+     "price": "",
+     "link": "http://www.lostsoleslodge.com/",
+     "best": [
+      "afternoon",
+      "evening"
+     ],
+     "why": "4.8 on Tripadvisor from 380 reviews, right on the sand.",
+     "rating": {
+      "score": 4.8,
+      "count": 380,
+      "where": "TripAdvisor"
+     },
+     "website": "http://www.lostsoleslodge.com/"
+    },
+    {
+     "kind": "food",
+     "name": "Lustania",
+     "icon": "food",
+     "at": [
+      -6.331187,
+      39.551688
+     ],
+     "note": "Swahili cooking near the beach at Kikadini, with a buffet option.",
+     "price": "",
+     "link": "https://wanderlog.com/explore/79503/jambiani",
+     "best": [
+      "evening"
+     ],
+     "why": "4.6 on Tripadvisor from 269 reviews for local food.",
+     "rating": {
+      "score": 4.6,
+      "count": 269,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Zanzi Barbar",
+     "icon": "food",
+     "at": [
+      -6.317563,
+      39.546938
+     ],
+     "rough": true,
+     "note": "Restaurant and bar in Jambiani with a live band.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "why": "A relaxed live music choice in Jambiani, reported on Saturdays.",
+     "rating": {
+      "score": 4.6,
+      "count": 163,
+      "where": "Google"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Peter Pan Beach Lodge Restaurant",
+     "icon": "food",
+     "at": [
+      -6.317563,
+      39.546938
+     ],
+     "rough": true,
+     "note": "Italian restaurant at a beach lodge in Jambiani.",
+     "price": "",
+     "link": "",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An Italian kitchen may handle flour. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Well scored from hundreds of reviews.",
+     "rating": {
+      "score": 4.6,
+      "count": 373,
+      "where": "TripAdvisor"
+     }
+    },
+    {
+     "kind": "food",
+     "name": "Bahari Pizza Restaurant",
+     "icon": "food",
+     "at": [
+      -6.317563,
+      39.546938
+     ],
+     "rough": true,
+     "note": "Pizza restaurant in Jambiani.",
+     "price": "",
+     "link": "https://www.baharibeachbungalows.com/",
+     "best": [
+      "evening"
+     ],
+     "gluten": {
+      "level": "food",
+      "by": "",
+      "date": "2026-12-30",
+      "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. It is a pizza kitchen, so flour is likely about. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "why": "Well liked, with over 500 reviews.",
+     "rating": {
+      "score": 4.5,
+      "count": 545,
+      "where": "TripAdvisor"
+     },
+     "caution": "Pizza kitchen: flour may be in the air and on surfaces.",
+     "website": "https://www.baharibeachbungalows.com/"
+    }
+   ]
+  },
+  {
+   "name": "Kizimkazi and Menai Bay",
+   "words": [
+    "kizimkazi",
+    "menai",
+    "fumba"
+   ],
+   "about": "The south coast, base for dolphin trips and near the Menai Bay sandbank and dhow days.",
+   "tips": [
+    "Some dolphin boats at Kizimkazi chase the animals hard; skip any trip that does."
+   ],
+   "items": [
+    {
+     "kind": "todo",
+     "name": "Safari Blue",
+     "icon": "boat",
+     "at": [
+      -6.32,
+      39.29
+     ],
+     "rough": true,
+     "note": "Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunch.",
+     "price": "About US$70 to 100 a person; one seller asks US$85 with hotel transfers",
+     "link": "https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide",
+     "best": [
+      "morning"
+     ],
+     "splurge": true,
+     "why": "The classic sandbank and dhow day, rated 4.4 from about 1,200 Google ratings.",
+     "mayJune": "A seller runs it in April and May unless weather cancels; a guide advises against those months for rough, murky seas. June is dry but breezier. Choose June if you can.",
+     "rating": {
+      "score": 4.4,
+      "count": 1170,
+      "where": "Google"
+     },
+     "hours": "About 9 am to 4:30 pm",
+     "caution": "Sandbanks can have 25 or more boats on busy days, and there are copycat operators. Ask how the trip behaves around dolphins."
+    }
+   ]
+  }
+ ],
+ "retired": [
+  {
+   "kind": "food",
+   "name": "Arusha Coffee Lodge",
+   "icon": "coffee",
+   "at": [
+    -3.3747,
+    36.6438
+   ],
+   "note": "Lodge restaurant and cafe on a coffee farm.",
+   "link": "https://www.findmeglutenfree.com/tz/arusha",
+   "gluten": {
+    "level": "food",
+    "by": "",
+    "date": "2026-12-30",
+    "note": "One diner said the menu had plenty of gluten-free choices and staff seemed to know about it."
+   },
+   "price": ""
+  },
+  {
+   "kind": "todo",
+   "name": "Coffee farm tour",
+   "icon": "coffee",
+   "at": [
+    -3.3747,
+    36.6438
+   ],
+   "note": "See coffee go from bean to cup at Burka or Arusha Coffee Lodge, 15 to 20 minutes from the centre.",
+   "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+   "price": ""
+  },
+  {
+   "kind": "todo",
+   "name": "Seronera Visitor Centre",
+   "icon": "info",
+   "at": [
+    -2.436,
+    34.821
+   ],
+   "rough": true,
+   "note": "A short stop to learn about the wildlife, with rock hyraxes on the boulders.",
+   "link": "https://www.myglobalviewpoint.com/things-to-do-in-serengeti-national-park/",
+   "price": ""
+  }
+ ]
+}

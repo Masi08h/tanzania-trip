@@ -1,11 +1,15 @@
 import { matchPlace } from '../lib/matchPlace';
-import type { Stop } from './types';
+import { suggestions } from './suggestions';
+import type { Position, Stop } from './types';
 
 /** Rough map positions for places we might stay, found by words in a stop's name. More specific names go first. */
-const places: { words: string[]; at: [lat: number, lng: number] }[] = [
+const places: { words: string[]; at: Position }[] = [
   { words: ['stone town'], at: [-6.162, 39.189] },
   { words: ['nungwi'], at: [-5.727, 39.295] },
+  { words: ['matemwe', 'mnemba'], at: [-5.857, 39.35] },
+  { words: ['kiwengwa', 'pongwe'], at: [-6.02, 39.394] },
   { words: ['paje', 'jambiani'], at: [-6.27, 39.54] },
+  { words: ['kizimkazi'], at: [-6.44, 39.46] },
   { words: ['zanzibar'], at: [-6.165, 39.2] },
   { words: ['pemba'], at: [-5.03, 39.77] },
   { words: ['mafia'], at: [-7.85, 39.75] },
@@ -22,12 +26,17 @@ const places: { words: string[]; at: [lat: number, lng: number] }[] = [
   { words: ['ruaha'], at: [-7.7, 34.9] },
 ];
 
-type Position = [lat: number, lng: number];
+const middle = (numbers: number[]) => [...numbers].sort((a, b) => a - b)[Math.floor(numbers.length / 2)];
+/** The middle of what we've researched in a part of the country, by its name. */
+function researchedAt(name: string): Position | undefined {
+  const spots = suggestions.find(({ words, items }) => items.length && matchPlace(name, words))?.items.map(({ at }) => at);
+  return spots && [middle(spots.map(([lat]) => lat)), middle(spots.map(([, lng]) => lng))];
+}
 
 /** A stop's own position if it has one, or a rough one from its name. */
 export function positionOf({ name, lat, lng }: Stop): Position | undefined {
   if (lat !== undefined && lng !== undefined) return [lat, lng];
-  return places.find(({ words }) => matchPlace(name, words))?.at;
+  return places.find(({ words }) => matchPlace(name, words))?.at ?? researchedAt(name);
 }
 
 /** The stop closest to a spot, for guessing which list a place belongs in. */

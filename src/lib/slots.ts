@@ -1,3 +1,4 @@
+import type { PartOfDay } from '../data/suggestions';
 import type { Idea, Person, Slot, SlotKind, Stop, Trip } from '../data/types';
 import type { Change } from '../state/tripStore';
 import { addDays, localNow, minutesOf, timeOf } from './dates';
@@ -92,8 +93,11 @@ export function turnout(trip: Trip, slot: Slot) {
 const isAllIn = (trip: Trip, slot: Slot) => { const { answered, of } = turnout(trip, slot); return of > 0 && answered === of; };
 
 /** When something to do starts, if nobody has set a time and the place doesn't say. */
-const MID_MORNING = '10:00';
-export const startOf = (slot: Slot, place?: { name: string }) => slot.time || (place && researchOn(place.name)?.start) || (slot.kind === 'activity' && !slot.title ? MID_MORNING : '');
+const usualStart: Record<PartOfDay, string> = { morning: '10:00', afternoon: '14:00', evening: '17:00' };
+export function startOf(slot: Slot, place?: Pick<Idea, 'name' | 'from'>) {
+  const { start, best = ['morning'] } = (place && researchOn(place)) ?? {};
+  return slot.time || start || (slot.kind === 'activity' && !slot.title ? usualStart[best[0]] : '');
+}
 
 /** In minutes, unless someone changed it. */
 export const usualLength = (kind: SlotKind) => (isMeal(kind) ? 90 : 120);
