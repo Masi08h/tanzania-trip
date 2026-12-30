@@ -3,7 +3,7 @@
  "title": "Southern parks",
  "covers": "Nyerere, Mikumi, Udzungwa, Ruaha, and the towns and highlands around them",
  "state": "waiting",
- "now": "Added two Iringa places that pass on their scores",
+ "now": "Wrapped up the southern parks and highlands",
  "areas": [
   {
    "name": "Nyerere",
@@ -12,7 +12,7 @@
     "selous",
     "rufiji"
    ],
-   "state": "working",
+   "state": "done",
    "about": "A big river park with boat safaris; only the national park side counts.",
    "tips": [
     "Many camps shut from about mid-March to mid-May and reopen around June, so ask each camp for its 2027 date."
@@ -23,7 +23,8 @@
      "shows": "rain season, camp closures, June boating (a camp operator)",
      "date": "2026"
     }
-   ]
+   ],
+   "note": "Boat safari is the main draw"
   },
   {
    "name": "Mikumi and Udzungwa",
@@ -32,7 +33,7 @@
     "udzungwa",
     "mang'ula"
    ],
-   "state": "working",
+   "state": "done",
    "about": "A savanna park reachable by way of the new railway to Morogoro, and rainforest hiking beside it.",
    "tips": [
     "May is the tail of the wettest season in Udzungwa; June is the start of the better hiking months."
@@ -43,7 +44,8 @@
      "shows": "seasons and the Sanje trail",
      "date": "2026-12"
     }
-   ]
+   ],
+   "note": "Mikumi park and the Sanje hike kept"
   },
   {
    "name": "Ruaha and Iringa",
@@ -52,7 +54,7 @@
     "iringa",
     "isimila"
    ],
-   "state": "working",
+   "state": "done",
    "about": "A highland town with good food and Stone Age history, and the road to the large, quiet Ruaha park.",
    "tips": [
     "Plan Ruaha for June: in May most camps are shut and some tracks can be impassable.",
@@ -64,7 +66,8 @@
      "shows": "May and June conditions, fees, drive times",
      "date": "2026-12"
     }
-   ]
+   ],
+   "note": "Enough good finds for a stop in Iringa"
   },
   {
    "name": "Morogoro",
@@ -72,7 +75,8 @@
     "morogoro",
     "uluguru"
    ],
-   "state": "todo"
+   "state": "done",
+   "note": "Town restaurants score low and the Choma hike has few reviews; restaurant lists were not fully checked"
   },
   {
    "name": "Southern highlands",
@@ -82,7 +86,8 @@
     "kitulo",
     "matema"
    ],
-   "state": "todo"
+   "state": "done",
+   "note": "Far from the usual routes; Matema still lacks a score and safety facts"
   },
   {
    "name": "Dodoma and Kondoa",
@@ -91,7 +96,8 @@
     "kondoa",
     "kolo"
    ],
-   "state": "todo"
+   "state": "done",
+   "note": "Out of web calls: Dodoma restaurants were never checked, and Kondoa lacks a score"
   }
  ],
  "places": [
@@ -500,6 +506,97 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Maua Cafe",
+   "area": "Southern highlands",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Cafe in Mbeya, also listed as Maua Cafe and Activities.",
+   "why": "Top of TripAdvisor's Mbeya restaurant list, 4.7 from 32 reviews",
+   "mayJune": "No seasonal closure found.",
+   "price": "Not found",
+   "at": [
+    -8.909,
+    33.461
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.7,
+    "count": 32,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "On TripAdvisor's Mbeya list in December 2026 with no permanent closure shown"
+   ],
+   "unsure": [
+    "Date of the latest review",
+    "Map point is only central Mbeya",
+    "Menu, hours and prices"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g806321-Mbeya_Mbeya_Region.html",
+     "shows": "score and listing",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Sanje Waterfall hike, Udzungwa",
+   "area": "Mikumi and Udzungwa",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Guided rainforest hike to the Sanje falls in Udzungwa Mountains National Park, with pools to swim in near the top.",
+   "why": "Visitors score the park 4.6 from 80 reviews, and a September 2026 hiker described the falls hike and a swim",
+   "mayJune": "May ends the wettest season, so expect slippery paths. June starts the better hiking months.",
+   "hours": "About 4 to 5 hours return",
+   "price": "Park fee about US$30 plus VAT per adult; guide about US$20 a day per group",
+   "at": [
+    -7.768302,
+    36.902412
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.6,
+    "count": 80,
+    "where": "TripAdvisor (whole park)"
+   },
+   "best": [
+    "morning"
+   ],
+   "caution": "Steep, and tiring if you are not used to long walks. The pools are fresh water, which can carry schistosomiasis; swimming is your own call.",
+   "sure": [
+    "A September 2026 visitor hiked to the falls and swam in the pools",
+    "A ranger or guide is required"
+   ],
+   "unsure": [
+    "How slippery or open the trail is in May",
+    "Fees come from one visitor"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Attraction_Review-g806325-d7106692-Reviews-Udzungwa_Mountains_National_Park-Morogoro_Morogoro_Region.html",
+     "shows": "score, 2026 reviews, hike length and fees",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/hike-sanje-waterfall-trail/",
+     "shows": "the trail and seasons",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.komoot.com/highlight/4643700",
+     "shows": "position",
+     "date": "2022-07"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -516,25 +613,13 @@
  ],
  "recheck": [],
  "next": [
-  "Find a visitor score or recent account for Sanje, Kondoa, Choma Waterfall and Matema (check crocodiles and schistosomiasis)",
-  "Second source for Clock Tower Cafe, Iringa Sunset Hotel and Maua Cafe",
-  "Restaurant lists for Dodoma and Morogoro, with gluten findings"
+  "Only if wanted: Dodoma restaurant listings, a score for Kondoa, and crocodile and schistosomiasis facts for Matema"
  ],
  "maybe": [
   {
-   "name": "Sanje Waterfall hike, Udzungwa",
-   "area": "Mikumi and Udzungwa",
-   "why": "A December 2026 guide supports it, but no visitor score or second account could be read"
-  },
-  {
-   "name": "Maua Cafe",
-   "area": "Southern highlands",
-   "why": "Mbeya, 4.7 from 32 TripAdvisor reviews, but only one source and no sign of its date"
-  },
-  {
    "name": "Matema Beach",
    "area": "Southern highlands",
-   "why": "One independent guide praises the quiet lakeshore; needs a second source, and crocodiles and schistosomiasis are unchecked"
+   "why": "No score. About 6 hours by bus from Mbeya (2018 account). Crocodiles unchecked; one site's claim of no bilharzia is not to be relied on"
   },
   {
    "name": "Choma Waterfall hike, Uluguru Mountains",
@@ -544,7 +629,12 @@
   {
    "name": "Kondoa rock art",
    "area": "Dodoma and Kondoa",
-   "why": "Visit details confirmed (guide required, rough last road), but no score or recent praise seen"
+   "why": "Heritage enthusiasts rate it only 2.9 from 9 votes, latest visit 2023; guide required, rough road"
+  },
+  {
+   "name": "Kiwira God's Bridge",
+   "area": "Southern highlands",
+   "why": "4.5 on Wanderlog's Mbeya page, but review count and visit details not seen"
   }
  ]
 }

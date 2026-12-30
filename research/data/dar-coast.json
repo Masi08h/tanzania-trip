@@ -3,7 +3,7 @@
  "title": "Dar es Salaam and the coast near it",
  "covers": "Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains",
  "state": "working",
- "now": "Saving three Dar restaurants and looking for more places to eat",
+ "now": "Looking for live music in Dar es Salaam",
  "areas": [
   {
    "name": "Dar es Salaam",
@@ -908,6 +908,318 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Epi d'or",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Cafe and bakery on Haile Selassie Road, Masaki, serving breakfast and light meals.",
+   "why": "Scores 4.5 on Google from about 2,700 reviews and 4.1 on TripAdvisor.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -6.755,
+    39.28
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 2666,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "unsafe",
+    "note": "It is a bakery, so flour is used on the premises. No gluten-free option was found.",
+    "source": "https://wanderlog.com/list/geoCategory/205431/"
+   },
+   "caution": "Canada advises a high degree of caution in Masaki. Take a taxi door to door.",
+   "sure": [
+    "Listed as not closed on a list updated July 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, bakery, not marked closed",
+     "date": "2026-07"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Grand Restaurant",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Indian and Chinese restaurant on Samora Avenue in the city centre.",
+   "why": "Scores 4.5 on Google from about 1,750 reviews and 4.4 on TripAdvisor, and is handy for the National Museum.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "best": [
+    "afternoon",
+    "evening"
+   ],
+   "at": [
+    -6.816,
+    39.288
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 1749,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Gluten-free options and kitchen handling: nothing found",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, address, not marked closed",
+     "date": "2026-07"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Chili and Lime",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Street-food style restaurant with local flavours on Kisutu Street in the city centre.",
+   "why": "Scores 4.5 on Google from about 300 reviews and 4.6 on TripAdvisor.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.815,
+    39.284
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 302,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Gluten-free options and kitchen handling: nothing found",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, address, not marked closed",
+     "date": "2026-07"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Chef's Pride Restaurant",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Budget East African eatery on Chagga Street in the city centre, good for breakfast and brunch.",
+   "why": "A cheap central stop scoring 4.4 on Google from about 2,500 reviews, though TripAdvisor is lower at 3.8.",
+   "mayJune": "No seasonal closure found. Ask for an indoor table on rainy May days.",
+   "price": "Budget",
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "at": [
+    -6.815,
+    39.283
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 2520,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Gluten-free options and kitchen handling: nothing found",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, address, not marked closed",
+     "date": "2026-07"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "305 Karafuu Restaurant",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Indian restaurant on Zambia Road serving vegetarian and meat thalis.",
+   "why": "A strong Indian dinner choice: 4.4 on Google from about 600 reviews and 4.6 on TripAdvisor from about 340.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.757,
+    39.263
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 618,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Gluten-free options and kitchen handling: nothing found",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, address, not marked closed",
+     "date": "2026-07"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Cape Town Fish Market",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Seafood restaurant by the sea on Msasani Bay with a South African style menu, suited to families.",
+   "why": "Scores 4.4 on Google from about 6,800 reviews and 4.1 on TripAdvisor, and an independent guide names it.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.75,
+    39.272
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 6806,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay. Take a taxi door to door.",
+   "sure": [
+    "Listed as not closed on a list updated July 2026",
+    "Also named by an independent guide"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "That the list's Dar Fish Market (CTFM) entry and the guide's Cape Town Fish Market are the same place",
+    "Gluten-free options and kitchen handling: nothing found",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, address, not marked closed",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "independent guide naming it"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Mediterraneo Hotel and Restaurant",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Hotel restaurant on Tuari Road with Mediterranean food in a Swahili coast setting.",
+   "why": "A coastal dinner spot scoring 4.4 on Google from about 2,600 reviews and 4.0 on TripAdvisor.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.73,
+    39.235
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 2583,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Whether it is right on the water",
+    "Gluten-free options and kitchen handling: nothing found",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, address, not marked closed",
+     "date": "2026-07"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -963,26 +1275,6 @@
    "name": "Mike's Beach Restaurant",
    "area": "Saadani and Pangani",
    "why": "Only one source; no recent reviews checked."
-  },
-  {
-   "name": "Epi d'or",
-   "area": "Dar es Salaam",
-   "why": "Bakery cafe, 4.5 Google (2,666) and 4.1 TripAdvisor; needs a second source and gluten check"
-  },
-  {
-   "name": "Chef's Pride Restaurant",
-   "area": "Dar es Salaam",
-   "why": "4.4 Google (2,520), 3.8 TripAdvisor; needs a second source"
-  },
-  {
-   "name": "Grand Restaurant",
-   "area": "Dar es Salaam",
-   "why": "4.5 Google (1,749), 4.4 TripAdvisor; needs a second source"
-  },
-  {
-   "name": "Chili and Lime",
-   "area": "Dar es Salaam",
-   "why": "4.5 Google (302), 4.6 TripAdvisor (47); needs a second source"
   },
   {
    "name": "Kaole Ruins",

@@ -2,6 +2,32 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:23 PM · **Southern parks** · Wrapped up the southern parks and highlands
+- Wed 30 Dec, 5:23 PM · **Southern parks** · Still checking: Kiwira God's Bridge. 4.5 on Wanderlog's Mbeya page, but review count and visit details not seen
+- Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Looking for live music in Dar es Salaam. The family likes live music and only one non-club option is saved
+- Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Added seven Dar restaurants: Indian, seafood, cafe and local
+- Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Kept: Mediterraneo Hotel and Restaurant. A coastal dinner spot scoring 4.4 on Google from about 2,600 reviews and 4.0 on TripAdvisor.
+- Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Kept: Cape Town Fish Market. Scores 4.4 on Google from about 6,800 reviews and 4.1 on TripAdvisor, and an independent guide names it.
+- Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Kept: 305 Karafuu Restaurant. A strong Indian dinner choice: 4.4 on Google from about 600 reviews and 4.6 on TripAdvisor from about 340.
+- Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Kept: Chef's Pride Restaurant. A cheap central stop scoring 4.4 on Google from about 2,500 reviews, though TripAdvisor is lower at 3.8.
+- Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Kept: Chili and Lime. Scores 4.5 on Google from about 300 reviews and 4.6 on TripAdvisor.
+- Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Kept: Grand Restaurant. Scores 4.5 on Google from about 1,750 reviews and 4.4 on TripAdvisor, and is handy for the National Museum.
+- Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Kept: Epi d'or. Scores 4.5 on Google from about 2,700 reviews and 4.1 on TripAdvisor.
+- Wed 30 Dec, 5:22 PM · **Northern parks** · Checking Serengeti sights. One list may score the visitor centre, hippo pool and Naabi Hill
+- Wed 30 Dec, 5:22 PM · **Northern parks** · Added a Mto wa Mbu cafe and the Gibbs Farm lunch
+- Wed 30 Dec, 5:22 PM · **Northern parks** · Kept: Gibbs Farm coffee tour and lunch. Rated 4.8 from 1,033 Tripadvisor reviews, and visitors in August and September 2026 who only came for the day praised the lunch and tours.
+- Wed 30 Dec, 5:22 PM · **Northern parks** · Kept: Cafe Kabisa. Rated 4.9 from 91 Tripadvisor reviews and 4.5 from 162 on Google, a handy stop on the Manyara road.
+- Wed 30 Dec, 5:22 PM · **Northern parks** · Left out: Bougainvillea Safari Lodge restaurant. 4.1 from 17 Tripadvisor reviews, under the bar
+- Wed 30 Dec, 5:22 PM · **Southern parks** · Kept the Sanje waterfall hike
+- Wed 30 Dec, 5:22 PM · **Southern parks** · Kept: Sanje Waterfall hike, Udzungwa. Visitors score the park 4.6 from 80 reviews, and a September 2026 hiker described the falls hike and a swim
+- Wed 30 Dec, 5:22 PM · **Southern parks** · Checking Matema Beach and Dodoma restaurants. The last gaps with only a few web calls left
+- Wed 30 Dec, 5:22 PM · **Southern parks** · Kept the Sanje waterfall hike
+- Wed 30 Dec, 5:22 PM · **Arusha and Kilimanjaro** · Looking for gluten-free places in Arusha, Moshi and Usa River. This is the biggest gap so far
+- Wed 30 Dec, 5:22 PM · **Zanzibar's beaches** · Starting round 3: saving strong places, then gluten-free options. Gluten is the biggest gap for places to eat
+- Wed 30 Dec, 5:22 PM · **Coordinator** · Put gluten first for the next round in Arusha and on Zanzibar's beaches. Very few of the places to eat have any gluten information yet, and it decides where some people can eat
+- Wed 30 Dec, 5:22 PM · **Southern parks** · Looking for visitor accounts of Sanje waterfall and Kondoa rock art. Both are likely worth a detour but lack a score
+- Wed 30 Dec, 5:22 PM · **Southern parks** · Added Maua Cafe in Mbeya
+- Wed 30 Dec, 5:22 PM · **Southern parks** · Kept: Maua Cafe. Top of TripAdvisor's Mbeya restaurant list, 4.7 from 32 reviews
 - Wed 30 Dec, 5:22 PM · **Stone Town** · Added Jozani, a spice farm, the sandbank and history stops; out of web calls
 - Wed 30 Dec, 5:22 PM · **Stone Town** · Kept: Mtoni Palace Ruins. A quieter history stop, scoring 4.5 from 96 Tripadvisor reviews.
 - Wed 30 Dec, 5:22 PM · **Stone Town** · Kept: Princess Salme Museum. A personal story of old Zanzibar, scoring 4.7 from 63 Google reviews.

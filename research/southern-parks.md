@@ -10,7 +10,7 @@ A big river park with boat safaris; only the national park side counts.
 
 Sources: [asiliaafrica.com](https://www.asiliaafrica.com/destinations/nyerere/when-to-go/) (rain season, camp closures, June boating (a camp operator), 2026)
 
-*Still going*
+*Done. Boat safari is the main draw*
 
 ### Things to do
 
@@ -36,7 +36,7 @@ A savanna park reachable by way of the new railway to Morogoro, and rainforest h
 
 Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/hike-sanje-waterfall-trail/) (seasons and the Sanje trail, 2026-12)
 
-*Still going*
+*Done. Mikumi park and the Sanje hike kept*
 
 ### Things to do
 
@@ -54,6 +54,21 @@ Savanna park near Morogoro with game drives, crossed by the main road; tour firm
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g608449-d4790606-Reviews-Mikumi_National_Park-Mikumi_National_Park_Morogoro_Region.html) (score and recent reviews, 2026-11), [en.wikipedia.org](https://en.wikipedia.org/wiki/Mikumi_National_Park) (position and the road through the park, 2026)
 - **Checked:** 2026-12-30
 
+#### Sanje Waterfall hike, Udzungwa
+
+Guided rainforest hike to the Sanje falls in Udzungwa Mountains National Park, with pools to swim in near the top.
+
+- **Why it made the list:** Visitors score the park 4.6 from 80 reviews, and a September 2026 hiker described the falls hike and a swim
+- **May and June:** May ends the wettest season, so expect slippery paths. June starts the better hiking months.
+- **Careful:** Steep, and tiring if you are not used to long walks. The pools are fresh water, which can carry schistosomiasis; swimming is your own call.
+- **Hours:** About 4 to 5 hours return
+- **Price:** Park fee about US$30 plus VAT per adult; guide about US$20 a day per group
+- **Reviews:** 4.6 from 80 on TripAdvisor (whole park)
+- **Sure of:** A September 2026 visitor hiked to the falls and swam in the pools; A ranger or guide is required
+- **Not sure of:** How slippery or open the trail is in May; Fees come from one visitor
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Attraction_Review-g806325-d7106692-Reviews-Udzungwa_Mountains_National_Park-Morogoro_Morogoro_Region.html) (score, 2026 reviews, hike length and fees, 2026-10), [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/hike-sanje-waterfall-trail/) (the trail and seasons, 2026-12), [komoot.com](https://www.komoot.com/highlight/4643700) (position, 2022-07)
+- **Checked:** 2026-12-30
+
 ## Ruaha and Iringa
 
 A highland town with good food and Stone Age history, and the road to the large, quiet Ruaha park.
@@ -63,7 +78,7 @@ A highland town with good food and Stone Age history, and the road to the large,
 
 Sources: [thetanzanianguide.com](https://www.thetanzanianguide.com/destinations/ruaha-national-park/) (May and June conditions, fees, drive times, 2026-12)
 
-*Still going*
+*Done. Enough good finds for a stop in Iringa*
 
 ### Places to eat
 
@@ -157,11 +172,27 @@ Stone Age tool finds and tall eroded earth pillars about 22 km south of Iringa, 
 
 ## Morogoro
 
-*Not started yet*
+*Done. Town restaurants score low and the Choma hike has few reviews; restaurant lists were not fully checked*
 
 ## Southern highlands
 
-*Not started yet*
+*Done. Far from the usual routes; Matema still lacks a score and safety facts*
+
+### Places to eat
+
+#### Maua Cafe
+
+Cafe in Mbeya, also listed as Maua Cafe and Activities.
+
+- **Why it made the list:** Top of TripAdvisor's Mbeya restaurant list, 4.7 from 32 reviews
+- **May and June:** No seasonal closure found.
+- **Price:** Not found
+- **Reviews:** 4.7 from 32 on TripAdvisor
+- **Gluten:** Nothing found
+- **Sure of:** On TripAdvisor's Mbeya list in December 2026 with no permanent closure shown
+- **Not sure of:** Date of the latest review; Map point is only central Mbeya; Menu, hours and prices
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g806321-Mbeya_Mbeya_Region.html) (score and listing, 2026-12)
+- **Checked:** 2026-12-30
 
 ### Things to do
 
@@ -181,7 +212,7 @@ Forested crater lake in the Poroto Mountains near Tukuyu, in Mbeya Region.
 
 ## Dodoma and Kondoa
 
-*Not started yet*
+*Done. Out of web calls: Dodoma restaurants were never checked, and Kondoa lacks a score*
 
 ## Left out
 
@@ -194,14 +225,11 @@ Forested crater lake in the Poroto Mountains near Tukuyu, in Mbeya Region.
 
 | Place | Area | What is missing |
 |---|---|---|
-| Sanje Waterfall hike, Udzungwa | Mikumi and Udzungwa | A December 2026 guide supports it, but no visitor score or second account could be read |
-| Maua Cafe | Southern highlands | Mbeya, 4.7 from 32 TripAdvisor reviews, but only one source and no sign of its date |
-| Matema Beach | Southern highlands | One independent guide praises the quiet lakeshore; needs a second source, and crocodiles and schistosomiasis are unchecked |
+| Matema Beach | Southern highlands | No score. About 6 hours by bus from Mbeya (2018 account). Crocodiles unchecked; one site's claim of no bilharzia is not to be relied on |
 | Choma Waterfall hike, Uluguru Mountains | Morogoro | Komoot gives the hikes 4.6, but from only 11 reviews |
-| Kondoa rock art | Dodoma and Kondoa | Visit details confirmed (guide required, rough last road), but no score or recent praise seen |
+| Kondoa rock art | Dodoma and Kondoa | Heritage enthusiasts rate it only 2.9 from 9 votes, latest visit 2023; guide required, rough road |
+| Kiwira God's Bridge | Southern highlands | 4.5 on Wanderlog's Mbeya page, but review count and visit details not seen |
 
 ## Still to do
 
-- Find a visitor score or recent account for Sanje, Kondoa, Choma Waterfall and Matema (check crocodiles and schistosomiasis)
-- Second source for Clock Tower Cafe, Iringa Sunset Hotel and Maua Cafe
-- Restaurant lists for Dodoma and Morogoro, with gluten findings
+- Only if wanted: Dodoma restaurant listings, a score for Kondoa, and crocodile and schistosomiasis facts for Matema

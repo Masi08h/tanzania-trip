@@ -3,7 +3,7 @@
  "title": "Northern parks",
  "covers": "Serengeti, Ngorongoro, Tarangire, Lake Manyara, Lake Natron and Lake Eyasi",
  "state": "working",
- "now": "Checking places to eat in Karatu and Mto wa Mbu",
+ "now": "Checking Serengeti sights",
  "areas": [
   {
    "name": "Serengeti",
@@ -264,12 +264,12 @@
    "sources": [
     {
      "url": "https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html",
-     "shows": "rating, recent reviews, hours, gluten-free options",
+     "shows": "score, gluten-free option, hours",
      "date": "2026-12"
     },
     {
-     "url": "https://www.tripadvisor.com/Tourism-g790144-Karatu_Arusha_Region-Vacations.html",
-     "shows": "Karatu restaurant ratings"
+     "url": "https://wanderlog.com/list/geoCategory/293017/best-coffee-shops-and-best-cafes-in-arusha-region",
+     "shows": "4.4 from 306 Google reviews"
     }
    ],
    "checked": "2026-12-30"
@@ -534,6 +534,99 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Cafe Kabisa",
+   "area": "Karatu and Lake Manyara",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Coffee stop on the main road in Mto wa Mbu, serving espresso drinks and iced coffee and selling beans.",
+   "why": "Rated 4.9 from 91 Tripadvisor reviews and 4.5 from 162 on Google, a handy stop on the Manyara road.",
+   "mayJune": "A village cafe on the main road. Nothing found about May or June closures.",
+   "price": "Not found",
+   "splurge": false,
+   "at": [
+    -3.37,
+    35.85
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.9,
+    "count": 91,
+    "where": "Tripadvisor"
+   },
+   "gluten": {
+    "level": "none"
+   },
+   "website": "http://www.cafekabisa.com/",
+   "sure": [
+    "Listed and not marked closed on Wanderlog",
+    "On the south side of the B144 road in Mto wa Mbu"
+   ],
+   "unsure": [
+    "No review dates seen",
+    "Hours, prices and food menu",
+    "Map point is only the village and is not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/293017/best-coffee-shops-and-best-cafes-in-arusha-region",
+     "shows": "Google and Tripadvisor scores and address"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Gibbs Farm coffee tour and lunch",
+   "area": "Karatu and Lake Manyara",
+   "kind": "food",
+   "icon": "leaf",
+   "what": "Working farm and lodge near Karatu where day visitors can have a buffet lunch from the garden and tour the farm and coffee.",
+   "why": "Rated 4.8 from 1,033 Tripadvisor reviews, and visitors in August and September 2026 who only came for the day praised the lunch and tours.",
+   "mayJune": "Lodge rates cover the whole year with no closed season. Expect possible rain in early May on the farm walk.",
+   "price": "Not found",
+   "splurge": true,
+   "best": [
+    "afternoon"
+   ],
+   "at": [
+    -3.31,
+    35.64
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 1033,
+    "where": "Tripadvisor (whole property)"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing names gluten. One review says a restrictive diet was handled. Ask ahead, especially for the buffet."
+   },
+   "caution": "Lunch is a buffet, so ask about shared serving spoons and flour before going.",
+   "website": "https://www.gibbsfarm.com",
+   "sure": [
+    "Open: reviewed in September and October 2026",
+    "Visitors not staying have had lunch and a coffee tour"
+   ],
+   "unsure": [
+    "Lunch and tour prices, and whether booking is needed",
+    "Gluten handling",
+    "Map point is approximate and not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317085-d597670-Reviews-Gibb_s_Farm-Ngorongoro_Conservation_Area_Arusha_Region.html",
+     "shows": "score and day visitor reviews",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://www.gibbsfarm.com/wp-content/uploads/Rack_Rates_2026.pdf",
+     "shows": "year-round seasons",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -541,6 +634,11 @@
    "name": "Madiba Cafe",
    "area": "Karatu and Lake Manyara",
    "why": "Wanderlog shows it as temporarily closed"
+  },
+  {
+   "name": "Bougainvillea Safari Lodge restaurant",
+   "area": "Karatu and Lake Manyara",
+   "why": "4.1 from 17 Tripadvisor reviews, under the bar"
   }
  ],
  "recheck": [],
@@ -584,17 +682,17 @@
   {
    "name": "Five Chutneys - Mambo Cafe",
    "area": "Karatu and Lake Manyara",
-   "why": "Tripadvisor 4.7 but only 24 reviews"
+   "why": "4.7 from 24 Tripadvisor and 4.3 from 79 Google reviews, closed Wednesdays, lists gluten-free options; needs dated praise"
   },
   {
    "name": "Rhotia Valley Coffee Corner",
    "area": "Karatu and Lake Manyara",
-   "why": "Tripadvisor 4.6 but only 25 reviews"
+   "why": "4.6 from 25 Tripadvisor and only 3 Google reviews; needs a second recent source"
   },
   {
    "name": "Happy Days Lounge",
    "area": "Karatu and Lake Manyara",
-   "why": "Tripadvisor 4.5 but only 22 reviews"
+   "why": "4.5 from only 22 Tripadvisor reviews; no second source found"
   },
   {
    "name": "Elephant caves hike",
@@ -610,11 +708,6 @@
    "name": "Ngorongoro Farm House restaurant",
    "area": "Karatu and Lake Manyara",
    "why": "A guide calls it an upmarket option on a coffee plantation; needs a score and whether non-guests can eat"
-  },
-  {
-   "name": "Gibbs Farm coffee tour and lunch",
-   "area": "Karatu and Lake Manyara",
-   "why": "A guide mentions a coffee tour; needs a score and lunch details"
   }
  ]
 }

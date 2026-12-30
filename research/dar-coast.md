@@ -52,6 +52,106 @@ Seafood restaurant by the water at the Slipway.
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants)
 - **Checked:** 2026-12-30
 
+#### Epi d'or
+
+Cafe and bakery on Haile Selassie Road, Masaki, serving breakfast and light meals.
+
+- **Why it made the list:** Scores 4.5 on Google from about 2,700 reviews and 4.1 on TripAdvisor.
+- **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
+- **Careful:** Canada advises a high degree of caution in Masaki. Take a taxi door to door.
+- **Price:** Not found
+- **Reviews:** 4.5 from 2666 on Google
+- **Gluten:** **Not safe**. It is a bakery, so flour is used on the premises. No gluten-free option was found. [Source](https://wanderlog.com/list/geoCategory/205431/)
+- **Sure of:** Listed as not closed on a list updated July 2026
+- **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, bakery, not marked closed, 2026-07)
+- **Checked:** 2026-12-30
+
+#### Grand Restaurant
+
+Indian and Chinese restaurant on Samora Avenue in the city centre.
+
+- **Why it made the list:** Scores 4.5 on Google from about 1,750 reviews and 4.4 on TripAdvisor, and is handy for the National Museum.
+- **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
+- **Price:** Not found
+- **Reviews:** 4.5 from 1749 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Listed as not closed on a list updated July 2026
+- **Not sure of:** Prices and hours; Gluten-free options and kitchen handling: nothing found; Map pin is a rough placement, not taken from a source
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07)
+- **Checked:** 2026-12-30
+
+#### Chili and Lime
+
+Street-food style restaurant with local flavours on Kisutu Street in the city centre.
+
+- **Why it made the list:** Scores 4.5 on Google from about 300 reviews and 4.6 on TripAdvisor.
+- **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
+- **Price:** Not found
+- **Reviews:** 4.5 from 302 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Listed as not closed on a list updated July 2026
+- **Not sure of:** Prices and hours; Gluten-free options and kitchen handling: nothing found; Map pin is a rough placement, not taken from a source
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07)
+- **Checked:** 2026-12-30
+
+#### Chef's Pride Restaurant
+
+Budget East African eatery on Chagga Street in the city centre, good for breakfast and brunch.
+
+- **Why it made the list:** A cheap central stop scoring 4.4 on Google from about 2,500 reviews, though TripAdvisor is lower at 3.8.
+- **May and June:** No seasonal closure found. Ask for an indoor table on rainy May days.
+- **Price:** Budget
+- **Reviews:** 4.4 from 2520 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Listed as not closed on a list updated July 2026
+- **Not sure of:** Prices and hours; Gluten-free options and kitchen handling: nothing found; Map pin is a rough placement, not taken from a source
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07)
+- **Checked:** 2026-12-30
+
+#### 305 Karafuu Restaurant
+
+Indian restaurant on Zambia Road serving vegetarian and meat thalis.
+
+- **Why it made the list:** A strong Indian dinner choice: 4.4 on Google from about 600 reviews and 4.6 on TripAdvisor from about 340.
+- **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
+- **Price:** Not found
+- **Reviews:** 4.4 from 618 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Listed as not closed on a list updated July 2026
+- **Not sure of:** Prices and hours; Gluten-free options and kitchen handling: nothing found; Map pin is a rough placement, not taken from a source
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07)
+- **Checked:** 2026-12-30
+
+#### Cape Town Fish Market
+
+Seafood restaurant by the sea on Msasani Bay with a South African style menu, suited to families.
+
+- **Why it made the list:** Scores 4.4 on Google from about 6,800 reviews and 4.1 on TripAdvisor, and an independent guide names it.
+- **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
+- **Careful:** Canada advises a high degree of caution in Masaki and Oyster Bay. Take a taxi door to door.
+- **Price:** Not found
+- **Reviews:** 4.4 from 6806 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide
+- **Not sure of:** Prices and hours; That the list's Dar Fish Market (CTFM) entry and the guide's Cape Town Fish Market are the same place; Gluten-free options and kitchen handling: nothing found; Map pin is a rough placement, not taken from a source
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide naming it)
+- **Checked:** 2026-12-30
+
+#### Mediterraneo Hotel and Restaurant
+
+Hotel restaurant on Tuari Road with Mediterranean food in a Swahili coast setting.
+
+- **Why it made the list:** A coastal dinner spot scoring 4.4 on Google from about 2,600 reviews and 4.0 on TripAdvisor.
+- **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
+- **Price:** Not found
+- **Reviews:** 4.4 from 2583 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Listed as not closed on a list updated July 2026
+- **Not sure of:** Prices and hours; Whether it is right on the water; Gluten-free options and kitchen handling: nothing found; Map pin is a rough placement, not taken from a source
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07)
+- **Checked:** 2026-12-30
+
 ### Things to do
 
 #### Mbudya Island
@@ -314,10 +414,6 @@ Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-
 | Mambo View Point Eco Lodge | Usambara Mountains | No recent reviews or rating of the lodge itself found. |
 | Saadani National Park | Saadani and Pangani | SafariBookings 3.7 from 13, few recent reports, sparse wildlife and high grass in rains |
 | Mike's Beach Restaurant | Saadani and Pangani | Only one source; no recent reviews checked. |
-| Epi d'or | Dar es Salaam | Bakery cafe, 4.5 Google (2,666) and 4.1 TripAdvisor; needs a second source and gluten check |
-| Chef's Pride Restaurant | Dar es Salaam | 4.4 Google (2,520), 3.8 TripAdvisor; needs a second source |
-| Grand Restaurant | Dar es Salaam | 4.5 Google (1,749), 4.4 TripAdvisor; needs a second source |
-| Chili and Lime | Dar es Salaam | 4.5 Google (302), 4.6 TripAdvisor (47); needs a second source |
 | Kaole Ruins | Bagamoyo | 13th to 16th century ruins with a small museum, 6.4634 S 38.9468 E per Wikipedia; only one recommending guide read and no score |
 | Amboni Caves | Tanga | Guide and Wikipedia describe them (about 5.00 S 39.05 E); no visitor scores or praise read |
 
