@@ -4,7 +4,7 @@ Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains. Bac
 
 ## Dar es Salaam
 
-*Still going*
+*Done. Gluten notes updated from TripAdvisor's list. Kitchen handling is still unknown everywhere.*
 
 ### Places to eat
 
@@ -152,6 +152,21 @@ Hotel restaurant on Tuari Road with Mediterranean food in a Swahili coast settin
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
 - **Checked:** 2026-12-30
 
+#### Kind Earth Eatery
+
+Plant-leaning eatery on Kahama Road, listed with gluten-free options.
+
+- **Why it made the list:** Scores very highly on TripAdvisor and shows up on its gluten-free list for the city.
+- **May and June:** No seasonal closure seen. Check hours before going in the long rains.
+- **Hours:** Monday to Saturday, 1 to 10 pm; closed Sunday
+- **Price:** Not found
+- **Reviews:** 4.9 from 43 on TripAdvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
+- **Sure of:** 4.9 from 43 on TripAdvisor and 4.5 from 136 on Google
+- **Not sure of:** No dated recent review seen; How the kitchen handles gluten: nothing found; Prices
+- **Sources:** [wanderlog.com](https://wanderlog.com/place/details/2800853) (scores, address, hours, position), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
+- **Checked:** 2026-12-30
+
 ### Things to do
 
 #### Mbudya Island
@@ -275,7 +290,37 @@ Rooftop bar at the Hyatt Regency on Kivukoni Road, with live music and a harbour
 
 ## Bagamoyo
 
-*Still going*
+*Done. Kaole and two places to eat added.*
+
+### Places to eat
+
+#### Poa Poa Restaurant
+
+Swahili and continental food in a garden setting in Bagamoyo.
+
+- **Why it made the list:** Well scored on both Google and TripAdvisor from plenty of visitors.
+- **May and June:** No seasonal closure seen. Ask locally in the long rains, which can last into May.
+- **Price:** Not found
+- **Reviews:** 4.5 from 317 on Google
+- **Gluten:** Nothing found. Nothing found about gluten-free food or kitchen handling. [Source](https://wanderlog.com/list/geoCategory/208593/)
+- **Sure of:** 4.5 from 317 on Google and 4.4 from 126 on TripAdvisor; Not marked closed on a list retrieved in December 2026
+- **Not sure of:** Prices and hours; Map pin is only Bagamoyo town
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208593/) (scores and open status, 2026-12)
+- **Checked:** 2026-12-30
+
+#### Nashe's Café
+
+Cafe with coffee and rooftop seating in Bagamoyo.
+
+- **Why it made the list:** One of the best scored places to eat in town on both Google and TripAdvisor.
+- **May and June:** No seasonal closure seen. Ask locally in the long rains, which can last into May.
+- **Price:** Not found
+- **Reviews:** 4.6 from 231 on Google
+- **Gluten:** Nothing found. Nothing found about gluten-free food or kitchen handling. [Source](https://wanderlog.com/list/geoCategory/208593/)
+- **Sure of:** 4.6 from 231 on Google and 4.6 from 83 on TripAdvisor; Not marked closed on a list retrieved in December 2026
+- **Not sure of:** Prices and hours; Map pin is only Bagamoyo town
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208593/) (scores and open status, 2026-12)
+- **Checked:** 2026-12-30
 
 ### Things to do
 
@@ -292,6 +337,18 @@ Old Swahili and German-era streets with carved doors, the Caravan Serai museum a
 - **Sources:** [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/) (sights), [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-kaole-ruins/) (old town, museums and safety, 2026-12)
 - **Checked:** 2026-12-30
 
+#### Kaole Ruins
+
+Remains of two 13th-century mosques and a group of pillar tombs near Bagamoyo, with a small museum.
+
+- **Why it made the list:** Two guides recommend it, and it adds much older coastal history to a day in Bagamoyo.
+- **May and June:** Go in the morning. Expect wet ground if the long rains run into May.
+- **Price:** Entry about US$3 to 10 (the guide gives two ranges)
+- **Sure of:** Recommended in a guide updated December 2026
+- **Not sure of:** Exact entry fee; Opening hours; No visitor score found
+- **Sources:** [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-bagamoyo/) (recommendation, fee, timing, 2026-12), [en.wikipedia.org](https://en.wikipedia.org/wiki/Kaole_Ruins) (position), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/) (recommends the ruins)
+- **Checked:** 2026-12-30
+
 ## Saadani and Pangani
 
 Quiet beaches, an old river town and a national park that meets the sea.
@@ -300,7 +357,7 @@ Quiet beaches, an old river town and a national park that meets the sea.
 
 Sources: [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/pangani-ushongo/) (activities and roads)
 
-*Not started yet*
+*Done. Stopped at the round limit. No new scores for places to eat.*
 
 ### Things to do
 
@@ -339,7 +396,7 @@ Cool, green highlands above the coast, best known for walking between villages, 
 
 Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-lushoto/) (hikes, seasons and safety in Lushoto, 2026-12), [safarani.co.tz](https://safarani.co.tz/guides/usambara) (hike lengths and seasons, 2026-12-30)
 
-*Still going*
+*Done. Stopped at the round limit. No new scores for places to eat.*
 
 ### Places to eat
 
@@ -419,7 +476,7 @@ A quiet port city with caves, ruins and boat trips nearby.
 
 Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-tanga/) (sights and seasons, 2026-12)
 
-*Still going*
+*Done. Stopped at the round limit. No new scores for places to eat.*
 
 ### Things to do
 
@@ -467,12 +524,9 @@ A quiet port city to stroll, with a local market for spices, baskets, fresh juic
 | Mambo View Point Eco Lodge | Usambara Mountains | No recent reviews or rating of the lodge itself found. |
 | Saadani National Park | Saadani and Pangani | SafariBookings 3.7 from 13, few recent reports, sparse wildlife and high grass in rains |
 | Mike's Beach Restaurant | Saadani and Pangani | Only one source; no recent reviews checked. |
-| Kaole Ruins | Bagamoyo | Ruins with a small museum, 6.4634 S 38.9468 E per Wikipedia. Still one recommending guide and no score; a second guide page checked does not mention it |
 | Kitambaa Cheupe Sinza | Dar es Salaam | Local bar with live performances, 4.3 on Google from about 1,100, but the night and type of music are not known |
 | The Kitchen Café | Tanga | Indian and mixed menu on Mkwakwani Road; one guide only, no score. It serves pastries, so ask about flour |
 | D'Amour Bar and Grill | Tanga | Beach bar with seafood and Italian food; one guide only, no score |
-| Poa Poa Restaurant | Bagamoyo | Swahili and continental food in a garden; one guide only, no score |
-| Nashe's Café | Bagamoyo | Coffee and rooftop seating; one guide only, no score |
 | The Funky Squids Beach Bar and Grill | Bagamoyo | Beachfront seafood; one guide only, no score |
 | The Lawns Hotel restaurant | Usambara Mountains | Historic Lushoto hotel serving hearty meals; one guide only, no score |
 | Capricorn Beach Cottages | Saadani and Pangani | Pizza under baobabs near Pangani; one guide only, and unclear if non-guests can eat. Pizza means flour |
@@ -480,6 +534,6 @@ A quiet port city to stroll, with a local market for spices, baskets, fresh juic
 
 ## Still to do
 
-- Get scores for the Bagamoyo, Pangani, Tanga and Lushoto places to eat listed under still checking
-- Settle Kaole ruins with a score or second page
-- Gluten findings in Dar, and Wikipedia or map-code pins for rough places
+- Ask Dar restaurants directly about flour, shared fryers and injera
+- Scores for Tanga, Pangani and Lushoto places to eat, if wanted
+- Better pins for places still marked rough

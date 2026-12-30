@@ -2,6 +2,13 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Closed out this round
+- Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Added the Kaole ruins and two well-scored places to eat in Bagamoyo
+- Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Kept: Kaole Ruins. Two guides recommend it, and it adds much older coastal history to a day in Bagamoyo.
+- Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Kept: Nashe's Café. One of the best scored places to eat in town on both Google and TripAdvisor.
+- Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Kept: Poa Poa Restaurant. Well scored on both Google and TripAdvisor from plenty of visitors.
+- Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Added Kind Earth Eatery
+- Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Kept: Kind Earth Eatery. Scores very highly on TripAdvisor and shows up on its gluten-free list for the city.
 - Wed 30 Dec, 5:28 PM · **Stone Town** · Added the night market with a gluten warning, a sunset dhow and Chumbe Island
 - Wed 30 Dec, 5:28 PM · **Stone Town** · Kept: Chumbe Island. Scores 4.8 from 79 Tripadvisor reviews, with a day visitor praising it in February 2026.
 - Wed 30 Dec, 5:28 PM · **Stone Town** · Kept: Sunset dhow cruise. The classic evening on the water; this operator scores 4.2 from 214 Tripadvisor reviews across its trips.

@@ -1,9 +1,10 @@
 """Keeps the research tidy: checks every place, writes the pages people read, and saves it all to GitHub.
 
-  python3 research/save.py log  <section> "What I'm doing now" "The reason"
+  python3 research/save.py log  <who> "What I'm doing now" "The reason"      <who> is a section, or an id in data/team.json
   python3 research/save.py add  <section> <file.json> "What I just finished"
   python3 research/save.py show <section>          What's saved so far, and what's left
-  python3 research/save.py state <section> <state> waiting, working, finished or stopped
+  python3 research/save.py state <who> <state>     waiting, working, checking, finished or stopped
+  python3 research/save.py join <id> <boss> "Job"  Adds someone to the team, under their boss
   python3 research/save.py drop <section> "Name"   Removes a place listed twice under different names
   python3 research/save.py spot <code> <lat,lng>  Turns a Google map code, like R5QW+2F, into an exact position
   python3 research/save.py push                    Sends anything not on GitHub yet
@@ -24,10 +25,13 @@ from zoneinfo import ZoneInfo
 HERE = Path(__file__).resolve().parent
 DATA = HERE / 'data'
 LOG = DATA / 'activity.jsonl'
+TEAM = DATA / 'team.json'
 LOCK = Path('/tmp/tanzania-research.lock')
 LAST_PUSH = Path('/tmp/tanzania-research.pushed')
 ZONE = ZoneInfo('America/Edmonton')
 COORDINATOR = 'coordinator'
+# Short enough to read at a glance on the live page.
+LONGEST = {'what': 80, 'why': 130}
 ORDER = ['arusha-kilimanjaro', 'northern-parks', 'stone-town', 'zanzibar-beaches', 'dar-coast', 'southern-parks', 'islands-south', 'west-lake-victoria']
 STATES = {'waiting': 'Waiting', 'working': '**Working**', 'checking': 'Being checked', 'finished': 'Finished', 'stopped': 'Stopped'}
 KINDS = {'food': 'Places to eat', 'todo': 'Things to do'}
@@ -56,6 +60,17 @@ def load(section):
 
 def store(section, data):
     (DATA / f'{section}.json').write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n')
+
+
+def team():
+    """Everyone but the coordinator: who they answer to and what they do. Section researchers are on it too."""
+    return json.loads(TEAM.read_text()) if TEAM.exists() else {}
+
+
+def update_member(who, **changes):
+    everyone = team()
+    everyone[who] = {**everyone.get(who, {}), **changes}
+    TEAM.write_text(json.dumps(everyone, ensure_ascii=False, indent=1) + '\n')
 
 
 def key(item):
@@ -238,9 +253,19 @@ def activity_lines(entries, titles):
     return [f"- {clock(datetime.fromisoformat(item['at']))} · **{titles.get(item['who'], 'Coordinator')}** · {words(item)}" for item in reversed(entries)]
 
 
+def team_lines(boss=COORDINATOR, depth=0):
+    """The team as a nested list: who does what, under whom."""
+    lines = []
+    for who, member in team().items():
+        if member['boss'] == boss:
+            state = load(who)['state'] if who in ORDER else member.get('state', 'waiting')
+            lines += [f"{'  ' * depth}- **{member['title']}** ({STATES[state].strip('*').lower()})", *team_lines(who, depth + 1)]
+    return lines
+
+
 def write_pages():
     sections = [load(name) for name in ORDER]
-    titles = {data['id']: data['title'] for data in sections}
+    titles = {**{who: member['title'] for who, member in team().items()}, **{data['id']: data['title'] for data in sections}}
     entries = activity()
     for data in sections:
         (HERE / f"{data['id']}.md").write_text(section_page(data))
@@ -255,6 +280,7 @@ def write_pages():
         '# Tanzania research', '',
         'Places to eat and things to do all over Tanzania in May and June, for the trip planner.', '',
         f'**Last saved:** {clock(now())} (Mountain time). Refresh this page to see what has changed.', '',
+        '## Who does what', '', '- **Claude** (in charge)', *team_lines(depth=1), '',
         '## What is happening now', '',
         '| Section | Status | Doing now | Places to eat | Things to do | Still checking | Left out | Areas done |',
         '|---|---|---|---|---|---|---|---|', *rows,
@@ -399,20 +425,31 @@ def main():
         fcntl.flock(lock, fcntl.LOCK_EX)
         if command == 'log':
             who, text, *why = args
-            if who != COORDINATOR:
+            for name, words in zip(LONGEST, args[1:]):
+                if len(words) > LONGEST[name]:
+                    sys.exit(f'NOT logged: {name} is {len(words)} characters. Keep it under {LONGEST[name]}, so it can be read at a glance.')
+            if who in ORDER:
                 data = load(who)
                 data['now'] = text
                 store(who, data)
+            elif who != COORDINATOR and who not in team():
+                sys.exit(f"{who} isn't on the team. Use one of: {', '.join([COORDINATOR, *team()])}")
             note(who, text, *why[:1])
         elif command == 'add':
             add(*args)
         elif command == 'drop':
             drop(*args)
+        elif command == 'join':
+            who, boss, title = args
+            update_member(who, title=title, boss=boss, state='working')
         elif command == 'state':
-            data = load(args[0])
-            data['state'] = args[1] if args[1] in STATES else sys.exit(f"state must be one of: {', '.join(STATES)}")
-            data['now'] = args[2] if len(args) > 2 else data.get('now')
-            store(args[0], data)
+            who, state = args[:2]
+            if state not in STATES:
+                sys.exit(f"state must be one of: {', '.join(STATES)}")
+            if who in ORDER:
+                store(who, {**load(who), 'state': state})
+            else:
+                update_member(who, state=state)
         elif command != 'push':
             return print(__doc__)
         write_pages()

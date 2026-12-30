@@ -1,0 +1,54 @@
+{
+ "places-manager": {
+  "title": "Places",
+  "boss": "coordinator",
+  "state": "working"
+ },
+ "checks-manager": {
+  "title": "Checks",
+  "boss": "coordinator",
+  "state": "working"
+ },
+ "photos-manager": {
+  "title": "Photos",
+  "boss": "coordinator",
+  "state": "working"
+ },
+ "app-manager": {
+  "title": "App",
+  "boss": "coordinator",
+  "state": "working"
+ },
+ "arusha-kilimanjaro": {
+  "title": "Arusha and Kilimanjaro",
+  "boss": "places-manager"
+ },
+ "northern-parks": {
+  "title": "Northern parks",
+  "boss": "places-manager"
+ },
+ "stone-town": {
+  "title": "Stone Town",
+  "boss": "places-manager"
+ },
+ "zanzibar-beaches": {
+  "title": "Zanzibar's beaches",
+  "boss": "places-manager"
+ },
+ "dar-coast": {
+  "title": "Dar es Salaam and the coast",
+  "boss": "places-manager"
+ },
+ "southern-parks": {
+  "title": "Southern parks",
+  "boss": "places-manager"
+ },
+ "islands-south": {
+  "title": "Mafia, Pemba and Kilwa",
+  "boss": "places-manager"
+ },
+ "west-lake-victoria": {
+  "title": "The west",
+  "boss": "places-manager"
+ }
+}

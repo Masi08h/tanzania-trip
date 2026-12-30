@@ -2,8 +2,8 @@
  "id": "dar-coast",
  "title": "Dar es Salaam and the coast near it",
  "covers": "Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains",
- "state": "working",
- "now": "Checking places to eat in Tanga, Pangani and Lushoto",
+ "state": "waiting",
+ "now": "Closed out this round",
  "areas": [
   {
    "name": "Dar es Salaam",
@@ -11,16 +11,16 @@
     "dar es salaam",
     "kigamboni"
    ],
-   "state": "working",
-   "note": ""
+   "state": "done",
+   "note": "Gluten notes updated from TripAdvisor's list. Kitchen handling is still unknown everywhere."
   },
   {
    "name": "Bagamoyo",
    "words": [
     "bagamoyo"
    ],
-   "state": "working",
-   "note": ""
+   "state": "done",
+   "note": "Kaole and two places to eat added."
   },
   {
    "name": "Saadani and Pangani",
@@ -29,7 +29,7 @@
     "pangani",
     "ushongo"
    ],
-   "state": "todo",
+   "state": "done",
    "about": "Quiet beaches, an old river town and a national park that meets the sea.",
    "tips": [
     "One guide advises against the coast road through Saadani park, even if a map app suggests it."
@@ -39,7 +39,8 @@
      "url": "https://roadtripafrica.com/en/tanzania/travel-notes/pangani-ushongo/",
      "shows": "activities and roads"
     }
-   ]
+   ],
+   "note": "Stopped at the round limit. No new scores for places to eat."
   },
   {
    "name": "Usambara Mountains",
@@ -49,7 +50,7 @@
     "amani",
     "mambo"
    ],
-   "state": "working",
+   "state": "done",
    "about": "Cool, green highlands above the coast, best known for walking between villages, forests and cliff-edge viewpoints.",
    "tips": [
     "The long rains run from March into May and bring heavy downpours and mud, so ask locally about trails before a May hike.",
@@ -67,7 +68,7 @@
      "date": "2026-12-30"
     }
    ],
-   "note": ""
+   "note": "Stopped at the round limit. No new scores for places to eat."
   },
   {
    "name": "Tanga",
@@ -75,7 +76,7 @@
     "tanga",
     "amboni"
    ],
-   "state": "working",
+   "state": "done",
    "about": "A quiet port city with caves, ruins and boat trips nearby.",
    "sources": [
     {
@@ -83,7 +84,8 @@
      "shows": "sights and seasons",
      "date": "2026-12"
     }
-   ]
+   ],
+   "note": "Stopped at the round limit. No new scores for places to eat."
   }
  ],
  "places": [
@@ -1428,6 +1430,175 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Kind Earth Eatery",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Plant-leaning eatery on Kahama Road, listed with gluten-free options.",
+   "why": "Scores very highly on TripAdvisor and shows up on its gluten-free list for the city.",
+   "mayJune": "No seasonal closure seen. Check hours before going in the long rains.",
+   "price": "Not found",
+   "hours": "Monday to Saturday, 1 to 10 pm; closed Sunday",
+   "at": [
+    -6.753993,
+    39.277781
+   ],
+   "rating": {
+    "score": 4.9,
+    "count": 43,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+   },
+   "sure": [
+    "4.9 from 43 on TripAdvisor and 4.5 from 136 on Google"
+   ],
+   "unsure": [
+    "No dated recent review seen",
+    "How the kitchen handles gluten: nothing found",
+    "Prices"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/place/details/2800853",
+     "shows": "scores, address, hours, position"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
+    }
+   ],
+   "rough": false,
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Poa Poa Restaurant",
+   "area": "Bagamoyo",
+   "kind": "food",
+   "icon": "food",
+   "what": "Swahili and continental food in a garden setting in Bagamoyo.",
+   "why": "Well scored on both Google and TripAdvisor from plenty of visitors.",
+   "mayJune": "No seasonal closure seen. Ask locally in the long rains, which can last into May.",
+   "price": "Not found",
+   "at": [
+    -6.44,
+    38.9
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 317,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found about gluten-free food or kitchen handling.",
+    "source": "https://wanderlog.com/list/geoCategory/208593/"
+   },
+   "sure": [
+    "4.5 from 317 on Google and 4.4 from 126 on TripAdvisor",
+    "Not marked closed on a list retrieved in December 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Map pin is only Bagamoyo town"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/208593/",
+     "shows": "scores and open status",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Nashe's Café",
+   "area": "Bagamoyo",
+   "kind": "food",
+   "icon": "food",
+   "what": "Cafe with coffee and rooftop seating in Bagamoyo.",
+   "why": "One of the best scored places to eat in town on both Google and TripAdvisor.",
+   "mayJune": "No seasonal closure seen. Ask locally in the long rains, which can last into May.",
+   "price": "Not found",
+   "at": [
+    -6.44,
+    38.9
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 231,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found about gluten-free food or kitchen handling.",
+    "source": "https://wanderlog.com/list/geoCategory/208593/"
+   },
+   "sure": [
+    "4.6 from 231 on Google and 4.6 from 83 on TripAdvisor",
+    "Not marked closed on a list retrieved in December 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Map pin is only Bagamoyo town"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/208593/",
+     "shows": "scores and open status",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Kaole Ruins",
+   "area": "Bagamoyo",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Remains of two 13th-century mosques and a group of pillar tombs near Bagamoyo, with a small museum.",
+   "why": "Two guides recommend it, and it adds much older coastal history to a day in Bagamoyo.",
+   "mayJune": "Go in the morning. Expect wet ground if the long rains run into May.",
+   "price": "Entry about US$3 to 10 (the guide gives two ranges)",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -6.4634,
+    38.9468
+   ],
+   "rough": false,
+   "sure": [
+    "Recommended in a guide updated December 2026"
+   ],
+   "unsure": [
+    "Exact entry fee",
+    "Opening hours",
+    "No visitor score found"
+   ],
+   "sources": [
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-bagamoyo/",
+     "shows": "recommendation, fee, timing",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kaole_Ruins",
+     "shows": "position"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/",
+     "shows": "recommends the ruins"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -1454,9 +1625,9 @@
  ],
  "recheck": [],
  "next": [
-  "Get scores for the Bagamoyo, Pangani, Tanga and Lushoto places to eat listed under still checking",
-  "Settle Kaole ruins with a score or second page",
-  "Gluten findings in Dar, and Wikipedia or map-code pins for rough places"
+  "Ask Dar restaurants directly about flour, shared fryers and injera",
+  "Scores for Tanga, Pangani and Lushoto places to eat, if wanted",
+  "Better pins for places still marked rough"
  ],
  "maybe": [
   {
@@ -1485,11 +1656,6 @@
    "why": "Only one source; no recent reviews checked."
   },
   {
-   "name": "Kaole Ruins",
-   "area": "Bagamoyo",
-   "why": "Ruins with a small museum, 6.4634 S 38.9468 E per Wikipedia. Still one recommending guide and no score; a second guide page checked does not mention it"
-  },
-  {
    "name": "Kitambaa Cheupe Sinza",
    "area": "Dar es Salaam",
    "why": "Local bar with live performances, 4.3 on Google from about 1,100, but the night and type of music are not known"
@@ -1503,16 +1669,6 @@
    "name": "D'Amour Bar and Grill",
    "area": "Tanga",
    "why": "Beach bar with seafood and Italian food; one guide only, no score"
-  },
-  {
-   "name": "Poa Poa Restaurant",
-   "area": "Bagamoyo",
-   "why": "Swahili and continental food in a garden; one guide only, no score"
-  },
-  {
-   "name": "Nashe's Café",
-   "area": "Bagamoyo",
-   "why": "Coffee and rooftop seating; one guide only, no score"
   },
   {
    "name": "The Funky Squids Beach Bar and Grill",
