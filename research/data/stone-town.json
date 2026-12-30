@@ -3,7 +3,7 @@
  "title": "Stone Town",
  "covers": "Stone Town, the islands off it, and the middle of Zanzibar",
  "state": "waiting",
- "now": "Added the night market with a gluten warning, a sunset dhow and Chumbe Island",
+ "now": "Made gluten notes say only what their source shows",
  "areas": [
   {
    "name": "Stone Town",
@@ -125,7 +125,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "One gluten-free travel guide says it has several gluten-free options. Lonely Planet says fresh naan is served, so wheat flour is on the premises. Nothing found on how cross-contact is handled.",
+    "note": "One gluten-free travel guide says it has several gluten-free options. Lonely Planet says it serves fresh naan, so expect wheat flour on the premises. Nothing found on cross-contact. Ask before ordering.",
     "source": "https://globallysauced.com/gluten-free-zanzibar/"
    },
    "sure": [
@@ -166,7 +166,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Restaurant on Shangani Street in the old town's waterfront quarter.",
-   "why": "Well rated on two review sites, and the one Stone Town place where a gluten-free guide reports labelled options and trained staff.",
+   "why": "Well rated on two review sites. A gluten-free guide reports labelled choices and trained staff; not confirmed with the kitchen.",
    "mayJune": "No May or June closure found. Check how much seating is under cover.",
    "price": "Not found",
    "splurge": false,
@@ -179,7 +179,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "A March 2026 guide says gluten-free choices are labelled and staff are trained for allergies and cross-contamination. Tripadvisor also lists it under gluten-free options. Neither mentions flour or fryers.",
+    "note": "A March 2026 gluten-free guide says choices are labelled and staff are trained on cross-contamination. TripAdvisor also tags it. This is not confirmed with the kitchen, and flour and fryers are not mentioned. Ask before ordering.",
     "source": "https://globallysauced.com/gluten-free-zanzibar/"
    },
    "sure": [
@@ -232,7 +232,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Listed by Tripadvisor under gluten-free options. Nothing found on flour, fryers or cross-contamination.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -285,7 +285,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Listed by Tripadvisor under gluten-free options. Nothing found on flour, fryers or cross-contamination.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -431,7 +431,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Listed by Tripadvisor under gluten-free options. A 2026 guide advises naming dietary needs when booking. Nothing found on flour, fryers or cross-contamination.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A 2026 guide advises naming dietary needs when booking. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -464,7 +464,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Garden restaurant belonging to the Emerson Spice hotel.",
-   "why": "Well scored from 667 Google reviews, and a gluten-free guide says staff adapt dishes and handle cross-contact.",
+   "why": "Well scored from 667 Google reviews. A gluten-free guide reports a labelled menu and trained staff; not confirmed.",
    "mayJune": "No closure found. Ask about cover if it rains.",
    "price": "Not found",
    "splurge": false,
@@ -481,7 +481,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "A March 2026 guide says the menu is labelled, staff are trained for cross-contamination and dishes are changed when told. It does not mention flour or fryers.",
+    "note": "A March 2026 gluten-free guide says the menu is labelled, staff are trained on cross-contamination and dishes are changed on request. This is not confirmed with the kitchen, and flour and fryers are not mentioned. Ask before ordering.",
     "source": "https://globallysauced.com/gluten-free-zanzibar/"
    },
    "sure": [
@@ -879,7 +879,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Listed by Tripadvisor under gluten-free options. Nothing found on flour, fryers or cross-contamination.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -919,7 +919,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Listed by Tripadvisor under gluten-free options. Nothing found on soy sauce, fryers or cross-contamination.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Soy sauce often contains wheat, and nothing was found about it here. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "caution": "Japanese sauces often contain wheat: ask about soy sauce.",
@@ -961,7 +961,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Listed by Tripadvisor under gluten-free options. Nothing found on flour, fryers or cross-contamination.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -1003,7 +1003,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Listed by Tripadvisor under gluten-free options. No review says whether the injera is pure teff or mixed with wheat.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen says whether the injera is pure teff or mixed with wheat. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurant_Review-g488129-d3264221-Reviews-or15-Abyssinian_Maritim_Ethiopian_Traditional_Restaurant-Stone_Town_Zanzibar_City.html"
    },
    "caution": "Injera can be mixed with wheat flour: do not eat it without confirming it is pure teff.",
@@ -1051,7 +1051,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Listed by Tripadvisor under gluten-free options. Nothing found on flour, fryers or cross-contamination.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -1092,7 +1092,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Wanderlog says it offers gluten-free options. Nothing found on a separate oven, flour or cross-contamination.",
+    "note": "A Wanderlog listing says it offers gluten-free options. That is only a listing tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://wanderlog.com/list/geoCategory/34692/"
    },
    "caution": "A pizzeria: ask about flour in the kitchen and oven before ordering.",

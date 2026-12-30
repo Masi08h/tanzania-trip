@@ -12,7 +12,7 @@
  "photos-manager": {
   "title": "Photos",
   "boss": "coordinator",
-  "state": "working"
+  "state": "waiting"
  },
  "app-manager": {
   "title": "App",
@@ -50,5 +50,15 @@
  "west-lake-victoria": {
   "title": "The west",
   "boss": "places-manager"
+ },
+ "photo-finder": {
+  "title": "Photo finder",
+  "boss": "photos-manager",
+  "state": "working"
+ },
+ "website-finder": {
+  "title": "Website finder",
+  "boss": "photos-manager",
+  "state": "working"
  }
 }

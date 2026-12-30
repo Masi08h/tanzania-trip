@@ -3,7 +3,7 @@
  "title": "Northern parks",
  "covers": "Serengeti, Ngorongoro, Tarangire, Lake Manyara, Lake Natron and Lake Eyasi",
  "state": "finished",
- "now": "Finished here",
+ "now": "Made gluten notes say only what their source shows",
  "areas": [
   {
    "name": "Serengeti",
@@ -275,12 +275,12 @@
    },
    "gluten": {
     "level": "food",
-    "note": "The listing shows gluten-free options. Reviews do not describe them, and nothing was found about fryers or flour handling.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen describes them. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html"
    },
    "sure": [
     "Open: reviewed in December 2026",
-    "Listing shows gluten-free options"
+    "TripAdvisor tags it for gluten-free options (a tag only)"
    ],
    "unsure": [
     "How gluten-free food is prepared",
@@ -631,7 +631,7 @@
    },
    "gluten": {
     "level": "none",
-    "note": "Nothing names gluten. One review says a restrictive diet was handled. Ask ahead, especially for the buffet."
+    "note": "Nothing names gluten. One review says a restrictive diet was handled, which shows nothing about gluten. Ask ahead, especially for the buffet."
    },
    "caution": "Lunch is a buffet, so ask about shared serving spoons and flour before going.",
    "website": "https://www.gibbsfarm.com",

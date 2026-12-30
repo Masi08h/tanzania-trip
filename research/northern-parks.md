@@ -169,8 +169,8 @@ Cafe in central Karatu, next to Exim Bank on the main road, with coffee, juices,
 - **Hours:** Sunday to Wednesday 8 am to 7 pm, Thursday to Saturday 8 am to 10 pm
 - **Price:** Budget; one visitor put a large main and a drink at about GBP 12
 - **Reviews:** 4.9 from 139 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. The listing shows gluten-free options. Reviews do not describe them, and nothing was found about fryers or flour handling. [Source](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html)
-- **Sure of:** Open: reviewed in December 2026; Listing shows gluten-free options
+- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen describes them. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html)
+- **Sure of:** Open: reviewed in December 2026; TripAdvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** How gluten-free food is prepared; Map point is only the town; Only Tripadvisor was checked
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html) (score, gluten-free option, hours, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/293017/best-coffee-shops-and-best-cafes-in-arusha-region) (4.4 from 306 Google reviews)
 - **Checked:** 2026-12-30

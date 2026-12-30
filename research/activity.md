@@ -2,6 +2,16 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Made gluten notes say only what their source shows
+- Wed 30 Dec, 5:32 PM · **Photos** · Wrote orders for a photo finder and a website finder. Two workers are enough, since photos must be fetched one at a time
+- Wed 30 Dec, 5:32 PM · **Dar es Salaam and the coast near it** · Made gluten notes say only what their source shows
+- Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Made gluten notes say only what their source shows
+- Wed 30 Dec, 5:32 PM · **Stone Town** · Made gluten notes say only what their source shows
+- Wed 30 Dec, 5:32 PM · **Northern parks** · Made gluten notes say only what their source shows
+- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Made gluten notes say only what their source shows
+- Wed 30 Dec, 5:32 PM · **Photos** · Matching every place to free photo collections. So each of the saved places can get a preview picture
+- Wed 30 Dec, 5:31 PM · **App** · Reading the app's code for places, map pins and offline use. Six times more places are coming, so I need to know which parts that touches
+- Wed 30 Dec, 5:31 PM · **Checks** · Looking through all saved places for weak spots. Gluten notes, rough positions and one-source facts come first
 - Wed 30 Dec, 5:31 PM · **Places** · Reading all eight sections' saved places. Closing out the lists means checking every entry against the brief
 - Wed 30 Dec, 5:30 PM · **Coordinator** · Set up four managers: Places, Checks, Photos and App. Each one gives its workers their orders and checks what comes back, so I only decide direction
 - Wed 30 Dec, 5:30 PM · **Zanzibar's beaches** · Finished here. All six coasts are covered. The last round found the seaweed centre and no other new places

@@ -479,3 +479,13 @@
 {"at": "2026-12-30T17:30:18-06:00", "who": "zanzibar-beaches", "text": "Finished here", "why": "All six coasts are covered. The last round found the seaweed centre and no other new places"}
 {"at": "2026-12-30T17:30:18-06:00", "who": "coordinator", "text": "Set up four managers: Places, Checks, Photos and App", "why": "Each one gives its workers their orders and checks what comes back, so I only decide direction"}
 {"at": "2026-12-30T17:31:30-06:00", "who": "places-manager", "text": "Reading all eight sections' saved places", "why": "Closing out the lists means checking every entry against the brief"}
+{"at": "2026-12-30T17:31:35-06:00", "who": "checks-manager", "text": "Looking through all saved places for weak spots", "why": "Gluten notes, rough positions and one-source facts come first"}
+{"at": "2026-12-30T17:31:47-06:00", "who": "app-manager", "text": "Reading the app's code for places, map pins and offline use", "why": "Six times more places are coming, so I need to know which parts that touches"}
+{"at": "2026-12-30T17:32:03-06:00", "who": "photos-manager", "text": "Matching every place to free photo collections", "why": "So each of the saved places can get a preview picture"}
+{"at": "2026-12-30T17:32:06-06:00", "who": "arusha-kilimanjaro", "text": "Made gluten notes say only what their source shows"}
+{"at": "2026-12-30T17:32:06-06:00", "who": "northern-parks", "text": "Made gluten notes say only what their source shows"}
+{"at": "2026-12-30T17:32:07-06:00", "who": "stone-town", "text": "Made gluten notes say only what their source shows"}
+{"at": "2026-12-30T17:32:07-06:00", "who": "zanzibar-beaches", "text": "Made gluten notes say only what their source shows"}
+{"at": "2026-12-30T17:32:07-06:00", "who": "dar-coast", "text": "Made gluten notes say only what their source shows"}
+{"at": "2026-12-30T17:32:22-06:00", "who": "photos-manager", "text": "Wrote orders for a photo finder and a website finder", "why": "Two workers are enough, since photos must be fetched one at a time"}
+{"at": "2026-12-30T17:32:33-06:00", "who": "zanzibar-beaches", "text": "Made gluten notes say only what their source shows"}

@@ -3,7 +3,7 @@
  "title": "Arusha and Kilimanjaro",
  "covers": "Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro",
  "state": "working",
- "now": "Looking for a coffee farm tour and a Marangu day out",
+ "now": "Made gluten notes say only what their source shows",
  "areas": [
   {
    "name": "Arusha",
@@ -69,12 +69,12 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists gluten-free options. Nothing found on how they are prepared, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html"
    },
    "sure": [
-    "Open: reviewed in December 2026",
-    "Listed with gluten-free options and live music"
+    "TripAdvisor tags it for gluten-free options (a tag only)",
+    "Listed with live music"
    ],
    "unsure": [
     "Which nights have live music: a guide says evenings",
@@ -126,13 +126,13 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Lists gluten-free options, including rice-flour pizza, and a 2024 visitor was catered for. An earlier quick look noted an old report of flour near where the gluten-free pizza was made; that report has not been traced again. Ask before ordering.",
+    "note": "A Wanderlog listing reports gluten-free options, including rice-flour pizza, and one 2024 visitor who was catered for. An old report, not traced again, put flour near where that pizza was made. None of this shows the kitchen avoids cross-contact. Ask before ordering.",
     "source": "https://wanderlog.com/list/geoCategory/557572"
    },
    "caution": "If gluten matters, ask how and where the pizza is made: there is an older, untraced report of flour nearby.",
    "sure": [
     "Open: reviewed in November 2026",
-    "Listed with gluten-free options",
+    "A listing reports gluten-free options",
     "A visitor in September 2024 said gluten-free diners were catered for"
    ],
    "unsure": [
@@ -186,7 +186,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
@@ -242,7 +242,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
@@ -304,7 +304,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
@@ -458,7 +458,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "sure": [
@@ -584,7 +584,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "checked": "2026-12-30"
@@ -634,7 +634,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "checked": "2026-12-30"
@@ -685,7 +685,7 @@
    "website": "https://moshidelightrestaurant.com",
    "gluten": {
     "level": "food",
-    "note": "HappyCow tags it gluten-free. Nothing found on preparation, so ask.",
+    "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.happycow.net/africa/tanzania/moshi/print"
    },
    "checked": "2026-12-30"
@@ -1186,7 +1186,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "HappyCow tags it gluten-free. Nothing found on preparation, so ask.",
+    "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.happycow.net/africa/tanzania/arusha/print"
    },
    "sure": [
@@ -1218,7 +1218,7 @@
    "kind": "food",
    "icon": "leaf",
    "what": "Restaurant at Usa River, east of Arusha.",
-   "why": "Scores 4.6 from 333 TripAdvisor reviews and lists gluten-free options; a lunch stop on the way to Arusha National Park.",
+   "why": "Scores 4.6 from 333 TripAdvisor reviews; a lunch stop on the way to Arusha National Park.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "price": "Not found",
    "at": [
@@ -1233,11 +1233,11 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
-    "Listed with gluten-free options on TripAdvisor"
+    "TripAdvisor tags it for gluten-free options (a tag only)"
    ],
    "unsure": [
     "No date seen for the latest review",
@@ -1260,7 +1260,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Restaurant and small hotel in Moshi.",
-   "why": "Scores 4.8 from 170 TripAdvisor reviews and 4.7 from 160 on Google, with gluten-free options listed.",
+   "why": "Scores 4.8 from 170 TripAdvisor reviews and 4.7 from 160 on Google.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "price": "Not found",
    "at": [
@@ -1275,11 +1275,11 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "sure": [
-    "Listed with gluten-free options on TripAdvisor"
+    "TripAdvisor tags it for gluten-free options (a tag only)"
    ],
    "unsure": [
     "No date seen for the latest review",
@@ -1306,7 +1306,7 @@
    "kind": "food",
    "icon": "coffee",
    "what": "Cafe on Lema Road in Moshi.",
-   "why": "Scores 4.6 from 322 Google reviews and 4.7 from 68 on TripAdvisor, with gluten-free options listed.",
+   "why": "Scores 4.6 from 322 Google reviews and 4.7 from 68 on TripAdvisor.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "price": "Not found",
    "at": [
@@ -1321,11 +1321,11 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "sure": [
-    "Listed with gluten-free options on TripAdvisor"
+    "TripAdvisor tags it for gluten-free options (a tag only)"
    ],
    "unsure": [
     "No date seen for the latest review",
@@ -1352,7 +1352,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Indian and Italian restaurant on Lindi Street in Moshi.",
-   "why": "Scores 4.2 from 616 TripAdvisor reviews and lists gluten-free options.",
+   "why": "Scores 4.2 from 616 TripAdvisor reviews.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "price": "Not found",
    "at": [
@@ -1367,11 +1367,11 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "sure": [
-    "Listed with gluten-free options on TripAdvisor"
+    "TripAdvisor tags it for gluten-free options (a tag only)"
    ],
    "unsure": [
     "No date seen for the latest review",
@@ -1398,7 +1398,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Restaurant at the African Tulip hotel on Serengeti Road.",
-   "why": "Scores 4.5 from 171 TripAdvisor reviews and lists gluten-free options.",
+   "why": "Scores 4.5 from 171 TripAdvisor reviews.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "price": "Not found",
    "at": [
@@ -1413,11 +1413,11 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
-    "Listed with gluten-free options on TripAdvisor"
+    "TripAdvisor tags it for gluten-free options (a tag only)"
    ],
    "unsure": [
     "No date seen for the latest review",
@@ -1445,7 +1445,7 @@
    "kind": "food",
    "icon": "coffee",
    "what": "Coffee and pastry shop in Arusha.",
-   "why": "Scores 4.9 from 155 TripAdvisor reviews and lists gluten-free options.",
+   "why": "Scores 4.9 from 155 TripAdvisor reviews.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "price": "Not found",
    "at": [
@@ -1459,12 +1459,12 @@
     "where": "TripAdvisor"
    },
    "gluten": {
-    "level": "food",
-    "note": "TripAdvisor lists gluten-free options, but it is a pastry shop, so expect wheat flour in the kitchen. Nothing found on preparation.",
+    "level": "unsafe",
+    "note": "TripAdvisor tags it for gluten-free options, but that is only a tag. It is a pastry shop, so expect wheat flour in the kitchen. Nothing found on how food is kept apart.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
-    "Listed with gluten-free options on TripAdvisor"
+    "TripAdvisor tags it for gluten-free options (a tag only)"
    ],
    "unsure": [
     "No date seen for the latest review",
@@ -1487,7 +1487,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Cafe and restaurant in Arusha.",
-   "why": "Scores 4.5 from 353 TripAdvisor reviews and lists gluten-free options.",
+   "why": "Scores 4.5 from 353 TripAdvisor reviews.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "price": "Not found",
    "at": [
@@ -1502,11 +1502,11 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
-    "Listed with gluten-free options on TripAdvisor"
+    "TripAdvisor tags it for gluten-free options (a tag only)"
    ],
    "unsure": [
     "No date seen for the latest review",
@@ -1528,7 +1528,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Fine dining restaurant at Onsea House, Arusha.",
-   "why": "Scores 4.6 from 232 TripAdvisor reviews and lists gluten-free options; one for a special dinner.",
+   "why": "Scores 4.6 from 232 TripAdvisor reviews; one for a special dinner.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "price": "Not found",
    "at": [
@@ -1543,11 +1543,11 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
-    "Listed with gluten-free options on TripAdvisor"
+    "TripAdvisor tags it for gluten-free options (a tag only)"
    ],
    "unsure": [
     "No date seen for the latest review",
@@ -1571,7 +1571,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Indian restaurant in Arusha.",
-   "why": "Scores 4.7 from 77 TripAdvisor reviews and lists gluten-free options.",
+   "why": "Scores 4.7 from 77 TripAdvisor reviews.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "price": "Not found",
    "at": [
@@ -1586,11 +1586,11 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
-    "Listed with gluten-free options on TripAdvisor"
+    "TripAdvisor tags it for gluten-free options (a tag only)"
    ],
    "unsure": [
     "No date seen for the latest review",
@@ -1612,7 +1612,7 @@
    "kind": "food",
    "icon": "coffee",
    "what": "Coffee shop on Goliondoi Avenue.",
-   "why": "Scores 4.6 from 163 TripAdvisor reviews and lists gluten-free options.",
+   "why": "Scores 4.6 from 163 TripAdvisor reviews.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "price": "Not found",
    "at": [
@@ -1627,11 +1627,11 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
-    "Listed with gluten-free options on TripAdvisor"
+    "TripAdvisor tags it for gluten-free options (a tag only)"
    ],
    "unsure": [
     "No date seen for the latest review",

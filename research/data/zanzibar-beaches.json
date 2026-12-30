@@ -3,7 +3,7 @@
  "title": "Zanzibar's beaches",
  "covers": "The north, east and south coasts of Zanzibar",
  "state": "finished",
- "now": "Finished here",
+ "now": "Made gluten notes say only what their source shows",
  "areas": [
   {
    "name": "Nungwi and Kendwa",
@@ -184,7 +184,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Shown on Tripadvisor's gluten-free list; a coeliac map (unverified) says staff help with gluten-free needs. Nothing on fryers or flour.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An unverified coeliac map says staff help with gluten-free needs. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -234,7 +234,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Shown on Tripadvisor's gluten-free list for Zanzibar. Nothing seen on fryers or flour; sushi sauces often contain wheat, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Sushi sauces often contain wheat. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -284,7 +284,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Shown on Tripadvisor's gluten-free list and praised for it on an unverified coeliac map. It serves sandwiches, so ask about shared surfaces.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An unverified coeliac map also speaks well of it. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.atly.com/best/gluten-free/unverified-tanzania"
    },
    "sure": [
@@ -336,7 +336,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on preparation; a breakfast buffet brings a cross-contact risk.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A breakfast buffet brings a cross-contact risk. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "website": "https://hellocapitanozanzibar.com",
@@ -387,7 +387,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "website": "https://mrkahawa.com",
@@ -1221,7 +1221,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -1413,7 +1413,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -1461,7 +1461,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -1487,7 +1487,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Rooftop restaurant in Nungwi.",
-   "why": "Very highly rated by nearly 1,900 people, and a reviewer notes its gluten-free options.",
+   "why": "Very highly rated by nearly 1,900 people.",
    "mayJune": "No May closure found. Cover from rain not checked.",
    "price": "Not found",
    "at": [
@@ -1505,7 +1505,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "A review shown on Tripadvisor mentions gluten-free options. Nothing seen on fryers or flour.",
+    "note": "One review shown on TripAdvisor mentions gluten-free options. That is not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -1550,7 +1550,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -1890,7 +1890,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -1916,7 +1916,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Italian restaurant at a beach lodge in Jambiani.",
-   "why": "Well scored from hundreds of reviews and on the gluten-free list.",
+   "why": "Well scored from hundreds of reviews.",
    "mayJune": "No May closure found, but not confirmed open through the rains.",
    "price": "Not found",
    "at": [
@@ -1934,7 +1934,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Shown on Tripadvisor's gluten-free list. An Italian kitchen may handle flour, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An Italian kitchen may handle flour. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -1959,7 +1959,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Pizza restaurant in Jambiani.",
-   "why": "Well liked, with over 500 reviews, and on the gluten-free list.",
+   "why": "Well liked, with over 500 reviews.",
    "mayJune": "No May closure found, but not confirmed open through the rains.",
    "price": "Not found",
    "at": [
@@ -1977,7 +1977,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Shown on Tripadvisor's gluten-free list. A pizza kitchen likely has flour about, a real cross-contact concern: ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. It is a pizza kitchen, so flour is likely about. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "caution": "Pizza kitchen: flour may be in the air and on surfaces.",

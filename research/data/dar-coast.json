@@ -3,7 +3,7 @@
  "title": "Dar es Salaam and the coast near it",
  "covers": "Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains",
  "state": "waiting",
- "now": "Closed out this round",
+ "now": "Made gluten notes say only what their source shows",
  "areas": [
   {
    "name": "Dar es Salaam",
@@ -709,7 +709,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor shows gluten-free options. Two reviewers in early 2022 said the injera was made with rice, not teff. Neither mentioned wheat. Ask what flour is in it on the day.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Two reviewers in early 2022 said the injera was made with rice, not teff. That is old and says nothing about wheat or cross-contact. Ask what flour is used that day.",
     "source": "https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html"
    },
    "sure": [
@@ -770,7 +770,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "sure": [
@@ -952,7 +952,7 @@
    },
    "gluten": {
     "level": "unsafe",
-    "note": "TripAdvisor shows it under gluten-free options, but it is a bakery, so flour is used on the premises.",
+    "note": "TripAdvisor tags it for gluten-free options, but that is only a tag. It is a bakery, so expect wheat flour in the same space.",
     "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "caution": "Canada advises a high degree of caution in Masaki. Take a taxi door to door.",
@@ -1002,7 +1002,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "sure": [
@@ -1137,7 +1137,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "sure": [
@@ -1185,7 +1185,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay. Take a taxi door to door.",
@@ -1240,7 +1240,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "sure": [
@@ -1436,8 +1436,8 @@
    "area": "Dar es Salaam",
    "kind": "food",
    "icon": "food",
-   "what": "Plant-leaning eatery on Kahama Road, listed with gluten-free options.",
-   "why": "Scores very highly on TripAdvisor and shows up on its gluten-free list for the city.",
+   "what": "Plant-leaning eatery on Kahama Road.",
+   "why": "Scores very highly on TripAdvisor.",
    "mayJune": "No seasonal closure seen. Check hours before going in the long rains.",
    "price": "Not found",
    "hours": "Monday to Saturday, 1 to 10 pm; closed Sunday",
@@ -1452,7 +1452,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask.",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "sure": [
