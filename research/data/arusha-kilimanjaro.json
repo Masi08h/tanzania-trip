@@ -3,7 +3,7 @@
  "title": "Arusha and Kilimanjaro",
  "covers": "Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro",
  "state": "finished",
- "now": "Added Via Via for live music and closed off the open items",
+ "now": "Noted the park walk's earlier name in the app",
  "areas": [
   {
    "name": "Arusha",
@@ -1053,7 +1053,10 @@
    },
    "splurge": true,
    "caution": "Hippos live in the lakes: canoe only with a guide.",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "formerly": [
+    "Arusha National Park"
+   ]
   },
   {
    "name": "Lake Duluti canoeing",

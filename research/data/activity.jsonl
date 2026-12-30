@@ -591,3 +591,7 @@
 {"at": "2026-12-30T17:44:59-06:00", "who": "app-manager", "text": "Writing the script that turns the research into the app's places", "why": "Then the research is the only place anyone types this, and the app can't drift from it"}
 {"at": "2026-12-30T17:46:17-06:00", "who": "coordinator", "text": "Restarted the App and Photos people after an interruption", "why": "The session stopped for a moment. Everything was saved, so they carry on where they were"}
 {"at": "2026-12-30T17:47:16-06:00", "who": "photos-manager", "text": "Split the photo work between a finder and a picker", "why": "Listing and downloading have separate limits, so both can run at once"}
+{"at": "2026-12-30T17:47:51-06:00", "who": "app-manager", "text": "Starting again on the script that turns the research into app places", "why": "A restart lost the first try, so each step that works now gets saved straight away"}
+{"at": "2026-12-30T17:47:57-06:00", "who": "coordinator", "text": "Split the photo job between two people", "why": "The library limits how fast anyone can ask, but choosing and cropping can happen at the same time"}
+{"at": "2026-12-30T17:48:17-06:00", "who": "photo-picker", "text": "Reading candidate photos", "why": "To pick a preview for each place"}
+{"at": "2026-12-30T17:50:13-06:00", "who": "arusha-kilimanjaro", "text": "Noted the park walk's earlier name in the app", "why": "Plans saved under the old name keep their details"}

@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:47 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:50 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -34,7 +34,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 | Section | Status | Doing now | Places to eat | Things to do | Still checking | Left out | Areas done |
 |---|---|---|---|---|---|---|---|
-| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Finished | Added Via Via for live music and closed off the open items | 23 | 14 | 0 | 13 | 4 of 4 |
+| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Finished | Noted the park walk's earlier name in the app | 23 | 14 | 0 | 13 | 4 of 4 |
 | [Northern parks](northern-parks.md) | Finished | Finished: village walk added | 3 | 13 | 0 | 9 | 6 of 6 |
 | [Stone Town](stone-town.md) | Finished | Checking when Chumbe Island reopens for 2027 | 15 | 12 | 5 | 4 | 3 of 3 |
 | [Zanzibar's beaches](zanzibar-beaches.md) | Finished | Tidied one reason | 29 | 12 | 0 | 13 | 6 of 6 |
@@ -44,10 +44,14 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Restarted the App and Photos people after an interruption. The session stopped for a moment. Everything was saved, so they carry on where they were
+**Coordinator:** Split the photo job between two people. The library limits how fast anyone can ask, but choosing and cropping can happen at the same time
 
 ## Latest activity
 
+- Wed 30 Dec, 5:50 PM · **Arusha and Kilimanjaro** · Noted the park walk's earlier name in the app. Plans saved under the old name keep their details
+- Wed 30 Dec, 5:48 PM · **Photo picker** · Reading candidate photos. To pick a preview for each place
+- Wed 30 Dec, 5:47 PM · **Coordinator** · Split the photo job between two people. The library limits how fast anyone can ask, but choosing and cropping can happen at the same time
+- Wed 30 Dec, 5:47 PM · **App** · Starting again on the script that turns the research into app places. A restart lost the first try, so each step that works now gets saved straight away
 - Wed 30 Dec, 5:47 PM · **Photos** · Split the photo work between a finder and a picker. Listing and downloading have separate limits, so both can run at once
 - Wed 30 Dec, 5:46 PM · **Coordinator** · Restarted the App and Photos people after an interruption. The session stopped for a moment. Everything was saved, so they carry on where they were
 - Wed 30 Dec, 5:44 PM · **App** · Writing the script that turns the research into the app's places. Then the research is the only place anyone types this, and the app can't drift from it
@@ -84,10 +88,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:37 PM · **Coordinator** · Removed Lukmaan's web address. Nobody could confirm the site really belongs to the restaurant
 - Wed 30 Dec, 5:36 PM · **App** · Deciding how six times more places fit on small screens and the map. Many pins share one spot and the longest lists would have 80 places, so size matters first
 - Wed 30 Dec, 5:36 PM · **Checks** · Ordered a second round: mainland facts and Zanzibar facts. Most popular places are still unchecked
-- Wed 30 Dec, 5:36 PM · **Checks** · Flagged park fees as coming from one seller. An official fee list still needs checking
-- Wed 30 Dec, 5:36 PM · **Checks** · Tidied a pin note and two gluten entries. Each claim should link its source and not read as safe
-- Wed 30 Dec, 5:36 PM · **Checks** · Tidied gluten notes and two exact map pins. Notes should not claim more than their sources
-- Wed 30 Dec, 5:36 PM · **Checks** · Marked George's Tavern not safe for gluten. An earlier check found a 2019 report of flour beside the gluten-free pizza
 
 Everything since the start is in the [full activity log](activity.md).
 
