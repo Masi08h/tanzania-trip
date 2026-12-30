@@ -491,11 +491,11 @@ Clear, warm spring pools under trees, about an hour from Moshi, also called Chem
 - **Why it made the list:** Scores 4.6 from 517 TripAdvisor reviews; an easy swim day.
 - **May and June:** Rain can make paths slippery, and May water may be less clear.
 - **Careful:** Current and deep spots, no lifeguards, reports of pushy sellers. Fresh water can carry schistosomiasis.
-- **Price:** Not found
+- **Price:** Entry about US$15 (one undated guide)
 - **Reviews:** 4.6 from 517 on TripAdvisor
 - **Sure of:** Reviewed in November 2026; No official lifeguards
-- **Not sure of:** Entry fee; Rainy season water clarity; The pin is approximate
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g317084-d3860235-Reviews-Kikuletwa_Hotsprings-Moshi_Kilimanjaro_Region.html) (score and recent reviews, 2026-11), [safaribookings.com](https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania) (what it is like, 2024-04)
+- **Not sure of:** Rainy season water clarity; The pin is approximate; The US$15 entry fee is from one undated travel site
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g317084-d3860235-Reviews-Kikuletwa_Hotsprings-Moshi_Kilimanjaro_Region.html) (score and recent reviews, 2026-11), [safaribookings.com](https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania) (what it is like, 2024-04), [safarifind.com](https://safarifind.com/destinations/kikuletwa-chemka-hot-springs-maji-moto) (entry fee only; page is undated, 2026-10)
 - **Checked:** 2026-12-30
 
 #### Lake Chala

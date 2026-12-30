@@ -17,11 +17,12 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
     - **Mafia, Pemba and Kilwa** (finished)
     - **The west** (finished)
     - **Near misses** (finished)
+    - **Area introductions** (working)
   - **Checks** (waiting)
     - **Gluten sources** (finished)
     - **Map positions** (finished)
     - **Fact checking** (finished)
-    - **Mainland facts** (working)
+    - **Mainland facts** (finished)
     - **Zanzibar facts** (working)
   - **Photos** (waiting)
     - **Photo finder** (working)
@@ -46,6 +47,9 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Wed 30 Dec, 5:38 PM · **Places** · Lists closed; last job is area introductions. Nine areas still need a short welcome and tips
+- Wed 30 Dec, 5:38 PM · **Mainland facts** · Finished checking mainland facts. Web call limit reached; 2027 fees are still not published in what I found
+- Wed 30 Dec, 5:38 PM · **Mainland facts** · Added a hot springs entry price. Price was missing; one undated guide
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Added museum and Mbudya entry prices. Both were unclear; each rests on one guide
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Checking boats, museums and day trips. Dar, Moshi and Karatu prices are thin
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Added official fees for Arusha park and Mandara walk. Official 2023/24 park list and 2026 guides; early May is cheaper than June
@@ -83,9 +87,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:34 PM · **Website finder** · Added restaurant websites. Shown on the listing pages in sources
 - Wed 30 Dec, 5:34 PM · **Fact checking** · Added park fees and checked balloon seasons. Fees were missing, and the balloon operator says where it flies in May
 - Wed 30 Dec, 5:34 PM · **Fact checking** · Corrected The Rock reviews and added sea trip fees. The Rock has thousands of reviews, and Mnemba charges an area fee
-- Wed 30 Dec, 5:34 PM · **Fact checking** · Checked when Chumbe Island reopens. Its own site gives early June and warns that June is windy
-- Wed 30 Dec, 5:34 PM · **Fact checking** · Comparing prices and May-June claims with new sources. Sea trips and park fees matter most for the family's budget and dates
-- Wed 30 Dec, 5:34 PM · **Stone Town** · Added a crowding warning for Prison Island. Recent reviews mention crowds near the tortoises
 
 Everything since the start is in the [full activity log](activity.md).
 

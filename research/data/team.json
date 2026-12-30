@@ -84,11 +84,16 @@
  "facts-mainland": {
   "title": "Mainland facts",
   "boss": "checks-manager",
-  "state": "working"
+  "state": "finished"
  },
  "facts-zanzibar": {
   "title": "Zanzibar facts",
   "boss": "checks-manager",
+  "state": "working"
+ },
+ "area-guides": {
+  "title": "Area introductions",
+  "boss": "places-manager",
   "state": "working"
  }
 }

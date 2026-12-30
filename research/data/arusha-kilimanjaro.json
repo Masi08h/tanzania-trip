@@ -1062,7 +1062,7 @@
    "what": "Clear, warm spring pools under trees, about an hour from Moshi, also called Chemka.",
    "why": "Scores 4.6 from 517 TripAdvisor reviews; an easy swim day.",
    "mayJune": "Rain can make paths slippery, and May water may be less clear.",
-   "price": "Not found",
+   "price": "Entry about US$15 (one undated guide)",
    "at": [
     -3.44,
     37.19
@@ -1078,6 +1078,11 @@
      "url": "https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania",
      "shows": "what it is like",
      "date": "2024-04"
+    },
+    {
+     "url": "https://safarifind.com/destinations/kikuletwa-chemka-hot-springs-maji-moto",
+     "shows": "entry fee only; page is undated",
+     "date": "2026-10"
     }
    ],
    "sure": [
@@ -1085,9 +1090,9 @@
     "No official lifeguards"
    ],
    "unsure": [
-    "Entry fee",
     "Rainy season water clarity",
-    "The pin is approximate"
+    "The pin is approximate",
+    "The US$15 entry fee is from one undated travel site"
    ],
    "rating": {
     "score": 4.6,
