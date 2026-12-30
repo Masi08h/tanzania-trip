@@ -1,5 +1,6 @@
-import type { GlutenLevel, Idea, Stop, Trip } from '../data/types';
+import type { GlutenCheck, GlutenLevel, Idea, Trip } from '../data/types';
 import { hasPlan, type Entry } from './slots';
+import { researchOn } from './suggestions';
 
 export const glutenLabels: Record<GlutenLevel | 'none', string> = {
   kitchen: 'Kitchen confirmed: separate fryer and prep',
@@ -8,13 +9,20 @@ export const glutenLabels: Record<GlutenLevel | 'none', string> = {
   none: 'Not checked for gluten',
 };
 
-export const levelOf = (place?: Pick<Idea | Stop, 'gluten'>) => place?.gluten?.level ?? 'none';
+export type Checked = Partial<Pick<Idea, 'name' | 'from' | 'gluten'>>;
+
+/** The gluten check that counts: one of us asking comes first, then the newest research, even for a place saved before that changed. */
+export function checkOf({ name, from, gluten }: Checked = {}): GlutenCheck | undefined {
+  const research = !gluten?.by && name ? researchOn({ name, from }) : undefined;
+  return research ? research.gluten : gluten;
+}
+export const levelOf = (place?: Checked) => checkOf(place)?.level ?? 'none';
 
 /**
  * What "Gluten-free only" shows. Only confirmed kitchens count. Places with gluten-free food but an
  * unknown kitchen are kept apart, and places that are unsafe or unchecked are left out.
  */
-export function glutenFree<T extends Pick<Idea, 'gluten'>>(places: T[]) {
+export function glutenFree<T extends Checked>(places: T[]) {
   const at = (level: GlutenLevel) => places.filter((place) => levelOf(place) === level);
   return { confirmed: at('kitchen'), askFirst: at('food') };
 }

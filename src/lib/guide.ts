@@ -6,7 +6,7 @@ import { levelOf } from './gluten';
 import { ideaFrom, rankedIdeas } from './ideas';
 import { byDate, daysAt, routeOf } from './itinerary';
 import { entriesOn, stillToCome, suggestPlace, type Entry } from './slots';
-import { newSuggestions, researchOn } from './suggestions';
+import { keyOf, kmFrom, newSuggestions, researchOn } from './suggestions';
 
 /** Somewhere to suggest: a place we've saved, or a researched one nobody has added yet. */
 export type Place = Idea | Suggestion;
@@ -23,7 +23,6 @@ export interface GuideDay {
   gaps: Gap[];
 }
 
-const keyOf = ({ name }: Place) => name.toLowerCase();
 const partOf = (time: string): PartOfDay => (minutesOf(time) < 11 * 60 ? 'morning' : minutesOf(time) < 16 * 60 ? 'afternoon' : 'evening');
 /** When most of us are looking for food rather than something to do. */
 const isMealTime = (time: string) => { const at = minutesOf(time); return (at >= 11.5 * 60 && at < 14 * 60) || (at >= 18 * 60 && at < 21 * 60); };
@@ -32,21 +31,38 @@ export const kindsFor = ({ kind, time }: Pick<Slot, 'kind' | 'time'>): IdeaKind[
 export const kindFor = ({ kind }: Pick<Slot, 'kind'>): IdeaKind => (kind === 'activity' ? 'todo' : 'food');
 
 /** The parts of the day a place suits, or undefined for any time. */
-export const bestTimes = (place: Place) => (isSaved(place) ? researchOn(place.name)?.best : place.best);
+export const bestTimes = (place: Place) => researchOn(place)?.best;
 /** Whether it's a good time for a place. A slot without its own time takes the place's. */
 export const suits = (place: Place, time: string) => !time || (bestTimes(place)?.includes(partOf(time)) ?? true);
 
 /** Safest kitchens first. This only orders what the guide offers. It never touches a vote. */
 const caution = { kitchen: 0, food: 1, none: 2, unsafe: 3 };
 
-/** Everywhere we could go for a slot: what suits the time, then what we like, then what's safest. */
+/** What a place scores before we count its reviews, and how many reviews that's worth. */
+const USUAL = { score: 4.2, count: 100 };
+/** How much visitors like a place. A high score from a few people counts for less than one from many. */
+const liked = ({ score, count } = { score: 0, count: 0 }) => (score * count + USUAL.score * USUAL.count) / (count + USUAL.count);
+
+/**
+ * Everywhere we could go for a slot: what suits the time, then what we like. After that, a meal is best close by,
+ * then somewhere safe. For something to do, what visitors like most comes first, with the dear ones later.
+ */
 export function placesFor(trip: Trip, stop: Stop, { kind, time }: Pick<Slot, 'kind' | 'time'>): Place[] {
   const wanted = kindFor({ kind });
   const ours = rankedIdeas(trip, stop.id, wanted).filter((idea) => !idea.atStay);
-  const score = (place: Place) => ('score' in place ? Number(place.score) : 0);
-  const risk = (place: Place) => (wanted === 'food' ? caution[levelOf(place)] : 0);
+  const rank = (place: Place): number[] => {
+    const { rating, splurge = false } = researchOn(place) ?? {};
+    const km = kmFrom(stop, place);
+    // We don't always know where our own places are, so those count as close.
+    const away = km === Infinity ? 0 : Math.round(km / 10);
+    const first = [Number(!suits(place, time)), 'score' in place ? -Number(place.score) : 0];
+    return wanted === 'food' ? [...first, away, caution[levelOf(place)], Number(splurge), -liked(rating)] : [...first, Number(splurge), -liked(rating), away];
+  };
+  const before = (a: number[], b: number[]) => a.reduce((order, value, index) => order || value - b[index], 0);
   return [...ours, ...newSuggestions(trip, stop, wanted)]
-    .sort((a, b) => Number(suits(b, time)) - Number(suits(a, time)) || score(b) - score(a) || risk(a) - risk(b));
+    .map((place) => ({ place, rank: rank(place) }))
+    .sort((a, b) => before(a.rank, b.rank))
+    .map(({ place }) => place);
 }
 
 /** Eating where we're staying, which is always an option. */
@@ -71,17 +87,27 @@ function onCalendar({ ideas, options, slots }: Trip) {
   return new Set(ideas.filter(({ id }) => ids.has(id)).map(keyOf));
 }
 
+/** How far it's worth going just to eat, in km. */
+const MEAL_TRIP = 25;
+
+/** Whether a guide would put a place forward for a slot. People can still choose anything themselves. */
+function isGoodPick(place: Place, stop: Stop, { date, time }: Slot) {
+  const isShut = researchOn(place)?.closed !== undefined && date.slice(5, 7) === '05';
+  const isTooFar = place.kind === 'food' && !isSaved(place) && kmFrom(stop, place) > MEAL_TRIP;
+  return suits(place, time) && levelOf(place) !== 'unsafe' && !isShut && !isTooFar;
+}
+
 /**
  * What a guide would suggest for every open slot from now on. Each slot gets a different place that suits
- * its time. Nowhere with a known gluten problem is put forward, and when the restaurants run out, or
- * there are none, it's a meal where we're staying.
+ * its time. Nowhere with a known gluten problem, or closed that month, is put forward, and when the
+ * restaurants nearby run out, or there are none, it's a meal where we're staying.
  */
 export function guide(trip: Trip, now: { date: string; time: string }): GuideDay[] {
   const used = onCalendar(trip);
   return routeOf(trip.stops).flatMap((stop) => daysAt(trip, stop).filter((date) => date >= now.date).flatMap((date): GuideDay[] => {
     const entries = entriesOn(trip, date).filter(({ phase }) => phase === 'empty');
     const gaps = (date === now.date ? stillToCome(entries, now.time) : entries).map((entry): Gap => {
-      const fresh = placesFor(trip, stop, entry.slot).filter((place) => suits(place, entry.slot.time) && levelOf(place) !== 'unsafe' && !used.has(keyOf(place)));
+      const fresh = placesFor(trip, stop, entry.slot).filter((place) => isGoodPick(place, stop, entry.slot) && !used.has(keyOf(place)));
       if (fresh[0]) used.add(keyOf(fresh[0]));
       return { entry, picks: entry.kind === 'activity' ? fresh : [...fresh, stayIdea(trip, stop)] };
     });

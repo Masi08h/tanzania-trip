@@ -28,7 +28,7 @@ export function stopToShow(trip: Trip, today: string, saved?: SavedPlace): Stop 
 export function stopNear({ stops }: Trip, spot: { lat: number; lng: number }): Stop | undefined {
   const distance = (stop: Stop) => {
     const at = positionOf(stop);
-    return at ? kmBetween({ lat: at[0], lng: at[1] }, spot)! : Infinity;
+    return at ? kmBetween(at, [spot.lat, spot.lng]) : Infinity;
   };
   const closest = [...stops].sort((a, b) => distance(a) - distance(b))[0];
   return closest && distance(closest) <= NEAR_KM ? closest : undefined;
