@@ -5,6 +5,11 @@ on:
     branches: [main]
   pull_request:
 
+# Only the newest version matters, so stop an older run that's still going.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
