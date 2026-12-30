@@ -75,7 +75,7 @@ export function PlanSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: P
         <div className="choices roomy">
           {idea && <button className="btn" onClick={() => onOpenIdea(idea.id)}>About this place</button>}
           <button className="btn" onClick={() => setAskingTime(true)}>Suggest another time</button>
-          {idea && <button className="btn" onClick={onEdit}>Move to another day</button>}
+          {idea && <button className="btn" onClick={onEdit}>Move or change length</button>}
           <button className="btn" onClick={() => { toast(`${title} taken off`, store.change(removeSlot(trip, slot))); onClose(); }}>Take off the calendar</button>
         </div>
         <AddToCalendar items={[itemFor(entry, stop)]} name={title} />

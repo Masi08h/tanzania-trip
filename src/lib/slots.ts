@@ -1,6 +1,6 @@
 import type { Idea, Person, Slot, SlotKind, Stop, Trip } from '../data/types';
 import type { Change } from '../state/tripStore';
-import { addDays, localNow, minutesOf } from './dates';
+import { addDays, localNow, minutesOf, timeOf } from './dates';
 import { choiceOf, withVotes, type RankedIdea } from './ideas';
 import { dailySlots, isFullDay, stopOn } from './itinerary';
 import { researchOn } from './suggestions';
@@ -21,6 +21,8 @@ export interface Entry {
   date: string;
   /** Its own time, or when the place in front usually starts. */
   time: string;
+  /** In minutes. */
+  length: number;
   kind: SlotKind;
   /** 'Dinner', or whatever the slot was called. */
   label: string;
@@ -93,9 +95,14 @@ const isAllIn = (trip: Trip, slot: Slot) => { const { answered, of } = turnout(t
 const MID_MORNING = '10:00';
 export const startOf = (slot: Slot, place?: { name: string }) => slot.time || (place && researchOn(place.name)?.start) || (slot.kind === 'activity' && !slot.title ? MID_MORNING : '');
 
+/** In minutes, unless someone changed it. */
+export const usualLength = (kind: SlotKind) => (isMeal(kind) ? 90 : 120);
+/** Everything on the calendar ends by midnight. */
+const DAY_ENDS = 24 * 60;
+
 export function entryOf(trip: Trip, slot: Slot): Entry {
   const label = (!isMeal(slot.kind) && slot.title) || dailySlots.find(({ kind }) => kind === slot.kind)!.label;
-  const base = { id: slot.id, date: slot.date, time: startOf(slot), kind: slot.kind, label, slot };
+  const base = { id: slot.id, date: slot.date, time: startOf(slot), length: slot.length ?? usualLength(slot.kind), kind: slot.kind, label, slot };
   if (timesOf(trip, slot.id).length) return { ...base, title: label, phase: 'time' };
   if (slot.choice) {
     const idea = trip.ideas.find(({ id }) => id === slot.choice!.ideaId);
@@ -176,6 +183,34 @@ export function suggestTime(trip: Trip, slot: Slot, personId: string, time: stri
 /** Votes again on something that was settled. Everyone's answers stay, but each of us has to confirm or change them. */
 export const reopen = (slot: Slot, at = Date.now()): Change[] => [put({ ...slot, choice: undefined, reopenedAt: at })];
 export const keepAnswers = (slot: Slot, personId: string, at = Date.now()): Change[] => [ballot(slot.id, personId, at)];
+
+/** True while nobody else has a say in a slot: we're alone, or it isn't settled and no one else has voted on it. */
+export function isFree(trip: Trip, slot: Slot, personId = '') {
+  if (trip.people.length < 2) return true;
+  if (slot.choice || trip.times.some(({ slotId }) => slotId === slot.id)) return false;
+  const isOther = (id: string) => id !== personId;
+  return !trip.ballots.some((item) => item.slotId === slot.id && isOther(item.personId))
+    && !optionsOf(trip, slot.id).some(({ lovers, happy }) => [...lovers, ...happy].some(({ id }) => isOther(id)));
+}
+
+/**
+ * Moves something to another time or day. If others already have a say in it, another time goes up for the vote
+ * instead. A vote is only ever about the time, so then it can't change day: that gives undefined.
+ */
+export function moveEntry(trip: Trip, { slot, time }: Entry, to: { date: string; time: string }, personId: string, at = Date.now()): { changes: Change[]; isVote: boolean } | undefined {
+  if (isFree(trip, slot, personId)) return { changes: [put({ ...slot, date: to.date, time: to.time })], isVote: false };
+  if (to.date !== slot.date) return undefined;
+  return { changes: suggestTime(trip, { ...slot, time }, personId, to.time, at), isVote: true };
+}
+
+/** When something ends. */
+export const endOf = ({ time, length }: Pick<Entry, 'time' | 'length'>) => timeOf(Math.min(minutesOf(time) + length, DAY_ENDS));
+/** How long something lasts doesn't need a vote. */
+export const resize = (slot: Slot, length: number): Change[] => [put({ ...slot, length })];
+
+/** Puts a place straight on the calendar, for something that's already been decided. */
+export const decidePlace = (trip: Trip, slot: Slot, idea: Idea, personId: string, at = Date.now()): Change[] =>
+  [...suggestPlace(trip, slot, idea, personId, at), put({ ...slot, choice: { ideaId: idea.id } })];
 
 /** Takes a slot off the calendar, with its suggestions. Everyone's own votes are theirs, and are ignored without it. */
 export function removeSlot(trip: Trip, slot: Slot): Change[] {

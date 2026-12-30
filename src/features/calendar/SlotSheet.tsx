@@ -43,7 +43,7 @@ export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: S
     <More label="More">
       <div className="choices roomy">
         <button className="btn" onClick={() => setAdding('time')}>Suggest another time</button>
-        <button className="btn" onClick={onEdit}>Move to another day</button>
+        <button className="btn" onClick={onEdit}>Move or change length</button>
         <button className="btn" onClick={() => { toast(`${label} taken off`, store.change(removeSlot(trip, slot))); onClose(); }}>Take off the calendar</button>
       </div>
     </More>

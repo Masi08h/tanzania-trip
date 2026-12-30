@@ -32,6 +32,6 @@ test('the calendar shows whole weeks from Monday', () => {
 });
 
 test('things at the same time sit side by side', () => {
-  const lanes = inLanes([{ time: '12:30' }, { time: '12:00' }, { time: '19:00' }]).map(({ lane, lanes: total }) => [lane, total]);
+  const lanes = inLanes([{ time: '12:30', length: 60 }, { time: '12:00', length: 60 }, { time: '19:00', length: 60 }]).map(({ lane, lanes: total }) => [lane, total]);
   expect(lanes).toEqual([[0, 2], [1, 2], [0, 1]]);
 });

@@ -6,11 +6,13 @@ interface DialogProps {
   className?: string;
   /** A picture across the top. */
   picture?: ReactNode;
+  /** Starts on the title, when the first field would open a picker or keyboard nobody asked for. */
+  startAtTitle?: boolean;
   children: ReactNode;
 }
 
 /** Uses the browser's own dialog, which keeps focus inside, closes with Escape and returns focus. */
-export function Dialog({ title, onClose, className = '', picture, children }: DialogProps) {
+export function Dialog({ title, onClose, className = '', picture, startAtTitle, children }: DialogProps) {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
 
@@ -18,6 +20,7 @@ export function Dialog({ title, onClose, className = '', picture, children }: Di
   useLayoutEffect(() => {
     const dialog = ref.current;
     dialog?.showModal();
+    if (startAtTitle) dialog?.querySelector('h2')?.focus();
     return () => dialog?.close();
   }, []);
 
@@ -31,7 +34,7 @@ export function Dialog({ title, onClose, className = '', picture, children }: Di
     >
       {picture}
       <div className="dialog-body">
-        <h2 id={titleId}>{title}</h2>
+        <h2 id={titleId} tabIndex={startAtTitle ? -1 : undefined}>{title}</h2>
         {children}
       </div>
     </dialog>

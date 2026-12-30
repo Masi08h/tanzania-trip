@@ -53,7 +53,7 @@ ol, ul { list-style: none; }
 .badge { min-width: 1.25rem; box-sizing: border-box; padding: 0 .3125rem; border-radius: .625rem; background: var(--accent); color: #fff; font: 600 .8125rem/1.25rem var(--ui); text-align: center; }
 
 /* Phone held sideways: a slim title, and the tabs share a row with the main button. */
-@media (max-height: 480px) {
+@media (max-height: 480px) and (orientation: landscape) {
   .app { --hero: 60px; --gutter: max(16px, calc(50% - 360px)); --inner: calc(100% - 2 * var(--gutter)); }
   .head { align-items: center; padding-bottom: 8px; }
   .title { font-size: min(2rem, 10vh); }
@@ -83,7 +83,6 @@ ol, ul { list-style: none; }
   .panels > .full { grid-column: 1 / -1; }
   .card:not(.map-card) { padding: 24px; }
   .map-card { position: sticky; top: 0; }
-  .week-days { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
   .screen .tools > .btn { flex: none; }
   .map { height: clamp(320px, calc(100vh - var(--hero) - 90px), 760px); }
 }

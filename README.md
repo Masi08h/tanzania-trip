@@ -36,6 +36,7 @@ Pushing to `main` puts the new version live at <https://tanzania-trip.pages.dev>
 - **Pins on the map:** `icon` and `at` in `src/data/suggestions.ts`. Set `rough` when only the street or area is known, and Directions will go by name. Overlapping pins become a number (`src/lib/clusters.ts`).
 - **The plain map** (`outlineMap.json` and `towns.json` in `src/data`) comes from Natural Earth's public-domain data, simplified to about 1 km.
 - **How a vote is decided** is in `src/lib/slots.ts`, with a test for each rule. A slot's time is voted on only if someone suggests another one. Then its place is, and the leader is settled once everyone has answered, or the day before.
+- **The time grid** (`src/features/calendar/TimeGrid.tsx`) shows one, three or seven days. `useGridDrag.ts` handles dragging: at once with a mouse, after a short hold with a finger. `moveEntry` in `src/lib/slots.ts` decides whether a move just happens or goes to a vote.
 - **How stops and slots move together** when dates change is in `src/lib/moveRoute.ts`.
 - **What you can do with one idea** (details, gluten check, suggest it for a day) is in `src/features/ideas/IdeaSheet.tsx`, which any page can open.
 - **Gluten checks:** `src/lib/gluten.ts` has the levels. Research can only ever set `food` or `unsafe`. `kitchen` needs someone to ask about the fryer and prep area.

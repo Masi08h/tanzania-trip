@@ -1,4 +1,4 @@
-import { act, render, screen, within } from '@testing-library/react';
+import { act, fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, expect, test, vi } from 'vitest';
 import type { Idea, Slot } from '../data/types';
@@ -40,6 +40,11 @@ async function anaAndBen(store: TripStore) {
 async function sayWho(user: ReturnType<typeof userEvent.setup>, name: string) {
   await type('Your name', name);
   await user.click(button('Continue'));
+}
+/** Taps a blank spot on the time grid. Without a real screen, an hour counts as 48 pixels. */
+function tapGrid(date: string, hour: number) {
+  const first = Number(document.querySelector('.grid-hours .time')!.textContent!.slice(0, 2));
+  fireEvent.click(screen.getByTestId(date), { clientY: (hour - first) * 48 });
 }
 const settled = (values: Partial<Slot> = {}): Slot => ({ id: 'd1', date: '2027-05-28', time: '19:00', kind: 'dinner', title: '', choice: { ideaId: 'i1' }, ...values });
 
@@ -133,10 +138,10 @@ test('Home and the tab count the votes waiting, and open them one after another'
 test('typing your own idea suggests it, and Undo takes it back', async () => {
   const { user, store } = open('calendar');
   await user.click(screen.getAllByRole('button', { name: /Lunch.*Try / })[0]);
-  await user.click(button('Suggest'));
+  await user.click(dialog().getByRole('button', { name: 'Add' }));
   expect(screen.getByRole('alert').textContent).toBe('Type a place first.');
   await type('Or your own idea', 'Picnic');
-  await user.click(button('Suggest'));
+  await user.click(dialog().getByRole('button', { name: 'Add' }));
   await sayWho(user, 'Ana');
   expect(store.get().ideas).toMatchObject([{ name: 'Picnic', kind: 'food', stopId: 's1' }]);
   expect(store.get().options).toMatchObject([{ slotId: '2027-05-28:lunch' }]);
@@ -144,25 +149,33 @@ test('typing your own idea suggests it, and Undo takes it back', async () => {
   expect([store.get().ideas, store.get().options]).toEqual([[], []]);
 });
 
-test('adds something to vote on, or something already decided', async () => {
+test('tapping a blank spot adds something there: an idea to vote on, or something already decided', async () => {
   const { user, store } = open('calendar');
-  await user.click(button('Add to Sat 29 May'));
-  await user.click(button('Add'));
-  expect(screen.getByRole('alert').textContent).toBe('Type a name first.');
-  await type('What to call it, such as Friday afternoon', 'Saturday morning');
-  await user.click(button('Add'));
-  expect(screen.getByRole('heading', { name: 'Saturday morning, Sat 29 May' })).toBeTruthy();
-  expect(button('Suggest Shanga workshop')).toBeTruthy();
-  await user.click(button('Close'));
-
-  await user.click(button('Add to Sat 29 May'));
-  await user.click(button('Already decided'));
-  await type('What is it?', 'Flight');
-  await type('Time (optional)', '15:20');
-  await user.click(button('Add'));
-  expect(screen.getByRole('heading', { name: 'Flight' })).toBeTruthy();
-  expect(store.get().slots).toMatchObject([{ title: 'Saturday morning', kind: 'activity' }, { title: 'Flight', time: '15:20', choice: { ideaId: '' } }]);
+  await anaAndBen(store);
+  tapGrid('2027-05-29', 15);
+  expect([screen.getByLabelText('Starts'), screen.getByLabelText('Ends')].map((box) => (box as HTMLInputElement).value)).toEqual(['15:00', '17:00']);
+  expect((screen.getByLabelText('Day') as HTMLSelectElement).value).toBe('2027-05-29');
+  await user.click(button('Suggest Shanga workshop'));
+  await user.click(button('Ana'));
+  expect(store.get().slots).toMatchObject([{ date: '2027-05-29', time: '15:00', length: 120, kind: 'activity' }]);
   expect(store.get().slots[0].choice).toBeUndefined();
+  expect(row(/Sat 29 May, 15:00 to 17:00\. Shanga workshop/)).toBeTruthy();
+
+  tapGrid('2027-05-30', 15);
+  await user.click(screen.getByRole('checkbox', { name: /^Already decided/ }));
+  await type('Or your own idea', 'Flight');
+  await user.click(dialog().getByRole('button', { name: 'Add' }));
+  expect(store.get().slots[1]).toMatchObject({ title: 'Flight', time: '15:00', choice: { ideaId: '' } });
+  expect(store.get().options).toHaveLength(1);
+});
+
+test('a blank spot at a mealtime offers food, and fills that meal if it is still open', async () => {
+  const { user, store } = open('calendar');
+  tapGrid('2027-05-29', 13.5);
+  expect(button('Food').getAttribute('aria-pressed')).toBe('true');
+  await user.click(button('Add The Blue Heron'));
+  await sayWho(user, 'Ana');
+  expect(store.get().slots).toMatchObject([{ id: '2027-05-29:lunch', time: '13:30' }]);
 });
 
 test('takes a dinner off the calendar, and puts it back', async () => {
@@ -172,10 +185,25 @@ test('takes a dinner off the calendar, and puts it back', async () => {
   await user.click(screen.getAllByRole('button', { name: /19:00.*Dinner/ })[0]);
   await user.click(button('Take off the calendar'));
   expect(dinners()).toBe(before - 1);
-  await user.click(button('Add to Fri 28 May'));
+  await user.click(button('Add'));
   await user.click(button('Put dinner back'));
   expect(dinners()).toBe(before);
   expect(store.get().slots).toEqual([]);
+});
+
+test('moves something and changes how long it lasts, without dragging', async () => {
+  const { user, store } = open('calendar');
+  await act(async () => { store.put('ideas', idea); store.put('slots', settled()); });
+  await user.click(row(/19:00 to 20:30.*Spice cafe/));
+  await user.click(button('Move or change length'));
+  await userEvent.clear(screen.getByLabelText('Ends'));
+  await type('Ends', '18:00');
+  await user.click(button('Save'));
+  expect(screen.getByRole('alert').textContent).toBe('It has to end after it starts.');
+  await userEvent.clear(screen.getByLabelText('Ends'));
+  await type('Ends', '21:00');
+  await user.click(button('Save'));
+  expect(store.get().slots).toMatchObject([{ time: '19:00', length: 120 }]);
 });
 
 test('Home plans a day, and one tap puts it all to the vote', async () => {
@@ -226,14 +254,6 @@ test('on your own, a day goes straight on the calendar, and says so', async () =
   await sayWho(user, 'Ana');
   expect(screen.getByText('Added to the calendar')).toBeTruthy();
   expect(store.get().slots.every(({ choice }) => choice)).toBe(true);
-});
-
-test('meals where we are staying take one line a day, until someone wants to change them', async () => {
-  const { user } = open('calendar', 's2');
-  const dinners = () => screen.queryAllByRole('button', { name: /Dinner.*Eat where we're staying/ }).length;
-  const before = dinners();
-  await user.click(screen.getAllByRole('button', { name: "Meals where we're staying?" })[0]);
-  expect(dinners()).toBe(before + 1);
 });
 
 test('Ideas has a way on before there are any places', async () => {
@@ -325,10 +345,10 @@ test('gluten shows while voting but never decides who wins', async () => {
   await user.click(button('Show 2 more'));
   expect(screen.getByText('Not safe: shared fryer or prep')).toBeTruthy();
   await user.click(screen.getByRole('checkbox', { name: 'Gluten-free only' }));
-  expect(screen.queryByText("George's Tavern")).toBeNull();
-  expect(screen.getByText('Five Chutneys')).toBeTruthy();
+  expect(dialog().queryByText("George's Tavern")).toBeNull();
+  expect(dialog().getByText('Five Chutneys')).toBeTruthy();
   await user.click(screen.getByRole('checkbox', { name: 'Gluten-free only' }));
-  await user.click(button("Suggest George's Tavern"));
+  await user.click(button("Add George's Tavern"));
   await sayWho(user, 'Ana');
   // Ana is the only one here, so her vote settles it. The warning stays.
   expect(store.get().slots[0].choice).toEqual({ ideaId: store.get().ideas[0].id });
@@ -353,11 +373,11 @@ test('the month warns about gluten, and opens a day hour by hour', async () => {
   await act(async () => { store.put('ideas', idea); store.put('slots', settled({ date: '2027-05-29' })); });
   await user.click(row(/^Saturday 29 May\. Arusha\. Spice cafe\. Lunch to decide\. Kitchen not confirmed/));
   expect(row(/Spice cafe.*Gluten: ask first/)).toBeTruthy();
-  await user.click(button('Add something at 09:00'));
-  expect((screen.getByLabelText('Time (optional)') as HTMLInputElement).value).toBe('09:00');
+  tapGrid('2027-05-29', 9);
+  expect((screen.getByLabelText('Starts') as HTMLInputElement).value).toBe('09:00');
   await user.click(button('Cancel'));
-  await user.click(button('Day after'));
-  expect(screen.getByRole('heading', { name: /Sun 30 May/ })).toBeTruthy();
+  await user.click(button('Later'));
+  expect(screen.getByRole('heading', { level: 2, name: /Sun 30 May/ })).toBeTruthy();
 });
 
 test('removes the sample but keeps what we added or changed', async () => {

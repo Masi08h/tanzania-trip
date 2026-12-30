@@ -90,6 +90,8 @@ export interface Slot {
   date: string;
   time: string;
   kind: SlotKind;
+  /** How long it lasts, in minutes. Without one, it's the usual for its kind. */
+  length?: number;
   /** What it's called. For something that was never up for a vote, such as a flight, this is the whole plan. */
   title: string;
   /** What fills it, once that's settled. Without an idea, the title says it all. */

@@ -17,6 +17,8 @@ export const addDays = (date: string, days: number) => new Date(toUtc(date) + da
 export const daysBetween = (from: string, to: string) => Math.round((toUtc(to) - toUtc(from)) / DAY);
 
 export const minutesOf = (time: string) => Number(time.slice(0, 2)) * 60 + Number(time.slice(3));
+/** The other way round: 870 is '14:30'. Midnight at the end of a day is '24:00'. */
+export const timeOf = (minutes: number) => `${String(Math.floor(minutes / 60)).padStart(2, '0')}:${String(minutes % 60).padStart(2, '0')}`;
 
 /** '3 June' */
 export const shortDate = (date: string) => format(date, { day: 'numeric', month: 'long' });
@@ -25,6 +27,9 @@ export const longDate = (date: string) => format(date, { weekday: 'long', day: '
 
 /** 'Fri 4 June' */
 export const mediumDate = (date: string) => format(date, { weekday: 'short', day: 'numeric', month: 'long' }).replace(',', '');
+
+/** 'Fri' */
+export const weekdayName = (date: string) => format(date, { weekday: 'short' });
 
 /** '28 to 30 May', or '30 May to 3 June' */
 export function dateRange(from: string, to: string) {

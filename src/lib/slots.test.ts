@@ -3,7 +3,7 @@ import { sampleTrip } from '../data/sampleTrip';
 import type { Idea, Trip } from '../data/types';
 import { applyChanges, type Change } from '../state/tripStore';
 import { choose, type Choice } from './ideas';
-import { entriesOn, keepAnswers, needsMe, optionsOf, pickTime, removeSlot, reopen, suggestPlace, suggestTime, timesOf, turnout, upkeep, votesWaiting } from './slots';
+import { endOf, entriesOn, keepAnswers, moveEntry, needsMe, optionsOf, pickTime, removeSlot, reopen, suggestPlace, suggestTime, timesOf, turnout, upkeep, votesWaiting } from './slots';
 
 const DAY = '2027-06-04';
 const LONG_BEFORE = '2027-01-10';
@@ -131,4 +131,28 @@ test('one of the usual slots taken off stays off, and one that moved leaves room
   expect(entriesOn(us.trip, '2027-06-05').filter(({ kind }) => kind === 'dinner')).toHaveLength(1);
   us.do(removeSlot(us.trip, us.dinner().slot)).do(removeSlot(us.trip, entriesOn(us.trip, DAY)[0].slot));
   expect(entriesOn(us.trip, DAY).map(({ label }) => label)).toEqual(['Lunch']);
+});
+
+test('moving something is free until someone else has a say in it, and then goes to a vote', () => {
+  const to = { date: '2027-06-05', time: '20:00' };
+  const mine = family().suggest('a', 'Grill');
+  const moved = moveEntry(mine.trip, mine.dinner(), to, 'a')!;
+  expect(moved).toMatchObject({ isVote: false, changes: [{ item: to }] });
+
+  const ours = family().suggest('a', 'Grill').answer('b', 'Grill', 'ok');
+  expect(moveEntry(ours.trip, ours.dinner(), to, 'a')).toBeUndefined(); // A vote is about the time, never the day.
+  const asked = moveEntry(ours.trip, ours.dinner(), { date: DAY, time: '20:00' }, 'a', ours.now())!;
+  expect(asked.isVote).toBe(true);
+  expect(timesOf(ours.do(asked.changes).trip, ours.dinner().id).map(({ time }) => time)).toEqual(['19:00', '20:00']);
+
+  // Settled counts as everyone's, but not when there's only one of us.
+  const settled = family().suggest('a', 'Grill').answer('b', 'Grill', 'skip').answer('c', 'Grill', 'skip');
+  expect(moveEntry(settled.trip, settled.dinner(), to, 'a')).toBeUndefined();
+  expect(moveEntry({ ...settled.trip, people: settled.trip.people.slice(0, 1) }, settled.dinner(), to, 'a')?.isVote).toBe(false);
+});
+
+test('meals and activities have a usual length, and nothing runs past midnight', () => {
+  const [activity, lunch] = entriesOn(start, DAY);
+  expect([activity.length, lunch.length]).toEqual([120, 90]);
+  expect([endOf(lunch), endOf({ time: '23:00', length: 120 })]).toEqual(['14:00', '24:00']);
 });

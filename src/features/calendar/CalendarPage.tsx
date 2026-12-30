@@ -10,30 +10,33 @@ import { count, isDate, localNow } from '../../lib/dates';
 import { startDay } from '../../lib/here';
 import { tripDates } from '../../lib/itinerary';
 import { useNow } from '../../lib/useNow';
+import { useMinWidth } from '../../lib/useMinWidth';
 import { useTrip } from '../../state/TripContext';
 import { useMe } from '../people/MeProvider';
 import { useHere } from '../where/HereProvider';
 import { AddToCalendar } from './AddToCalendar';
 import { CalendarTabs } from './CalendarTabs';
-import { DayHours } from './DayHours';
+import { DaysView } from './DaysView';
 import { TripGrid } from './TripGrid';
 import { useCalendar } from './useCalendar';
 import { useVotesWaiting } from './useVotesWaiting';
-import { WeekList } from './WeekList';
 
 /** The calendar we all fill in together. `param` is the first day to show, or 'month' for the whole trip. */
 export function CalendarPage({ param }: PageProps) {
   const trip = useTrip();
   const { stop } = useHere();
   const { asMe } = useMe();
-  const today = localNow(new Date(useNow())).date;
+  const now = localNow(new Date(useNow()));
+  const isComputer = useMinWidth(56);
+  const fitsThree = useMinWidth(18); // Below this, large text leaves room for one day only.
+  const daysAcross = isComputer ? 7 : fitsThree ? 3 : 1;
   const calendar = useCalendar();
   const waiting = useVotesWaiting();
   /** The day open hour by hour, from the month. */
   const [openDay, setOpenDay] = useState('');
 
   const isMonth = param === 'month';
-  const start = isDate(param) ? param : (stop && startDay(trip, stop, today)) || tripDates(trip)?.start || '';
+  const start = isDate(param) ? param : (stop && startDay(trip, stop, now.date)) || tripDates(trip)?.start || '';
 
   return (
     <>
@@ -46,9 +49,9 @@ export function CalendarPage({ param }: PageProps) {
           <>
             <CalendarTabs view={isMonth ? 'month' : 'week'} onReset={() => setOpenDay('')} />
             <Card>
-              {!isMonth ? <WeekList start={start} today={today} calendar={calendar} />
-                : openDay ? <DayHours date={openDay} calendar={calendar} onChangeDay={setOpenDay} onBack={() => setOpenDay('')} />
-                : <TripGrid today={today} onOpenDay={setOpenDay} />}
+              {!isMonth ? <DaysView start={start} length={daysAcross} now={now} calendar={calendar} onGo={(date) => { window.location.hash = `#calendar/${date}`; }} />
+                : openDay ? <DaysView start={openDay} length={1} now={now} calendar={calendar} onGo={setOpenDay} onBack={() => setOpenDay('')} />
+                : <TripGrid today={now.date} onOpenDay={setOpenDay} />}
             </Card>
           </>
         ) : <Card title="No dates yet"><p>Add the places you'll stay and when, and their days show up here.</p></Card>}
