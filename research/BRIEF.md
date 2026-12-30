@@ -13,7 +13,8 @@ Find places to eat and things to do that a family of adults would be glad they w
 
 1. **Nothing suggests it has closed.** A review, guide or listing from 2025 or later is good proof. If you didn't see a date, that's fine for a place with plenty of reviews: say so in `unsure`.
 2. **Visitors like it.** Any one of these is enough:
-   - 4.2 or more from at least 100 reviews on Google or TripAdvisor, or 4.5 or more from at least 30.
+   - **To eat:** 4.2 or more from at least 100 reviews on Google or TripAdvisor, or 4.5 or more from at least 30.
+   - **To do:** 4.0 or more from at least 50 reviews. There is only one of each sight, so it gets a little more room.
    - Recent praise in two separate sources, such as a review site and an independent guide.
    - For remote parks and islands, trip reports from the last two years.
 3. **A family of adults could realistically go there in May or June.**

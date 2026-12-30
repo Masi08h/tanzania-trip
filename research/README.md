@@ -2,15 +2,15 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:33 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:34 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
 - **Claude** (in charge)
   - **Places** (waiting)
-    - **Arusha and Kilimanjaro** (waiting)
-    - **Northern parks** (working)
-    - **Stone Town** (working)
+    - **Arusha and Kilimanjaro** (finished)
+    - **Northern parks** (finished)
+    - **Stone Town** (finished)
     - **Zanzibar's beaches** (finished)
     - **Dar es Salaam and the coast** (finished)
     - **Southern parks** (finished)
@@ -29,20 +29,32 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 | Section | Status | Doing now | Places to eat | Things to do | Still checking | Left out | Areas done |
 |---|---|---|---|---|---|---|---|
-| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Waiting | Added Via Via for live music and closed off the open items | 23 | 12 | 0 | 14 | 4 of 4 |
-| [Northern parks](northern-parks.md) | **Working** | Looking for a second source on the Mto wa Mbu walk | 3 | 10 | 0 | 12 | 6 of 6 |
-| [Stone Town](stone-town.md) | **Working** | Checking Prison Island off Stone Town | 15 | 11 | 6 | 4 | 2 of 3 |
+| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Finished | Added Via Via for live music and closed off the open items | 23 | 12 | 0 | 14 | 4 of 4 |
+| [Northern parks](northern-parks.md) | Finished | Finished: village walk added | 3 | 11 | 0 | 11 | 6 of 6 |
+| [Stone Town](stone-town.md) | Finished | Checking when Chumbe Island reopens for 2027 | 15 | 12 | 5 | 4 | 3 of 3 |
 | [Zanzibar's beaches](zanzibar-beaches.md) | Finished | Tidied one reason | 29 | 12 | 0 | 13 | 6 of 6 |
 | [Dar es Salaam and the coast near it](dar-coast.md) | Finished | Made gluten notes say only what their source shows | 14 | 19 | 12 | 4 | 5 of 5 |
 | [Southern parks](southern-parks.md) | Finished | Moved the Iringa hotel restaurant back to still checking | 4 | 6 | 5 | 2 | 6 of 6 |
 | [Mafia, Pemba and Kilwa](islands-south.md) | Finished | Finished here | 1 | 2 | 2 | 7 | 4 of 4 |
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
-| **All of Tanzania** | | | **91** | **75** | **28** | **59** | |
+| **All of Tanzania** | | | **91** | **77** | **27** | **58** | |
 
-**Coordinator:** Asked Places to bring back the near misses. Coffee and village walks near Arusha were dropped for being seven reviews short, which is too strict
+**Coordinator:** Gave sights a slightly easier bar than restaurants. There is only one Prison Island or Naabi Hill, but always another restaurant
 
 ## Latest activity
 
+- Wed 30 Dec, 5:34 PM · **Coordinator** · Gave sights a slightly easier bar than restaurants. There is only one Prison Island or Naabi Hill, but always another restaurant
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Finished the islands off Stone Town. Prison Island is settled; one Chumbe date is left for next time
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Checking when Chumbe Island reopens for 2027. It shuts in the rains, which decides whether a May or June visit works
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Rechecked the Old Fort and palace museum; both stay off the list. No late 2026 proof that either has reopened
+- Wed 30 Dec, 5:34 PM · **Places** · Rechecked near misses and closed Arusha. None could move yet: each lacks a second source link or the link was never recorded
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Checking whether the Old Fort and palace museum reopened. Both were listed as temporarily closed in autumn 2026
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Added Prison Island with fees, boat and tortoise cautions. Google score passes; Tripadvisor is lower, so the welfare complaints are stated
+- Wed 30 Dec, 5:34 PM · **Northern parks** · Finished: village walk added. A second, independent source was found
+- Wed 30 Dec, 5:34 PM · **Northern parks** · Trimmed the May note on the village walk. No source says what the walk is like in the rains
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Added Prison Island with fees, boat and tortoise cautions. Google score passes; Tripadvisor is lower, so the welfare complaints are stated
+- Wed 30 Dec, 5:34 PM · **Northern parks** · Added the Mto wa Mbu village walk. A 2025 trip report gave the independent second source
+- Wed 30 Dec, 5:33 PM · **Map positions** · Overpass refused; using Wanderlog map codes and Wikipedia. The map data site does not allow automated reading
 - Wed 30 Dec, 5:33 PM · **Gluten sources** · Opening the gluten guide for Stone Town. Every gluten note should match its source
 - Wed 30 Dec, 5:33 PM · **Stone Town** · Checking Prison Island off Stone Town. Visitors expect it; need its score, fee, tortoise rules and boat safety
 - Wed 30 Dec, 5:33 PM · **Fact checking** · Picking the most visited places to check. A second source catches mistakes before the family plans around them
@@ -71,18 +83,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:29 PM · **Dar es Salaam and the coast near it** · Added the Kaole ruins and two well-scored places to eat in Bagamoyo
 - Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Added Kind Earth Eatery
 - Wed 30 Dec, 5:28 PM · **Stone Town** · Added the night market with a gluten warning, a sunset dhow and Chumbe Island
-- Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Checking places to eat in Tanga, Pangani and Lushoto. They still have no scores
-- Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Updated gluten notes for Dar, added Kind Earth Eatery and confirmed the fish market is one place
-- Wed 30 Dec, 5:28 PM · **Zanzibar's beaches** · Finished the last round and closed all areas
-- Wed 30 Dec, 5:27 PM · **Zanzibar's beaches** · Saved the Mwani seaweed centre
-- Wed 30 Dec, 5:27 PM · **Northern parks** · Finished here. The parks, crater walks and the best places to stop in Karatu are covered. The last round added detail but no new places
-- Wed 30 Dec, 5:27 PM · **Arusha and Kilimanjaro** · Looking for a coffee farm tour and a Marangu day out. Both were still unsettled after the last round
-- Wed 30 Dec, 5:27 PM · **Zanzibar's beaches** · Short last round: Mwani seaweed centre, May closures, gluten in kitchens, Kizimkazi. These are the gaps left on the beach pages
-- Wed 30 Dec, 5:27 PM · **Dar es Salaam and the coast near it** · Checking gluten-free options in Dar es Salaam. One traveller gets very sick from a trace of gluten
-- Wed 30 Dec, 5:27 PM · **Stone Town** · Checking the Forodhani night market, boat trips and islands. The best-known evening in town was left out, and the sea trips still need proof
-- Wed 30 Dec, 5:27 PM · **Stone Town** · Added gluten notes and six more places to eat
-- Wed 30 Dec, 5:27 PM · **Coordinator** · Sent Arusha, the beaches and Dar es Salaam out again. Each came back with a short list of gaps worth filling: coffee farms and live music, May closures, and gluten in Dar
-- Wed 30 Dec, 5:27 PM · **The west and Lake Victoria** · Finished here. It takes flights to reach, and the last round found little beyond the chimpanzee parks and two places to eat in Mwanza
 
 Everything since the start is in the [full activity log](activity.md).
 

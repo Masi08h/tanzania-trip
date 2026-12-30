@@ -325,7 +325,7 @@ Sunset sail on a wooden dhow from Stone Town. The Sultan Tours runs a private tr
 
 ## Islands off Stone Town
 
-*Still going*
+*Done. Prison Island, Nakupenda and Chumbe are covered. Chumbe's 2027 reopening date is still unconfirmed.*
 
 ### Things to do
 
@@ -355,6 +355,21 @@ Protected coral island with a guided day trip of snorkelling, walks and lunch.
 - **Sure of:** Tripadvisor 4.8 (79), reviews up to August 2026; Day trip includes boat, lunch, snorkelling and walks
 - **Not sure of:** 2027 reopening date and price; Map point is approximate, not from a source
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g482884-d8788273-Reviews-Chumbe_Island_Coral_Park-Zanzibar_Island_Zanzibar_Archipelago.html) (score, day price and recent reviews, 2026-08)
+- **Checked:** 2026-12-30
+
+#### Prison Island (Changuu)
+
+Small island off Stone Town, reached by dhow in about half an hour, with old quarantine-era buildings, giant tortoises and a small beach.
+
+- **Why it made the list:** An easy half day that visitors expect: 4.3 on Google from 1,460 reviews. Tripadvisor is lower at 3.9 from 4,631, partly over how tortoises are treated.
+- **May and June:** No season closure found. It is an open boat, so wait out rain or rough water, especially in May.
+- **Careful:** Boat: the sea can be choppy and no source read mentions life jackets, so ask for one before boarding and skip an overloaded boat. Tortoises: feed only the greens keepers give you; never sit on, lift or hold them, even if a guide suggests it for a photo. Watch your fingers.
+- **Hours:** Daily, 9 am to 4:15 pm
+- **Price:** US$22 per adult, plus about US$20 to 40 to hire a boat both ways
+- **Reviews:** 4.3 from 1460 on Google, shown on Wanderlog
+- **Sure of:** Google 4.3 (1,460); Tripadvisor 3.9 (4,631) with reviews up to November 2026; US$12 entry plus US$10 conservation fee per adult, checked December 2026; No public ferry: you hire a dhow, 20 to 30 minutes each way; Keepers hand out greens for visitors to feed the tortoises; Recent reviews report visitors and guides mishandling tortoises and rules not enforced; One Tripadvisor reviewer found the return crossing fast and choppy
+- **Not sure of:** Whether boats carry life jackets; Boat price is negotiated
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g488129-d669382-Reviews-Prison_Island_Changuu_Private_Island-Stone_Town_Zanzibar_City_Zanzibar_Island_Zanz.html) (score, recent reviews on tortoise handling and crossing, 2026-11), [wanderlog.com](https://wanderlog.com/place/details/39260) (Google score, position, recent reviews, 2026-11), [pongwe.com](https://pongwe.com/prison-island-changuu/) (fees, boat, hours, tortoise rules, 2026-12)
 - **Checked:** 2026-12-30
 
 ## Central Zanzibar
@@ -409,8 +424,8 @@ Ruins of a sultan's palace of the 1830s just north of town, seen with a guide.
 
 | Place | Area | Why |
 |---|---|---|
-| Old Fort | Stone Town | Listed as temporarily closed in September and October 2026. One 2026 guide still says entry is free, so check again before the trip. |
-| Sultan's Palace Museum (Beit al-Sahel) | Stone Town | Listed as temporarily closed in October 2026 |
+| Old Fort | Stone Town | A guide says it closed for renovation in January 2026 with no reopening date, and nothing from late 2026 shows it open. Tripadvisor is only 3.2 (810). |
+| Sultan's Palace Museum (Beit al-Sahel) | Stone Town | Listed as temporarily closed in October 2026. A guide dated August 2026 says it is mostly shut for restoration, with only a small exhibition. |
 | House of Wonders | Stone Town | Partly collapsed in 2020; a 2026 guide says you can only see the outside |
 | Sunset Cruise Dhow Safaris | Stone Town | Only 2.8 from 11 Tripadvisor reviews |
 
@@ -418,7 +433,6 @@ Ruins of a sultan's palace of the 1830s just north of town, seen with a guide.
 
 | Place | Area | What is missing |
 |---|---|---|
-| Prison Island (Changuu) | Islands off Stone Town | A 2026 guide says visitors feed the giant tortoises and can swim, but the only score seen is 4.0 (207). Needs the Tripadvisor score and tortoise handling rules. |
 | Zanzibar International Film Festival | Stone Town | Ran 25 to 29 June in 2025; 2027 dates and visitor opinion not found |
 | Kidichi Persian Baths | Central Zanzibar | Lonely Planet says poorly kept, usually seen on a spice tour; no score found |
 | Mangapwani | Central Zanzibar | Coral cave and slave chamber north of town; a Tripadvisor page exists but its score was not read |
@@ -427,7 +441,6 @@ Ruins of a sultan's palace of the 1830s just north of town, seen with a guide.
 
 ## Still to do
 
-- Prison Island: read its Tripadvisor page and pongwe.com/prison-island-changuu/ for score, fee and tortoise rules
+- Read chumbeisland.com/trip-to-chumbe-faq/ and /best-time-to-visit-chumbe/ for the 2027 reopening date
+- Check whether Dhow Countries Music Academy still holds evening concerts, and which nights
 - Ask Abyssinian Maritim whether injera is pure teff; no review says
-- Confirm Chumbe's 2027 reopening date
-- Remove stray Arusha/Moshi entries if any remain in this section

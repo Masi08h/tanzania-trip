@@ -2,6 +2,20 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:34 PM · **Coordinator** · Gave sights a slightly easier bar than restaurants. There is only one Prison Island or Naabi Hill, but always another restaurant
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Finished the islands off Stone Town. Prison Island is settled; one Chumbe date is left for next time
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Checking when Chumbe Island reopens for 2027. It shuts in the rains, which decides whether a May or June visit works
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Rechecked the Old Fort and palace museum; both stay off the list. No late 2026 proof that either has reopened
+- Wed 30 Dec, 5:34 PM · **Places** · Rechecked near misses and closed Arusha. None could move yet: each lacks a second source link or the link was never recorded
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Checking whether the Old Fort and palace museum reopened. Both were listed as temporarily closed in autumn 2026
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Added Prison Island with fees, boat and tortoise cautions. Google score passes; Tripadvisor is lower, so the welfare complaints are stated
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Kept: Prison Island (Changuu). An easy half day that visitors expect: 4.3 on Google from 1,460 reviews. Tripadvisor is lower at 3.9 from 4,631, partly over how tortoises are treated.
+- Wed 30 Dec, 5:34 PM · **Northern parks** · Finished: village walk added. A second, independent source was found
+- Wed 30 Dec, 5:34 PM · **Northern parks** · Trimmed the May note on the village walk. No source says what the walk is like in the rains
+- Wed 30 Dec, 5:34 PM · **Stone Town** · Added Prison Island with fees, boat and tortoise cautions. Google score passes; Tripadvisor is lower, so the welfare complaints are stated
+- Wed 30 Dec, 5:34 PM · **Northern parks** · Added the Mto wa Mbu village walk. A 2025 trip report gave the independent second source
+- Wed 30 Dec, 5:34 PM · **Northern parks** · Kept: Mto wa Mbu village and market walk. A 2025 trip report found it really interesting, and Expert Africa travellers rated it 90% positive from 10 reviews.
+- Wed 30 Dec, 5:33 PM · **Map positions** · Overpass refused; using Wanderlog map codes and Wikipedia. The map data site does not allow automated reading
 - Wed 30 Dec, 5:33 PM · **Gluten sources** · Opening the gluten guide for Stone Town. Every gluten note should match its source
 - Wed 30 Dec, 5:33 PM · **Stone Town** · Checking Prison Island off Stone Town. Visitors expect it; need its score, fee, tortoise rules and boat safety
 - Wed 30 Dec, 5:33 PM · **Fact checking** · Picking the most visited places to check. A second source catches mistakes before the family plans around them

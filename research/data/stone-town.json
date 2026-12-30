@@ -2,8 +2,8 @@
  "id": "stone-town",
  "title": "Stone Town",
  "covers": "Stone Town, the islands off it, and the middle of Zanzibar",
- "state": "working",
- "now": "Checking Prison Island off Stone Town",
+ "state": "finished",
+ "now": "Checking when Chumbe Island reopens for 2027",
  "areas": [
   {
    "name": "Stone Town",
@@ -41,7 +41,8 @@
     "bawe",
     "nakupenda"
    ],
-   "state": "working"
+   "state": "done",
+   "note": "Prison Island, Nakupenda and Chumbe are covered. Chumbe's 2027 reopening date is still unconfirmed."
   },
   {
    "name": "Central Zanzibar",
@@ -1249,18 +1250,75 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Prison Island (Changuu)",
+   "area": "Islands off Stone Town",
+   "kind": "todo",
+   "icon": "boat",
+   "what": "Small island off Stone Town, reached by dhow in about half an hour, with old quarantine-era buildings, giant tortoises and a small beach.",
+   "why": "An easy half day that visitors expect: 4.3 on Google from 1,460 reviews. Tripadvisor is lower at 3.9 from 4,631, partly over how tortoises are treated.",
+   "mayJune": "No season closure found. It is an open boat, so wait out rain or rough water, especially in May.",
+   "price": "US$22 per adult, plus about US$20 to 40 to hire a boat both ways",
+   "splurge": false,
+   "hours": "Daily, 9 am to 4:15 pm",
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "at": [
+    -6.119532,
+    39.166397
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.3,
+    "count": 1460,
+    "where": "Google, shown on Wanderlog"
+   },
+   "caution": "Boat: the sea can be choppy and no source read mentions life jackets, so ask for one before boarding and skip an overloaded boat. Tortoises: feed only the greens keepers give you; never sit on, lift or hold them, even if a guide suggests it for a photo. Watch your fingers.",
+   "sure": [
+    "Google 4.3 (1,460); Tripadvisor 3.9 (4,631) with reviews up to November 2026",
+    "US$12 entry plus US$10 conservation fee per adult, checked December 2026",
+    "No public ferry: you hire a dhow, 20 to 30 minutes each way",
+    "Keepers hand out greens for visitors to feed the tortoises",
+    "Recent reviews report visitors and guides mishandling tortoises and rules not enforced",
+    "One Tripadvisor reviewer found the return crossing fast and choppy"
+   ],
+   "unsure": [
+    "Whether boats carry life jackets",
+    "Boat price is negotiated"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g488129-d669382-Reviews-Prison_Island_Changuu_Private_Island-Stone_Town_Zanzibar_City_Zanzibar_Island_Zanz.html",
+     "shows": "score, recent reviews on tortoise handling and crossing",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/39260",
+     "shows": "Google score, position, recent reviews",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://pongwe.com/prison-island-changuu/",
+     "shows": "fees, boat, hours, tortoise rules",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
   {
    "name": "Old Fort",
    "area": "Stone Town",
-   "why": "Listed as temporarily closed in September and October 2026. One 2026 guide still says entry is free, so check again before the trip."
+   "why": "A guide says it closed for renovation in January 2026 with no reopening date, and nothing from late 2026 shows it open. Tripadvisor is only 3.2 (810)."
   },
   {
    "name": "Sultan's Palace Museum (Beit al-Sahel)",
    "area": "Stone Town",
-   "why": "Listed as temporarily closed in October 2026"
+   "why": "Listed as temporarily closed in October 2026. A guide dated August 2026 says it is mostly shut for restoration, with only a small exhibition."
   },
   {
    "name": "House of Wonders",
@@ -1273,21 +1331,13 @@
    "why": "Only 2.8 from 11 Tripadvisor reviews"
   }
  ],
- "recheck": [
-  "Prison Island (Changuu)"
- ],
+ "recheck": [],
  "next": [
-  "Prison Island: read its Tripadvisor page and pongwe.com/prison-island-changuu/ for score, fee and tortoise rules",
-  "Ask Abyssinian Maritim whether injera is pure teff; no review says",
-  "Confirm Chumbe's 2027 reopening date",
-  "Remove stray Arusha/Moshi entries if any remain in this section"
+  "Read chumbeisland.com/trip-to-chumbe-faq/ and /best-time-to-visit-chumbe/ for the 2027 reopening date",
+  "Check whether Dhow Countries Music Academy still holds evening concerts, and which nights",
+  "Ask Abyssinian Maritim whether injera is pure teff; no review says"
  ],
  "maybe": [
-  {
-   "name": "Prison Island (Changuu)",
-   "area": "Islands off Stone Town",
-   "why": "A 2026 guide says visitors feed the giant tortoises and can swim, but the only score seen is 4.0 (207). Needs the Tripadvisor score and tortoise handling rules."
-  },
   {
    "name": "Zanzibar International Film Festival",
    "area": "Stone Town",

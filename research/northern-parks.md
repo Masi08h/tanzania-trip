@@ -206,6 +206,20 @@ Working farm and lodge near Karatu where day visitors can have a buffet lunch fr
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Hotel_Review-g317085-d597670-Reviews-Gibb_s_Farm-Ngorongoro_Conservation_Area_Arusha_Region.html) (score and day visitor reviews, 2026-10), [gibbsfarm.com](https://www.gibbsfarm.com/wp-content/uploads/Rack_Rates_2026.pdf) (year-round seasons, 2026)
 - **Checked:** 2026-12-30
 
+### Things to do
+
+#### Mto wa Mbu village and market walk
+
+Guided walk in Mto wa Mbu village, taking in banana farms, woodcarvers and the local market.
+
+- **Why it made the list:** A 2025 trip report found it really interesting, and Expert Africa travellers rated it 90% positive from 10 reviews.
+- **May and June:** No May or June information found for this walk. The long rains often last into May.
+- **Price:** About €17 per person, from a tour company's 2025 listing
+- **Sure of:** About 2 to 3 hours; Banana farm, woodcarver and street market described in a trip report posted December 2025; A September 2026 article says village walks are offered by a community tourism initiative
+- **Not sure of:** May and June conditions; The trip report does not state the year of the September visit; Price is in euros, from one seller; inclusions not listed; Map point is only the village and is not from a source
+- **Sources:** [missknikki.blogspot.com](https://missknikki.blogspot.com/2025/12/tanzania-part-four-lake-manyara-arusha.html) (independent visitor's account of the guided walk, 2025-12), [africa.com](https://africa.com/top-10-news/tanzanian-town-offers-closer-look-at-local-life) (village walks offered in Mto wa Mbu, 2026-09), [expertafrica.com](https://www.expertafrica.com/tanzania/excursions/mto-wa-mbu-village-walk) (traveller reviews, length and what is seen (the company books the walk), 2026-10), [paradise-wilderness.com](https://paradise-wilderness.com/excursion/village-walk-market-tour-in-mto-wa-mbu/) (price and length (seller), 2025-05)
+- **Checked:** 2026-12-30
+
 ## Lake Natron
 
 A remote, very hot soda lake below Ol Doinyo Lengai, known for flamingos, a gorge walk and ancient footprints.
@@ -264,7 +278,6 @@ A site near Lake Natron with hundreds of ancient human footprints preserved in h
 | Rhotia Valley Coffee Corner | Karatu and Lake Manyara | Too few reviews and no second source |
 | Happy Days Lounge | Karatu and Lake Manyara | Only 22 Tripadvisor reviews and no second source |
 | Elephant caves hike | Karatu and Lake Manyara | No visitor report with length and fee found; one tour ad lists US$90 per person for a half day |
-| Mto wa Mbu village and market walk | Karatu and Lake Manyara | Promising (90% from 10 Expert Africa travellers to October 2026), but no independent second source; worth asking the operator |
 | Ngorongoro Farm House restaurant | Karatu and Lake Manyara | No score, and unclear whether non-guests can eat |
 
 ## Still to do

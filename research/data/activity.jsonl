@@ -513,3 +513,17 @@
 {"at": "2026-12-30T17:33:33-06:00", "who": "fact-checker", "text": "Picking the most visited places to check", "why": "A second source catches mistakes before the family plans around them"}
 {"at": "2026-12-30T17:33:35-06:00", "who": "stone-town", "text": "Checking Prison Island off Stone Town", "why": "Visitors expect it; need its score, fee, tortoise rules and boat safety"}
 {"at": "2026-12-30T17:33:40-06:00", "who": "gluten-checker", "text": "Opening the gluten guide for Stone Town", "why": "Every gluten note should match its source"}
+{"at": "2026-12-30T17:33:42-06:00", "who": "pin-checker", "text": "Overpass refused; using Wanderlog map codes and Wikipedia", "why": "The map data site does not allow automated reading"}
+{"at": "2026-12-30T17:34:02-06:00", "who": "northern-parks", "text": "Mto wa Mbu village and market walk", "why": "A 2025 trip report found it really interesting, and Expert Africa travellers rated it 90% positive from 10 reviews.", "kind": "kept"}
+{"at": "2026-12-30T17:34:02-06:00", "who": "northern-parks", "text": "Added the Mto wa Mbu village walk", "why": "A 2025 trip report gave the independent second source"}
+{"at": "2026-12-30T17:34:06-06:00", "who": "stone-town", "text": "Added Prison Island with fees, boat and tortoise cautions", "why": "Google score passes; Tripadvisor is lower, so the welfare complaints are stated"}
+{"at": "2026-12-30T17:34:07-06:00", "who": "northern-parks", "text": "Trimmed the May note on the village walk", "why": "No source says what the walk is like in the rains"}
+{"at": "2026-12-30T17:34:07-06:00", "who": "northern-parks", "text": "Finished: village walk added", "why": "A second, independent source was found"}
+{"at": "2026-12-30T17:34:11-06:00", "who": "stone-town", "text": "Prison Island (Changuu)", "why": "An easy half day that visitors expect: 4.3 on Google from 1,460 reviews. Tripadvisor is lower at 3.9 from 4,631, partly over how tortoises are treated.", "kind": "kept"}
+{"at": "2026-12-30T17:34:11-06:00", "who": "stone-town", "text": "Added Prison Island with fees, boat and tortoise cautions", "why": "Google score passes; Tripadvisor is lower, so the welfare complaints are stated"}
+{"at": "2026-12-30T17:34:11-06:00", "who": "stone-town", "text": "Checking whether the Old Fort and palace museum reopened", "why": "Both were listed as temporarily closed in autumn 2026"}
+{"at": "2026-12-30T17:34:26-06:00", "who": "places-manager", "text": "Rechecked near misses and closed Arusha", "why": "None could move yet: each lacks a second source link or the link was never recorded"}
+{"at": "2026-12-30T17:34:28-06:00", "who": "stone-town", "text": "Rechecked the Old Fort and palace museum; both stay off the list", "why": "No late 2026 proof that either has reopened"}
+{"at": "2026-12-30T17:34:28-06:00", "who": "stone-town", "text": "Checking when Chumbe Island reopens for 2027", "why": "It shuts in the rains, which decides whether a May or June visit works"}
+{"at": "2026-12-30T17:34:40-06:00", "who": "stone-town", "text": "Finished the islands off Stone Town", "why": "Prison Island is settled; one Chumbe date is left for next time"}
+{"at": "2026-12-30T17:34:45-06:00", "who": "coordinator", "text": "Gave sights a slightly easier bar than restaurants", "why": "There is only one Prison Island or Naabi Hill, but always another restaurant"}

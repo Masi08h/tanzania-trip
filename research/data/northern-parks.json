@@ -2,8 +2,8 @@
  "id": "northern-parks",
  "title": "Northern parks",
  "covers": "Serengeti, Ngorongoro, Tarangire, Lake Manyara, Lake Natron and Lake Eyasi",
- "state": "working",
- "now": "Looking for a second source on the Mto wa Mbu walk",
+ "state": "finished",
+ "now": "Finished: village walk added",
  "areas": [
   {
    "name": "Serengeti",
@@ -745,6 +745,55 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Mto wa Mbu village and market walk",
+   "area": "Karatu and Lake Manyara",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Guided walk in Mto wa Mbu village, taking in banana farms, woodcarvers and the local market.",
+   "why": "A 2025 trip report found it really interesting, and Expert Africa travellers rated it 90% positive from 10 reviews.",
+   "mayJune": "No May or June information found for this walk. The long rains often last into May.",
+   "price": "About €17 per person, from a tour company's 2025 listing",
+   "at": [
+    -3.37,
+    35.85
+   ],
+   "rough": true,
+   "sure": [
+    "About 2 to 3 hours",
+    "Banana farm, woodcarver and street market described in a trip report posted December 2025",
+    "A September 2026 article says village walks are offered by a community tourism initiative"
+   ],
+   "unsure": [
+    "May and June conditions",
+    "The trip report does not state the year of the September visit",
+    "Price is in euros, from one seller; inclusions not listed",
+    "Map point is only the village and is not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://missknikki.blogspot.com/2025/12/tanzania-part-four-lake-manyara-arusha.html",
+     "shows": "independent visitor's account of the guided walk",
+     "date": "2025-12"
+    },
+    {
+     "url": "https://africa.com/top-10-news/tanzanian-town-offers-closer-look-at-local-life",
+     "shows": "village walks offered in Mto wa Mbu",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://www.expertafrica.com/tanzania/excursions/mto-wa-mbu-village-walk",
+     "shows": "traveller reviews, length and what is seen (the company books the walk)",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://paradise-wilderness.com/excursion/village-walk-market-tour-in-mto-wa-mbu/",
+     "shows": "price and length (seller)",
+     "date": "2025-05"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -797,11 +846,6 @@
    "name": "Elephant caves hike",
    "area": "Karatu and Lake Manyara",
    "why": "No visitor report with length and fee found; one tour ad lists US$90 per person for a half day"
-  },
-  {
-   "name": "Mto wa Mbu village and market walk",
-   "area": "Karatu and Lake Manyara",
-   "why": "Promising (90% from 10 Expert Africa travellers to October 2026), but no independent second source; worth asking the operator"
   },
   {
    "name": "Ngorongoro Farm House restaurant",
