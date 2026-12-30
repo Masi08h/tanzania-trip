@@ -72,7 +72,7 @@ export function AddToDayForm({ idea, stop, day, onClose }: AddToDayFormProps) {
             </label>
           )}
           {replaces && <p>{replaces.ideaId === idea.id ? 'Already picked for this meal.' : `This replaces ${replaces.title}.`}</p>}
-          {when !== 'time' && levelOf(idea) !== 'kitchen' && <GlutenWarning />}
+          {when !== 'time' && levelOf(idea) !== 'kitchen' && <GlutenWarning level={levelOf(idea)} />}
           <button className="btn primary">Add to this day</button>
         </form>
       ) : (

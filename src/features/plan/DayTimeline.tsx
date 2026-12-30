@@ -1,7 +1,7 @@
 import { whoComes } from '../../lib/coming';
 import { mediumDate } from '../../lib/dates';
-import { isUnconfirmed } from '../../lib/gluten';
-import type { DayEvent } from '../../lib/itinerary';
+import { isUnconfirmed, mealLevel } from '../../lib/gluten';
+import { stopOn, type DayEvent } from '../../lib/itinerary';
 import { nameOf } from '../../lib/ideas';
 import { useTrip } from '../../state/TripContext';
 import { GlutenWarning } from '../gluten/GlutenLabel';
@@ -54,7 +54,7 @@ export function EventTitle({ event, date, onOpenIdea }: { event: DayEvent; date:
         : event.title}
       {chosenBy && <span className="sub by">Picked by {chosenBy}</span>}
       {away.length > 0 && <span className="sub by">Not coming: {away.map((person) => person.name).join(', ')}</span>}
-      {isUnconfirmed(trip, event, date) && <GlutenWarning />}
+      {event.meal && isUnconfirmed(trip, event, date) && <GlutenWarning level={mealLevel(trip, event.meal, stopOn(trip, date))} />}
     </span>
   );
 }

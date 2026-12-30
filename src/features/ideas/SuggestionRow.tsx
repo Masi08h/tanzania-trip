@@ -13,6 +13,7 @@ export function SuggestionRow({ suggestion, stop, children }: { suggestion: Sugg
         <span className="idea-name">{name}</span>
         <span className="sub">{[note, price].filter(Boolean).join(' ')}</span>
         {kind === 'food' && <GlutenLabel place={suggestion} />}
+        {suggestion.gluten?.note && <span className="sub">{suggestion.gluten.note}</span>}
         <a className="plain-link" href={mapsLink(suggestion, stop)} target="_blank" rel="noreferrer" aria-label={`Hours, photos and reviews of ${name}`}>Hours, photos and reviews</a>
         {link && <a className="plain-link" href={link} target="_blank" rel="noreferrer" aria-label={`More about ${name}`}>More info</a>}
       </div>

@@ -52,7 +52,7 @@ export function TripGrid({ today, onOpenDay }: { today: string; onOpenDay: (date
         {route.filter((stop) => stop.arrive).map((stop) => <li key={stop.id}><span className="band" style={bandOf(stop)} />{stop.name}</li>)}
         <li><span className="cell-plans"><span /></span>Plan</li>
         <li><span className="cell-meals"><span className="full" /></span>Meal picked</li>
-        <li><span className="cell-meals"><Icon name="warn" /></span>Kitchen not confirmed</li>
+        <li><span className="cell-meals"><Icon name="warn" /></span>Kitchen not confirmed safe</li>
         <li><span className="cell-meals"><span /></span>Meal to pick</li>
       </ul>
     </div>

@@ -6,7 +6,7 @@ import { glutenLabels } from '../../lib/gluten';
 import { useMe } from '../people/MeProvider';
 
 type Answer = GlutenLevel | 'none';
-const answers: Answer[] = ['kitchen', 'food', 'none'];
+const answers: Answer[] = ['kitchen', 'food', 'unsafe', 'none'];
 
 interface GlutenFormProps {
   /** The restaurant or destination. */

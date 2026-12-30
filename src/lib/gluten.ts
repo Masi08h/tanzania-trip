@@ -4,6 +4,7 @@ import { stopOn, type DayEvent } from './itinerary';
 export const glutenLabels: Record<GlutenLevel | 'none', string> = {
   kitchen: 'Kitchen confirmed: separate fryer and prep',
   food: 'Gluten-free food, kitchen not confirmed',
+  unsafe: 'Not safe: shared fryer or prep',
   none: 'Not checked for gluten',
 };
 
@@ -11,7 +12,7 @@ export const levelOf = (place?: Pick<Idea | Stop, 'gluten'>) => place?.gluten?.l
 
 /**
  * What "Gluten-free only" shows. Only confirmed kitchens count. Places with gluten-free food but an
- * unknown kitchen are kept apart, and places nobody has checked are left out.
+ * unknown kitchen are kept apart, and places that are unsafe or unchecked are left out.
  */
 export function glutenFree<T extends Pick<Idea, 'gluten'>>(places: T[]) {
   const at = (level: GlutenLevel) => places.filter((place) => levelOf(place) === level);

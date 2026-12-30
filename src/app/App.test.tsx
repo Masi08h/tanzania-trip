@@ -367,3 +367,16 @@ test('Now shows directions to what is next, and only what comes after it below',
   expect(screen.queryByText('Swim')).toBeNull();
   expect(screen.getByText('Stargazing')).toBeTruthy();
 });
+
+test('a place reported unsafe says so, and the gluten filter leaves it out', async () => {
+  const { user, store } = open();
+  await user.click(button('Suggest a place'));
+  await sayWho(user, 'Ana');
+  await user.click(button('See suggestions for Arusha'));
+  expect(screen.getByText('Not safe: shared fryer or prep')).toBeTruthy();
+  await user.click(button("Add George's Tavern"));
+  expect(store.get().ideas[0].gluten).toMatchObject({ level: 'unsafe', note: expect.stringContaining('flour') });
+  await user.click(within(screen.getByRole('dialog')).getByRole('checkbox', { name: 'Gluten-free only' }));
+  expect(within(screen.getByRole('dialog')).queryByText("George's Tavern")).toBeNull();
+  expect(within(screen.getByRole('dialog')).getByText('Five Chutneys')).toBeTruthy();
+});

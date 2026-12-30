@@ -2,8 +2,9 @@
  * How safe a kitchen is for someone who gets sick from a shared fryer.
  * 'kitchen' means they told one of us they use a separate fryer and prep area.
  * 'food' means they have gluten-free food, but nobody has asked about the kitchen.
+ * 'unsafe' means the fryer or prep area is shared, or someone reported that.
  */
-export type GlutenLevel = 'kitchen' | 'food';
+export type GlutenLevel = 'kitchen' | 'food' | 'unsafe';
 
 export interface GlutenCheck {
   level: GlutenLevel;
@@ -11,6 +12,8 @@ export interface GlutenCheck {
   by: string;
   /** When it was checked. */
   date: string;
+  /** What a source said, in a sentence. */
+  note?: string;
 }
 
 /**

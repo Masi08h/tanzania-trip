@@ -36,7 +36,7 @@ Pushing to `main` tests the app and publishes it to GitHub Pages. Turn that on o
 - **How stops, plans and meals move together** when dates change is in `src/lib/moveRoute.ts`.
 - **What you can do with one idea** (details, add it to a day, mark it as visited) is in `src/features/ideas/IdeaSheet.tsx`, which any page can open.
 - **How "Plan our days" decides** is in `src/lib/planDays.ts`, with a test for each rule.
-- **Gluten checks:** `src/lib/gluten.ts` has the levels. Research can only ever set `food`. `kitchen` needs someone to ask about the fryer and prep area.
+- **Gluten checks:** `src/lib/gluten.ts` has the levels. Research can only ever set `food` or `unsafe`. `kitchen` needs someone to ask about the fryer and prep area.
 - **Now** only shows from the day before the trip until it ends (`isShown` in `src/app/tabs.ts`).
 - **Change who can see or edit what:** edit the rules in `supabase/schema.sql`, run `npm test`, then run the file in Supabase.
 

@@ -82,6 +82,7 @@
 .gluten { display: inline-flex; align-items: flex-start; gap: 6px; color: var(--muted); font-size: .875rem; font-weight: 400; }
 .gluten svg { flex: none; margin-top: 1px; }
 .gluten.kitchen { color: #1d5a2e; font-weight: 600; }
+.gluten.unsafe { color: #a01212; font-weight: 600; }
 .gluten.food { color: #7c3000; font-weight: 600; }
 .meal-option { display: flex; flex-direction: column; gap: 2px; }
 .btn.on .gluten { color: inherit; }

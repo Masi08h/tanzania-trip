@@ -45,6 +45,7 @@ export function IdeaDetails({ idea, stop, been, onVote, onGluten, onPlan, onTogg
         <div className="section">
           <div>
             <GlutenLabel place={idea} />
+            {idea.gluten?.note && <p>{idea.gluten.note}</p>}
             {idea.gluten && <p className="sub">{idea.gluten.by ? `${nameOf(trip, idea.gluten.by) || 'Someone'} checked on ${shortDate(idea.gluten.date)}` : `From research on ${shortDate(idea.gluten.date)}`}</p>}
           </div>
           <button className="btn" aria-label="Update the gluten check" onClick={onGluten}>Update</button>

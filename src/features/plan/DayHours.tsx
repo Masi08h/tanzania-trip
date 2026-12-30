@@ -4,7 +4,7 @@ import { More } from '../../components/More';
 import { itemsOn } from '../../lib/calendarFile';
 import { inLanes, minutesOf } from '../../lib/calendarGrid';
 import { addDays, mediumDate } from '../../lib/dates';
-import { isUnconfirmed } from '../../lib/gluten';
+import { isUnconfirmed, mealLevel } from '../../lib/gluten';
 import { eventsOn, stopOn } from '../../lib/itinerary';
 import { useTrip } from '../../state/TripContext';
 import { AddToCalendar } from './AddToCalendar';
@@ -69,7 +69,7 @@ export function DayHours({ date, actions, onChangeDay, onBack }: DayHoursProps) 
             onClick={() => actions.openEvent(date, event)}
           >
             {event.label ?? event.time} <span>{event.title}</span>
-            {isUnconfirmed(trip, event, date) && <span className="block-warning"><Icon name="warn" />Kitchen not confirmed</span>}
+            {isUnconfirmed(trip, event, date) && <span className="block-warning"><Icon name="warn" />{event.meal && mealLevel(trip, event.meal, stopOn(trip, date)) === 'unsafe' ? 'Shared fryer or prep' : 'Kitchen not confirmed'}</span>}
           </button>
         ))}
       </div>
