@@ -78,11 +78,17 @@ test('finds the place from the phone, and says so when it is far from all of the
 test('a family fills in a dinner together: suggest, vote, settled', async () => {
   const { user, store } = open('calendar');
   await anaAndBen(store);
-  await user.click(screen.getAllByRole('button', { name: /Dinner.*Try / })[0]);
-  await user.click(button('Show 2 more'));
-  await user.click(button("Suggest Khan's Barbeque"));
+  await user.click(row(/^Fri 28 May.*Dinner\. Nothing planned/));
+  await user.click(button('Suggestions'));
+  await user.click(button("Choose Khan's Barbeque"));
+  // Choosing fills in the name and puts the list away, so the time can still be changed.
+  expect((screen.getByLabelText('What') as HTMLInputElement).value).toBe("Khan's Barbeque");
+  expect(button('Suggestions').getAttribute('aria-expanded')).toBe('false');
+  await user.click(button('Suggest'));
   await user.click(button('Ana'));
+  expect(screen.getByText("Khan's Barbeque suggested. Everyone votes on it.")).toBeTruthy();
   // Ana suggested it, so she's taken to love it. Ben still has to answer.
+  await user.click(row(/^Fri 28 May.*Khan's Barbeque/));
   expect(dialog().getByText('1 of 2 have answered.')).toBeTruthy();
   expect(dialog().getByRole('button', { name: 'Love it' }).getAttribute('aria-pressed')).toBe('true');
   const [place] = store.get().ideas;
@@ -101,9 +107,12 @@ test('another time is voted on before the place', async () => {
   await anaAndBen(store);
   await act(async () => { store.put('ideas', idea); store.put('slots', settled({ choice: undefined })); store.put('options', { id: 'd1:i1', slotId: 'd1', ideaId: 'i1', addedBy: 'b', at: 1 }); });
   await user.click(row(/19:00.*Dinner.*Vote/));
-  await user.click(button('Suggest another time'));
-  await type('Time', '18:00');
-  await user.click(button('Suggest this time'));
+  await user.click(button('Change'));
+  await userEvent.clear(screen.getByLabelText('Starts'));
+  await type('Starts', '18:00');
+  // It moves as a whole, so it still lasts as long.
+  expect((screen.getByLabelText('Ends') as HTMLInputElement).value).toBe('19:30');
+  await user.click(button('Save'));
   await user.click(button('Ana'));
   expect(dialog().getByText('First, when? Pick the time that suits you.')).toBeTruthy();
   expect(dialog().queryByRole('button', { name: 'Love it' })).toBeNull();
@@ -135,12 +144,12 @@ test('Home and the tab count the votes waiting, and open them one after another'
   expect(screen.queryByRole('button', { name: /^Next vote/ })).toBeNull();
 });
 
-test('typing your own idea suggests it, and Undo takes it back', async () => {
+test('typing your own idea adds it, and Undo takes it back', async () => {
   const { user, store } = open('calendar');
-  await user.click(screen.getAllByRole('button', { name: /Lunch.*Try / })[0]);
+  await user.click(row(/^Fri 28 May.*Lunch\. Nothing planned/));
   await user.click(dialog().getByRole('button', { name: 'Add' }));
-  expect(screen.getByRole('alert').textContent).toBe('Type a place first.');
-  await type('Or your own idea', 'Picnic');
+  expect(screen.getByRole('alert').textContent).toBe('Type a name, or choose a suggestion.');
+  await type('What', 'Picnic');
   await user.click(dialog().getByRole('button', { name: 'Add' }));
   await sayWho(user, 'Ana');
   expect(store.get().ideas).toMatchObject([{ name: 'Picnic', kind: 'food', stopId: 's1' }]);
@@ -155,7 +164,9 @@ test('tapping a blank spot adds something there: an idea to vote on, or somethin
   tapGrid('2027-05-29', 15);
   expect([screen.getByLabelText('Starts'), screen.getByLabelText('Ends')].map((box) => (box as HTMLInputElement).value)).toEqual(['15:00', '17:00']);
   expect((screen.getByLabelText('Day') as HTMLSelectElement).value).toBe('2027-05-29');
-  await user.click(button('Suggest Shanga workshop'));
+  await user.click(button('Suggestions'));
+  await user.click(button('Choose Shanga workshop'));
+  await user.click(button('Suggest'));
   await user.click(button('Ana'));
   expect(store.get().slots).toMatchObject([{ date: '2027-05-29', time: '15:00', length: 120, kind: 'activity' }]);
   expect(store.get().slots[0].choice).toBeUndefined();
@@ -163,26 +174,65 @@ test('tapping a blank spot adds something there: an idea to vote on, or somethin
 
   tapGrid('2027-05-30', 15);
   await user.click(screen.getByRole('checkbox', { name: /^Already decided/ }));
-  await type('Or your own idea', 'Flight');
+  await type('What', 'Flight');
   await user.click(dialog().getByRole('button', { name: 'Add' }));
   expect(store.get().slots[1]).toMatchObject({ title: 'Flight', time: '15:00', choice: { ideaId: '' } });
   expect(store.get().options).toHaveLength(1);
 });
 
-test('a blank spot at a mealtime offers food, and fills that meal if it is still open', async () => {
+test('suggestions put food first at a mealtime, and choosing some fills that meal', async () => {
   const { user, store } = open('calendar');
-  tapGrid('2027-05-29', 13.5);
-  expect(button('Food').getAttribute('aria-pressed')).toBe('true');
-  await user.click(button('Add The Blue Heron'));
+  tapGrid('2027-05-29', 11.5);
+  await user.click(button('Suggestions'));
+  const headings = () => dialog().getAllByRole('heading', { level: 3 }).map(({ textContent }) => textContent);
+  expect(headings()).toEqual(['Places to eat in Arusha', 'Things to do in Arusha']);
+  // A place opens for its details, and can be chosen from there.
+  await user.click(row(/^The Blue Heron/));
+  await user.click(button('Choose it'));
+  await user.click(dialog().getByRole('button', { name: 'Add' }));
   await sayWho(user, 'Ana');
-  expect(store.get().slots).toMatchObject([{ id: '2027-05-29:lunch', time: '13:30' }]);
+  expect(store.get().slots).toMatchObject([{ id: '2027-05-29:lunch', time: '11:30' }]);
+});
+
+test('somewhere with no research still gets suggestions, marked as general', async () => {
+  const { user, store } = open('calendar');
+  await act(async () => void store.put('stops', { ...store.get().stops[0], name: 'Mbeya' }));
+  tapGrid('2027-05-29', 15);
+  await user.click(button('Suggestions'));
+  expect(dialog().getByText('Nothing is researched for Mbeya yet. These work anywhere.')).toBeTruthy();
+  await user.click(button('Choose Watch the sunset'));
+  await user.click(dialog().getByRole('button', { name: 'Add' }));
+  await sayWho(user, 'Ana');
+  expect(store.get().ideas).toMatchObject([{ name: 'Watch the sunset', atStay: true }]);
+});
+
+test('Change swaps a plan for something else, and once others have voted it joins the vote', async () => {
+  const { user, store } = open('calendar');
+  await act(async () => { store.put('people', { id: 'a', name: 'Ana' }); store.put('ideas', idea); store.put('slots', settled()); });
+  localStorage.setItem('tanzania-trip/me', 'a');
+  const swapFor = async (name: string) => {
+    await user.click(button('Change'));
+    await user.click(button('Suggestions'));
+    await user.click(button(`Choose ${name}`));
+    await user.click(button('Save'));
+  };
+  await user.click(row(/^Fri 28 May.*Spice cafe/));
+  await swapFor('The Blue Heron');
+  await user.click(button('Ana'));
+  const names = () => store.get().options.map(({ ideaId }) => store.get().ideas.find(({ id }) => id === ideaId)!.name);
+  expect(names()).toEqual(['The Blue Heron']);
+  expect(dialog().getByRole('heading', { name: 'The Blue Heron' })).toBeTruthy();
+  await act(async () => void store.put('people', { id: 'b', name: 'Ben' }));
+  await swapFor("Khan's Barbeque");
+  expect(names()).toEqual(['The Blue Heron', "Khan's Barbeque"]);
+  expect(store.get().slots[0].choice).toBeUndefined();
 });
 
 test('takes a dinner off the calendar, and puts it back', async () => {
   const { user, store } = open('calendar');
   const dinners = () => screen.queryAllByRole('button', { name: /19:00.*Dinner/ }).length;
   const before = dinners();
-  await user.click(screen.getAllByRole('button', { name: /19:00.*Dinner/ })[0]);
+  await user.click(row(/^Fri 28 May.*Dinner/));
   await user.click(button('Take off the calendar'));
   expect(dinners()).toBe(before - 1);
   await user.click(button('Add'));
@@ -195,7 +245,7 @@ test('moves something and changes how long it lasts, without dragging', async ()
   const { user, store } = open('calendar');
   await act(async () => { store.put('ideas', idea); store.put('slots', settled()); });
   await user.click(row(/19:00 to 20:30.*Spice cafe/));
-  await user.click(button('Move or change length'));
+  await user.click(button('Change'));
   await userEvent.clear(screen.getByLabelText('Ends'));
   await type('Ends', '18:00');
   await user.click(button('Save'));
@@ -203,6 +253,7 @@ test('moves something and changes how long it lasts, without dragging', async ()
   await userEvent.clear(screen.getByLabelText('Ends'));
   await type('Ends', '21:00');
   await user.click(button('Save'));
+  await sayWho(user, 'Ana');
   expect(store.get().slots).toMatchObject([{ time: '19:00', length: 120 }]);
 });
 
@@ -227,7 +278,7 @@ test('Home plans a day, and one tap puts it all to the vote', async () => {
 test('Ideas says what a place is like, and suggests from there', async () => {
   const { user, store } = open('ideas');
   expect(screen.getByText(/below Mount Meru/)).toBeTruthy();
-  expect(screen.getByRole('link', { name: 'Ideas' }).getAttribute('aria-current')).toBe('true');
+  expect(screen.getByRole('link', { name: 'Back' }).getAttribute('href')).toBe('#calendar');
   await user.click(row(/^Lake Duluti canoeing/));
   expect(screen.getByRole('link', { name: 'More info' })).toBeTruthy();
   await user.click(button('Suggest it for a day'));
@@ -339,19 +390,19 @@ test('a kitchen only counts as confirmed once both things are ticked', async () 
 
 test('gluten shows while voting but never decides who wins', async () => {
   const { user, store } = open('calendar');
-  await user.click(screen.getAllByRole('button', { name: /Dinner.*Try / })[0]);
-  // Somewhere unsafe is never what the guide puts forward. It's there if you look for it.
-  expect(screen.queryByText('Not safe: shared fryer or prep')).toBeNull();
-  await user.click(button('Show 2 more'));
-  expect(screen.getByText('Not safe: shared fryer or prep')).toBeTruthy();
+  await user.click(row(/^Fri 28 May.*Dinner/));
+  await user.click(button('Suggestions'));
+  expect(dialog().getByText('Not safe: shared fryer or prep')).toBeTruthy();
   await user.click(screen.getByRole('checkbox', { name: 'Gluten-free only' }));
   expect(dialog().queryByText("George's Tavern")).toBeNull();
   expect(dialog().getByText('Five Chutneys')).toBeTruthy();
   await user.click(screen.getByRole('checkbox', { name: 'Gluten-free only' }));
-  await user.click(button("Add George's Tavern"));
+  await user.click(button("Choose George's Tavern"));
+  await user.click(dialog().getByRole('button', { name: 'Add' }));
   await sayWho(user, 'Ana');
   // Ana is the only one here, so her vote settles it. The warning stays.
   expect(store.get().slots[0].choice).toEqual({ ideaId: store.get().ideas[0].id });
+  await user.click(row(/George's Tavern/));
   expect(dialog().getByText('Not safe: shared fryer or prep')).toBeTruthy();
 });
 
@@ -378,6 +429,26 @@ test('the month warns about gluten, and opens a day hour by hour', async () => {
   await user.click(button('Cancel'));
   await user.click(button('Later'));
   expect(screen.getByRole('heading', { level: 2, name: /Sun 30 May/ })).toBeTruthy();
+});
+
+test('the menu holds the ideas, the route and a copy, and Today goes back to now', async () => {
+  vi.useFakeTimers({ now: new Date(2027, 5, 4, 15), toFake: ['Date'] });
+  const { user } = open('calendar/2027-05-28');
+  expect(screen.getByRole('heading', { name: '28 May to 3 June' })).toBeTruthy();
+  await user.click(button('More'));
+  expect(dialog().getAllByRole('link').map((link) => link.getAttribute('href'))).toEqual(['#ideas', '#trip']);
+  await user.click(button('Close'));
+  await user.click(button('Today'));
+  await act(async () => void window.dispatchEvent(new HashChangeEvent('hashchange')));
+  expect(screen.getByRole('heading', { name: '3 to 9 June' })).toBeTruthy();
+});
+
+test('during the trip the map says where our plans put us', async () => {
+  vi.useFakeTimers({ now: new Date(2027, 5, 4, 19, 30), toFake: ['Date'] });
+  const { store } = open('map');
+  expect(button('Planned today: Zanzibar')).toBeTruthy();
+  await act(async () => { store.put('ideas', { ...idea, stopId: 's3' }); store.put('slots', settled({ date: '2027-06-04' })); });
+  expect(button('Planned now: Spice cafe')).toBeTruthy();
 });
 
 test('removes the sample but keeps what we added or changed', async () => {

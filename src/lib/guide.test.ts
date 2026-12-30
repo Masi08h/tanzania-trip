@@ -3,7 +3,7 @@ import { sampleTrip } from '../data/sampleTrip';
 import { suggestions } from '../data/suggestions';
 import type { Idea, Trip } from '../data/types';
 import { applyChanges } from '../state/tripStore';
-import { dayToPlan, guide, placesFor, suggestDay, tipFor } from './guide';
+import { dayToPlan, guide, placesFor, suggestDay } from './guide';
 import { entriesOn } from './slots';
 
 const NOW = { date: '2027-01-10', time: '12:00' };
@@ -28,7 +28,7 @@ test('nowhere with a known gluten problem is put forward, but it can still be fo
 test('with no restaurants left, or none at all, it says to eat where we stay', () => {
   const serengeti = guide(trip, NOW).filter(({ stop }) => stop.name === 'Serengeti').flatMap(({ gaps }) => gaps).filter(({ entry }) => entry.kind === 'dinner');
   expect(serengeti.length).toBeGreaterThan(0);
-  expect(serengeti.map(({ picks }) => tipFor(picks[0]))).toEqual(serengeti.map(() => "Eat where we're staying?"));
+  expect(serengeti.map(({ picks }) => picks[0].name)).toEqual(serengeti.map(() => "Eat where we're staying"));
 });
 
 test('the day to plan skips meals where we stay', () => {
@@ -46,7 +46,6 @@ test('something to do starts when it usually does, and a price comes with it', (
   };
   expect(plan('Hot air balloon safari').entry).toMatchObject({ time: '05:00', phase: 'leading' });
   expect(plan('Naabi Hill viewpoint').entry.time).toBe('10:00');
-  expect(tipFor(plan('Hot air balloon safari').place)).toBe('Try Hot air balloon safari? About US$660 each, plus transfer.');
 });
 
 test('a place we voted for comes before the research', () => {

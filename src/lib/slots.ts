@@ -118,6 +118,12 @@ export function entryOf(trip: Trip, slot: Slot): Entry {
 export const entriesOn = (trip: Trip, date: string): Entry[] =>
   slotsOn(trip, date).map((slot) => entryOf(trip, slot)).sort((a, b) => (a.time || '99').localeCompare(b.time || '99') || a.id.localeCompare(b.id));
 
+/** A full day's usual "something to do" with nothing in it. The guide fills these in. The calendar leaves the space blank. */
+export const isBlank = ({ kind, phase, slot }: Entry) => kind === 'activity' && phase === 'empty' && !slot.title;
+
+/** Something fixed that nobody votes on, such as a flight. */
+export const isFixed = ({ choice }: Slot) => choice?.ideaId === '';
+
 /** Something we can go to: it's settled, or one place is ahead. */
 export const hasPlan = ({ phase }: Entry) => phase === 'settled' || phase === 'leading';
 
@@ -184,23 +190,63 @@ export function suggestTime(trip: Trip, slot: Slot, personId: string, time: stri
 export const reopen = (slot: Slot, at = Date.now()): Change[] => [put({ ...slot, choice: undefined, reopenedAt: at })];
 export const keepAnswers = (slot: Slot, personId: string, at = Date.now()): Change[] => [ballot(slot.id, personId, at)];
 
-/** True while nobody else has a say in a slot: we're alone, or it isn't settled and no one else has voted on it. */
+/** True while nobody else has a say in a slot: we're alone, or it isn't settled and no one else has suggested or voted on anything for it. */
 export function isFree(trip: Trip, slot: Slot, personId = '') {
-  if (trip.people.length < 2) return true;
+  if (trip.people.length < 2 || isFixed(slot)) return true;
   if (slot.choice || trip.times.some(({ slotId }) => slotId === slot.id)) return false;
   const isOther = (id: string) => id !== personId;
   return !trip.ballots.some((item) => item.slotId === slot.id && isOther(item.personId))
+    && !trip.options.some((option) => option.slotId === slot.id && isOther(option.addedBy))
     && !optionsOf(trip, slot.id).some(({ lovers, happy }) => [...lovers, ...happy].some(({ id }) => isOther(id)));
 }
 
+export interface PlanChange {
+  date: string;
+  time: string;
+  /** In minutes. Missing means it lasts as long as before. */
+  length?: number;
+  /** Something else to do then. */
+  idea?: Idea;
+  /** True to put the idea up against what's there, even if nobody else has voted yet. */
+  isRival?: boolean;
+  /** A new name for something fixed. */
+  title?: string;
+}
+
 /**
- * Moves something to another time or day. If others already have a say in it, another time goes up for the vote
+ * Changes something on the calendar. If others already have a say in it, a new time goes up for the vote instead of
+ * replacing the one we had, and a new place joins the others. `vote` says what everyone is now asked about.
+ */
+export function changeEntry(trip: Trip, { slot, time, length }: Entry, to: PlanChange, personId: string, at = Date.now()): { changes: Change[]; vote?: 'time' | 'place' } {
+  const isFreeNow = isFree(trip, slot, personId);
+  const asksTime = !isFreeNow && time !== '' && to.time !== '' && to.time !== time;
+  const changed: Slot = {
+    ...slot,
+    date: to.date,
+    time: asksTime ? time : to.time,
+    title: to.title ?? slot.title,
+    ...(to.length !== undefined && to.length !== length && { length: to.length }),
+    ...(to.idea && { choice: undefined }),
+  };
+  const replaced = to.idea && isFreeNow && !to.isRival ? trip.options.filter((option) => option.slotId === slot.id && option.ideaId !== to.idea!.id) : [];
+  return {
+    changes: [
+      ...replaced.map(({ id }): Change => ({ collection: 'options', id, item: null })),
+      ...(to.idea ? suggestPlace(trip, changed, to.idea, personId, at) : [put(changed)]),
+      ...(asksTime ? suggestTime(trip, changed, personId, to.time, at) : []),
+    ],
+    vote: asksTime ? 'time' : to.idea && trip.people.length > 1 ? 'place' : undefined,
+  };
+}
+
+/**
+ * Drags something to another time or day. If others already have a say in it, another time goes up for the vote
  * instead. A vote is only ever about the time, so then it can't change day: that gives undefined.
  */
-export function moveEntry(trip: Trip, { slot, time }: Entry, to: { date: string; time: string }, personId: string, at = Date.now()): { changes: Change[]; isVote: boolean } | undefined {
-  if (isFree(trip, slot, personId)) return { changes: [put({ ...slot, date: to.date, time: to.time })], isVote: false };
-  if (to.date !== slot.date) return undefined;
-  return { changes: suggestTime(trip, { ...slot, time }, personId, to.time, at), isVote: true };
+export function moveEntry(trip: Trip, entry: Entry, { date, time }: { date: string; time: string }, personId: string, at = Date.now()): { changes: Change[]; isVote: boolean } | undefined {
+  if (date !== entry.date && !isFree(trip, entry.slot, personId)) return undefined;
+  const { changes, vote } = changeEntry(trip, entry, { date, time }, personId, at);
+  return { changes, isVote: vote === 'time' };
 }
 
 /** When something ends. */

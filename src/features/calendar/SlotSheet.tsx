@@ -1,35 +1,30 @@
-import { useState } from 'react';
 import { Dialog } from '../../components/Dialog';
-import { More } from '../../components/More';
 import { localNow, onDay } from '../../lib/dates';
 import { checkedPlace } from '../../lib/gluten';
 import { choiceOf, choose, voteSummary } from '../../lib/ideas';
-import { keepAnswers, needsMe, optionsOf, pickTime, removeSlot, timesOf, turnout, type Entry } from '../../lib/slots';
-import { useToast } from '../../state/ToastContext';
+import { keepAnswers, needsMe, optionsOf, pickTime, timesOf, turnout, type Entry } from '../../lib/slots';
 import { useTrip, useTripStore } from '../../state/TripContext';
 import { GlutenLabel } from '../gluten/GlutenLabel';
 import { Answers } from '../ideas/Answers';
 import { Faces } from '../people/Faces';
 import { useMe } from '../people/MeProvider';
 import { NextVote } from './NextVote';
-import { SuggestPlace } from './SuggestPlace';
-import { TimeForm } from './TimeForm';
 
 interface SlotSheetProps {
   entry: Entry;
   onOpenEntry: (entry: Entry) => void;
   onOpenIdea: (ideaId: string) => void;
-  onEdit: () => void;
+  onChange: () => void;
+  /** Puts something else up against what's there. */
+  onRival: () => void;
   onClose: () => void;
 }
 
 /** A slot the family is still deciding: first its time, if anyone questioned it, then what fills it. */
-export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: SlotSheetProps) {
+export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onChange, onRival, onClose }: SlotSheetProps) {
   const trip = useTrip();
   const store = useTripStore();
-  const toast = useToast();
   const { me, asMe } = useMe();
-  const [adding, setAdding] = useState<'place' | 'time' | null>(null);
 
   const { slot, label, phase } = entry;
   const times = timesOf(trip, slot.id);
@@ -37,20 +32,6 @@ export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: S
   const { answered, of } = turnout(trip, slot);
   const isMyTurn = needsMe(trip, entry, me?.id);
   const hasAnsweredAll = options.length > 0 && options.every((idea) => choiceOf(trip, idea.id, me?.id));
-
-  if (adding === 'time') return <TimeForm entry={entry} onClose={() => setAdding(null)} />;
-  const more = (
-    <More label="More">
-      <div className="choices roomy">
-        <button className="btn" onClick={() => setAdding('time')}>Suggest another time</button>
-        <button className="btn" onClick={onEdit}>Move or change length</button>
-        <button className="btn" onClick={() => { toast(`${label} taken off`, store.change(removeSlot(trip, slot))); onClose(); }}>Take off the calendar</button>
-      </div>
-    </More>
-  );
-  // With nothing suggested yet, go straight to the ideas.
-  if (phase === 'empty') return <SuggestPlace entry={entry} closeLabel="Close" onClose={onClose} onDone={() => {}}>{more}</SuggestPlace>;
-  if (adding === 'place') return <SuggestPlace entry={entry} closeLabel="Back" onClose={() => setAdding(null)} onDone={() => setAdding(null)} />;
 
   return (
     <Dialog title={`${label}, ${onDay(slot.date, localNow().date)}`} onClose={onClose}>
@@ -73,7 +54,7 @@ export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: S
       ) : (
         <>
           <p className="sub">{entry.time ? `At ${entry.time}` : 'Any time'}</p>
-          {phase === 'voting' && answered === of && <p>Nobody wants these. Try suggesting something else.</p>}
+          {phase === 'voting' && answered === of && <p>Nobody wants these. Suggest something else.</p>}
           <ol className="options">
             {options.map((idea, index) => (
               <li key={idea.id}>
@@ -91,12 +72,14 @@ export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: S
           {isMyTurn && hasAnsweredAll && (
             <button className="btn primary" onClick={() => asMe((person) => store.change(keepAnswers(slot, person.id)))}>These are my answers</button>
           )}
-          <button className="btn" onClick={() => setAdding('place')}>Suggest another place</button>
         </>
       )}
       {of > 0 && <p className="sub" role="status">{answered} of {of} {of === 1 ? 'has' : 'have'} {phase === 'time' ? 'picked' : 'answered'}.</p>}
+      <div className="tools">
+        <button className="btn" onClick={onChange}>Change</button>
+        {phase !== 'time' && <button className="btn" onClick={onRival}>Suggest another</button>}
+      </div>
       <NextVote slotId={slot.id} onOpen={onOpenEntry} />
-      {more}
       <button className="btn quiet" onClick={onClose}>Close</button>
     </Dialog>
   );

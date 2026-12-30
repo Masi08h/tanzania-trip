@@ -5,7 +5,6 @@ import { photoForPlace, photos } from '../../data/photos';
 import type { SlotKind } from '../../data/types';
 import { addedIdeas, isSaved, placesFor, type Place } from '../../lib/guide';
 import { useTrip } from '../../state/TripContext';
-import { CalendarTabs } from '../calendar/CalendarTabs';
 import { FilteredFood } from '../gluten/GlutenFilter';
 import { AddToDayForm } from '../ideas/AddToDayForm';
 import { IdeaSheet } from '../ideas/IdeaSheet';
@@ -36,8 +35,7 @@ export function IdeasPage() {
 
   return (
     <>
-      <Screen title={stop?.name ?? 'Ideas'} page={stop && 'Ideas'} titleHref={stop && '#where/ideas'} photo={photoForPlace(stop?.name) ?? photos.sunrise}>
-        <CalendarTabs view="ideas" />
+      <Screen back="#calendar" title={stop?.name ?? 'Ideas'} page={stop && 'Ideas'} titleHref={stop && '#where/ideas'} photo={photoForPlace(stop?.name) ?? photos.sunrise}>
         {!stop && (
           <Card title="No places yet">
             <p>Add where you're staying, and ideas for what to do there show up here.</p>

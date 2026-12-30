@@ -1,19 +1,18 @@
-import { useRef, useState, type CSSProperties, type MouseEvent, type TouchEvent } from 'react';
-import { Icon } from '../../components/Icon';
-import { hoursFor, inLanes } from '../../lib/calendarGrid';
+import { useLayoutEffect, useRef, type CSSProperties, type MouseEvent, type TouchEvent } from 'react';
+import { inLanes } from '../../lib/calendarGrid';
 import { dayName, minutesOf, onDay, timeOf, weekdayName } from '../../lib/dates';
 import { stopOn } from '../../lib/itinerary';
-import { endOf, entriesOn, moveEntry, resize, startOf, usualLength, type Entry } from '../../lib/slots';
+import { endOf, entriesOn, isBlank, moveEntry, resize, usualLength, type Entry } from '../../lib/slots';
 import { useToast } from '../../state/ToastContext';
 import { useTrip, useTripStore } from '../../state/TripContext';
-import { useGuide } from '../guide/useGuide';
 import { useMe } from '../people/MeProvider';
 import { TimeBlock } from './TimeBlock';
 import type { Calendar } from './useCalendar';
 import { useGridDrag, type Dragged } from './useGridDrag';
 
-/** The hours always shown. Anything earlier or later stretches them. */
-const USUAL = { from: 7, to: 22 };
+const HOURS = Array.from({ length: 24 }, (_, hour) => hour);
+/** The first hour in view when the calendar opens, unless something starts earlier. */
+const MORNING = 7;
 /** Tapping a blank spot starts on the half hour. */
 const TAP_STEP = 30;
 /** How far a finger has to move sideways to change days, in pixels. */
@@ -27,8 +26,8 @@ interface TimeGridProps {
   onSwipe: (days: number) => void;
 }
 
-const position = (time: string, length: number, firstHour: number) =>
-  ({ '--start': minutesOf(time) / 60 - firstHour, '--length': length / 60 }) as CSSProperties;
+const position = (time: string, length: number) =>
+  ({ '--start': minutesOf(time) / 60, '--length': length / 60 }) as CSSProperties;
 
 /** Days side by side, hour by hour. Tap a blank spot to add something there, or drag things to move them. */
 export function TimeGrid({ days, now, calendar, onSwipe }: TimeGridProps) {
@@ -36,22 +35,22 @@ export function TimeGrid({ days, now, calendar, onSwipe }: TimeGridProps) {
   const store = useTripStore();
   const toast = useToast();
   const { asMe } = useMe();
-  const picks = new Map(useGuide().flatMap(({ gaps }) => gaps).map(({ entry, picks: [first] }) => [entry.id, first]));
-  const [isWholeDay, setIsWholeDay] = useState(false);
   const columns = useRef<HTMLDivElement>(null);
   const touch = useRef<{ x: number; y: number }>(null);
 
-  // An open slot shows when the guide's idea for it would start.
-  const byDay = days.map((date) => entriesOn(trip, date).map((entry) => {
-    const pick = picks.get(entry.id);
-    return pick ? { ...entry, time: startOf(entry.slot, pick) } : entry;
-  }));
+  const byDay = days.map((date) => entriesOn(trip, date).filter((entry) => !isBlank(entry)));
   const timed = byDay.map((entries) => entries.filter(({ time }) => time));
   const anyTime = byDay.map((entries) => entries.filter(({ time }) => !time));
-  const { from, to } = hoursFor(timed.flat(), isWholeDay ? { from: 0, to: 24 } : USUAL);
-  const hours = Array.from({ length: to - from }, (_, index) => from + index);
 
-  const { dragged, start, isBusy } = useGridDrag({ columns, days, firstHour: from, onDrop: drop });
+  const { dragged, start, isBusy } = useGridDrag({ columns, days, onDrop: drop });
+
+  // Opens on the morning, or on now. After that it stays wherever people scroll, whichever days they look at.
+  useLayoutEffect(() => {
+    const box = columns.current!;
+    const scroller = box.closest('.scroll');
+    const hour = days.includes(now.date) ? minutesOf(now.time) / 60 - 1 : Math.min(MORNING, ...timed.flat().map(({ time }) => minutesOf(time) / 60));
+    if (scroller) scroller.scrollTop = (Math.max(0, hour) / HOURS.length) * box.offsetHeight;
+  }, []);
 
   function drop(entry: Entry, target: Dragged) {
     asMe((person) => {
@@ -66,8 +65,8 @@ export function TimeGrid({ days, now, calendar, onSwipe }: TimeGridProps) {
   function tapBlank(event: MouseEvent<HTMLDivElement>, date: string) {
     if (event.target !== event.currentTarget || isBusy()) return;
     const { top, height } = event.currentTarget.getBoundingClientRect();
-    const hour = height / hours.length || 48;
-    const minutes = from * 60 + Math.floor(((event.clientY - top) / hour) * 60 / TAP_STEP) * TAP_STEP;
+    const hour = height / HOURS.length || 48;
+    const minutes = Math.floor(((event.clientY - top) / hour) * 60 / TAP_STEP) * TAP_STEP;
     calendar.addOn(date, timeOf(Math.max(0, Math.min(minutes, 24 * 60 - TAP_STEP))));
   }
 
@@ -95,18 +94,14 @@ export function TimeGrid({ days, now, calendar, onSwipe }: TimeGridProps) {
             <div key={date} className={`grid-day ${date === now.date ? 'today' : ''}`}>
               <h3><span className="only-read">{dayName(date, now.date)}</span><span aria-hidden="true">{weekdayName(date)}</span><span className="cell-date" aria-hidden="true">{Number(date.slice(8))}</span></h3>
               <span className="sub">{isNewPlace && there.name}</span>
-              {anyTime[index].map((entry) => <TimeBlock key={entry.id} entry={entry} pick={picks.get(entry.id)} onOpen={() => calendar.openEntry(entry)} />)}
+              {anyTime[index].map((entry) => <TimeBlock key={entry.id} entry={entry} onOpen={() => calendar.openEntry(entry)} />)}
             </div>
           );
         })}
       </div>
-      <div className="grid-tools">
-        <button className="btn quiet" aria-expanded={isWholeDay} onClick={() => setIsWholeDay(!isWholeDay)}>{isWholeDay ? 'Usual hours' : 'All 24 hours'}</button>
-        <button className="btn quiet" onClick={() => calendar.addOn(days.includes(now.date) ? now.date : days[0])}><Icon name="add" />Add</button>
-      </div>
       <div className="grid-body">
-        <div className="grid-hours" aria-hidden="true">{hours.map((hour) => <span key={hour} className="time">{timeOf(hour * 60)}</span>)}</div>
-        <div ref={columns} className="grid-columns" data-hours={hours.length} style={{ '--hours': hours.length } as CSSProperties}>
+        <div className="grid-hours" aria-hidden="true">{HOURS.map((hour) => <span key={hour} className="time">{timeOf(hour * 60)}</span>)}</div>
+        <div ref={columns} className="grid-columns" data-hours={HOURS.length}>
           {days.map((date, index) => (
             <div key={date} className="grid-column" data-testid={date} onClick={(event) => tapBlank(event, date)}>
               {inLanes(timed[index]).map(({ event: entry, lane, lanes }) => {
@@ -115,22 +110,20 @@ export function TimeGrid({ days, now, calendar, onSwipe }: TimeGridProps) {
                   <TimeBlock
                     key={entry.id}
                     entry={entry}
-                    pick={picks.get(entry.id)}
                     isMoving={isMoving}
-                    style={{ ...position(entry.time, isMoving && dragged.mode === 'resize' ? dragged.length : entry.length, from), '--lane': lane, '--lanes': lanes } as CSSProperties}
+                    style={{ ...position(entry.time, isMoving && dragged.mode === 'resize' ? dragged.length : entry.length), '--lane': lane, '--lanes': lanes } as CSSProperties}
                     onOpen={() => { if (!isBusy()) calendar.openEntry(entry); }}
                     onDrag={(event, mode) => start(event, entry, mode)}
                   />
                 );
               })}
-              {adding?.date === date && adding.time && <span className="block new" style={position(adding.time, usualLength('activity'), from)} />}
-              {dragged?.mode === 'move' && dragged.date === date && <span className="block landing" style={position(dragged.time, dragged.length, from)}><b>{dragged.time}</b></span>}
-              {date === now.date && minutesOf(now.time) >= from * 60 && <span className="now-line" style={position(now.time, 0, from)} />}
+              {adding?.date === date && adding.time && <span className="block new" style={position(adding.time, usualLength('activity'))} />}
+              {dragged?.mode === 'move' && dragged.date === date && <span className="block landing" style={position(dragged.time, dragged.length)}><b>{dragged.time}</b></span>}
+              {date === now.date && <span className="now-line" style={position(now.time, 0)} />}
             </div>
           ))}
         </div>
       </div>
-      <p className="sub">Tap a blank spot to add something. Hold and drag to move it.</p>
     </div>
   );
 }

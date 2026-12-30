@@ -1,4 +1,4 @@
-import type { PartOfDay, Suggestion } from '../data/suggestions';
+import { generalIdeas, type PartOfDay, type Suggestion } from '../data/suggestions';
 import type { Idea, IdeaKind, Slot, Stop, Trip } from '../data/types';
 import type { Change } from '../state/tripStore';
 import { minutesOf, shortDate } from './dates';
@@ -25,6 +25,10 @@ export interface GuideDay {
 
 const keyOf = ({ name }: Place) => name.toLowerCase();
 const partOf = (time: string): PartOfDay => (minutesOf(time) < 11 * 60 ? 'morning' : minutesOf(time) < 16 * 60 ? 'afternoon' : 'evening');
+/** When most of us are looking for food rather than something to do. */
+const isMealTime = (time: string) => { const at = minutesOf(time); return (at >= 11.5 * 60 && at < 14 * 60) || (at >= 18 * 60 && at < 21 * 60); };
+/** What to offer for a slot, likeliest first. A meal only wants food. */
+export const kindsFor = ({ kind, time }: Pick<Slot, 'kind' | 'time'>): IdeaKind[] => (kind !== 'activity' ? ['food'] : time && isMealTime(time) ? ['food', 'todo'] : ['todo', 'food']);
 export const kindFor = ({ kind }: Pick<Slot, 'kind'>): IdeaKind => (kind === 'activity' ? 'todo' : 'food');
 
 /** The parts of the day a place suits, or undefined for any time. */
@@ -48,6 +52,10 @@ export function placesFor(trip: Trip, stop: Stop, { kind, time }: Pick<Slot, 'ki
 /** Eating where we're staying, which is always an option. */
 export const stayIdea = ({ ideas }: Trip, { id }: Stop): Idea =>
   ideas.find((idea) => idea.id === `${id}:stay`) ?? { id: `${id}:stay`, stopId: id, kind: 'food', name: "Eat where we're staying", note: '', price: '', link: '', addedBy: '', atStay: true };
+
+/** Things to do that work anywhere, for destinations nobody has researched. They start from where we're staying, so they need no spot of their own. */
+export const generalIdeasAt = (stopId: string): Idea[] =>
+  generalIdeas.map(({ name, note }) => ({ id: `${stopId}:${name.toLowerCase().replaceAll(' ', '-')}`, stopId, kind: 'todo', name, note, price: '', link: '', addedBy: '', atStay: true }));
 
 /** Where each of our places is on the calendar, such as 'On the calendar, 4 June' or 'Being voted on, 4 June'. */
 export function addedIdeas({ options, slots }: Trip): Map<string, string> {
@@ -82,9 +90,6 @@ export function guide(trip: Trip, now: { date: string; time: string }): GuideDay
 }
 
 export const isStay = (place?: Place) => place !== undefined && isSaved(place) && place.atStay === true;
-
-/** 'Try Lukmaan Restaurant?', with the price if we know it. */
-export const tipFor = (place: Place) => (isStay(place) ? `${place.name}?` : [`Try ${place.name}?`, place.price].filter(Boolean).join(' '));
 
 /** The first day worth planning from a date on. Meals where we're staying don't need a plan, so they're left out. */
 export function dayToPlan(days: GuideDay[], from: string): GuideDay | undefined {

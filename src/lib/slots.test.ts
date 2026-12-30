@@ -3,7 +3,7 @@ import { sampleTrip } from '../data/sampleTrip';
 import type { Idea, Trip } from '../data/types';
 import { applyChanges, type Change } from '../state/tripStore';
 import { choose, type Choice } from './ideas';
-import { endOf, entriesOn, keepAnswers, moveEntry, needsMe, optionsOf, pickTime, removeSlot, reopen, suggestPlace, suggestTime, timesOf, turnout, upkeep, votesWaiting } from './slots';
+import { changeEntry, endOf, entriesOn, entryOf, keepAnswers, moveEntry, needsMe, optionsOf, pickTime, removeSlot, reopen, suggestPlace, suggestTime, timesOf, turnout, upkeep, votesWaiting } from './slots';
 
 const DAY = '2027-06-04';
 const LONG_BEFORE = '2027-01-10';
@@ -155,4 +155,26 @@ test('meals and activities have a usual length, and nothing runs past midnight',
   const [activity, lunch] = entriesOn(start, DAY);
   expect([activity.length, lunch.length]).toEqual([120, 90]);
   expect([endOf(lunch), endOf({ time: '23:00', length: 120 })]).toEqual(['14:00', '24:00']);
+});
+
+test('a change replaces the plan while it is only mine, and never what others voted for', () => {
+  const idea = (name: string) => ({ id: name, stopId: 's3', kind: 'food' as const, name, note: '', price: '', link: '', addedBy: 'a' });
+  const names = (trip: Trip, slotId: string) => optionsOf(trip, slotId).map(({ name }) => name).sort();
+  const to = { date: DAY, time: '20:00', idea: idea('Cafe') };
+
+  const mine = family().suggest('a', 'Grill');
+  const swapped = changeEntry(mine.trip, mine.dinner(), to, 'a', mine.now());
+  expect(swapped.vote).toBe('place');
+  expect(names(mine.do(swapped.changes).trip, mine.dinner().id)).toEqual(['Cafe']);
+
+  const ours = family().suggest('a', 'Grill').answer('b', 'Grill', 'ok');
+  const asked = changeEntry(ours.trip, ours.dinner(), to, 'a', ours.now());
+  expect(asked.vote).toBe('time');
+  ours.do(asked.changes);
+  expect(names(ours.trip, ours.dinner().id)).toEqual(['Cafe', 'Grill']);
+  expect(ours.dinner().slot.time).toBe('19:00');
+
+  // A flight has no votes to protect, so it just moves.
+  const flight = entryOf(start, { id: 'f', date: DAY, time: '15:00', kind: 'activity', title: 'Flight', choice: { ideaId: '' } });
+  expect(changeEntry(ours.trip, flight, { date: DAY, time: '16:00', title: 'Fly home' }, 'a')).toMatchObject({ vote: undefined, changes: [{ item: { time: '16:00', title: 'Fly home' } }] });
 });

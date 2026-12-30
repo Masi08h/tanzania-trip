@@ -25,7 +25,6 @@ interface GridDragOptions {
   /** The element whose children are the day columns. */
   columns: RefObject<HTMLElement | null>;
   days: string[];
-  firstHour: number;
   onDrop: (entry: Entry, to: Dragged) => void;
 }
 
@@ -33,7 +32,7 @@ const snap = (minutes: number) => Math.round(minutes / STEP) * STEP;
 const clamp = (value: number, low: number, high: number) => Math.max(low, Math.min(high, value));
 
 /** Dragging things around the time grid: straight away with a mouse, after a short hold with a finger. */
-export function useGridDrag({ columns, days, firstHour, onDrop }: GridDragOptions) {
+export function useGridDrag({ columns, days, onDrop }: GridDragOptions) {
   const [dragged, setDragged] = useState<Dragged | null>(null);
   const isDragging = useRef(false);
   /** Stops the click that follows a drag from opening the thing that was dropped. */
@@ -57,7 +56,7 @@ export function useGridDrag({ columns, days, firstHour, onDrop }: GridDragOption
     const at = (x: number, y: number) => {
       const area = box.getBoundingClientRect();
       const hour = (box.firstElementChild as HTMLElement).getBoundingClientRect().height / Number(box.dataset.hours);
-      return { minutes: firstHour * 60 + ((y - area.top) / hour) * 60, day: clamp(Math.floor(((x - area.left) / area.width) * days.length), 0, days.length - 1) };
+      return { minutes: ((y - area.top) / hour) * 60, day: clamp(Math.floor(((x - area.left) / area.width) * days.length), 0, days.length - 1) };
     };
     /** Where on the thing it was picked up, so it doesn't jump. */
     const grip = at(clientX, clientY).minutes - (mode === 'move' ? startsAt : startsAt + entry.length);

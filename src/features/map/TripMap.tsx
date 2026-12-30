@@ -1,6 +1,6 @@
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { positionOf } from '../../data/places';
 import outline from '../../data/outlineMap.json';
 import towns from '../../data/towns.json';
@@ -59,6 +59,8 @@ interface TripMapProps {
   onTap: (lat: number, lng: number) => void;
   /** True while the next tap chooses a spot for something. */
   picking: boolean;
+  /** Where our plans say we are now. */
+  expected?: [lat: number, lng: number];
   /** Marks where someone just tapped. */
   spot?: [lat: number, lng: number] | null;
   /** One place, several that are too close together to tell apart, or none to close what's open. */
@@ -66,14 +68,18 @@ interface TripMapProps {
 }
 
 /** The route and everyone's pins. Without signal it falls back to a plain map kept in the app (Natural Earth, public domain). */
-export function TripMap({ stops, places, selected, everyone, people, focus, onTap, picking, spot, onOpen }: TripMapProps) {
+export function TripMap({ stops, places, selected, everyone, people, focus, onTap, picking, spot, expected, onOpen }: TripMapProps) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map>(null);
   const hasStreets = useRef(false);
+  /** True while there's no internet and these streets were never saved. */
+  const [isPlain, setIsPlain] = useState(false);
   const townLayer = useRef<L.LayerGroup>(null);
   const routeLayer = useRef<L.LayerGroup>(null);
   const peopleLayer = useRef<L.LayerGroup>(null);
   const ideaLayer = useRef<L.LayerGroup>(null);
+  /** True until the map has settled on the first thing to look at. */
+  const isOpening = useRef(true);
   /** What to look at when a hidden map is first shown. */
   const whenShown = useRef<(() => void) | null>(null);
   const latestTap = useRef(onTap);
@@ -104,7 +110,7 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
       interactive: false,
       style: (shape) => ({ className: `outline ${shape?.properties.kind}`, renderer: outlineRenderer }),
     }).addTo(view);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    const streets = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19,
       crossOrigin: true,
       // Load streets while the map is still moving, not after letting go.
@@ -112,7 +118,19 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
       updateInterval: 60,
       keepBuffer: 6,
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-    }).once('tileload', () => { hasStreets.current = true; }).addTo(view);
+    });
+    let loaded = 0;
+    let failed = 0;
+    streets.on('loading', () => { loaded = 0; failed = 0; });
+    streets.on('tileload', () => { loaded++; hasStreets.current = true; });
+    streets.on('tileerror', () => { failed++; });
+    streets.on('load', () => {
+      const hasNone = failed > 0 && loaded === 0;
+      setIsPlain(hasNone);
+      // Up close the plain map has nothing on it, so step back to where its towns and roads show.
+      if (hasNone && !hasStreets.current && view.getZoom() > OUTLINE_CLOSE_UP) view.setZoom(OUTLINE_CLOSE_UP);
+    });
+    streets.addTo(view);
     townLayer.current = L.layerGroup().addTo(view);
     routeLayer.current = L.layerGroup().addTo(view);
     ideaLayer.current = L.layerGroup().addTo(view);
@@ -228,15 +246,26 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
     if (!focus) return;
     const view = map.current!;
     const zoom = focus.how === 'area' ? AREA : hasStreets.current ? CLOSE_UP : OUTLINE_CLOSE_UP;
-    const { x } = view.getSize();
-    // A hidden map can't fly, so it's already there when it's shown.
-    if (!x) return void (whenShown.current = () => (focus.how === 'area' && focus.fit?.length ? view.fitBounds([focus.at, ...focus.fit], { ...FIT_ROOM, maxZoom: FIT_CLOSEST, animate: false }) : view.setView(focus.at, zoom, { animate: false })));
+    const area = focus.how === 'area' && focus.fit?.length ? L.latLngBounds([focus.at, ...focus.fit]) : undefined;
+    const jump = () => { if (area) view.fitBounds(area, { ...FIT_ROOM, maxZoom: FIT_CLOSEST, animate: false }); else view.setView(focus.at, zoom, { animate: false }); };
+    // A hidden map can't fly, so it's already there when it's shown. The first time, it opens there.
+    if (!view.getSize().x) return void (whenShown.current = jump);
     if (focus.how === 'closeUp') showMap();
-    if (focus.how === 'area' && focus.fit?.length) view.flyToBounds([focus.at, ...focus.fit], { ...FIT_ROOM, maxZoom: FIT_CLOSEST, duration: 0.8 });
+    if (isOpening.current) jump();
+    else if (area) view.flyToBounds(area, { ...FIT_ROOM, maxZoom: FIT_CLOSEST, duration: 0.8 });
     else view.flyTo(focus.at, zoom, { duration: 0.8 });
   }, [focus]);
+  useEffect(() => { isOpening.current = false; }, []);
 
   useEffect(() => { if (picking) showMap(); }, [picking]);
+
+  // A ring around where we should be, under the pins.
+  const [lat, lng] = expected ?? [];
+  useEffect(() => {
+    if (lat === undefined || lng === undefined) return;
+    const marker = L.marker([lat, lng], { icon: icon('should-be', '', ''), interactive: false, keyboard: false, zIndexOffset: -1000 }).addTo(map.current!);
+    return () => void marker.remove();
+  }, [lat, lng]);
 
   useEffect(() => {
     if (!spot) return;
@@ -248,6 +277,7 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
   return (
     <div className={`map ${picking ? 'picking' : ''}`} role="region" aria-label="Map of our route and family">
       <div ref={box} />
+      {isPlain && <p className="map-note" role="status">No internet, so streets are missing.</p>}
     </div>
   );
 }

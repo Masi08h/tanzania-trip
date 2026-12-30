@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { Dialog } from '../../components/Dialog';
 import { Icon } from '../../components/Icon';
 import { More } from '../../components/More';
@@ -8,7 +7,7 @@ import { absenceId, whoComes } from '../../lib/coming';
 import { dayName, localNow } from '../../lib/dates';
 import { directionsLink, mapsLink } from '../../lib/googleMaps';
 import { stopOn } from '../../lib/itinerary';
-import { placeOf, removeSlot, reopen, type Entry } from '../../lib/slots';
+import { placeOf, reopen, type Entry } from '../../lib/slots';
 import { useToast } from '../../state/ToastContext';
 import { useTrip, useTripStore } from '../../state/TripContext';
 import { useMe } from '../people/MeProvider';
@@ -16,24 +15,22 @@ import { AddToCalendar } from './AddToCalendar';
 import { FoodWarning } from './FoodWarning';
 import { Going, namesOf } from './Going';
 import { NextVote } from './NextVote';
-import { TimeForm } from './TimeForm';
 
 interface PlanSheetProps {
   entry: Entry;
   onOpenEntry: (entry: Entry) => void;
   /** Opens the place, for its votes and gluten check. */
   onOpenIdea: (ideaId: string) => void;
-  onEdit: () => void;
+  onChange: () => void;
   onClose: () => void;
 }
 
 /** Something settled: when, where, who's going and the way there. */
-export function PlanSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: PlanSheetProps) {
+export function PlanSheet({ entry, onOpenEntry, onOpenIdea, onChange, onClose }: PlanSheetProps) {
   const trip = useTrip();
   const store = useTripStore();
   const toast = useToast();
   const { me, asMe } = useMe();
-  const [askingTime, setAskingTime] = useState(false);
 
   const { slot, idea, title, label, time } = entry;
   const stop = stopOn(trip, slot.date);
@@ -41,8 +38,6 @@ export function PlanSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: P
   const { coming, away } = whoComes(trip, slot.id);
   const isAway = away.some((person) => person.id === me?.id);
   const day = dayName(slot.date, localNow().date);
-
-  if (askingTime) return <TimeForm entry={entry} onClose={() => setAskingTime(false)} />;
 
   const toggleGoing = () => asMe(({ id: personId }) => {
     const id = absenceId(slot.id, personId);
@@ -62,22 +57,18 @@ export function PlanSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: P
       <FoodWarning entry={entry} />
       {idea?.gluten?.note && <p>{idea.gluten.note}</p>}
       {idea?.note && <p>{idea.note}</p>}
-      <a className="btn primary" href={directionsLink(place, stop)} target="_blank" rel="noreferrer">Directions in Google Maps</a>
+      <div className="tools">
+        <a className="btn primary" href={directionsLink(place, stop)} target="_blank" rel="noreferrer" aria-label="Directions in Google Maps">Directions</a>
+        <button className="btn" onClick={onChange}>Change</button>
+      </div>
       <NextVote slotId={slot.id} onOpen={onOpenEntry} />
       <ul className="menu">
         <li><button className="menu-row" onClick={toggleGoing}>{isAway ? "I'm going after all" : "I'm not going"}</button></li>
         {idea && <li><a className="menu-row" href={mapsLink(place, stop)} target="_blank" rel="noreferrer">Hours, photos and reviews<Icon name="out" /></a></li>}
-        {idea
-          ? <li><button className="menu-row" onClick={() => { store.change(reopen(slot)); toast('The vote is open again'); }}>Vote again</button></li>
-          : <li><button className="menu-row" onClick={onEdit}>Change it<Icon name="right" /></button></li>}
+        {idea && <li><button className="menu-row" onClick={() => onOpenIdea(idea.id)}>About this place<Icon name="right" /></button></li>}
+        {idea && trip.people.length > 1 && <li><button className="menu-row" onClick={() => { store.change(reopen(slot)); toast('The vote is open again'); }}>Vote again</button></li>}
       </ul>
-      <More label="More">
-        <div className="choices roomy">
-          {idea && <button className="btn" onClick={() => onOpenIdea(idea.id)}>About this place</button>}
-          <button className="btn" onClick={() => setAskingTime(true)}>Suggest another time</button>
-          {idea && <button className="btn" onClick={onEdit}>Move or change length</button>}
-          <button className="btn" onClick={() => { toast(`${title} taken off`, store.change(removeSlot(trip, slot))); onClose(); }}>Take off the calendar</button>
-        </div>
+      <More label="Copy to my own calendar">
         <AddToCalendar items={[itemFor(entry, stop)]} name={title} />
       </More>
       <button className="btn quiet" onClick={onClose}>Close</button>

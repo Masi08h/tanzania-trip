@@ -52,6 +52,13 @@ ol, ul { list-style: none; }
 .nav .btn { flex: 1 1 0; min-width: min-content; border-radius: calc(var(--r-panel) - 6px); gap: 6px; min-height: 48px; padding: 4px 0; color: var(--text); font-weight: 600; white-space: nowrap; }
 .badge { min-width: 1.25rem; box-sizing: border-box; padding: 0 .3125rem; border-radius: .625rem; background: var(--accent); color: #fff; font: 600 .8125rem/1.25rem var(--ui); text-align: center; }
 
+/* A page that fills the screen: a sliver of clear photo, and no big title until there's room beside the tabs. */
+.app:has(.screen.full) { --hero: calc(18px + env(safe-area-inset-top)); }
+.screen.full { gap: 8px; }
+.screen.full .head { padding: 0; }
+.screen.full > [role='status']:empty { margin-bottom: -8px; }
+.screen.full .title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
 /* Phone held sideways: a slim title, and the tabs share a row with the main button. */
 @media (max-height: 480px) and (orientation: landscape) {
   .app { --hero: 60px; --gutter: max(16px, calc(50% - 360px)); --inner: calc(100% - 2 * var(--gutter)); }
@@ -75,6 +82,11 @@ ol, ul { list-style: none; }
   .scroll { padding-top: 14px; padding-bottom: 24px; }
   .nav.glass { position: absolute; top: 20px; right: var(--gutter); width: auto; max-width: none; margin: 0; grid-auto-columns: auto; background: rgba(255, 255, 255, .84); }
   .nav .btn { min-height: 44px; padding: 0 20px; font-size: .9375rem; }
+
+  .app:has(.screen.full) { --hero: 96px; }
+  .screen.full { padding-bottom: 20px; }
+  .screen.full .head { padding: 0 var(--gutter) 24px; }
+  .screen.full .title { position: static; width: auto; height: auto; clip-path: none; font-size: 2.75rem; }
 
   .panels { display: grid; gap: 16px; align-items: start; }
   .panels.narrow { max-width: 560px; }

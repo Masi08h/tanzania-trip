@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { Icon } from '../../components/Icon';
 import type { PageProps } from '../../app/pages';
 import { Card } from '../../components/Card';
 import { Screen } from '../../components/Screen';
@@ -6,6 +7,7 @@ import { photoForPlace, photos } from '../../data/photos';
 import { nearestStop, positionOf } from '../../data/places';
 import type { Idea, Stop } from '../../data/types';
 import { localNow } from '../../lib/dates';
+import { whereWeShouldBe, type Expected } from '../../lib/expected';
 import { whereEveryoneIs } from '../../lib/family';
 import { spotOf } from '../../lib/suggestions';
 import { routeOf } from '../../lib/itinerary';
@@ -51,15 +53,23 @@ export function MapPage({ param }: PageProps) {
   const [spot, setSpot] = useState<[lat: number, lng: number] | null>(null);
   const route = useMemo(() => routeOf(trip.stops), [trip.stops]);
   const places = useMemo(() => mapPlaces(trip, route), [trip, route]);
+  const today = localNow(new Date(now));
+  const expected = useMemo(() => whereWeShouldBe(trip, today), [trip, today.date, today.time]);
   const [focus, setFocus] = useState<MapFocus | null>(() => {
+    // Opens on where our plans say we are, unless someone chose to look at another place today.
+    if (expected && !param && expected.stop.id === here?.id) return focusOn(expected);
     const at = here && positionOf(here);
     return at && !param ? { at, how: 'area', fit: places.filter(({ stop }) => stop.id === here.id).map((place) => place.at) } : null;
   });
 
-  const everyone = useMemo(() => whereEveryoneIs(trip, now, localNow(new Date(now)).date), [trip, now]);
+  const everyone = useMemo(() => whereEveryoneIs(trip, now, today.date), [trip, now]);
   const near = places.filter(({ key }) => tapped.includes(key));
   const open = near.length === 1 ? near[0] : undefined;
 
+  /** Close up for a plan, or the whole destination while nothing is on. */
+  function focusOn({ at, stop, plan }: Expected): MapFocus {
+    return { at, how: 'area', fit: plan ? [at] : places.filter((place) => place.stop.id === stop.id).map((place) => place.at) };
+  }
   const show = ({ lat, lng }: { lat?: number; lng?: number }) => setFocus({ at: [lat!, lng!], how: 'closeUp' });
   function startPicking(next: Picking) {
     setSpot(null);
@@ -109,7 +119,12 @@ export function MapPage({ param }: PageProps) {
           : { label: 'Share where I am', onClick: () => asMe(() => setDialog('share')) }}
       >
         <section className="glass card map-card">
-          <TripMap stops={route} places={places} selected={open?.key} everyone={everyone} people={trip.people} focus={focus} onTap={tapMap} picking={picking !== null} spot={spot} onOpen={(keys) => { setSpot(null); setTapped(keys); }} />
+          <TripMap stops={route} places={places} selected={open?.key} everyone={everyone} people={trip.people} focus={focus} onTap={tapMap} picking={picking !== null} spot={spot} expected={expected?.at} onOpen={(keys) => { setSpot(null); setTapped(keys); }} />
+          {expected && !picking && (
+            <button className="btn planned-here" onClick={() => setFocus(focusOn(expected))}>
+              <Icon name="map" /><span>{expected.plan ? `Planned now: ${expected.plan.title}` : `Planned today: ${expected.stop.name}`}</span>
+            </button>
+          )}
           {picking && <MapHint text={picking === 'me' ? 'Tap where you are' : `Tap where ${picking.item.name} is`} onCancel={() => setPicking(null)} />}
           {spot && (
             <MapHint onCancel={() => setSpot(null)}>

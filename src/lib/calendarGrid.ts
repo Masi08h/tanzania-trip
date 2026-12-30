@@ -34,14 +34,6 @@ export function inLanes<T extends { time: string; length: number }>(events: T[])
   return placed;
 }
 
-/** The hours to show, from the first to the one it ends on. Anything outside the usual ones stretches them. */
-export function hoursFor(events: { time: string; length: number }[], usual: { from: number; to: number }) {
-  return {
-    from: Math.min(usual.from, ...events.map(({ time }) => Math.floor(minutesOf(time) / 60))),
-    to: Math.min(24, Math.max(usual.to, ...events.map(({ time, length }) => Math.ceil((minutesOf(time) + length) / 60)))),
-  };
-}
-
 /** The first day to show so that as many days as asked for fit inside the trip. */
 export function windowStart(start: string, length: number, dates: { start: string; end: string } | null) {
   if (!dates) return start;

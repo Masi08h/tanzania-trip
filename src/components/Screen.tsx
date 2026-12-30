@@ -18,8 +18,9 @@ interface ScreenProps {
   back?: string;
   /** The page's one main button, if it has one: above the tabs on a phone, beside the title on a computer. */
   action?: { label: string; onClick: () => void };
-  /** How panels sit on a computer. 'split' is a wide and a narrow column, 'narrow' is one short column. */
-  layout?: 'single' | 'split' | 'narrow';
+  /** How panels sit on a computer. 'split' is a wide and a narrow column, 'narrow' is one short column.
+   *  'full' leaves the whole page to its children, with the photo behind them and no big title on a phone. */
+  layout?: 'single' | 'split' | 'narrow' | 'full';
   children: ReactNode;
 }
 
@@ -27,7 +28,7 @@ interface ScreenProps {
 export function Screen({ title, photo, titleHref, page, back, action, layout = 'single', children }: ScreenProps) {
   useBackdrop(photo);
   return (
-    <main className="screen">
+    <main className={`screen ${layout === 'full' ? 'full' : ''}`}>
       <header className="head">
         {back && <a className="btn quiet icon back" href={back} aria-label="Back"><Icon name="left" /></a>}
         <h1 className={`title ${title.length > LONG_TITLE ? 'long' : ''}`}>
@@ -35,11 +36,13 @@ export function Screen({ title, photo, titleHref, page, back, action, layout = '
           {titleHref ? <a href={titleHref}>{title}<Icon name="down" /><span className="only-read">Choose another place</span></a> : title}
         </h1>
       </header>
-      <div className="scroll">
-        <SyncNote />
-        <div className={`panels ${layout}`}>{children}</div>
-        <footer className="glass credit">Photo: {photo.alt}. {photo.credit}</footer>
-      </div>
+      {layout === 'full' ? <><SyncNote />{children}</> : (
+        <div className="scroll">
+          <SyncNote />
+          <div className={`panels ${layout}`}>{children}</div>
+          <footer className="glass credit">Photo: {photo.alt}. {photo.credit}</footer>
+        </div>
+      )}
       {action && <button className="btn primary" onClick={action.onClick}>{action.label}</button>}
     </main>
   );
