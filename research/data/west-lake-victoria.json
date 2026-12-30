@@ -3,7 +3,7 @@
  "title": "The west and Lake Victoria",
  "covers": "Mwanza, Rubondo, Bukoba, Gombe, Mahale and Katavi",
  "state": "working",
- "now": "Mahale chimp trek passes: recent reviews on two sites",
+ "now": "Mahale marked done",
  "areas": [
   {
    "name": "Mwanza",
@@ -87,7 +87,7 @@
    "words": [
     "mahale"
    ],
-   "state": "working",
+   "state": "done",
    "about": "Remote mountain park on Lake Tanganyika known for chimpanzee treks.",
    "tips": [
     "One lodge checked is closed from March to May and opens 1 June, with flights only on Mondays and Thursdays.",
@@ -98,7 +98,8 @@
      "url": "https://expertafrica.com/tanzania/mahale-mountains-national-park/mbali-mbali-mahale",
      "shows": "lodge season, flights, trek demands"
     }
-   ]
+   ],
+   "note": "The chimp trek is the reason to come and is listed; nothing else here looked worth a separate detour."
   },
   {
    "name": "Katavi and Kipili",
@@ -107,7 +108,18 @@
     "mpanda",
     "kipili"
    ],
-   "state": "todo"
+   "state": "working",
+   "about": "Very remote safari park in the far southwest with few camps and few visitors.",
+   "tips": [
+    "Visitors report bush flights only twice a week and three camps, so plan the dates around the flights."
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/katavi/user-reviews",
+     "shows": "recent visitor reports on access and wildlife",
+     "date": "2026-09"
+    }
+   ]
   },
   {
    "name": "Bukoba",
@@ -119,53 +131,158 @@
    "state": "todo"
   }
  ],
- "places": [],
- "leftOut": [
-  {
-   "name": "Rubondo Island chimpanzee and forest walks",
-   "area": "Rubondo Island",
-   "why": "Promising for June, shut at the main camp in May. Not listed yet: no recent visitor reviews of the island were read."
-  },
-  {
-   "name": "Gombe chimpanzee trek",
-   "area": "Gombe and Kigoma",
-   "why": "Promising. Not listed yet: no recent visitor reviews or dated proof of opening were read."
-  },
+ "places": [
   {
    "name": "Mahale chimpanzee trek",
    "area": "Mahale",
-   "why": "Possible from June only. Not listed yet: the only lodge reviews read date from 2013 and 2014."
+   "at": [
+    -6.267,
+    29.933
+   ],
+   "rough": true,
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "Guided forest treks to see wild chimpanzees in a remote mountain park on Lake Tanganyika, with boat outings on the lake.",
+   "why": "Visitors in April, September and November 2025 rated it highly, with time near the chimpanzees the main draw.",
+   "mayJune": "Plan for June: the lodge checked is closed March to May and opens 1 June.",
+   "price": "Not found",
+   "splurge": true,
+   "best": [
+    "morning"
+   ],
+   "caution": "Canada advises caution around Lake Tanganyika near the Congo border because of a kidnapping risk. Treks can be long, hot and steep. The lake is fresh water, so swimming carries a schistosomiasis risk.",
+   "sure": [
+    "Recent visits: April 2025 reviews on SafariBookings and September and November 2025 reviews on Expert Africa",
+    "One lodge is open 1 June to 28 February, with flights Mondays and Thursdays and stays of 3, 4 or 7 nights",
+    "The lodge asks trekkers to be 12 or older"
+   ],
+   "unsure": [
+    "2027 flight days, park and permit fees, and whether masks are required",
+    "The same source also says lodges reopen toward the end of May"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mahale_Mountains_National_Park",
+     "shows": "park position"
+    },
+    {
+     "url": "https://www.safaribookings.com/mahale/user-reviews",
+     "shows": "4.3 from 13 reviews, visits in April 2025",
+     "date": "2025-04"
+    },
+    {
+     "url": "https://expertafrica.com/tanzania/mahale-mountains-national-park/reviews/1",
+     "shows": "traveller reviews from 2025",
+     "date": "2025-11"
+    },
+    {
+     "url": "https://expertafrica.com/tanzania/mahale-mountains-national-park/mbali-mbali-mahale",
+     "shows": "season, flights, age limit, trek demands"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "safety advice",
+     "date": "2026-10"
+    }
+   ],
+   "rating": {
+    "score": 4.3,
+    "count": 13,
+    "where": "SafariBookings"
+   },
+   "checked": "2026-12-30"
   },
+  {
+   "name": "Katavi National Park safari",
+   "area": "Katavi and Kipili",
+   "at": [
+    -6.833,
+    31.25
+   ],
+   "rough": true,
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "Game viewing in a large, remote and little visited national park.",
+   "why": "Recent visitors praised the wild, uncrowded feel, in reviews from 2025 and September 2026.",
+   "mayJune": "Aim for June. No recent June visit was found; older visitor reviews include June trips. May is unconfirmed.",
+   "price": "Not found; a recent visitor calls it expensive",
+   "splurge": true,
+   "caution": "One September 2026 visitor reports fewer lion sightings, which they put down to illegal fishing pushing lions into remote areas.",
+   "sure": [
+    "Visited in September 2026 and April 2025 (SafariBookings) and September to October 2025 (Expert Africa)",
+    "A recent visitor reports flights twice a week and three camps"
+   ],
+   "unsure": [
+    "Which camps are open in May and June 2027",
+    "Park fees and flight costs"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 27,
+    "where": "SafariBookings"
+   },
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/katavi/user-reviews",
+     "shows": "rating, recent and June visits",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://expertafrica.com/tanzania/katavi-national-park/reviews/1",
+     "shows": "traveller reviews",
+     "date": "2025-10"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Katavi_National_Park",
+     "shows": "park position"
+    }
+   ],
+   "checked": "2026-12-30"
+  }
+ ],
+ "leftOut": [
   {
    "name": "Saanane Island National Park",
    "area": "Mwanza",
    "why": "Not listed yet: the visitor reviews read are from 2017 and 2018, some upset by caged lions; the one newer guide has inconsistent dates."
-  },
-  {
-   "name": "Bulabo Sukuma dance festival, Bujora",
-   "area": "Mwanza",
-   "why": "Not listed yet: one source only, with no 2027 dates or recent visitor accounts."
-  },
-  {
-   "name": "Mo & Pragz Kitchen",
-   "area": "Mwanza",
-   "why": "Not listed yet: rated 4.9 from 54 reviews on Tripadvisor, but no review dates or second source."
-  },
-  {
-   "name": "Salma Cone",
-   "area": "Mwanza",
-   "why": "Not listed yet: rated 4.8 from 67 reviews on Tripadvisor, but no review dates or second source."
-  },
-  {
-   "name": "Hotel Tilapia restaurant",
-   "area": "Mwanza",
-   "why": "Not listed yet: rated 4.0 from 222 reviews on Tripadvisor, but no recent reviews were read."
   }
  ],
  "recheck": [],
  "next": [
-  "Read recent visitor reviews for Rubondo, Gombe and Mahale; add those that pass.",
-  "Confirm Mwanza restaurants (start at https://www.tripadvisor.com.my/Restaurants-g678707-Mwanza_Mwanza_Region.html) with dated reviews and a second source, and check gluten.",
-  "Check Katavi in June, Bukoba, Ujiji, Kipili and Ukerewe, none researched yet."
+  "Find a second recent source for Rubondo (the closest to passing), then Gombe.",
+  "Research Mwanza restaurants, Bujora and its June festival, and Ujiji; none is confirmed.",
+  "Kipili, Ukerewe and Bukoba are still unresearched."
+ ],
+ "maybe": [
+  {
+   "name": "Rubondo Island chimpanzee and forest walks",
+   "area": "Rubondo Island",
+   "why": "Close to passing. One site has recent praise (April 2025, 5 of 5); Expert Africa's reviews run only to 2019. Camp open June to March, ages 12 and up for chimps."
+  },
+  {
+   "name": "Gombe chimpanzee trek",
+   "area": "Gombe and Kigoma",
+   "why": "Not passing: SafariBookings has only two recent visits, 4 of 5 in December 2026 and 1 of 5 in February 2026, mostly faulting lodging. No second source read."
+  },
+  {
+   "name": "Bulabo Sukuma dance festival, Bujora",
+   "area": "Mwanza",
+   "why": "One source only, with no 2027 dates or recent visitor accounts."
+  },
+  {
+   "name": "Mo & Pragz Kitchen",
+   "area": "Mwanza",
+   "why": "Rated 4.9 from 54 reviews on Tripadvisor, but no review dates or second source."
+  },
+  {
+   "name": "Salma Cone",
+   "area": "Mwanza",
+   "why": "Rated 4.8 from 67 reviews on Tripadvisor, but no review dates or second source."
+  },
+  {
+   "name": "Hotel Tilapia restaurant",
+   "area": "Mwanza",
+   "why": "Recent Tripadvisor reviews are split: 4 of 5 in January 2026 and 1 of 5 in July 2025 for slow service and high prices. No second source; no gluten information."
+  }
  ]
 }

@@ -2,8 +2,8 @@
  "id": "islands-south",
  "title": "Mafia, Pemba and Kilwa",
  "covers": "The quieter islands and the south coast",
- "state": "working",
- "now": "Now checking places to eat on Mafia and in Kilwa, and map positions for the ruins",
+ "state": "waiting",
+ "now": "Round 2 done: 2 places kept, food leads need a second source",
  "areas": [
   {
    "name": "Mafia",
@@ -130,7 +130,7 @@
    "unsure": [
     "How good the snorkelling is: 2025 and 2026 reviews disagree",
     "Which operators run in May",
-    "Map point is only a rough area position, not taken from a source"
+    "Map point marks Utende village on the Chole Bay shore, not a reef or departure point"
    ],
    "sources": [
     {
@@ -142,11 +142,16 @@
      "url": "https://www.responsibletravel.com/holidays/safari-and-beach/travel-guide/mafia-island",
      "shows": "Chole Bay season",
      "date": "undated"
+    },
+    {
+     "url": "https://www.tripadvisor.com.my/Restaurant_Review-g12858825-d23590982-Reviews-Swahili_Local_Restaurants-Utende_Mafia_Island_Pwani_Region.html",
+     "shows": "Utende position",
+     "date": "2026-08"
     }
    ],
    "at": [
-    -7.97,
-    39.78
+    -7.969645,
+    39.74207
    ],
    "checked": "2026-12-30"
   },
@@ -162,7 +167,7 @@
    "best": [
     "morning"
    ],
-   "rough": true,
+   "rough": false,
    "rating": {
     "score": 4.8,
     "count": 26,
@@ -177,8 +182,7 @@
    "unsure": [
     "Current fees and permit steps",
     "The newest Tripadvisor review seen was January 2025",
-    "Songo Mnara was not checked separately",
-    "Map point is only a rough area position, not taken from a source"
+    "Songo Mnara was not checked separately"
    ],
    "sources": [
     {
@@ -200,53 +204,73 @@
      "url": "https://kilwa.co.tz/kilwa-ruins-tour/",
      "shows": "crossing about 20 minutes, tides",
      "date": "2026"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+     "shows": "position",
+     "date": "2026"
     }
    ],
    "at": [
     -8.96,
-    39.51
+    39.5128
    ],
    "checked": "2026-12-30"
   }
  ],
  "leftOut": [
   {
-   "name": "Turtle hatching on Juani",
-   "area": "Mafia",
-   "why": "Worth rechecking. Season fits June (better from mid-June, none promised in May) and supports the charity Sea Sense, but only sellers' pages found, nothing dated or from recent visitors. Needs high tide and a 45-minute walk."
-  },
-  {
-   "name": "Chole island ruins and village walk",
-   "area": "Mafia",
-   "why": "Worth rechecking. A travel company describes the ruins, village and bat sanctuary, but no recent visitor reviews were found."
-  },
-  {
    "name": "Whale shark trips",
    "area": "Mafia",
    "why": "Out of season: generally November to March"
-  },
-  {
-   "name": "Misali Island",
-   "area": "Pemba",
-   "why": "Worth rechecking. Described as quiet with good shallow snorkelling, but no recent visitor reviews were read. A May outing depends on weather."
-  },
-  {
-   "name": "Ngezi Forest Reserve",
-   "area": "Pemba",
-   "why": "Worth rechecking. Forest walks and Pemba flying foxes, green after the rains, but no recent visitor reviews were read. News in 2026 reports a disputed resort project involving the reserve."
-  },
-  {
-   "name": "Mikindani old town",
-   "area": "Lindi and Mikindani",
-   "why": "Not checked properly: only search listings seen. Sits in the high-caution south near Mtwara."
   }
  ],
  "recheck": [],
  "next": [
-  "Find recent visitor reviews for Misali Island and Ngezi Forest on Pemba",
-  "Recheck Chole island walk and Juani turtle hatching (Sea Sense): need dated, visitor-based sources",
-  "Check Mikindani old town and Lindi, keeping the Mtwara notice",
-  "Look for places to eat in Mafia, Kilwa and Pemba, with gluten findings; none checked yet",
-  "Check Songo Mnara and add map positions for the two places kept"
+  "Find a second source for Swahili Local Restaurants (Mafia) and Kilwa Dreams restaurant; neither has gluten information",
+  "Look for a place to eat on Pemba; none found yet",
+  "Ngezi Forest needs recent visitor reviews"
+ ],
+ "maybe": [
+  {
+   "name": "Turtle hatching on Juani",
+   "area": "Mafia",
+   "why": "Checked twice: season fits mid-June onwards and supports Sea Sense, but no dated page or recent visitor report found. Ask locally on arrival."
+  },
+  {
+   "name": "Chole island ruins and village walk",
+   "area": "Mafia",
+   "why": "The newest visitor reviews read are from trips up to February 2023; one in 2020 felt uneasy as paths cross backyards. Go with a local guide if rechecked and listed."
+  },
+  {
+   "name": "Misali Island",
+   "area": "Pemba",
+   "why": "Visitors disagree: a January 2025 snorkel trip was disappointing (dull reef, few fish), a January 2024 visitor strongly recommended the island. Too mixed to list."
+  },
+  {
+   "name": "Ngezi Forest Reserve",
+   "area": "Pemba",
+   "why": "Still no visitor reviews read; one review site asked for a human check. Position from Wikipedia -4.917, 39.700. News in 2026 reports a disputed resort project involving the reserve."
+  },
+  {
+   "name": "Mikindani old town",
+   "area": "Lindi and Mikindani",
+   "why": "No recent review of a walk or visit found, only hotel listings for the Old Boma. High-caution south near Mtwara."
+  },
+  {
+   "name": "Swahili Local Restaurants",
+   "area": "Mafia",
+   "why": "Best food lead: Utende, seafood, Tripadvisor 4.9 from 58, reviewed August 2026, cheap. Only one review site read, so it needs a second source. No gluten information found. Position -7.9696, 39.7421."
+  },
+  {
+   "name": "Kilwa Dreams Beach Resort restaurant",
+   "area": "Kilwa",
+   "why": "Tripadvisor 4.8 from 42 for the resort, food praised in October 2026. One source only, unclear if non-guests can eat, no gluten information found."
+  },
+  {
+   "name": "Songo Mnara",
+   "area": "Kilwa",
+   "why": "Kept as an add-on to Kilwa Kisiwani, not separately: the only visitor account read is from February 2023. Position from Wikipedia -9.0494, 39.5672."
+  }
  ]
 }

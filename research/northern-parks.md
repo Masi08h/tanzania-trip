@@ -73,11 +73,11 @@ A full day game drive on the crater floor, reached by steep winding roads, takin
 
 *Not started yet*
 
-## Left out
+## Still checking
 
-| Place | Area | Why |
+| Place | Area | What is missing |
 |---|---|---|
-| Western Corridor game drive | Serengeti | Herd timing is confirmed and noted for the area, but no recent visitor reviews of it as an outing were checked. Worth another look. |
+| Western Corridor game drive | Serengeti | Herd timing is confirmed and noted for the area, but no recent visitor reviews of it as an outing were checked. |
 | Retina Hippo Pool | Serengeti | Not confirmed: no recent visitor reviews opened this round |
 | Seronera Visitor Centre | Serengeti | Not confirmed: nothing recent showing it is open or liked |
 | Naabi Hill viewpoint | Serengeti | A December 2025 article mentions the short walk up the rocks, but no recent visitor reviews could be opened |

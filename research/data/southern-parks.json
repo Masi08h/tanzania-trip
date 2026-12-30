@@ -2,7 +2,7 @@
  "id": "southern-parks",
  "title": "Southern parks",
  "covers": "Nyerere, Mikumi, Udzungwa, Ruaha, and the towns and highlands around them",
- "state": "working",
+ "state": "waiting",
  "now": "Added Ruaha for June; web calls used up for this round",
  "areas": [
   {
@@ -187,7 +187,15 @@
    "checked": "2026-12-30"
   }
  ],
- "leftOut": [
+ "leftOut": [],
+ "recheck": [],
+ "next": [
+  "Find a second source for Mikumi, Sanje waterfall, Isimila and the Nyerere boat safari; all four are likely to pass",
+  "Check Kondoa rock art (worldheritagesite.org/list/Kondoa and cycloscope.net/kondoa-irangi-rock-paintings/), not yet opened",
+  "Check Uluguru hikes from Morogoro, Ngozi crater lake and Matema beach (with schistosomiasis and crocodile checks), not yet opened",
+  "Look for gluten findings for places to eat in Iringa and Morogoro"
+ ],
+ "maybe": [
   {
    "name": "Sanje Waterfall hike, Udzungwa",
    "area": "Mikumi and Udzungwa",
@@ -213,12 +221,5 @@
    "area": "Ruaha and Iringa",
    "why": "Only its own site and an undated guidebook entry read; nothing recent confirms it"
   }
- ],
- "recheck": [],
- "next": [
-  "Find a second source for Mikumi, Sanje waterfall, Isimila and the Nyerere boat safari; all four are likely to pass",
-  "Check Kondoa rock art (worldheritagesite.org/list/Kondoa and cycloscope.net/kondoa-irangi-rock-paintings/), not yet opened",
-  "Check Uluguru hikes from Morogoro, Ngozi crater lake and Matema beach (with schistosomiasis and crocodile checks), not yet opened",
-  "Look for gluten findings for places to eat in Iringa and Morogoro"
  ]
 }

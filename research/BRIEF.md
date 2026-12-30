@@ -11,30 +11,47 @@ Find places to eat and things to do that a family of adults would be glad they w
 
 ## A place makes the list only if all three are true
 
-1. It looks to be open, going by something dated in the last year or so.
-2. Recent visitors liked it, in more than one source.
-3. A family of adults could realistically go there in May or June.
+1. **Nothing suggests it has closed.** A review, guide or listing from 2025 or later is good proof. If you didn't see a date, that's fine for a place with plenty of reviews: say so in `unsure`.
+2. **Visitors like it.** Any one of these is enough:
+   - 4.2 or more from at least 100 reviews on Google or TripAdvisor, or 4.5 or more from at least 30.
+   - Recent praise in two separate sources, such as a review site and an independent guide.
+   - For remote parks and islands, trip reports from the last two years.
+3. **A family of adults could realistically go there in May or June.**
 
-Anything else you looked at goes in `leftOut` with a short reason. **When five places in a row in one area miss the bar, mark the area done and move on.**
+A page that shows both a Google score and a TripAdvisor score counts as two sources of opinion. Beaches, viewpoints, hikes and parks don't close the way restaurants do, so an independent guide plus a good score is enough.
+
+Everything else you looked at goes in one of two lists, with a short reason:
+
+- `maybe`: promising, but one thing is still missing. Say what. Settle these first in the next round.
+- `leftOut`: closed, poorly reviewed, unsafe, out of season or not a fit.
+
+**When five places in a row in one area miss the bar, mark the area done and move on.**
 
 ## Rounds
 
 A round is at most **20 web calls**, counting searches and pages together. Then stop and report. The coordinator decides whether the finds are still good enough for another round.
 
 1. Run `python3 research/save.py show <section>` to see what's saved and what's left.
-2. Start with anything under "To recheck", then the areas that aren't done, most useful first.
-3. Run `python3 research/save.py log <section> "Checking five restaurants near Forodhani Gardens"` when you start something new, and at least every few web calls. People follow these lines live, so write them in plain words.
-4. Save after every two to four places. Write a JSON file in `/tmp`, then run `python3 research/save.py add <section> /tmp/<file>.json "Checked six cafes, kept three"`. Fix anything it refuses and add it again.
+2. Settle what's under "Still checking" and "To recheck" first, then the areas that aren't done, most useful first.
+3. Log each new step with its reason, at least every few web calls:
+   `python3 research/save.py log <section> "Checking restaurants in Karatu" "Most families stop here between the crater and the Serengeti"`
+   People follow these lines live, so write them in plain words.
+4. Save after every two to four places. Write a JSON file in `/tmp`, then run `python3 research/save.py add <section> /tmp/<file>.json "Checked six cafes, kept three"`. Fix anything it refuses and add it again. Each place's `why` goes in the live log, so make it a clear, specific reason.
 5. Finish by saving `next`: what the next person should do first.
 
-Pages that cover several places at once save the most calls: review-site lists, guidebook town pages, park websites, recent trip reports.
+**Where to look.** Searches mostly return links without any text, so spend calls on pages that cover many places at once:
+
+- Wanderlog lists for a town or park. One page gives scores from Google and TripAdvisor, addresses, map codes and whether a place is marked closed, for 20 or more places.
+- TripAdvisor's list of restaurants or attractions for a town.
+- SafariBookings visitor reviews for a park.
+- Independent guides and trip reports from 2025 or 2026.
 
 ## Rules for facts
 
 - **Every fact needs a source.** Put what a source confirms in `sure` and everything else in `unsure`. Never fill a gap with something that sounds right.
 - Use at least two sources, and at least one that isn't the place itself or a company selling it.
 - Say what May and June are like there. The long rains often last into May, and some places close for them.
-- **Position:** use coordinates a source gives. If you only know the street, village or area, give that and set `rough` to true.
+- **Position:** use coordinates a source gives, such as a Wikipedia article for a sight. If a listing's address has a Google map code, such as `R5QW+2F`, run `python3 research/save.py spot "R5QW+2F" -6.16,39.19` with a rough position within 50 km, and it gives the exact spot. If you only know the village or area, give that and set `rough` to true.
 - **Gluten:** only what a source says. `food` means they have gluten-free food. `unsafe` means a source describes shared fryers, flour in the same space, or someone getting sick. `none` means you found nothing. Never write that a kitchen is safe.
 - **Prices** in US dollars, with the year if it's older than 2026.
 - If a site refuses to open, try a different site. Don't use a copy, cache or mirror of it. Reddit doesn't open, so skip it.
@@ -92,6 +109,7 @@ Every part is optional, so send only what's new. A place with the same name is u
       { "url": "https://example.com", "shows": "menu and hours", "date": "2026" }
     ]
   }],
+  "maybe": [{ "name": "Third Cafe", "area": "Stone Town", "why": "Scores 4.8, but only from 12 reviews" }],
   "leftOut": [{ "name": "Another Cafe", "area": "Stone Town", "why": "Several 2026 reviews say it has closed" }],
   "next": ["Check three restaurants on the south side of the old town"]
 }

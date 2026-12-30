@@ -2,7 +2,7 @@
  "id": "dar-coast",
  "title": "Dar es Salaam and the coast near it",
  "covers": "Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains",
- "state": "working",
+ "state": "waiting",
  "now": "Kept six places: Usambara walks and forest, plus Ushongo beach and Maziwe island. Round over",
  "areas": [
   {
@@ -344,6 +344,24 @@
  ],
  "leftOut": [
   {
+   "name": "Lushoto to Mtae trek",
+   "area": "Usambara Mountains",
+   "why": "Takes three to four days"
+  },
+  {
+   "name": "Kariakoo Market",
+   "area": "Dar es Salaam",
+   "why": "Canada advises a high degree of caution around this market area"
+  }
+ ],
+ "recheck": [],
+ "next": [
+  "Find one dated 2026 source each for Mbudya, Bongoyo, Pugu Hills, Bagamoyo old town, Village Museum and Nafasi Art Space",
+  "Find Dar restaurants with recent reviews and gluten findings; none are on the list yet",
+  "Check Saadani park, Kaole ruins, Tanga and Amboni caves, and replace rough map pins with sourced coordinates"
+ ],
+ "maybe": [
+  {
    "name": "Soni Falls",
    "area": "Usambara Mountains",
    "why": "Only one source found, with no recent visitor reviews"
@@ -359,39 +377,34 @@
    "why": "Guides describe it, but no recent visitor reviews were checked"
   },
   {
-   "name": "Lushoto to Mtae trek",
-   "area": "Usambara Mountains",
-   "why": "Takes three to four days"
-  },
-  {
    "name": "Mbudya Island",
    "area": "Dar es Salaam",
-   "why": "Strong candidate (4.3 from 501 TripAdvisor reviews, also in a guide), but no dated recent source seen yet. Recheck"
+   "why": "Strong candidate (4.3 from 501 TripAdvisor reviews, also in a guide), but no dated recent source seen yet."
   },
   {
    "name": "Bongoyo Island",
    "area": "Dar es Salaam",
-   "why": "Strong candidate (4.1 from 409 TripAdvisor reviews, also in a guide), but no dated recent source seen yet. Recheck"
+   "why": "Strong candidate (4.1 from 409 TripAdvisor reviews, also in a guide), but no dated recent source seen yet."
   },
   {
    "name": "Pugu Hills Forest Reserve",
    "area": "Dar es Salaam",
-   "why": "Good candidate (4.8 from 21 TripAdvisor reviews, also in a guide), but no dated recent source seen yet. Recheck"
+   "why": "Good candidate (4.8 from 21 TripAdvisor reviews, also in a guide), but no dated recent source seen yet."
   },
   {
    "name": "Village Museum",
    "area": "Dar es Salaam",
-   "why": "3.9 from 210 TripAdvisor reviews, but only one source and no dated review. Recheck"
+   "why": "3.9 from 210 TripAdvisor reviews, but only one source and no dated review."
   },
   {
    "name": "National Museum of Tanzania",
    "area": "Dar es Salaam",
-   "why": "Recommended in a December 2026 review, but only one source and a middling 3.3 rating. Recheck"
+   "why": "Recommended in a December 2026 review, but only one source and a middling 3.3 rating."
   },
   {
    "name": "Nafasi Art Space",
    "area": "Dar es Salaam",
-   "why": "Arts space with concerts, praised in November 2026, but only one source so far. Recheck"
+   "why": "Arts space with concerts, praised in November 2026, but only one source so far."
   },
   {
    "name": "Kivukoni Fish Market",
@@ -399,35 +412,24 @@
    "why": "Only one source and no dated review; a visitor was warned to watch belongings"
   },
   {
-   "name": "Kariakoo Market",
-   "area": "Dar es Salaam",
-   "why": "Canada advises a high degree of caution around this market area"
-  },
-  {
    "name": "Bagamoyo old town and museums",
    "area": "Bagamoyo",
-   "why": "Strong candidate in a guide, with well-rated day tours, but no dated recent source seen yet. Recheck"
+   "why": "Strong candidate in a guide, with well-rated day tours, but no dated recent source seen yet."
   },
   {
    "name": "Mambo View Point Eco Lodge",
    "area": "Usambara Mountains",
-   "why": "No recent reviews or rating of the lodge itself found. Recheck"
+   "why": "No recent reviews or rating of the lodge itself found."
   },
   {
    "name": "Saadani National Park",
    "area": "Saadani and Pangani",
-   "why": "Only one source checked for the park itself. Recheck"
+   "why": "Only one source checked for the park itself."
   },
   {
    "name": "Mike's Beach Restaurant",
    "area": "Saadani and Pangani",
-   "why": "Only one source; no recent reviews checked. Recheck"
+   "why": "Only one source; no recent reviews checked."
   }
- ],
- "recheck": [],
- "next": [
-  "Find one dated 2026 source each for Mbudya, Bongoyo, Pugu Hills, Bagamoyo old town, Village Museum and Nafasi Art Space",
-  "Find Dar restaurants with recent reviews and gluten findings; none are on the list yet",
-  "Check Saadani park, Kaole ruins, Tanga and Amboni caves, and replace rough map pins with sourced coordinates"
  ]
 }

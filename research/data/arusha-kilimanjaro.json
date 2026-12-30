@@ -2,7 +2,7 @@
  "id": "arusha-kilimanjaro",
  "title": "Arusha and Kilimanjaro",
  "covers": "Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro",
- "state": "working",
+ "state": "waiting",
  "now": "Kept two Arusha restaurants; noted what to check next",
  "areas": [
   {
@@ -178,5 +178,47 @@
   "Moshi food: check dated reviews and gluten notes for Kuonana, Jackfruit Cafe and Milan's",
   "Not yet checked: Arusha Coffee Lodge, Cultural Heritage Centre, Shanga, Lake Duluti canoeing, coffee farm tour, Mandara Hut walk, Lake Chala, markets, live music, museums",
   "Find the original report of flour near the gluten-free pizza at George's Tavern"
+ ],
+ "maybe": [
+  {
+   "name": "Kikuletwa hot springs",
+   "area": "Arusha",
+   "why": "Scores 4.6 from 517 and was reviewed in November 2026, but visitors mention a strong current, no lifeguards and pushy sellers"
+  },
+  {
+   "name": "Materuni waterfall and coffee",
+   "area": "Moshi",
+   "why": "Praised in November and December 2026, but only through one tour company"
+  },
+  {
+   "name": "Arusha National Park walk and canoeing",
+   "area": "Arusha",
+   "why": "Only three reviews seen so far, from 2025"
+  },
+  {
+   "name": "Khan's Barbeque",
+   "area": "Arusha",
+   "why": "Strong scores, but nothing yet shows it was open recently"
+  },
+  {
+   "name": "Five Chutneys",
+   "area": "Arusha",
+   "why": "Strong scores, but nothing yet shows it was open recently"
+  },
+  {
+   "name": "Kuonana",
+   "area": "Moshi",
+   "why": "Rated highly on one list only"
+  },
+  {
+   "name": "Jackfruit Cafe",
+   "area": "Moshi",
+   "why": "Rated highly on one list only"
+  },
+  {
+   "name": "Milan's",
+   "area": "Moshi",
+   "why": "Rated highly on one list only"
+  }
  ]
 }

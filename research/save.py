@@ -1,9 +1,10 @@
 """Keeps the research tidy: checks every place, writes the pages people read, and saves it all to GitHub.
 
-  python3 research/save.py log  <section> "What I'm doing now"
+  python3 research/save.py log  <section> "What I'm doing now" "The reason"
   python3 research/save.py add  <section> <file.json> "What I just finished"
   python3 research/save.py show <section>          What's saved so far, and what's left
   python3 research/save.py state <section> <state> waiting, working, finished or stopped
+  python3 research/save.py spot <code> <lat,lng>  Turns a Google map code, like R5QW+2F, into an exact position
   python3 research/save.py push                    Sends anything not on GitHub yet
 
 BRIEF.md explains what goes in the file. Everyone can run this at once: it takes turns by itself.
@@ -34,6 +35,8 @@ PARTS = ['morning', 'afternoon', 'evening']
 GLUTEN = {'food': 'Has gluten-free food, kitchen not confirmed', 'unsafe': '**Not safe**', 'none': 'Nothing found'}
 # Tanzania, with a little sea around it.
 LAT, LNG = (-12.0, -0.8), (29.0, 41.0)
+# What an agent decided about a place, and how the log words it.
+DECISIONS = {'kept': 'Kept', 'maybe': 'Still checking', 'left': 'Left out'}
 # Saving often matters more than a tidy history, but not every few seconds.
 PUSH_EVERY = 60
 
@@ -130,6 +133,30 @@ def link(source):
     return f"[{site(source['url'])}]({source['url']}) ({source['shows']}{when})"
 
 
+def spot(code, near):
+    """Reads a Google map code (a Plus Code). A short one needs a rough "lat,lng" within about 50 km."""
+    digits = '23456789CFGHJMPQRVWX'
+    code = code.upper().split()[0]
+    head, tail = code.split('+')
+    lat, lng = map(float, near.split(','))
+    sizes = [20, 1, 0.05, 0.0025, 0.000125]
+    missing = (8 - len(head)) // 2
+    # The missing first digits come from the rough position.
+    south, west = lat + 90, lng + 180
+    values = [(south // size % 20, west // size % 20) for size in sizes[:missing]]
+    pairs = (head + tail)[:10 - missing * 2]
+    values += [(digits.index(pairs[i]), digits.index(pairs[i + 1])) for i in range(0, len(pairs), 2)]
+    found = [sum(value[axis] * size for value, size in zip(values, sizes)) + sizes[-1] / 2 for axis in (0, 1)]
+    if missing:
+        step = sizes[missing - 1]
+        for axis, rough in enumerate((south, west)):
+            if found[axis] - rough > step / 2:
+                found[axis] -= step
+            elif rough - found[axis] > step / 2:
+                found[axis] += step
+    return [round(found[0] - 90, 6), round(found[1] - 180, 6)]
+
+
 def place_lines(place):
     title = place['name'] + (' · splurge' if place.get('splurge') else '')
     lines = [f'#### {title}', '', place['what'], '']
@@ -175,6 +202,9 @@ def section_page(data):
     if data['leftOut']:
         lines += ['## Left out', '', '| Place | Area | Why |', '|---|---|---|']
         lines += [f"| {item['name']} | {item.get('area', '')} | {item['why']} |" for item in data['leftOut']] + ['']
+    if data.get('maybe'):
+        lines += ['## Still checking', '', '| Place | Area | What is missing |', '|---|---|---|']
+        lines += [f"| {item['name']} | {item.get('area', '')} | {item['why']} |" for item in data['maybe']] + ['']
     if data['next']:
         lines += ['## Still to do', ''] + [f'- {item}' for item in data['next']] + ['']
     return '\n'.join(lines)
@@ -186,8 +216,17 @@ def activity():
     return [json.loads(line) for line in LOG.read_text().splitlines() if line.strip()]
 
 
+def steps(entries):
+    return [item for item in entries if 'kind' not in item]
+
+
+def words(item):
+    decided = f"{DECISIONS[item['kind']]}: " if 'kind' in item else ''
+    return f"{decided}{item['text']}" + (f". {item['why']}" if item.get('why') else '')
+
+
 def activity_lines(entries, titles):
-    return [f"- {clock(datetime.fromisoformat(item['at']))} · **{titles.get(item['who'], 'Coordinator')}** · {item['text']}" for item in reversed(entries)]
+    return [f"- {clock(datetime.fromisoformat(item['at']))} · **{titles.get(item['who'], 'Coordinator')}** · {words(item)}" for item in reversed(entries)]
 
 
 def write_pages():
@@ -196,30 +235,30 @@ def write_pages():
     entries = activity()
     for data in sections:
         (HERE / f"{data['id']}.md").write_text(section_page(data))
-    rows, totals = [], [0, 0, 0]
+    rows, totals = [], [0, 0, 0, 0]
     for data in sections:
-        counts = [sum(place['kind'] == kind for place in data['places']) for kind in KINDS] + [len(data['leftOut'])]
+        counts = [sum(place['kind'] == kind for place in data['places']) for kind in KINDS] + [len(data.get('maybe', [])), len(data['leftOut'])]
         totals = [a + b for a, b in zip(totals, counts)]
         done = sum(area.get('state') == 'done' for area in data['areas'])
-        rows.append(f"| [{data['title']}]({data['id']}.md) | {STATES[data['state']]} | {data.get('now') or ''} | {counts[0]} | {counts[1]} | {counts[2]} | {done} of {len(data['areas'])} |")
-    coordinator = next((item['text'] for item in reversed(entries) if item['who'] == COORDINATOR), '')
+        rows.append(f"| [{data['title']}]({data['id']}.md) | {STATES[data['state']]} | {data.get('now') or ''} | {counts[0]} | {counts[1]} | {counts[2]} | {counts[3]} | {done} of {len(data['areas'])} |")
+    coordinator = next((words(item) for item in reversed(entries) if item['who'] == COORDINATOR), '')
     (HERE / 'README.md').write_text('\n'.join([
         '# Tanzania research', '',
         'Places to eat and things to do all over Tanzania in May and June, for the trip planner.', '',
         f'**Last saved:** {clock(now())} (Mountain time). Refresh this page to see what has changed.', '',
         '## What is happening now', '',
-        '| Section | Status | Doing now | Places to eat | Things to do | Left out | Areas done |',
-        '|---|---|---|---|---|---|---|', *rows,
-        f'| **All of Tanzania** | | | **{totals[0]}** | **{totals[1]}** | **{totals[2]}** | |', '',
+        '| Section | Status | Doing now | Places to eat | Things to do | Still checking | Left out | Areas done |',
+        '|---|---|---|---|---|---|---|---|', *rows,
+        f'| **All of Tanzania** | | | **{totals[0]}** | **{totals[1]}** | **{totals[2]}** | **{totals[3]}** | |', '',
         f'**Coordinator:** {coordinator}', '',
         '## Latest activity', '',
-        *activity_lines(entries[-40:], titles), '',
+        *activity_lines(steps(entries)[-40:], titles), '',
         'Everything since the start is in the [full activity log](activity.md).', '',
         '## How a place makes the list', '',
-        '- It looks to be open, going by something dated in the last year or so.',
-        '- Recent visitors liked it, in more than one source.',
+        '- Nothing suggests it has closed.',
+        '- Visitors like it: a strong score from plenty of people, or recent praise in two sources.',
         '- A family of adults could realistically go there in May or June.', '',
-        'An agent moves on once five places in a row in one area miss that bar. Those are listed under "Left out".', '',
+        'An agent moves on once five places in a row in one area miss that bar. Those are listed under "Left out". Promising places with one fact missing are under "Still checking".', '',
         '## What the labels mean', '',
         '- **Sure of** has a source behind it. **Not sure of** is a guess, or only one weak source.',
         '- **Gluten** only says what a source reported. No kitchen here counts as safe until someone asks it.',
@@ -240,7 +279,7 @@ def push(force=False):
     git('add', 'research')
     if git('diff', '--cached', '--quiet').returncode == 0 and not git('log', '--oneline', 'origin/main..HEAD').stdout:
         return 'Nothing new to send.'
-    recent = [item for item in activity() if not LAST_PUSH.exists() or datetime.fromisoformat(item['at']).timestamp() > LAST_PUSH.stat().st_mtime]
+    recent = [item for item in steps(activity()) if not LAST_PUSH.exists() or datetime.fromisoformat(item['at']).timestamp() > LAST_PUSH.stat().st_mtime]
     # The first words keep Cloudflare from rebuilding the app for notes.
     git('commit', '-q', '-m', '[skip ci] Research: ' + (recent[-1]['text'][:60] if recent else 'save'), '-m', '\n'.join(f"{item['who']}: {item['text']}" for item in recent[-12:]), '-m', 'Co-Authored-By: Claude <noreply@anthropic.com>')
     for _ in range(3):
@@ -252,12 +291,20 @@ def push(force=False):
     return f'Saved here, but GitHub said no: {sent.stderr.strip()[-200:]}'
 
 
-def note(who, text):
+def note(who, text, why='', kind=''):
+    entry = {'at': now().isoformat(timespec='seconds'), 'who': who, 'text': text, 'why': why, 'kind': kind}
+    entry = {name: ' '.join(value.split())[:300] for name, value in entry.items() if value}
     with LOG.open('a') as log:
-        log.write(json.dumps({'at': now().isoformat(timespec='seconds'), 'who': who, 'text': ' '.join(text.split())[:220]}, ensure_ascii=False) + '\n')
+        log.write(json.dumps(entry, ensure_ascii=False) + '\n')
 
 
-def add(section, path, text):
+def undecided(items, *settled):
+    """Drops anything that has since been settled another way."""
+    gone = {key(item) for group in settled for item in group}
+    return [item for item in items if key(item) not in gone]
+
+
+def add(section, path, text, why=''):
     data = load(section)
     new = json.loads(Path(path).read_text())
     areas = merge(data['areas'], new.get('areas', []))
@@ -274,17 +321,23 @@ def add(section, path, text):
             good.append({**whole, 'checked': now().date().isoformat()})
     data['areas'] = areas
     data['places'] = merge(data['places'], good)
-    data['leftOut'] = merge(data['leftOut'], [item for item in new.get('leftOut', []) if item.get('name') and item.get('why')])
-    listed = {key(place) for place in data['places']}
-    data['leftOut'] = [item for item in data['leftOut'] if key(item) not in listed]
+    reasoned = lambda name: [item for item in new.get(name, []) if item.get('name') and item.get('why')]
+    before = {name: {key(item) for item in data.get(name, [])} for name in ('leftOut', 'maybe')}
+    data['leftOut'] = undecided(merge(undecided(data['leftOut'], reasoned('maybe')), reasoned('leftOut')), data['places'])
+    data['maybe'] = undecided(merge(data.get('maybe', []), reasoned('maybe')), data['places'], data['leftOut'])
     done = {key(item) for item in data['places'] + data['leftOut']}
     data['recheck'] = [name for name in data.get('recheck', []) if key({'name': name}) not in done]
     if 'next' in new:
         data['next'] = new['next']
     data['now'] = text
     store(section, data)
-    note(section, f"{text} ({len(good)} saved)" if good else text)
-    print(f"Saved {len(good)} places. {section} now has {len(data['places'])}, with {len(data['leftOut'])} left out.")
+    for kind, items in (('left', [item for item in data['leftOut'] if key(item) not in before['leftOut']]),
+                        ('maybe', [item for item in data['maybe'] if key(item) not in before['maybe']]),
+                        ('kept', [place for place in good if key(place) not in known])):
+        for item in items:
+            note(section, item['name'], item['why'], kind)
+    note(section, text, why)
+    print(f"Saved {len(good)} places. {section} now has {len(data['places'])}, with {len(data['maybe'])} still being checked and {len(data['leftOut'])} left out.")
     for name, wrong in bad.items():
         print(f'NOT saved: {name}')
         for item in wrong:
@@ -300,6 +353,8 @@ def show(section):
             if place['area'] == area['name']:
                 print(f"  {place['kind']}: {place['name']}")
     print('\nLeft out:', ', '.join(item['name'] for item in data['leftOut']) or 'nothing yet')
+    for item in data.get('maybe', []):
+        print(f"Still checking: {item['name']} ({item['why']})")
     print('To recheck:', ', '.join(data.get('recheck', [])) or 'nothing')
     print('Still to do:', '; '.join(data['next']) or 'nothing noted')
 
@@ -308,15 +363,17 @@ def main():
     command, *args = sys.argv[1:] or ['help']
     if command == 'show':
         return show(args[0])
+    if command == 'spot':
+        return print(spot(*args), 'Use this as "at", with "rough": false.')
     with LOCK.open('w') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         if command == 'log':
-            who, text = args
+            who, text, *why = args
             if who != COORDINATOR:
                 data = load(who)
                 data['now'] = text
                 store(who, data)
-            note(who, text)
+            note(who, text, *why[:1])
         elif command == 'add':
             add(*args)
         elif command == 'state':

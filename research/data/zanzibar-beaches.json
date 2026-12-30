@@ -2,7 +2,7 @@
  "id": "zanzibar-beaches",
  "title": "Zanzibar's beaches",
  "covers": "The north, east and south coasts of Zanzibar",
- "state": "working",
+ "state": "waiting",
  "now": "Corrected one cafe note; round finished with 7 places saved",
  "areas": [
   {
@@ -511,16 +511,6 @@
  ],
  "leftOut": [
   {
-   "name": "Mnemba atoll snorkelling",
-   "area": "Matemwe and Mnemba",
-   "why": "Only one source read, which reports heavy crowding and poor May conditions. Recheck for June."
-  },
-  {
-   "name": "Safari Blue",
-   "area": "Kizimkazi and Menai Bay",
-   "why": "Only one source read, reporting 25 or more boats at the sandbanks on busy days. Recheck."
-  },
-  {
    "name": "Kizimkazi dolphin trips",
    "area": "Kizimkazi and Menai Bay",
    "why": "Some operators chase the dolphins."
@@ -544,6 +534,26 @@
    "name": "Cholo's Beach Bar",
    "area": "Nungwi and Kendwa",
    "why": "Listed as permanently closed."
+  }
+ ],
+ "recheck": [],
+ "next": [
+  "Find one more source each for Kuza Cave, Mwani seaweed centre, Matlai and Sharazad; the first read is in the left-out notes",
+  "Find a second source for Mnemba snorkelling and Safari Blue, with May and June running dates",
+  "Get recent visitor reviews for Nungwi, Kendwa, Matemwe, Paje and Jambiani beaches so they can be listed as places",
+  "Find restaurants in Matemwe, Kiwengwa, Pongwe and Kizimkazi, plus village tours and live music evenings",
+  "Check May closures, prices and gluten handling for the seven saved restaurants"
+ ],
+ "maybe": [
+  {
+   "name": "Mnemba atoll snorkelling",
+   "area": "Matemwe and Mnemba",
+   "why": "Only one source read, which reports heavy crowding and poor May conditions. for June."
+  },
+  {
+   "name": "Safari Blue",
+   "area": "Kizimkazi and Menai Bay",
+   "why": "Only one source read, reporting 25 or more boats at the sandbanks on busy days."
   },
   {
    "name": "Kuza Cave",
@@ -565,13 +575,5 @@
    "area": "Jambiani and Makunduchi",
    "why": "Promising: 4.5 on Google, 4.9 on Tripadvisor. Only one page read so far."
   }
- ],
- "recheck": [],
- "next": [
-  "Find one more source each for Kuza Cave, Mwani seaweed centre, Matlai and Sharazad; the first read is in the left-out notes",
-  "Find a second source for Mnemba snorkelling and Safari Blue, with May and June running dates",
-  "Get recent visitor reviews for Nungwi, Kendwa, Matemwe, Paje and Jambiani beaches so they can be listed as places",
-  "Find restaurants in Matemwe, Kiwengwa, Pongwe and Kizimkazi, plus village tours and live music evenings",
-  "Check May closures, prices and gluten handling for the seven saved restaurants"
  ]
 }

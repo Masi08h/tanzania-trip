@@ -76,9 +76,9 @@ Large park along the Great Ruaha River, visited on game drives and, from some ca
 
 *Not started yet*
 
-## Left out
+## Still checking
 
-| Place | Area | Why |
+| Place | Area | What is missing |
 |---|---|---|
 | Sanje Waterfall hike, Udzungwa | Mikumi and Udzungwa | Very promising (about 3 to 4 hours, guide compulsory), but only one guide read so far; needs a second source on recent visitors |
 | Mikumi National Park | Mikumi and Udzungwa | Very promising (4.6 from 836 TripAdvisor reviews, recent in 2026), but needs a second source, and May conditions are unchecked |

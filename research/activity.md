@@ -2,24 +2,119 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:17 PM · **Coordinator** · Loosened one rule for the next round. Islands and forests with hundreds of good reviews were being held back only because no dated review was seen. They now make the list, with that gap marked
+- Wed 30 Dec, 5:13 PM · **The west and Lake Victoria** · Mahale marked done
+- Wed 30 Dec, 5:13 PM · **The west and Lake Victoria** · Round 2 over: kept Mahale and Katavi; Rubondo, Gombe and Hotel Tilapia not confirmed
+- Wed 30 Dec, 5:12 PM · **Mafia, Pemba and Kilwa** · Round 2: fixed map points; no new place met the bar, noted the best leads (2 saved)
+- Wed 30 Dec, 5:12 PM · **Mafia, Pemba and Kilwa** · Still checking: Songo Mnara. Kept as an add-on to Kilwa Kisiwani, not separately: the only visitor account read is from February 2023. Position from Wikipedia -9.0494, 39.5672.
+- Wed 30 Dec, 5:12 PM · **Mafia, Pemba and Kilwa** · Still checking: Kilwa Dreams Beach Resort restaurant. Tripadvisor 4.8 from 42 for the resort, food praised in October 2026. One source only, unclear if non-guests can eat, no gluten information found.
+- Wed 30 Dec, 5:12 PM · **Mafia, Pemba and Kilwa** · Still checking: Swahili Local Restaurants. Best food lead: Utende, seafood, Tripadvisor 4.9 from 58, reviewed August 2026, cheap. Only one review site read, so it needs a second source. No gluten information found. Position -7.9696, 39.7421.
+- Wed 30 Dec, 5:12 PM · **The west and Lake Victoria** · Kept Katavi; now checking Rubondo (1 saved)
+- Wed 30 Dec, 5:12 PM · **The west and Lake Victoria** · Kept the Mahale chimp trek (1 saved)
+- Wed 30 Dec, 5:12 PM · **The west and Lake Victoria** · Kept: Katavi National Park safari. Recent visitors praised the wild, uncrowded feel, in reviews from 2025 and September 2026.
+- Wed 30 Dec, 5:12 PM · **Coordinator** · Round one is in for all eight. Making the next round faster: review lists first, fewer searches
 - Wed 30 Dec, 5:12 PM · **Mafia, Pemba and Kilwa** · Now checking places to eat on Mafia and in Kilwa, and map positions for the ruins
 - Wed 30 Dec, 5:12 PM · **The west and Lake Victoria** · Mahale chimp trek passes: recent reviews on two sites
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Corrected one cafe note; round finished with 7 places saved (1 saved)
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Kept: The Rock Restaurant. The setting is the reason to go, and thousands of Google reviewers rate it well.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Kept: Bento Paje Food Court. Well liked, gives everyone a different choice, and has live music at weekends.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Kept: Mr. Kahawa. A favourite with well over a thousand Google reviews.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Kept: Hello Capitano. Very highly rated by a lot of people, and a review mentions a Swahili night with live music on Thursdays.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Kept: Passion & Thyme. Near-top scores on both Google and Tripadvisor.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Kept: Sexy Fish. Strong Tripadvisor score from a large number of reviews.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Kept: Maisha Beach. Very highly rated on both Google and Tripadvisor.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Still checking: Sharazad The View. Promising: 4.5 on Google, 4.9 on Tripadvisor. Only one page read so far.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Still checking: Matlai Restaurant. Promising: 4.8 on Google at Michamvi Pingwe. Only one page read so far.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Still checking: Mwani Zanzibar seaweed centre. Promising: 4.7 from 281 Google ratings, about US$15. Only one page read so far.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Still checking: Kuza Cave. Promising: 4.2 from 1,249 Google ratings, about US$10, freshwater swim. Only one page read so far.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Still checking: Safari Blue. Only one source read, reporting 25 or more boats at the sandbanks on busy days.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Still checking: Mnemba atoll snorkelling. Only one source read, which reports heavy crowding and poor May conditions. for June.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Left out: Cholo's Beach Bar. Listed as permanently closed.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Left out: Badolina Secret Garden. Listed as temporarily closed.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Left out: Matemwe Rock local restaurant. Listed as permanently closed.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Left out: Mozaik. Listed as temporarily closed in late 2026.
+- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Left out: Kizimkazi dolphin trips. Some operators chase the dolphins.
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Round finished: 7 places kept, 11 left out, notes saved on what to check next
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Saved 7 restaurants; four promising places still need a second source (7 saved)
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Adding map positions to the restaurants and setting aside four places with only one source
 - Wed 30 Dec, 5:11 PM · **Mafia, Pemba and Kilwa** · Looking for recent visitor reports on Chole, turtle hatching, Misali and Ngezi
 - Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Kept six places: Usambara walks and forest, plus Ushongo beach and Maziwe island. Round over (6 saved)
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Kept: Maziwe Island boat trip. Clear-water snorkelling off a bare sandbank, with a chance of dolphins.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Kept: Ushongo Beach. A calm beach stop, far less busy than Zanzibar's.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Kept: Amani Nature Forest Reserve. Chameleons, rare plants and birds in an old forest, with visitor numbers rising in 2025 and 2026.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Kept: Irente Farm. A natural lunch stop on the viewpoint walk, with good marks for the cheese. Reviews of the rest of the food are mixed.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Kept: Irente Viewpoint walk. The easiest big view in the area, and all three Lushoto guides checked include it.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Kept: Shambaa Eco Tours. Recent walkers rate it very highly and praise what the guides know about plants and birds.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Still checking: Mike's Beach Restaurant. Only one source; no recent reviews checked.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Still checking: Saadani National Park. Only one source checked for the park itself.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Still checking: Mambo View Point Eco Lodge. No recent reviews or rating of the lodge itself found.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Still checking: Bagamoyo old town and museums. Strong candidate in a guide, with well-rated day tours, but no dated recent source seen yet.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Still checking: Kivukoni Fish Market. Only one source and no dated review; a visitor was warned to watch belongings
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Still checking: Nafasi Art Space. Arts space with concerts, praised in November 2026, but only one source so far.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Still checking: National Museum of Tanzania. Recommended in a December 2026 review, but only one source and a middling 3.3 rating.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Still checking: Village Museum. 3.9 from 210 TripAdvisor reviews, but only one source and no dated review.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Still checking: Pugu Hills Forest Reserve. Good candidate (4.8 from 21 TripAdvisor reviews, also in a guide), but no dated recent source seen yet.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Still checking: Bongoyo Island. Strong candidate (4.1 from 409 TripAdvisor reviews, also in a guide), but no dated recent source seen yet.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Still checking: Mbudya Island. Strong candidate (4.3 from 501 TripAdvisor reviews, also in a guide), but no dated recent source seen yet.
+- Wed 30 Dec, 5:11 PM · **Dar es Salaam and the coast near it** · Left out: Kariakoo Market. Canada advises a high degree of caution around this market area
 - Wed 30 Dec, 5:11 PM · **Stone Town** · Saved the cathedral and Darajani market. Round over, out of web calls (2 saved)
 - Wed 30 Dec, 5:11 PM · **Stone Town** · Saved four Stone Town restaurants with rough map points (4 saved)
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Kept: Darajani Market. A real local market rather than a souvenir strip, with many visitor ratings.
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Kept: Former slave market and Anglican Cathedral. The most important history stop in town, well rated by many visitors.
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Kept: Taarab Restaurant. Dinner and the island's own music in one sitting, with good ratings.
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Kept: 6 Degrees South. Consistently well rated across a large number of reviews, in a sea-front setting.
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Kept: Beach House Zanzibar. Well rated on two review sites, and the one Stone Town place where a gluten-free guide reports labelled options and trained staff.
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Kept: Lukmaan Restaurant. Very large numbers of visitor ratings, and they are good on two review sites. Guides call it cheap and filling.
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Kept: Dhow Countries Music Academy. The chance to hear local musicians and students up close. Highly rated, though the reviews seen are old.
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Left out: House of Wonders. Partly collapsed in 2020; a 2026 guide says you can only see the outside
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Left out: Sultan's Palace Museum (Beit al-Sahel). Listed as temporarily closed in October 2026
+- Wed 30 Dec, 5:11 PM · **Stone Town** · Left out: Old Fort. Listed as temporarily closed in September and October 2026. One 2026 guide still says entry is free, so check again before the trip.
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Saved the coast notes and 11 places; a few need a second source
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Web budget for this round nearly used. Writing up the coasts and the places that passed
 - Wed 30 Dec, 5:11 PM · **Stone Town** · Added cathedral, Darajani market and music academy; Old Fort and palace museum listed as closed. Out of web calls (1 saved)
 - Wed 30 Dec, 5:11 PM · **Stone Town** · Checked four Stone Town restaurants, kept four
+- Wed 30 Dec, 5:11 PM · **The west and Lake Victoria** · Kept: Mahale chimpanzee trek. Visitors in April, September and November 2025 rated it highly, with time near the chimpanzees the main draw.
+- Wed 30 Dec, 5:11 PM · **The west and Lake Victoria** · Still checking: Hotel Tilapia restaurant. Recent Tripadvisor reviews are split: 4 of 5 in January 2026 and 1 of 5 in July 2025 for slow service and high prices. No second source; no gluten information.
+- Wed 30 Dec, 5:11 PM · **The west and Lake Victoria** · Still checking: Salma Cone. Rated 4.8 from 67 reviews on Tripadvisor, but no review dates or second source.
+- Wed 30 Dec, 5:11 PM · **The west and Lake Victoria** · Still checking: Mo & Pragz Kitchen. Rated 4.9 from 54 reviews on Tripadvisor, but no review dates or second source.
+- Wed 30 Dec, 5:11 PM · **The west and Lake Victoria** · Still checking: Bulabo Sukuma dance festival, Bujora. One source only, with no 2027 dates or recent visitor accounts.
+- Wed 30 Dec, 5:11 PM · **The west and Lake Victoria** · Still checking: Gombe chimpanzee trek. Not passing: SafariBookings has only two recent visits, 4 of 5 in December 2026 and 1 of 5 in February 2026, mostly faulting lodging. No second source read.
+- Wed 30 Dec, 5:11 PM · **The west and Lake Victoria** · Still checking: Rubondo Island chimpanzee and forest walks. Close to passing. One site has recent praise (April 2025, 5 of 5); Expert Africa's reviews run only to 2019. Camp open June to March, ages 12 and up for chimps.
+- Wed 30 Dec, 5:11 PM · **The west and Lake Victoria** · Left out: Saanane Island National Park. Not listed yet: the visitor reviews read are from 2017 and 2018, some upset by caged lions; the one newer guide has inconsistent dates.
+- Wed 30 Dec, 5:11 PM · **Mafia, Pemba and Kilwa** · Kept: Kilwa Kisiwani ruins. A UNESCO site that visitors rate very highly for its ruins, local guides and lack of crowds.
+- Wed 30 Dec, 5:11 PM · **Mafia, Pemba and Kilwa** · Kept: Snorkelling in Mafia Island Marine Park. The main reason to come to Mafia, with a fair overall rating, though recent reviews are mixed.
+- Wed 30 Dec, 5:11 PM · **Mafia, Pemba and Kilwa** · Still checking: Mikindani old town. No recent review of a walk or visit found, only hotel listings for the Old Boma. High-caution south near Mtwara.
+- Wed 30 Dec, 5:11 PM · **Mafia, Pemba and Kilwa** · Still checking: Ngezi Forest Reserve. Still no visitor reviews read; one review site asked for a human check. Position from Wikipedia -4.917, 39.700. News in 2026 reports a disputed resort project involving the reserve.
+- Wed 30 Dec, 5:11 PM · **Mafia, Pemba and Kilwa** · Still checking: Misali Island. Visitors disagree: a January 2025 snorkel trip was disappointing (dull reef, few fish), a January 2024 visitor strongly recommended the island. Too mixed to list.
+- Wed 30 Dec, 5:11 PM · **Mafia, Pemba and Kilwa** · Still checking: Chole island ruins and village walk. The newest visitor reviews read are from trips up to February 2023; one in 2020 felt uneasy as paths cross backyards. Go with a local guide if rechecked and listed.
+- Wed 30 Dec, 5:11 PM · **Mafia, Pemba and Kilwa** · Still checking: Turtle hatching on Juani. Checked twice: season fits mid-June onwards and supports Sea Sense, but no dated page or recent visitor report found. Ask locally on arrival.
+- Wed 30 Dec, 5:11 PM · **Mafia, Pemba and Kilwa** · Left out: Whale shark trips. Out of season: generally November to March
 - Wed 30 Dec, 5:11 PM · **Northern parks** · Noted what is still thin about the balloon flight (1 saved)
+- Wed 30 Dec, 5:11 PM · **Northern parks** · Kept: Ngorongoro Crater floor game drive. The area is rated 4.8 out of 5 by visitors and the crater is the main reason people come.
+- Wed 30 Dec, 5:11 PM · **Northern parks** · Still checking: Naabi Hill viewpoint. A December 2025 article mentions the short walk up the rocks, but no recent visitor reviews could be opened
+- Wed 30 Dec, 5:11 PM · **Northern parks** · Still checking: Seronera Visitor Centre. Not confirmed: nothing recent showing it is open or liked
+- Wed 30 Dec, 5:11 PM · **Northern parks** · Still checking: Retina Hippo Pool. Not confirmed: no recent visitor reviews opened this round
+- Wed 30 Dec, 5:11 PM · **Northern parks** · Still checking: Western Corridor game drive. Herd timing is confirmed and noted for the area, but no recent visitor reviews of it as an outing were checked.
 - Wed 30 Dec, 5:10 PM · **Northern parks** · Added the Ngorongoro crater drive; four unconfirmed Serengeti stops set aside; web calls used up for this round (1 saved)
 - Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Kept two Arusha restaurants; noted what to check next (2 saved)
+- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Kept: George's Tavern. Highly rated on TripAdvisor and Google, with reviews as recent as November 2026.
+- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Kept: The Blue Heron. Well rated on TripAdvisor and Google, with reviews through late 2026. A relaxed garden meal in town.
+- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Still checking: Milan's. Rated highly on one list only
+- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Still checking: Jackfruit Cafe. Rated highly on one list only
+- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Still checking: Kuonana. Rated highly on one list only
+- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Still checking: Five Chutneys. Strong scores, but nothing yet shows it was open recently
+- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Still checking: Khan's Barbeque. Strong scores, but nothing yet shows it was open recently
+- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Still checking: Arusha National Park walk and canoeing. Only three reviews seen so far, from 2025
+- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Still checking: Materuni waterfall and coffee. Praised in November and December 2026, but only through one tour company
+- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Still checking: Kikuletwa hot springs. Scores 4.6 from 517 and was reviewed in November 2026, but visitors mention a strong current, no lifeguards and pushy sellers
 - Wed 30 Dec, 5:10 PM · **Southern parks** · Added Ruaha for June; web calls used up for this round (1 saved)
+- Wed 30 Dec, 5:10 PM · **Southern parks** · Kept: Ruaha National Park. Camps inside the park are rated very highly by travellers, and June brings animals toward the river with fairly few visitors.
+- Wed 30 Dec, 5:10 PM · **Southern parks** · Kept: Mama Iringa Pizzeria and Italian Restaurant. Rated highly across several review sites, with reviews from the last few months.
+- Wed 30 Dec, 5:10 PM · **Southern parks** · Still checking: Neema Crafts Cafe. Only its own site and an undated guidebook entry read; nothing recent confirms it
+- Wed 30 Dec, 5:10 PM · **Southern parks** · Still checking: Isimila Stone Age Site. Very promising (about an hour with a guide, about 22 km from Iringa), but only one travel blog read; needs a second source
+- Wed 30 Dec, 5:10 PM · **Southern parks** · Still checking: Nyerere boat safari. Very promising for June, but only a camp operator read so far; needs independent recent visitors
+- Wed 30 Dec, 5:10 PM · **Southern parks** · Still checking: Mikumi National Park. Very promising (4.6 from 836 TripAdvisor reviews, recent in 2026), but needs a second source, and May conditions are unchecked
+- Wed 30 Dec, 5:10 PM · **Southern parks** · Still checking: Sanje Waterfall hike, Udzungwa. Very promising (about 3 to 4 hours, guide compulsory), but only one guide read so far; needs a second source on recent visitors
 - Wed 30 Dec, 5:10 PM · **Southern parks** · Kept Ruaha (June) and one Iringa restaurant; four promising places need a second source. Web calls used up (1 saved)
 - Wed 30 Dec, 5:10 PM · **The west and Lake Victoria** · Round over: season and access notes saved; no place confirmed by recent reviews yet
 - Wed 30 Dec, 5:10 PM · **Mafia, Pemba and Kilwa** · Saved the Kilwa ruins. Round finished (1 saved)
@@ -28,6 +123,11 @@ Newest first, in Mountain time. Back to [live progress](README.md).
 - Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Last checks of this round: Moshi places to eat, Arusha vegetarian spots and the Kikuletwa hot springs
 - Wed 30 Dec, 5:10 PM · **Dar es Salaam and the coast near it** · Moving to the coast: reading pages on Dar, Bagamoyo, Pangani and Saadani
 - Wed 30 Dec, 5:10 PM · **Dar es Salaam and the coast near it** · Kept three Lushoto finds: a guiding outfit, Irente viewpoint and Irente Farm lunch
+- Wed 30 Dec, 5:10 PM · **Dar es Salaam and the coast near it** · Still checking: Magamba Forest Reserve. Guides describe it, but no recent visitor reviews were checked
+- Wed 30 Dec, 5:10 PM · **Dar es Salaam and the coast near it** · Still checking: Lushoto market. Only one source describes it. Worth a look if already in town; the same source warns of petty theft there
+- Wed 30 Dec, 5:10 PM · **Dar es Salaam and the coast near it** · Still checking: Soni Falls. Only one source found, with no recent visitor reviews
+- Wed 30 Dec, 5:10 PM · **Dar es Salaam and the coast near it** · Left out: Lushoto to Mtae trek. Takes three to four days
+- Wed 30 Dec, 5:10 PM · **Northern parks** · Kept: Hot air balloon safari. Both main operators are rated 4.9 and 5.0 from thousands of Tripadvisor reviews, with reviews from late 2026. The obvious splurge of the park.
 - Wed 30 Dec, 5:09 PM · **Arusha and Kilimanjaro** · Rechecked The Blue Heron in Arusha and kept it
 - Wed 30 Dec, 5:09 PM · **Northern parks** · Now looking at Karatu, Ngorongoro, Tarangire and Lake Manyara
 - Wed 30 Dec, 5:09 PM · **Northern parks** · Balloon safari confirmed; added May and June notes for the Serengeti (1 saved)

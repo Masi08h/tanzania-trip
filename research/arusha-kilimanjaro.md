@@ -51,6 +51,19 @@ Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.
 
 *Still going*
 
+## Still checking
+
+| Place | Area | What is missing |
+|---|---|---|
+| Kikuletwa hot springs | Arusha | Scores 4.6 from 517 and was reviewed in November 2026, but visitors mention a strong current, no lifeguards and pushy sellers |
+| Materuni waterfall and coffee | Moshi | Praised in November and December 2026, but only through one tour company |
+| Arusha National Park walk and canoeing | Arusha | Only three reviews seen so far, from 2025 |
+| Khan's Barbeque | Arusha | Strong scores, but nothing yet shows it was open recently |
+| Five Chutneys | Arusha | Strong scores, but nothing yet shows it was open recently |
+| Kuonana | Moshi | Rated highly on one list only |
+| Jackfruit Cafe | Moshi | Rated highly on one list only |
+| Milan's | Moshi | Rated highly on one list only |
+
 ## Still to do
 
 - Kikuletwa hot springs: TripAdvisor 4.6 from 517, reviewed November 2026, but reports of strong current, no lifeguards, pushy sellers. Needs a second visitor source before adding, with a schistosomiasis and current caution

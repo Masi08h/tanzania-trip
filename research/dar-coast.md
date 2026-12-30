@@ -126,22 +126,27 @@ Rainforest reserve in the East Usambaras with short forest paths, night walks, w
 
 | Place | Area | Why |
 |---|---|---|
+| Lushoto to Mtae trek | Usambara Mountains | Takes three to four days |
+| Kariakoo Market | Dar es Salaam | Canada advises a high degree of caution around this market area |
+
+## Still checking
+
+| Place | Area | What is missing |
+|---|---|---|
 | Soni Falls | Usambara Mountains | Only one source found, with no recent visitor reviews |
 | Lushoto market | Usambara Mountains | Only one source describes it. Worth a look if already in town; the same source warns of petty theft there |
 | Magamba Forest Reserve | Usambara Mountains | Guides describe it, but no recent visitor reviews were checked |
-| Lushoto to Mtae trek | Usambara Mountains | Takes three to four days |
-| Mbudya Island | Dar es Salaam | Strong candidate (4.3 from 501 TripAdvisor reviews, also in a guide), but no dated recent source seen yet. Recheck |
-| Bongoyo Island | Dar es Salaam | Strong candidate (4.1 from 409 TripAdvisor reviews, also in a guide), but no dated recent source seen yet. Recheck |
-| Pugu Hills Forest Reserve | Dar es Salaam | Good candidate (4.8 from 21 TripAdvisor reviews, also in a guide), but no dated recent source seen yet. Recheck |
-| Village Museum | Dar es Salaam | 3.9 from 210 TripAdvisor reviews, but only one source and no dated review. Recheck |
-| National Museum of Tanzania | Dar es Salaam | Recommended in a December 2026 review, but only one source and a middling 3.3 rating. Recheck |
-| Nafasi Art Space | Dar es Salaam | Arts space with concerts, praised in November 2026, but only one source so far. Recheck |
+| Mbudya Island | Dar es Salaam | Strong candidate (4.3 from 501 TripAdvisor reviews, also in a guide), but no dated recent source seen yet. |
+| Bongoyo Island | Dar es Salaam | Strong candidate (4.1 from 409 TripAdvisor reviews, also in a guide), but no dated recent source seen yet. |
+| Pugu Hills Forest Reserve | Dar es Salaam | Good candidate (4.8 from 21 TripAdvisor reviews, also in a guide), but no dated recent source seen yet. |
+| Village Museum | Dar es Salaam | 3.9 from 210 TripAdvisor reviews, but only one source and no dated review. |
+| National Museum of Tanzania | Dar es Salaam | Recommended in a December 2026 review, but only one source and a middling 3.3 rating. |
+| Nafasi Art Space | Dar es Salaam | Arts space with concerts, praised in November 2026, but only one source so far. |
 | Kivukoni Fish Market | Dar es Salaam | Only one source and no dated review; a visitor was warned to watch belongings |
-| Kariakoo Market | Dar es Salaam | Canada advises a high degree of caution around this market area |
-| Bagamoyo old town and museums | Bagamoyo | Strong candidate in a guide, with well-rated day tours, but no dated recent source seen yet. Recheck |
-| Mambo View Point Eco Lodge | Usambara Mountains | No recent reviews or rating of the lodge itself found. Recheck |
-| Saadani National Park | Saadani and Pangani | Only one source checked for the park itself. Recheck |
-| Mike's Beach Restaurant | Saadani and Pangani | Only one source; no recent reviews checked. Recheck |
+| Bagamoyo old town and museums | Bagamoyo | Strong candidate in a guide, with well-rated day tours, but no dated recent source seen yet. |
+| Mambo View Point Eco Lodge | Usambara Mountains | No recent reviews or rating of the lodge itself found. |
+| Saadani National Park | Saadani and Pangani | Only one source checked for the park itself. |
+| Mike's Beach Restaurant | Saadani and Pangani | Only one source; no recent reviews checked. |
 
 ## Still to do
 

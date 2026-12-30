@@ -2,7 +2,7 @@
  "id": "stone-town",
  "title": "Stone Town",
  "covers": "Stone Town, the islands off it, and the middle of Zanzibar",
- "state": "working",
+ "state": "waiting",
  "now": "Saved the cathedral and Darajani market. Round over, out of web calls",
  "areas": [
   {
@@ -442,5 +442,6 @@
   "Sunset dhow cruise and guided walking tour: a named, rated operator",
   "Gluten leads: The Secret Garden and Firefly (named by one guide)",
   "Not yet checked: Princess Salme Museum, Peace Memorial Museum, cooking classes, Kidichi baths, Mangapwani, sandbanks, ZIFF dates"
- ]
+ ],
+ "maybe": []
 }

@@ -25,8 +25,8 @@ Boat trips to reefs and sandbanks inside the protected marine park around Chole 
 - **Price:** Park fee about US$23 to 25 per person per day (2025 and 2026 reviews), plus the boat trip
 - **Reviews:** 4.3 from 278 on Tripadvisor
 - **Sure of:** Open: reviewed in December 2026; A daily park fee applies
-- **Not sure of:** How good the snorkelling is: 2025 and 2026 reviews disagree; Which operators run in May; Map point is only a rough area position, not taken from a source
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g317083-d609920-Reviews-Mafia_Marine_National_Park-Mafia_Island_Pwani_Region.html) (rating, fees, recent reviews, 2026-12), [responsibletravel.com](https://www.responsibletravel.com/holidays/safari-and-beach/travel-guide/mafia-island) (Chole Bay season, undated)
+- **Not sure of:** How good the snorkelling is: 2025 and 2026 reviews disagree; Which operators run in May; Map point marks Utende village on the Chole Bay shore, not a reef or departure point
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g317083-d609920-Reviews-Mafia_Marine_National_Park-Mafia_Island_Pwani_Region.html) (rating, fees, recent reviews, 2026-12), [responsibletravel.com](https://www.responsibletravel.com/holidays/safari-and-beach/travel-guide/mafia-island) (Chole Bay season, undated), [tripadvisor.com.my](https://www.tripadvisor.com.my/Restaurant_Review-g12858825-d23590982-Reviews-Swahili_Local_Restaurants-Utende_Mafia_Island_Pwani_Region.html) (Utende position, 2026-08)
 - **Checked:** 2026-12-30
 
 ## Pemba
@@ -62,8 +62,8 @@ Boat trip to a ruined medieval Swahili port with a mosque, palace and fort. Song
 - **Price:** From about US$40 per person with guide, boat and entry (year not given)
 - **Reviews:** 4.8 from 26 on Tripadvisor
 - **Sure of:** Open: a cruise group visited in January 2026; A guide is required and the island is reached by a short boat crossing from the mainland; Managed by the Tanzania Wildlife Management Authority
-- **Not sure of:** Current fees and permit steps; The newest Tripadvisor review seen was January 2025; Songo Mnara was not checked separately; Map point is only a rough area position, not taken from a source
-- **Sources:** [allafrica.com](https://allafrica.com/stories/202601160271.html) (visitors in January 2026, 2026-01), [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g14050045-d480393-Reviews-or10-Kilwa_Kisiwani_World_Heritage_Site-Kilwa_Kisiwani_Island_Lindi_Region.html) (rating and reviews, 2025-01), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/kilwa-kisiwani/attractions/kilwa-kisiwani/a/poi-sig/1497248/1001334) (fees and guide rule, undated), [kilwa.co.tz](https://kilwa.co.tz/kilwa-ruins-tour/) (crossing about 20 minutes, tides, 2026)
+- **Not sure of:** Current fees and permit steps; The newest Tripadvisor review seen was January 2025; Songo Mnara was not checked separately
+- **Sources:** [allafrica.com](https://allafrica.com/stories/202601160271.html) (visitors in January 2026, 2026-01), [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g14050045-d480393-Reviews-or10-Kilwa_Kisiwani_World_Heritage_Site-Kilwa_Kisiwani_Island_Lindi_Region.html) (rating and reviews, 2025-01), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/kilwa-kisiwani/attractions/kilwa-kisiwani/a/poi-sig/1497248/1001334) (fees and guide rule, undated), [kilwa.co.tz](https://kilwa.co.tz/kilwa-ruins-tour/) (crossing about 20 minutes, tides, 2026), [en.wikipedia.org](https://en.wikipedia.org/wiki/Kilwa_Kisiwani) (position, 2026)
 - **Checked:** 2026-12-30
 
 ## Lindi and Mikindani
@@ -80,17 +80,23 @@ Sources: [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (travel advi
 
 | Place | Area | Why |
 |---|---|---|
-| Turtle hatching on Juani | Mafia | Worth rechecking. Season fits June (better from mid-June, none promised in May) and supports the charity Sea Sense, but only sellers' pages found, nothing dated or from recent visitors. Needs high tide and a 45-minute walk. |
-| Chole island ruins and village walk | Mafia | Worth rechecking. A travel company describes the ruins, village and bat sanctuary, but no recent visitor reviews were found. |
 | Whale shark trips | Mafia | Out of season: generally November to March |
-| Misali Island | Pemba | Worth rechecking. Described as quiet with good shallow snorkelling, but no recent visitor reviews were read. A May outing depends on weather. |
-| Ngezi Forest Reserve | Pemba | Worth rechecking. Forest walks and Pemba flying foxes, green after the rains, but no recent visitor reviews were read. News in 2026 reports a disputed resort project involving the reserve. |
-| Mikindani old town | Lindi and Mikindani | Not checked properly: only search listings seen. Sits in the high-caution south near Mtwara. |
+
+## Still checking
+
+| Place | Area | What is missing |
+|---|---|---|
+| Turtle hatching on Juani | Mafia | Checked twice: season fits mid-June onwards and supports Sea Sense, but no dated page or recent visitor report found. Ask locally on arrival. |
+| Chole island ruins and village walk | Mafia | The newest visitor reviews read are from trips up to February 2023; one in 2020 felt uneasy as paths cross backyards. Go with a local guide if rechecked and listed. |
+| Misali Island | Pemba | Visitors disagree: a January 2025 snorkel trip was disappointing (dull reef, few fish), a January 2024 visitor strongly recommended the island. Too mixed to list. |
+| Ngezi Forest Reserve | Pemba | Still no visitor reviews read; one review site asked for a human check. Position from Wikipedia -4.917, 39.700. News in 2026 reports a disputed resort project involving the reserve. |
+| Mikindani old town | Lindi and Mikindani | No recent review of a walk or visit found, only hotel listings for the Old Boma. High-caution south near Mtwara. |
+| Swahili Local Restaurants | Mafia | Best food lead: Utende, seafood, Tripadvisor 4.9 from 58, reviewed August 2026, cheap. Only one review site read, so it needs a second source. No gluten information found. Position -7.9696, 39.7421. |
+| Kilwa Dreams Beach Resort restaurant | Kilwa | Tripadvisor 4.8 from 42 for the resort, food praised in October 2026. One source only, unclear if non-guests can eat, no gluten information found. |
+| Songo Mnara | Kilwa | Kept as an add-on to Kilwa Kisiwani, not separately: the only visitor account read is from February 2023. Position from Wikipedia -9.0494, 39.5672. |
 
 ## Still to do
 
-- Find recent visitor reviews for Misali Island and Ngezi Forest on Pemba
-- Recheck Chole island walk and Juani turtle hatching (Sea Sense): need dated, visitor-based sources
-- Check Mikindani old town and Lindi, keeping the Mtwara notice
-- Look for places to eat in Mafia, Kilwa and Pemba, with gluten findings; none checked yet
-- Check Songo Mnara and add map positions for the two places kept
+- Find a second source for Swahili Local Restaurants (Mafia) and Kilwa Dreams restaurant; neither has gluten information
+- Look for a place to eat on Pemba; none found yet
+- Ngezi Forest needs recent visitor reviews

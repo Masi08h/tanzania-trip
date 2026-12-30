@@ -192,11 +192,20 @@
    "checked": "2026-12-30"
   }
  ],
- "leftOut": [
+ "leftOut": [],
+ "recheck": [],
+ "next": [
+  "Find a second review source for Lilac Cafe in Karatu (Tripadvisor 4.9 from 139, reviewed December 2026, lists gluten-free options). It is the best lead for food.",
+  "Find visitor reviews for Olduvai Gorge museum and the Empakaai and Olmoti crater hikes; two guides describe them well.",
+  "Check Karatu elephant caves hike, farm lunches, and Mto wa Mbu village and market tour.",
+  "Not started: Tarangire, Lake Manyara, Lake Natron, Lake Eyasi (no hunt-based visits).",
+  "Optional: a second visitor source for the balloon flight."
+ ],
+ "maybe": [
   {
    "name": "Western Corridor game drive",
    "area": "Serengeti",
-   "why": "Herd timing is confirmed and noted for the area, but no recent visitor reviews of it as an outing were checked. Worth another look."
+   "why": "Herd timing is confirmed and noted for the area, but no recent visitor reviews of it as an outing were checked."
   },
   {
    "name": "Retina Hippo Pool",
@@ -213,13 +222,5 @@
    "area": "Serengeti",
    "why": "A December 2025 article mentions the short walk up the rocks, but no recent visitor reviews could be opened"
   }
- ],
- "recheck": [],
- "next": [
-  "Find a second review source for Lilac Cafe in Karatu (Tripadvisor 4.9 from 139, reviewed December 2026, lists gluten-free options). It is the best lead for food.",
-  "Find visitor reviews for Olduvai Gorge museum and the Empakaai and Olmoti crater hikes; two guides describe them well.",
-  "Check Karatu elephant caves hike, farm lunches, and Mto wa Mbu village and market tour.",
-  "Not started: Tarangire, Lake Manyara, Lake Natron, Lake Eyasi (no hunt-based visits).",
-  "Optional: a second visitor source for the balloon flight."
  ]
 }

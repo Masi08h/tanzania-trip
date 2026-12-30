@@ -176,13 +176,18 @@ Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkelin
 
 | Place | Area | Why |
 |---|---|---|
-| Mnemba atoll snorkelling | Matemwe and Mnemba | Only one source read, which reports heavy crowding and poor May conditions. Recheck for June. |
-| Safari Blue | Kizimkazi and Menai Bay | Only one source read, reporting 25 or more boats at the sandbanks on busy days. Recheck. |
 | Kizimkazi dolphin trips | Kizimkazi and Menai Bay | Some operators chase the dolphins. |
 | Mozaik | Paje and Michamvi | Listed as temporarily closed in late 2026. |
 | Matemwe Rock local restaurant | Matemwe and Mnemba | Listed as permanently closed. |
 | Badolina Secret Garden | Nungwi and Kendwa | Listed as temporarily closed. |
 | Cholo's Beach Bar | Nungwi and Kendwa | Listed as permanently closed. |
+
+## Still checking
+
+| Place | Area | What is missing |
+|---|---|---|
+| Mnemba atoll snorkelling | Matemwe and Mnemba | Only one source read, which reports heavy crowding and poor May conditions. for June. |
+| Safari Blue | Kizimkazi and Menai Bay | Only one source read, reporting 25 or more boats at the sandbanks on busy days. |
 | Kuza Cave | Jambiani and Makunduchi | Promising: 4.2 from 1,249 Google ratings, about US$10, freshwater swim. Only one page read so far. |
 | Mwani Zanzibar seaweed centre | Paje and Michamvi | Promising: 4.7 from 281 Google ratings, about US$15. Only one page read so far. |
 | Matlai Restaurant | Paje and Michamvi | Promising: 4.8 on Google at Michamvi Pingwe. Only one page read so far. |
