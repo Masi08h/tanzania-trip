@@ -1,0 +1,66 @@
+{
+ "id": "zanzibar-beaches",
+ "title": "Zanzibar's beaches",
+ "covers": "The north, east and south coasts of Zanzibar",
+ "state": "waiting",
+ "now": "Not started yet",
+ "areas": [
+  {
+   "name": "Nungwi and Kendwa",
+   "words": [
+    "nungwi",
+    "kendwa"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Matemwe and Mnemba",
+   "words": [
+    "matemwe",
+    "mnemba",
+    "muyuni"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Kiwengwa and Pongwe",
+   "words": [
+    "kiwengwa",
+    "pongwe",
+    "uroa"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Paje and Michamvi",
+   "words": [
+    "paje",
+    "bwejuu",
+    "michamvi",
+    "dongwe"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Jambiani and Makunduchi",
+   "words": [
+    "jambiani",
+    "makunduchi"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Kizimkazi and Menai Bay",
+   "words": [
+    "kizimkazi",
+    "menai",
+    "fumba"
+   ],
+   "state": "todo"
+  }
+ ],
+ "places": [],
+ "leftOut": [],
+ "recheck": [],
+ "next": []
+}

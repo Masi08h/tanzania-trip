@@ -1,0 +1,49 @@
+{
+ "id": "islands-south",
+ "title": "Mafia, Pemba and Kilwa",
+ "covers": "The quieter islands and the south coast",
+ "state": "waiting",
+ "now": "Not started yet",
+ "areas": [
+  {
+   "name": "Mafia",
+   "words": [
+    "mafia",
+    "chole",
+    "utende",
+    "kilindoni"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Pemba",
+   "words": [
+    "pemba",
+    "chake chake",
+    "kigomasha"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Kilwa",
+   "words": [
+    "kilwa",
+    "songo mnara"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Lindi and Mikindani",
+   "words": [
+    "lindi",
+    "mikindani",
+    "mtwara"
+   ],
+   "state": "todo"
+  }
+ ],
+ "places": [],
+ "leftOut": [],
+ "recheck": [],
+ "next": []
+}

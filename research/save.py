@@ -1,0 +1,333 @@
+"""Keeps the research tidy: checks every place, writes the pages people read, and saves it all to GitHub.
+
+  python3 research/save.py log  <section> "What I'm doing now"
+  python3 research/save.py add  <section> <file.json> "What I just finished"
+  python3 research/save.py show <section>          What's saved so far, and what's left
+  python3 research/save.py state <section> <state> waiting, working, finished or stopped
+  python3 research/save.py push                    Sends anything not on GitHub yet
+
+BRIEF.md explains what goes in the file. Everyone can run this at once: it takes turns by itself.
+"""
+import fcntl
+import json
+import re
+import subprocess
+import sys
+import time
+from datetime import datetime
+from pathlib import Path
+from urllib.parse import urlparse
+from zoneinfo import ZoneInfo
+
+HERE = Path(__file__).resolve().parent
+DATA = HERE / 'data'
+LOG = DATA / 'activity.jsonl'
+LOCK = Path('/tmp/tanzania-research.lock')
+LAST_PUSH = Path('/tmp/tanzania-research.pushed')
+ZONE = ZoneInfo('America/Edmonton')
+COORDINATOR = 'coordinator'
+ORDER = ['arusha-kilimanjaro', 'northern-parks', 'stone-town', 'zanzibar-beaches', 'dar-coast', 'southern-parks', 'islands-south', 'west-lake-victoria']
+STATES = {'waiting': 'Waiting', 'working': '**Working**', 'checking': 'Being checked', 'finished': 'Finished', 'stopped': 'Stopped'}
+KINDS = {'food': 'Places to eat', 'todo': 'Things to do'}
+ICONS = ['food', 'coffee', 'park', 'boat', 'wildlife', 'balloon', 'shop', 'view', 'info', 'leaf', 'beach', 'walk', 'mountain', 'todo']
+PARTS = ['morning', 'afternoon', 'evening']
+GLUTEN = {'food': 'Has gluten-free food, kitchen not confirmed', 'unsafe': '**Not safe**', 'none': 'Nothing found'}
+# Tanzania, with a little sea around it.
+LAT, LNG = (-12.0, -0.8), (29.0, 41.0)
+# Saving often matters more than a tidy history, but not every few seconds.
+PUSH_EVERY = 60
+
+
+def now():
+    return datetime.now(ZONE)
+
+
+def clock(at):
+    return f"{at.strftime('%a')} {at.day} {at.strftime('%b')}, {at.strftime('%I:%M %p').lstrip('0')}"
+
+
+def load(section):
+    return json.loads((DATA / f'{section}.json').read_text())
+
+
+def store(section, data):
+    (DATA / f'{section}.json').write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n')
+
+
+def key(item):
+    return re.sub(r'[^a-z0-9]+', ' ', item['name'].lower()).strip()
+
+
+def site(url):
+    return urlparse(url).netloc.lower().removeprefix('www.')
+
+
+def is_link(value):
+    return isinstance(value, str) and re.match(r'https?://[^\s]+\.[^\s]+', value) is not None
+
+
+def problems(place, areas):
+    """Everything wrong with a place, in words that say how to fix it."""
+    found = []
+    text = lambda name, most: isinstance(place.get(name), str) and 0 < len(place[name].strip()) <= most
+    if not text('name', 80):
+        return ['needs a name of up to 80 characters']
+    if place.get('area') not in areas:
+        found.append(f"area must be one of: {', '.join(areas)}")
+    if place.get('kind') not in KINDS:
+        found.append('kind must be "food" or "todo"')
+    if place.get('icon') not in ICONS:
+        found.append(f"icon must be one of: {', '.join(ICONS)}")
+    for name, most, hint in (('what', 170, 'what it is, in your own words'), ('why', 220, 'why it made the list'), ('mayJune', 220, 'what to expect in May and June'), ('price', 90, 'or "Not found"')):
+        if not text(name, most):
+            found.append(f'{name} is missing or over {most} characters ({hint})')
+    at = place.get('at')
+    if not (isinstance(at, list) and len(at) == 2 and all(isinstance(n, (int, float)) for n in at) and LAT[0] <= at[0] <= LAT[1] and LNG[0] <= at[1] <= LNG[1]):
+        found.append('at must be [latitude, longitude] inside Tanzania')
+    if not isinstance(place.get('rough'), bool):
+        found.append('rough must be true (only the street or area is known) or false (a source gave the exact spot)')
+    if not (isinstance(place.get('sure'), list) and place['sure']):
+        found.append('sure must list at least one thing a source confirms')
+    if not isinstance(place.get('unsure'), list):
+        found.append('unsure must be a list, empty only if nothing is a guess')
+    sources = place.get('sources')
+    if not (isinstance(sources, list) and len(sources) >= 2 and all(isinstance(s, dict) and is_link(s.get('url')) and s.get('shows') for s in sources)):
+        found.append('sources needs at least two, each with a url and what it "shows"')
+    elif is_link(place.get('website')) and all(site(s['url']) == site(place['website']) for s in sources):
+        found.append("at least one source has to be someone other than the place itself")
+    if place.get('kind') == 'food':
+        gluten = place.get('gluten') or {}
+        if gluten.get('level') not in GLUTEN:
+            found.append('gluten.level must be "food", "unsafe" or "none"')
+        elif gluten['level'] != 'none' and not (gluten.get('note') and is_link(gluten.get('source'))):
+            found.append('gluten needs a note and a source link, unless nothing was found')
+    if place.get('best') and not (isinstance(place['best'], list) and set(place['best']) <= set(PARTS)):
+        found.append(f"best can only hold: {', '.join(PARTS)}")
+    if place.get('start') and not re.fullmatch(r'\d\d:\d\d', place['start']):
+        found.append('start must look like 06:30')
+    for name in ('website', 'picture'):
+        if place.get(name) and not is_link(place[name]):
+            found.append(f'{name} must be a full link')
+    if place.get('picture') and re.search(r'tripadvisor|google|facebook|fbcdn|instagram|booking\.com|cdninstagram', place['picture']):
+        found.append("picture has to come from the place's own website")
+    for name in ('what', 'why', 'mayJune', 'caution'):
+        for quote in re.findall(r'["“]([^"”]+)["”]', place.get(name) or ''):
+            if len(quote.split()) > 8:
+                found.append(f'{name} quotes too much. Use your own words')
+    return found
+
+
+def merge(old, new):
+    """Updates items with the same name, and adds the rest."""
+    by_key = {key(item): item for item in old}
+    for item in new:
+        by_key[key(item)] = {**by_key.get(key(item), {}), **item}
+    return list(by_key.values())
+
+
+def link(source):
+    when = f", {source['date']}" if source.get('date') else ''
+    return f"[{site(source['url'])}]({source['url']}) ({source['shows']}{when})"
+
+
+def place_lines(place):
+    title = place['name'] + (' · splurge' if place.get('splurge') else '')
+    lines = [f'#### {title}', '', place['what'], '']
+    photo = place.get('photo')
+    if photo:
+        label = '' if photo.get('isPlace') else ' (a stand-in, not this place)'
+        lines += [f'![{photo["shows"]}](photos/{photo["file"]})', '', f'<sub>{photo["shows"]}{label}. {photo["credit"]}</sub>', '']
+    rating = place.get('rating')
+    details = [
+        ('Why it made the list', place['why']),
+        ('May and June', place['mayJune']),
+        ('Careful', place.get('caution')),
+        ('Hours', place.get('hours')),
+        ('Price', place['price']),
+        ('Reviews', rating and f"{rating['score']} from {rating['count']} on {rating['where']}"),
+        ('Gluten', place.get('gluten') and GLUTEN[place['gluten']['level']] + (f". {place['gluten']['note']} [Source]({place['gluten']['source']})" if place['gluten'].get('note') and place['gluten'].get('source') else '')),
+        ('Sure of', '; '.join(place['sure'])),
+        ('Not sure of', '; '.join(place['unsure'])),
+        ('Website', place.get('website')),
+        ('Sources', ', '.join(map(link, place['sources']))),
+        ('Checked', place.get('checked')),
+    ]
+    return lines + [f'- **{name}:** {value}' for name, value in details if value] + ['']
+
+
+def section_page(data):
+    lines = [f"# {data['title']}", '', f"{data['covers']}. Back to [all sections and live progress](README.md).", '']
+    for area in data['areas']:
+        places = [place for place in data['places'] if place['area'] == area['name']]
+        lines += [f"## {area['name']}", '']
+        if area.get('about'):
+            lines += [area['about'], '']
+        lines += [f'- {tip}' for tip in area.get('tips', [])] + ([''] if area.get('tips') else [])
+        if area.get('sources'):
+            lines += ['Sources: ' + ', '.join(map(link, area['sources'])), '']
+        lines += [f"*{ {'todo': 'Not started yet', 'working': 'Still going', 'done': 'Done'}[area.get('state', 'todo')] }{'. ' + area['note'] if area.get('note') else ''}*", '']
+        for kind, heading in KINDS.items():
+            some = [place for place in places if place['kind'] == kind]
+            if some:
+                lines += [f'### {heading}', '']
+                for place in some:
+                    lines += place_lines(place)
+    if data['leftOut']:
+        lines += ['## Left out', '', '| Place | Area | Why |', '|---|---|---|']
+        lines += [f"| {item['name']} | {item.get('area', '')} | {item['why']} |" for item in data['leftOut']] + ['']
+    if data['next']:
+        lines += ['## Still to do', ''] + [f'- {item}' for item in data['next']] + ['']
+    return '\n'.join(lines)
+
+
+def activity():
+    if not LOG.exists():
+        return []
+    return [json.loads(line) for line in LOG.read_text().splitlines() if line.strip()]
+
+
+def activity_lines(entries, titles):
+    return [f"- {clock(datetime.fromisoformat(item['at']))} · **{titles.get(item['who'], 'Coordinator')}** · {item['text']}" for item in reversed(entries)]
+
+
+def write_pages():
+    sections = [load(name) for name in ORDER]
+    titles = {data['id']: data['title'] for data in sections}
+    entries = activity()
+    for data in sections:
+        (HERE / f"{data['id']}.md").write_text(section_page(data))
+    rows, totals = [], [0, 0, 0]
+    for data in sections:
+        counts = [sum(place['kind'] == kind for place in data['places']) for kind in KINDS] + [len(data['leftOut'])]
+        totals = [a + b for a, b in zip(totals, counts)]
+        done = sum(area.get('state') == 'done' for area in data['areas'])
+        rows.append(f"| [{data['title']}]({data['id']}.md) | {STATES[data['state']]} | {data.get('now') or ''} | {counts[0]} | {counts[1]} | {counts[2]} | {done} of {len(data['areas'])} |")
+    coordinator = next((item['text'] for item in reversed(entries) if item['who'] == COORDINATOR), '')
+    (HERE / 'README.md').write_text('\n'.join([
+        '# Tanzania research', '',
+        'Places to eat and things to do all over Tanzania in May and June, for the trip planner.', '',
+        f'**Last saved:** {clock(now())} (Mountain time). Refresh this page to see what has changed.', '',
+        '## What is happening now', '',
+        '| Section | Status | Doing now | Places to eat | Things to do | Left out | Areas done |',
+        '|---|---|---|---|---|---|---|', *rows,
+        f'| **All of Tanzania** | | | **{totals[0]}** | **{totals[1]}** | **{totals[2]}** | |', '',
+        f'**Coordinator:** {coordinator}', '',
+        '## Latest activity', '',
+        *activity_lines(entries[-40:], titles), '',
+        'Everything since the start is in the [full activity log](activity.md).', '',
+        '## How a place makes the list', '',
+        '- It looks to be open, going by something dated in the last year or so.',
+        '- Recent visitors liked it, in more than one source.',
+        '- A family of adults could realistically go there in May or June.', '',
+        'An agent moves on once five places in a row in one area miss that bar. Those are listed under "Left out".', '',
+        '## What the labels mean', '',
+        '- **Sure of** has a source behind it. **Not sure of** is a guess, or only one weak source.',
+        '- **Gluten** only says what a source reported. No kitchen here counts as safe until someone asks it.',
+        '- Opening times for 2027 are not known yet, so check again before going.', '',
+        '## Carrying on after a stop', '',
+        'Everything found so far is saved here. Each section page ends with what is still to do, and [BRIEF.md](BRIEF.md) has the rules the agents follow.', '',
+    ]))
+    (HERE / 'activity.md').write_text('\n'.join(['# Everything the agents did', '', 'Newest first, in Mountain time. Back to [live progress](README.md).', '', *activity_lines(entries, titles), '']))
+
+
+def git(*args):
+    return subprocess.run(['git', *args], cwd=HERE.parent, capture_output=True, text=True)
+
+
+def push(force=False):
+    if not force and LAST_PUSH.exists() and time.time() - LAST_PUSH.stat().st_mtime < PUSH_EVERY:
+        return 'Saved here. It goes to GitHub with the next save, within a minute or so.'
+    git('add', 'research')
+    if git('diff', '--cached', '--quiet').returncode == 0 and not git('log', '--oneline', 'origin/main..HEAD').stdout:
+        return 'Nothing new to send.'
+    recent = [item for item in activity() if not LAST_PUSH.exists() or datetime.fromisoformat(item['at']).timestamp() > LAST_PUSH.stat().st_mtime]
+    # The first words keep Cloudflare from rebuilding the app for notes.
+    git('commit', '-q', '-m', '[skip ci] Research: ' + (recent[-1]['text'][:60] if recent else 'save'), '-m', '\n'.join(f"{item['who']}: {item['text']}" for item in recent[-12:]), '-m', 'Co-Authored-By: Claude <noreply@anthropic.com>')
+    for _ in range(3):
+        sent = git('push', '-q', 'origin', 'HEAD:main')
+        if sent.returncode == 0:
+            LAST_PUSH.touch()
+            return 'Saved to GitHub.'
+        git('pull', '-q', '--rebase', 'origin', 'main')
+    return f'Saved here, but GitHub said no: {sent.stderr.strip()[-200:]}'
+
+
+def note(who, text):
+    with LOG.open('a') as log:
+        log.write(json.dumps({'at': now().isoformat(timespec='seconds'), 'who': who, 'text': ' '.join(text.split())[:220]}, ensure_ascii=False) + '\n')
+
+
+def add(section, path, text):
+    data = load(section)
+    new = json.loads(Path(path).read_text())
+    areas = merge(data['areas'], new.get('areas', []))
+    names = [area['name'] for area in areas]
+    bad = {}
+    good = []
+    known = {key(place): place for place in data['places']}
+    for place in new.get('places', []):
+        whole = {**known.get(key(place), {}), **place} if place.get('name') else place
+        wrong = problems(whole, names)
+        if wrong:
+            bad[place.get('name', '(no name)')] = wrong
+        else:
+            good.append({**whole, 'checked': now().date().isoformat()})
+    data['areas'] = areas
+    data['places'] = merge(data['places'], good)
+    data['leftOut'] = merge(data['leftOut'], [item for item in new.get('leftOut', []) if item.get('name') and item.get('why')])
+    listed = {key(place) for place in data['places']}
+    data['leftOut'] = [item for item in data['leftOut'] if key(item) not in listed]
+    done = {key(item) for item in data['places'] + data['leftOut']}
+    data['recheck'] = [name for name in data.get('recheck', []) if key({'name': name}) not in done]
+    if 'next' in new:
+        data['next'] = new['next']
+    data['now'] = text
+    store(section, data)
+    note(section, f"{text} ({len(good)} saved)" if good else text)
+    print(f"Saved {len(good)} places. {section} now has {len(data['places'])}, with {len(data['leftOut'])} left out.")
+    for name, wrong in bad.items():
+        print(f'NOT saved: {name}')
+        for item in wrong:
+            print(f'  - {item}')
+
+
+def show(section):
+    data = load(section)
+    print(f"{data['title']}: {STATES[data['state']]}. {data['covers']}")
+    for area in data['areas']:
+        print(f"\n[{area.get('state', 'todo')}] {area['name']} {area.get('note', '')}")
+        for place in data['places']:
+            if place['area'] == area['name']:
+                print(f"  {place['kind']}: {place['name']}")
+    print('\nLeft out:', ', '.join(item['name'] for item in data['leftOut']) or 'nothing yet')
+    print('To recheck:', ', '.join(data.get('recheck', [])) or 'nothing')
+    print('Still to do:', '; '.join(data['next']) or 'nothing noted')
+
+
+def main():
+    command, *args = sys.argv[1:] or ['help']
+    if command == 'show':
+        return show(args[0])
+    with LOCK.open('w') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        if command == 'log':
+            who, text = args
+            if who != COORDINATOR:
+                data = load(who)
+                data['now'] = text
+                store(who, data)
+            note(who, text)
+        elif command == 'add':
+            add(*args)
+        elif command == 'state':
+            data = load(args[0])
+            data['state'] = args[1] if args[1] in STATES else sys.exit(f"state must be one of: {', '.join(STATES)}")
+            data['now'] = args[2] if len(args) > 2 else data.get('now')
+            store(args[0], data)
+        elif command != 'push':
+            return print(__doc__)
+        write_pages()
+        print(push(force=command == 'push'))
+
+
+main()

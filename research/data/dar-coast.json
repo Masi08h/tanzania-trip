@@ -1,0 +1,55 @@
+{
+ "id": "dar-coast",
+ "title": "Dar es Salaam and the coast near it",
+ "covers": "Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains",
+ "state": "waiting",
+ "now": "Not started yet",
+ "areas": [
+  {
+   "name": "Dar es Salaam",
+   "words": [
+    "dar es salaam",
+    "kigamboni"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Bagamoyo",
+   "words": [
+    "bagamoyo"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Saadani and Pangani",
+   "words": [
+    "saadani",
+    "pangani",
+    "ushongo"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Usambara Mountains",
+   "words": [
+    "usambara",
+    "lushoto",
+    "amani",
+    "mambo"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Tanga",
+   "words": [
+    "tanga",
+    "amboni"
+   ],
+   "state": "todo"
+  }
+ ],
+ "places": [],
+ "leftOut": [],
+ "recheck": [],
+ "next": []
+}

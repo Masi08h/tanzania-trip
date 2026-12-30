@@ -1,0 +1,65 @@
+{
+ "id": "west-lake-victoria",
+ "title": "The west and Lake Victoria",
+ "covers": "Mwanza, Rubondo, Bukoba, Gombe, Mahale and Katavi",
+ "state": "waiting",
+ "now": "Not started yet",
+ "areas": [
+  {
+   "name": "Mwanza",
+   "words": [
+    "mwanza",
+    "saanane",
+    "bujora",
+    "ukerewe",
+    "musoma"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Rubondo Island",
+   "words": [
+    "rubondo"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Gombe and Kigoma",
+   "words": [
+    "gombe",
+    "kigoma",
+    "ujiji"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Mahale",
+   "words": [
+    "mahale"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Katavi and Kipili",
+   "words": [
+    "katavi",
+    "mpanda",
+    "kipili"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Bukoba",
+   "words": [
+    "bukoba",
+    "kagera",
+    "burigi"
+   ],
+   "state": "todo"
+  }
+ ],
+ "places": [],
+ "leftOut": [],
+ "recheck": [],
+ "next": []
+}

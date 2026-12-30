@@ -1,0 +1,67 @@
+{
+ "id": "southern-parks",
+ "title": "Southern parks",
+ "covers": "Nyerere, Mikumi, Udzungwa, Ruaha, and the towns and highlands around them",
+ "state": "waiting",
+ "now": "Not started yet",
+ "areas": [
+  {
+   "name": "Nyerere",
+   "words": [
+    "nyerere",
+    "selous",
+    "rufiji"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Mikumi and Udzungwa",
+   "words": [
+    "mikumi",
+    "udzungwa",
+    "mang'ula"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Ruaha and Iringa",
+   "words": [
+    "ruaha",
+    "iringa",
+    "isimila"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Morogoro",
+   "words": [
+    "morogoro",
+    "uluguru"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Southern highlands",
+   "words": [
+    "mbeya",
+    "tukuyu",
+    "kitulo",
+    "matema"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Dodoma and Kondoa",
+   "words": [
+    "dodoma",
+    "kondoa",
+    "kolo"
+   ],
+   "state": "todo"
+  }
+ ],
+ "places": [],
+ "leftOut": [],
+ "recheck": [],
+ "next": []
+}

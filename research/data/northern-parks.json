@@ -1,0 +1,70 @@
+{
+ "id": "northern-parks",
+ "title": "Northern parks",
+ "covers": "Serengeti, Ngorongoro, Tarangire, Lake Manyara, Lake Natron and Lake Eyasi",
+ "state": "waiting",
+ "now": "Not started yet",
+ "areas": [
+  {
+   "name": "Serengeti",
+   "words": [
+    "serengeti",
+    "seronera",
+    "grumeti",
+    "kogatende",
+    "ndutu"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Ngorongoro",
+   "words": [
+    "ngorongoro",
+    "olduvai",
+    "empakaai"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Tarangire",
+   "words": [
+    "tarangire"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Karatu and Lake Manyara",
+   "words": [
+    "karatu",
+    "manyara",
+    "mto wa mbu"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Lake Natron",
+   "words": [
+    "natron",
+    "lengai"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Lake Eyasi",
+   "words": [
+    "eyasi"
+   ],
+   "state": "todo"
+  }
+ ],
+ "places": [],
+ "leftOut": [],
+ "recheck": [
+  "Western Corridor game drive",
+  "Hot air balloon safari",
+  "Retina Hippo Pool",
+  "Seronera Visitor Centre",
+  "Naabi Hill viewpoint"
+ ],
+ "next": []
+}

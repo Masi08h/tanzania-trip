@@ -1,0 +1,56 @@
+{
+ "id": "stone-town",
+ "title": "Stone Town",
+ "covers": "Stone Town, the islands off it, and the middle of Zanzibar",
+ "state": "waiting",
+ "now": "Not started yet",
+ "areas": [
+  {
+   "name": "Stone Town",
+   "words": [
+    "stone town",
+    "zanzibar town",
+    "zanzibar city",
+    "zanzibar"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Islands off Stone Town",
+   "words": [
+    "prison island",
+    "changuu",
+    "chumbe",
+    "bawe",
+    "nakupenda"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Central Zanzibar",
+   "words": [
+    "jozani",
+    "mangapwani",
+    "kizimbani"
+   ],
+   "state": "todo"
+  }
+ ],
+ "places": [],
+ "leftOut": [],
+ "recheck": [
+  "Emerson on Hurumzi Tea House",
+  "Lukmaan Restaurant",
+  "Beach House Zanzibar",
+  "Taarab Restaurant",
+  "Forodhani night market",
+  "6 Degrees South",
+  "Jozani Chwaka Bay National Park",
+  "Prison Island (Changuu)",
+  "Spice farm tour",
+  "Nakupenda sandbank",
+  "Stone Town walking tour",
+  "Sunset dhow cruise"
+ ],
+ "next": []
+}

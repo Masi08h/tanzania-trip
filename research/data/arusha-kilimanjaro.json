@@ -1,0 +1,58 @@
+{
+ "id": "arusha-kilimanjaro",
+ "title": "Arusha and Kilimanjaro",
+ "covers": "Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro",
+ "state": "waiting",
+ "now": "Not started yet",
+ "areas": [
+  {
+   "name": "Arusha",
+   "words": [
+    "arusha"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Arusha National Park",
+   "words": [
+    "arusha national park",
+    "momella",
+    "meru"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Moshi",
+   "words": [
+    "moshi"
+   ],
+   "state": "todo"
+  },
+  {
+   "name": "Kilimanjaro foothills",
+   "words": [
+    "kilimanjaro",
+    "marangu",
+    "machame",
+    "materuni",
+    "chala"
+   ],
+   "state": "todo"
+  }
+ ],
+ "places": [],
+ "leftOut": [],
+ "recheck": [
+  "Khan's Barbeque",
+  "The Blue Heron",
+  "George's Tavern",
+  "Five Chutneys",
+  "Arusha Coffee Lodge",
+  "Arusha National Park",
+  "Cultural Heritage Centre",
+  "Shanga workshop",
+  "Lake Duluti canoeing",
+  "Coffee farm tour"
+ ],
+ "next": []
+}
