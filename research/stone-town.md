@@ -166,7 +166,7 @@ Japanese restaurant on the first floor of the Shangani Post Office building.
 
 Indian restaurant by Chili and Lime on Soko Muhogo Street.
 
-- **Why it made the list:** Scores 4.6 on Google from 587 reviews.
+- **Why it made the list:** An Indian meal scoring 4.6 on Google from 587 reviews and 4.5 on Tripadvisor from 47.
 - **May and June:** No May or June closure found.
 - **Price:** Not found
 - **Reviews:** 4.6 from 587 on Google, shown on Wanderlog

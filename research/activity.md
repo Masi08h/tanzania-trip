@@ -2,6 +2,13 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:32 PM · **Places** · Wrote orders for two short checks: Stone Town and Mto wa Mbu. Prison Island and the village walk are the gaps visitors would notice
+- Wed 30 Dec, 5:32 PM · **The west and Lake Victoria** · Closed the west
+- Wed 30 Dec, 5:32 PM · **Southern parks** · Moved the Iringa hotel restaurant back to still checking
+- Wed 30 Dec, 5:32 PM · **Southern parks** · Still checking: Iringa Sunset Hotel restaurant. The 4.4 score is for the hotel, not the food, and nothing read says non-guests can eat there
+- Wed 30 Dec, 5:32 PM · **Stone Town** · Made one reason more specific
+- Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Tidied one reason
+- Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Made vague reasons on the beach pages specific
 - Wed 30 Dec, 5:32 PM · **Checks** · Fixed the gluten notes and wrote orders for three checkers. A listing tag is not proof. Next: check sources, map positions and May and June facts
 - Wed 30 Dec, 5:32 PM · **Stone Town** · Made gluten notes say only what their source shows
 - Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Made gluten notes say only what their source shows

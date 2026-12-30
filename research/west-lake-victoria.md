@@ -11,7 +11,7 @@ Lake Victoria city with granite rocks, a small island national park and the Suku
 
 Sources: [safiritanzania.com](https://www.safiritanzania.com/destinations/lake-western/mwanza/events) (Bulabo festival held in June at Bujora, 2026), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (boat and ferry safety advice, 2026-10)
 
-*Still going*
+*Done. Two places to eat listed. Saanane Island and the Bujora festival are unproven.*
 
 ### Places to eat
 
@@ -78,7 +78,7 @@ Chimpanzee forest on Lake Tanganyika, reached by flying to Kigoma and then takin
 
 Sources: [travel.africageographic.com](https://travel.africageographic.com/destinations/tanzania/western-circuit/gombe-stream-national-park) (age limit, permit, boat access), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (safety advice, 2026-10)
 
-*Still going*
+*Done. Gombe and Ujiji still lack recent visitor opinion.*
 
 ## Mahale
 
@@ -115,7 +115,7 @@ Very remote safari park in the far southwest with few camps and few visitors.
 
 Sources: [safaribookings.com](https://www.safaribookings.com/katavi/user-reviews) (recent visitor reports on access and wildlife, 2026-09)
 
-*Still going*
+*Done. Katavi is listed. Kipili was not researched.*
 
 ### Things to do
 

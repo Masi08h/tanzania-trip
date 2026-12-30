@@ -3,7 +3,7 @@
  "title": "Zanzibar's beaches",
  "covers": "The north, east and south coasts of Zanzibar",
  "state": "finished",
- "now": "Made gluten notes say only what their source shows",
+ "now": "Tidied one reason",
  "areas": [
   {
    "name": "Nungwi and Kendwa",
@@ -166,7 +166,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Beach restaurant on Aluna Road serving seafood and cocktails with sunset views.",
-   "why": "Very highly rated on both Google and Tripadvisor.",
+   "why": "Seafood with a sunset view: 4.9 on Tripadvisor from 560 reviews and 4.6 on Google from 501.",
    "mayJune": "No May closure found, but not confirmed open through the rains.",
    "price": "Not found",
    "at": [
@@ -216,7 +216,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Beachfront seafood and sushi restaurant mixing African and European cooking.",
-   "why": "Strong Tripadvisor score from a large number of reviews.",
+   "why": "Seafood and sushi on the beach: 4.8 on Tripadvisor from 1,740 reviews, though Google is lower at 4.2 from 400.",
    "mayJune": "No May closure found, but not confirmed open through the rains.",
    "price": "Not found",
    "at": [
@@ -265,7 +265,7 @@
    "kind": "food",
    "icon": "coffee",
    "what": "Small casual spot near Nungwi House for local street food, coffee and sandwiches.",
-   "why": "Near-top scores on both Google and Tripadvisor.",
+   "why": "Street food, coffee and sandwiches: 4.8 on Google from 448 reviews and 4.9 on Tripadvisor from 107.",
    "mayJune": "No May closure found, but not confirmed open through the rains.",
    "price": "Not found",
    "at": [
@@ -1443,7 +1443,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Seafood and grill restaurant in Nungwi.",
-   "why": "One of the strongest scores on the coast, from nearly 2,900 reviews.",
+   "why": "A seafood dinner in Nungwi, scoring 4.9 on Tripadvisor from 2,885 reviews.",
    "mayJune": "No May closure found, but not confirmed open through the rains.",
    "price": "Not found",
    "at": [
@@ -1531,7 +1531,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Restaurant at Pongwe.",
-   "why": "The best-scored meal found at Pongwe, 4.8 from about 500 reviews.",
+   "why": "The most reviewed well-scored meal found at Pongwe: 4.8 on Tripadvisor from 504 reviews.",
    "mayJune": "No May closure found, but not confirmed open through the rains.",
    "price": "Not found",
    "at": [
@@ -1576,7 +1576,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Restaurant at the Lapili residence in Kairo village, Kiwengwa.",
-   "why": "Near-perfect scores on both Google and Tripadvisor from hundreds of people.",
+   "why": "A Kiwengwa meal scoring 5.0 on Tripadvisor from 205 reviews and 4.9 on Google from 264.",
    "mayJune": "Listed as open in late 2026; May opening not confirmed.",
    "price": "Not found",
    "at": [
@@ -1701,7 +1701,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Local restaurant in Kiwengwa.",
-   "why": "A small local choice scored 4.7 on Tripadvisor.",
+   "why": "A local table in Kiwengwa: 4.7 on Tripadvisor from 62 reviews and 4.4 on Google from 98.",
    "mayJune": "Listed as open in late 2026; May opening not confirmed.",
    "price": "Not found",
    "at": [

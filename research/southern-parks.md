@@ -128,20 +128,6 @@ Small cafe near the clock tower in central Iringa for coffee and light meals.
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208576/restaurants) (Google score, hours, not marked closed, 2026-10)
 - **Checked:** 2026-12-30
 
-#### Iringa Sunset Hotel restaurant
-
-Hotel restaurant and bar in Iringa with garden and countryside views.
-
-- **Why it made the list:** The hotel scores 4.4 from 1,185 Google reviews and has views with an on-site restaurant
-- **May and June:** No seasonal closure found.
-- **Price:** Not found
-- **Reviews:** 4.4 from 1185 on Google, whole hotel (shown on Wanderlog)
-- **Gluten:** Nothing found
-- **Sure of:** Listed as open on Wanderlog in October 2026
-- **Not sure of:** The score is for the whole hotel, not the food; Whether non-guests can eat there; Map point is only central Iringa
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208576/restaurants) (Google score, restaurant on site, not marked closed, 2026-10)
-- **Checked:** 2026-12-30
-
 ### Things to do
 
 #### Ruaha National Park · splurge
@@ -229,6 +215,7 @@ Forested crater lake in the Poroto Mountains near Tukuyu, in Mbeya Region.
 | Choma Waterfall hike, Uluguru Mountains | Morogoro | Komoot gives the hikes 4.6, but from only 11 reviews |
 | Kondoa rock art | Dodoma and Kondoa | Heritage enthusiasts rate it only 2.9 from 9 votes, latest visit 2023; guide required, rough road |
 | Kiwira God's Bridge | Southern highlands | 4.5 on Wanderlog's Mbeya page, but review count and visit details not seen |
+| Iringa Sunset Hotel restaurant | Ruaha and Iringa | The 4.4 score is for the hotel, not the food, and nothing read says non-guests can eat there |
 
 ## Still to do
 

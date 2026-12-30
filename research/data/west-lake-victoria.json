@@ -3,7 +3,7 @@
  "title": "The west and Lake Victoria",
  "covers": "Mwanza, Rubondo, Bukoba, Gombe, Mahale and Katavi",
  "state": "finished",
- "now": "Finished here",
+ "now": "Closed the west",
  "areas": [
   {
    "name": "Mwanza",
@@ -14,7 +14,7 @@
     "ukerewe",
     "musoma"
    ],
-   "state": "working",
+   "state": "done",
    "about": "Lake Victoria city with granite rocks, a small island national park and the Sukuma cultural centre at Bujora nearby.",
    "tips": [
     "The Bulabo Sukuma dance festival at Bujora is listed for June around Corpus Christi; confirm the 2027 dates before planning around it.",
@@ -31,7 +31,8 @@
      "shows": "boat and ferry safety advice",
      "date": "2026-10"
     }
-   ]
+   ],
+   "note": "Two places to eat listed. Saanane Island and the Bujora festival are unproven."
   },
   {
    "name": "Rubondo Island",
@@ -65,7 +66,7 @@
     "kigoma",
     "ujiji"
    ],
-   "state": "working",
+   "state": "done",
    "about": "Chimpanzee forest on Lake Tanganyika, reached by flying to Kigoma and then taking a boat.",
    "tips": [
     "Trekkers must be 15 or older. A lake taxi takes about four hours and a private speedboat one to two.",
@@ -81,7 +82,8 @@
      "shows": "safety advice",
      "date": "2026-10"
     }
-   ]
+   ],
+   "note": "Gombe and Ujiji still lack recent visitor opinion."
   },
   {
    "name": "Mahale",
@@ -109,7 +111,7 @@
     "mpanda",
     "kipili"
    ],
-   "state": "working",
+   "state": "done",
    "about": "Very remote safari park in the far southwest with few camps and few visitors.",
    "tips": [
     "Visitors report bush flights only twice a week and three camps, so plan the dates around the flights."
@@ -120,7 +122,8 @@
      "shows": "recent visitor reports on access and wildlife",
      "date": "2026-09"
     }
-   ]
+   ],
+   "note": "Katavi is listed. Kipili was not researched."
   },
   {
    "name": "Bukoba",

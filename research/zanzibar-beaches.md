@@ -19,7 +19,7 @@ Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tid
 
 Beach restaurant on Aluna Road serving seafood and cocktails with sunset views.
 
-- **Why it made the list:** Very highly rated on both Google and Tripadvisor.
+- **Why it made the list:** Seafood with a sunset view: 4.9 on Tripadvisor from 560 reviews and 4.6 on Google from 501.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.9 from 560 on TripAdvisor
@@ -33,7 +33,7 @@ Beach restaurant on Aluna Road serving seafood and cocktails with sunset views.
 
 Beachfront seafood and sushi restaurant mixing African and European cooking.
 
-- **Why it made the list:** Strong Tripadvisor score from a large number of reviews.
+- **Why it made the list:** Seafood and sushi on the beach: 4.8 on Tripadvisor from 1,740 reviews, though Google is lower at 4.2 from 400.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.8 from 1740 on TripAdvisor
@@ -47,7 +47,7 @@ Beachfront seafood and sushi restaurant mixing African and European cooking.
 
 Small casual spot near Nungwi House for local street food, coffee and sandwiches.
 
-- **Why it made the list:** Near-top scores on both Google and Tripadvisor.
+- **Why it made the list:** Street food, coffee and sandwiches: 4.8 on Google from 448 reviews and 4.9 on Tripadvisor from 107.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.8 from 448 on Google
@@ -61,7 +61,7 @@ Small casual spot near Nungwi House for local street food, coffee and sandwiches
 
 Seafood and grill restaurant in Nungwi.
 
-- **Why it made the list:** One of the strongest scores on the coast, from nearly 2,900 reviews.
+- **Why it made the list:** A seafood dinner in Nungwi, scoring 4.9 on Tripadvisor from 2,885 reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.9 from 2885 on TripAdvisor
@@ -243,7 +243,7 @@ Sources: [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tides, 2026)
 
 Restaurant at Pongwe.
 
-- **Why it made the list:** The best-scored meal found at Pongwe, 4.8 from about 500 reviews.
+- **Why it made the list:** The most reviewed well-scored meal found at Pongwe: 4.8 on Tripadvisor from 504 reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.8 from 504 on TripAdvisor
@@ -257,7 +257,7 @@ Restaurant at Pongwe.
 
 Restaurant at the Lapili residence in Kairo village, Kiwengwa.
 
-- **Why it made the list:** Near-perfect scores on both Google and Tripadvisor from hundreds of people.
+- **Why it made the list:** A Kiwengwa meal scoring 5.0 on Tripadvisor from 205 reviews and 4.9 on Google from 264.
 - **May and June:** Listed as open in late 2026; May opening not confirmed.
 - **Price:** Not found
 - **Reviews:** 5.0 from 205 on TripAdvisor
@@ -300,7 +300,7 @@ Restaurant and bar in Kiwengwa.
 
 Local restaurant in Kiwengwa.
 
-- **Why it made the list:** A small local choice scored 4.7 on Tripadvisor.
+- **Why it made the list:** A local table in Kiwengwa: 4.7 on Tripadvisor from 62 reviews and 4.4 on Google from 98.
 - **May and June:** Listed as open in late 2026; May opening not confirmed.
 - **Price:** Not found
 - **Reviews:** 4.7 from 62 on TripAdvisor

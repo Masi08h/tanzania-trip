@@ -7,12 +7,12 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 ## Who does what
 
 - **Claude** (in charge)
-  - **Places** (working)
+  - **Places** (waiting)
     - **Arusha and Kilimanjaro** (working)
     - **Northern parks** (finished)
     - **Stone Town** (waiting)
     - **Zanzibar's beaches** (finished)
-    - **Dar es Salaam and the coast** (waiting)
+    - **Dar es Salaam and the coast** (finished)
     - **Southern parks** (finished)
     - **Mafia, Pemba and Kilwa** (finished)
     - **The west** (finished)
@@ -31,18 +31,24 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 |---|---|---|---|---|---|---|---|
 | [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | **Working** | Made gluten notes say only what their source shows | 23 | 11 | 10 | 3 | 0 of 4 |
 | [Northern parks](northern-parks.md) | Finished | Made gluten notes say only what their source shows | 3 | 10 | 0 | 12 | 6 of 6 |
-| [Stone Town](stone-town.md) | Waiting | Made gluten notes say only what their source shows | 15 | 11 | 6 | 4 | 2 of 3 |
-| [Zanzibar's beaches](zanzibar-beaches.md) | Finished | Made gluten notes say only what their source shows | 29 | 12 | 0 | 13 | 6 of 6 |
-| [Dar es Salaam and the coast near it](dar-coast.md) | Waiting | Made gluten notes say only what their source shows | 14 | 19 | 12 | 4 | 5 of 5 |
-| [Southern parks](southern-parks.md) | Finished | Finished here | 5 | 6 | 4 | 2 | 6 of 6 |
+| [Stone Town](stone-town.md) | Waiting | Made one reason more specific | 15 | 11 | 6 | 4 | 2 of 3 |
+| [Zanzibar's beaches](zanzibar-beaches.md) | Finished | Tidied one reason | 29 | 12 | 0 | 13 | 6 of 6 |
+| [Dar es Salaam and the coast near it](dar-coast.md) | Finished | Made gluten notes say only what their source shows | 14 | 19 | 12 | 4 | 5 of 5 |
+| [Southern parks](southern-parks.md) | Finished | Moved the Iringa hotel restaurant back to still checking | 4 | 6 | 5 | 2 | 6 of 6 |
 | [Mafia, Pemba and Kilwa](islands-south.md) | Finished | Finished here | 1 | 2 | 2 | 7 | 4 of 4 |
-| [The west and Lake Victoria](west-lake-victoria.md) | Finished | Finished here | 2 | 3 | 3 | 3 | 3 of 6 |
-| **All of Tanzania** | | | **92** | **74** | **37** | **48** | |
+| [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
+| **All of Tanzania** | | | **91** | **74** | **38** | **48** | |
 
 **Coordinator:** Set up four managers: Places, Checks, Photos and App. Each one gives its workers their orders and checks what comes back, so I only decide direction
 
 ## Latest activity
 
+- Wed 30 Dec, 5:32 PM · **Places** · Wrote orders for two short checks: Stone Town and Mto wa Mbu. Prison Island and the village walk are the gaps visitors would notice
+- Wed 30 Dec, 5:32 PM · **The west and Lake Victoria** · Closed the west
+- Wed 30 Dec, 5:32 PM · **Southern parks** · Moved the Iringa hotel restaurant back to still checking
+- Wed 30 Dec, 5:32 PM · **Stone Town** · Made one reason more specific
+- Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Tidied one reason
+- Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Made vague reasons on the beach pages specific
 - Wed 30 Dec, 5:32 PM · **Checks** · Fixed the gluten notes and wrote orders for three checkers. A listing tag is not proof. Next: check sources, map positions and May and June facts
 - Wed 30 Dec, 5:32 PM · **Stone Town** · Made gluten notes say only what their source shows
 - Wed 30 Dec, 5:32 PM · **Zanzibar's beaches** · Made gluten notes say only what their source shows
@@ -77,12 +83,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:27 PM · **Mafia, Pemba and Kilwa** · Finished here. Two rounds in a row turned up very little that a visitor would travel this far for. The best three places are saved
 - Wed 30 Dec, 5:27 PM · **Southern parks** · Finished here. The last round found one great hike and three cafes. What's left is hard to confirm and far off most routes
 - Wed 30 Dec, 5:26 PM · **Northern parks** · Last round done: added May and June at Lake Natron and closed the open items. Nothing more is likely to be worth another round
-- Wed 30 Dec, 5:25 PM · **Stone Town** · Looking for gluten-free places to eat in Stone Town. One traveller gets very sick from a trace of gluten, so this is the biggest gap
-- Wed 30 Dec, 5:25 PM · **Northern parks** · Starting the last round on the northern parks. Settling gluten, the Mto wa Mbu walk, the elephant caves and May/June conditions
-- Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Round 3 done: gluten-free listings added; May closures still to check
-- Wed 30 Dec, 5:24 PM · **Coordinator** · Stopping in the south too. Its last round found one great hike and three cafes. What's left there is hard to confirm and far off most routes
-- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Added three more gluten-free listings and a dated Materuni review
-- Wed 30 Dec, 5:24 PM · **Zanzibar's beaches** · Round 3 done: gluten-free listings added; May closures still to check
 
 Everything since the start is in the [full activity log](activity.md).
 

@@ -3,7 +3,7 @@
  "title": "Southern parks",
  "covers": "Nyerere, Mikumi, Udzungwa, Ruaha, and the towns and highlands around them",
  "state": "finished",
- "now": "Finished here",
+ "now": "Moved the Iringa hotel restaurant back to still checking",
  "areas": [
   {
    "name": "Nyerere",
@@ -468,46 +468,6 @@
    "checked": "2026-12-30"
   },
   {
-   "name": "Iringa Sunset Hotel restaurant",
-   "area": "Ruaha and Iringa",
-   "kind": "food",
-   "icon": "food",
-   "what": "Hotel restaurant and bar in Iringa with garden and countryside views.",
-   "why": "The hotel scores 4.4 from 1,185 Google reviews and has views with an on-site restaurant",
-   "mayJune": "No seasonal closure found.",
-   "price": "Not found",
-   "at": [
-    -7.77,
-    35.69
-   ],
-   "rough": true,
-   "rating": {
-    "score": 4.4,
-    "count": 1185,
-    "where": "Google, whole hotel (shown on Wanderlog)"
-   },
-   "gluten": {
-    "level": "none",
-    "note": ""
-   },
-   "sure": [
-    "Listed as open on Wanderlog in October 2026"
-   ],
-   "unsure": [
-    "The score is for the whole hotel, not the food",
-    "Whether non-guests can eat there",
-    "Map point is only central Iringa"
-   ],
-   "sources": [
-    {
-     "url": "https://wanderlog.com/list/geoCategory/208576/restaurants",
-     "shows": "Google score, restaurant on site, not marked closed",
-     "date": "2026-10"
-    }
-   ],
-   "checked": "2026-12-30"
-  },
-  {
    "name": "Maua Cafe",
    "area": "Southern highlands",
    "kind": "food",
@@ -635,6 +595,11 @@
    "name": "Kiwira God's Bridge",
    "area": "Southern highlands",
    "why": "4.5 on Wanderlog's Mbeya page, but review count and visit details not seen"
+  },
+  {
+   "name": "Iringa Sunset Hotel restaurant",
+   "area": "Ruaha and Iringa",
+   "why": "The 4.4 score is for the hotel, not the food, and nothing read says non-guests can eat there"
   }
  ]
 }

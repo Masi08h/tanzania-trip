@@ -3,7 +3,7 @@
  "title": "Stone Town",
  "covers": "Stone Town, the islands off it, and the middle of Zanzibar",
  "state": "waiting",
- "now": "Made gluten notes say only what their source shows",
+ "now": "Made one reason more specific",
  "areas": [
   {
    "name": "Stone Town",
@@ -946,7 +946,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Indian restaurant by Chili and Lime on Soko Muhogo Street.",
-   "why": "Scores 4.6 on Google from 587 reviews.",
+   "why": "An Indian meal scoring 4.6 on Google from 587 reviews and 4.5 on Tripadvisor from 47.",
    "mayJune": "No May or June closure found.",
    "price": "Not found",
    "at": [
