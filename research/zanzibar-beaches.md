@@ -11,7 +11,7 @@ North-tip beaches where the tide moves little, so you can usually swim at any ho
 
 Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tides by beach, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tides and seaweed, 2026), [expertafrica.com](https://www.expertafrica.com/zanzibar/info/zanzibar-weather-and-climate) (April to June weather and closures, 2026)
 
-*Still going*
+*Done. Enough well-rated choices, several with gluten-free listings.*
 
 ### Places to eat
 
@@ -123,7 +123,7 @@ A quieter north-east shore facing Mnemba atoll; the sea goes far out at low tide
 
 Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tides, 2026), [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (May and June sea conditions, Mnemba crowding, 2026-05)
 
-*Still going*
+*Done. Beach, snorkelling and places to eat are covered.*
 
 ### Places to eat
 
@@ -183,6 +183,20 @@ Low-cost local food at Kinazini; no alcohol served.
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings and open status, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (food and price level, 2026-10)
 - **Checked:** 2026-12-30
 
+#### Zanzibar Sunrise
+
+Beach hotel restaurant at Matemwe, listed as Zanzibar Sunrise at Bandas.
+
+- **Why it made the list:** Well scored, and reviews mention live music on Tuesdays and Fridays.
+- **May and June:** May opening and music nights not confirmed; ask before going.
+- **Price:** Not found
+- **Reviews:** 4.6 from 465 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Tripadvisor 4.5 from 163 reviews; Has a beachfront restaurant
+- **Not sure of:** Music days come from one review; Whether non-guests need to book; Pin is for Matemwe village
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (ratings, live music, 2026-10)
+- **Checked:** 2026-12-30
+
 ### Things to do
 
 #### Matemwe Beach
@@ -221,7 +235,7 @@ East-coast beaches where the sea draws back at low tide, so swimming depends on 
 
 Sources: [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tides, 2026)
 
-*Still going*
+*Done. Good choice of places to eat now listed.*
 
 ### Places to eat
 
@@ -414,6 +428,34 @@ Paje restaurant with live music on some Fridays.
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (ratings and Friday music, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/208511/restaurants) (ratings, open status, music, 2026-11)
 - **Checked:** 2026-12-30
 
+#### Matlai Restaurant
+
+Ocean-view restaurant at Michamvi Pingwe with seafood and bonfire evenings.
+
+- **Why it made the list:** A highly rated Michamvi meal with sea views; the prawns are recommended.
+- **May and June:** Not marked closed; May opening and bonfire nights not confirmed.
+- **Price:** Not found
+- **Reviews:** 4.8 from 188 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Tripadvisor 5.0 from 16 reviews; Offers vegan options
+- **Not sure of:** Prices and hours not found; No review dates seen
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, position code, description, 2026-10)
+- **Checked:** 2026-12-30
+
+#### Blue Pontile Dongwe
+
+Restaurant at Dongwe, on the way up the Michamvi peninsula.
+
+- **Why it made the list:** Scores 4.9 on Tripadvisor from over 400 reviews.
+- **May and June:** No May closure found, but not confirmed open through the rains.
+- **Price:** Not found
+- **Reviews:** 4.9 from 416 on TripAdvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Sure of:** Tripadvisor 4.9 from 416 reviews
+- **Not sure of:** No review dates seen; Prices and hours not found; Pin is only approximate, near Pingwe
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
+- **Checked:** 2026-12-30
+
 ### Things to do
 
 #### Paje Beach
@@ -453,7 +495,7 @@ A long village shore with seaweed farming; at low tide the sea leaves sandbars, 
 
 Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tides, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (seaweed, 2026)
 
-*Still going*
+*Still going. Only a bookable village walk is left to find.*
 
 ### Places to eat
 
@@ -513,6 +555,49 @@ Swahili cooking near the beach at Kikadini, with a buffet option.
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings, map code, 2026-11), [wanderlog.com](https://wanderlog.com/explore/79503/jambiani) (food, 2026)
 - **Checked:** 2026-12-30
 
+#### Zanzi Barbar
+
+Restaurant and bar in Jambiani with a live band.
+
+- **Why it made the list:** A relaxed live music choice in Jambiani, reported on Saturdays.
+- **May and June:** May opening and the Saturday band not confirmed.
+- **Price:** Not found
+- **Reviews:** 4.6 from 163 on Google
+- **Gluten:** Nothing found
+- **Sure of:** Listed as a live music venue; Not marked closed in late 2026
+- **Not sure of:** Saturday music comes from a review with no date seen; Tripadvisor is lower, 4.0 from 23; Pin is for Jambiani village
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings, live music, 2026-11)
+- **Checked:** 2026-12-30
+
+#### Peter Pan Beach Lodge Restaurant
+
+Italian restaurant at a beach lodge in Jambiani.
+
+- **Why it made the list:** Well scored from hundreds of reviews and on the gluten-free list.
+- **May and June:** No May closure found, but not confirmed open through the rains.
+- **Price:** Not found
+- **Reviews:** 4.6 from 373 on TripAdvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Shown on Tripadvisor's gluten-free list. An Italian kitchen may handle flour, so ask. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Sure of:** Tripadvisor 4.6 from 373 reviews
+- **Not sure of:** Whether non-guests need to book; Pin is for Jambiani village
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
+- **Checked:** 2026-12-30
+
+#### Bahari Pizza Restaurant
+
+Pizza restaurant in Jambiani.
+
+- **Why it made the list:** Well liked, with over 500 reviews, and on the gluten-free list.
+- **May and June:** No May closure found, but not confirmed open through the rains.
+- **Careful:** Pizza kitchen: flour may be in the air and on surfaces.
+- **Price:** Not found
+- **Reviews:** 4.5 from 545 on TripAdvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Shown on Tripadvisor's gluten-free list. A pizza kitchen likely has flour about, a real cross-contact concern: ask. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Sure of:** Tripadvisor 4.5 from 545 reviews
+- **Not sure of:** How gluten-free food is prepared; Pin is for Jambiani village
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
+- **Checked:** 2026-12-30
+
 ### Things to do
 
 #### Jambiani Beach
@@ -553,7 +638,7 @@ The south coast, base for dolphin trips and near the Menai Bay sandbank and dhow
 
 Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (dolphin chasing and Menai Bay trips, 2026-05)
 
-*Still going. No Kizimkazi restaurant with usable scores found yet.*
+*Still going. One restaurant checked and it missed the bar. Safari Blue May dates not confirmed.*
 
 ### Things to do
 
@@ -585,20 +670,18 @@ Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunc
 | PAPAYA Beach Bar | Kiwengwa and Pongwe | Listed as permanently closed |
 | Simba Beach Lodge restaurant | Kiwengwa and Pongwe | Listed as permanently closed |
 | Moby Dick Lodge restaurant | Kiwengwa and Pongwe | Listed as permanently closed |
+| Aya Beach Restaurant | Kizimkazi and Menai Bay | Scores too low: 3.8 from 57 on Google, 4.0 from 45 on Tripadvisor |
 
 ## Still checking
 
 | Place | Area | What is missing |
 |---|---|---|
-| Mwani Zanzibar seaweed centre | Paje and Michamvi | Passes on score (4.7 from 281 on Google); needs a second page. |
-| Matlai Restaurant | Paje and Michamvi | Passes on score (4.8 from 188 on Google); needs a second page. |
 | Jambiani village tour | Jambiani and Makunduchi | NGO-run walk to seaweed farms with lunch; only seen sold inside one operator's holidays. |
-| Zanzi Barbar | Jambiani and Makunduchi | 4.6 from 163, live band Saturdays; needs a second page. |
-| Zanzibar Sunrise | Matemwe and Mnemba | 4.6 from 465, live music Tuesdays and Fridays per reviews; needs a second page. |
+| Mwani Zanzibar seaweed centre | Paje and Michamvi | 4.7 from 281 on Google was noted, but the listing link was not recorded. Fetch it or zanzibar.com/?p=189 and save. |
+| Corina pastry shop | Paje and Michamvi | Listing says it has gluten-free items, but no score checked; a pastry kitchen means flour risk. |
 
 ## Still to do
 
-- Find a second page for La Capannina, Poa Poa, Matlai, Mwani, Zanzi Barbar and Zanzibar Sunrise
-- Check Nur Beach gluten-free options and other first-hand coeliac reports
-- Find Kizimkazi restaurants and more Michamvi ones
-- Check May running dates for Safari Blue and Mnemba boats, and a bookable village walk
+- Save Mwani seaweed centre with its listing page; it covers the village or seaweed tour
+- Check which restaurants and Safari Blue or Mnemba boats stop in April and May (not checked yet)
+- Look for first-hand coeliac reports on kitchens; Find Me Gluten Free did not open

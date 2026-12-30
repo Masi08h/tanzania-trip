@@ -281,19 +281,12 @@ Ruins of a sultan's palace of the 1830s just north of town, seen with a guide.
 | Old Fort | Stone Town | Listed as temporarily closed in September and October 2026. One 2026 guide still says entry is free, so check again before the trip. |
 | Sultan's Palace Museum (Beit al-Sahel) | Stone Town | Listed as temporarily closed in October 2026 |
 | House of Wonders | Stone Town | Partly collapsed in 2020; a 2026 guide says you can only see the outside |
-| SJ's Jikoni | Arusha | Listed as permanently closed |
-| Mimosa | Moshi | Listed as permanently closed |
-| El Rancho | Moshi | Listed as temporarily closed |
 | Forodhani night market | Stone Town | A night food market listing scores 3.0 (240), and a gluten guide warns of shared frying oil and wheat batter |
 
 ## Still checking
 
 | Place | Area | What is missing |
 |---|---|---|
-| Via Via Cultural Cafe | Arusha | A 2026 guide says live music on Thursdays; no score or open check yet |
-| The Pillars Bar and Lounge | Arusha | One guide lists a live band; no score seen |
-| Coffee farm tour | Arusha | Rough Guides suggests Burka estate; no score for it yet |
-| Arusha Coffee Lodge | Arusha | Coffee tour in one guide; no score seen |
 | Prison Island (Changuu) | Islands off Stone Town | Giant tortoises a short boat ride out, but only 4.0 (207) on Google. Needs recent trip reports and a check on tortoise handling. |
 | Sunset dhow cruise | Stone Town | No well-rated Stone Town operator found yet |
 | Chumbe Island | Islands off Stone Town | Google 4.4 (91). Expert Africa says closed mid-April to mid-June; a 2024 official notice said open from early June. Need 2027 date and day price. |

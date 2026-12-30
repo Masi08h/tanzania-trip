@@ -2,6 +2,39 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:25 PM · **Northern parks** · Starting the last round on the northern parks. Settling gluten, the Mto wa Mbu walk, the elephant caves and May/June conditions
+- Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Round 3 done: gluten-free listings added; May closures still to check
+- Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Kept: Bahari Pizza Restaurant. Well liked, with over 500 reviews, and on the gluten-free list.
+- Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Kept: Peter Pan Beach Lodge Restaurant. Well scored from hundreds of reviews and on the gluten-free list.
+- Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Kept: Blue Pontile Dongwe. Scores 4.9 on Tripadvisor from over 400 reviews.
+- Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Kept: Zanzi Barbar. A relaxed live music choice in Jambiani, reported on Saturdays.
+- Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Kept: Zanzibar Sunrise. Well scored, and reviews mention live music on Tuesdays and Fridays.
+- Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Kept: Matlai Restaurant. A highly rated Michamvi meal with sea views; the prawns are recommended.
+- Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Still checking: Corina pastry shop. Listing says it has gluten-free items, but no score checked; a pastry kitchen means flour risk.
+- Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Still checking: Mwani Zanzibar seaweed centre. 4.7 from 281 on Google was noted, but the listing link was not recorded. Fetch it or zanzibar.com/?p=189 and save.
+- Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Left out: Aya Beach Restaurant. Scores too low: 3.8 from 57 on Google, 4.0 from 45 on Tripadvisor
+- Wed 30 Dec, 5:24 PM · **Coordinator** · Stopping in the south too. Its last round found one great hike and three cafes. What's left there is hard to confirm and far off most routes
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Added three more gluten-free listings and a dated Materuni review
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Kept: Kitamu Coffee. Scores 4.6 from 163 TripAdvisor reviews and lists gluten-free options.
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Kept: Tandoori Bites. Scores 4.7 from 77 TripAdvisor reviews and lists gluten-free options.
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Kept: Machweo Fine Dining at Onsea House. Scores 4.6 from 232 TripAdvisor reviews and lists gluten-free options; one for a special dinner.
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Still checking: The Kitchen Flavour. Lists gluten-free options, but 4.4 from 55 is just short of the bar
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Still checking: Legendary Lodge. Listed as gluten-free but unverified by Atly; no score seen
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Still checking: Brubru Lodge. HappyCow tags it gluten-free but rates it only 3.5; no count
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Still checking: Rachy's Cafe. HappyCow tags it gluten-free and rates it 4; no review count
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Still checking: Niyara. HappyCow rates it 5 on Njiro Road; review count and gluten not seen
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Still checking: Marangu waterfalls and Chagga caves. Many tour sellers offer it; needs a score or an independent 2025 or 2026 guide
+- Wed 30 Dec, 5:24 PM · **Zanzibar's beaches** · Round 3 done: gluten-free listings added; May closures still to check
+- Wed 30 Dec, 5:24 PM · **Zanzibar's beaches** · Left out: Matlai Restaurant. Promising: 4.8 on Google at Michamvi Pingwe. Only one page read so far.
+- Wed 30 Dec, 5:24 PM · **Zanzibar's beaches** · Left out: Mwani Zanzibar seaweed centre. Promising: 4.7 from 281 Google ratings, about US$15. Only one page read so far.
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Added seven places that list gluten-free food, including Rivertrees
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Kept: Kitamu Picasso. Scores 4.5 from 353 TripAdvisor reviews and lists gluten-free options.
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Kept: Artisan Coffee and Patissier. Scores 4.9 from 155 TripAdvisor reviews and lists gluten-free options.
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Kept: The Baobab Restaurant. Scores 4.5 from 171 TripAdvisor reviews and lists gluten-free options.
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Kept: Indoitaliano. Scores 4.2 from 616 TripAdvisor reviews and lists gluten-free options.
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Kept: Courage Cafe. Scores 4.6 from 322 Google reviews and 4.7 from 68 on TripAdvisor, with gluten-free options listed.
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Kept: More Than A Drop. Scores 4.8 from 170 TripAdvisor reviews and 4.7 from 160 on Google, with gluten-free options listed.
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Kept: Rivertrees Restaurant. Scores 4.6 from 333 TripAdvisor reviews and lists gluten-free options; a good garden lunch stop near Arusha National Park.
 - Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Added Amboni caves and Tanga town; noted coast eateries still to check
 - Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Kept: Tanga town and Ndumi Village Market. Two independent guides describe it as a relaxed stop, and it has the local market the area otherwise lacks.
 - Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Kept: Amboni Caves. Scores 4.4 on Google from about 400 reviews, and a guide recommends it.
@@ -108,13 +141,6 @@ Newest first, in Mountain time. Back to [live progress](README.md).
 - Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Still checking: Jambiani village tour. NGO-run walk to seaweed farms with lunch; only seen sold inside one operator's holidays.
 - Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Writing up sea trips and restaurants in Jambiani, Matemwe and Paje. These have scores from two pages, so they can be listed
 - Wed 30 Dec, 5:21 PM · **Stone Town** · Added Jozani, a spice farm, the sandbank and history stops; out of web calls
-- Wed 30 Dec, 5:21 PM · **Stone Town** · Still checking: Arusha Coffee Lodge. Coffee tour in one guide; no score seen
-- Wed 30 Dec, 5:21 PM · **Stone Town** · Still checking: Coffee farm tour. Rough Guides suggests Burka estate; no score for it yet
-- Wed 30 Dec, 5:21 PM · **Stone Town** · Still checking: The Pillars Bar and Lounge. One guide lists a live band; no score seen
-- Wed 30 Dec, 5:21 PM · **Stone Town** · Still checking: Via Via Cultural Cafe. A 2026 guide says live music on Thursdays; no score or open check yet
-- Wed 30 Dec, 5:21 PM · **Stone Town** · Left out: El Rancho. Listed as temporarily closed
-- Wed 30 Dec, 5:21 PM · **Stone Town** · Left out: Mimosa. Listed as permanently closed
-- Wed 30 Dec, 5:21 PM · **Stone Town** · Left out: SJ's Jikoni. Listed as permanently closed
 - Wed 30 Dec, 5:21 PM · **Stone Town** · Added six places to eat, including a cooking class
 - Wed 30 Dec, 5:21 PM · **Coordinator** · Sending three sections out for a third round. The northern parks, Dar es Salaam and the south still have strong leads that need one more fact each
 - Wed 30 Dec, 5:21 PM · **Coordinator** · Stopping at Mafia, Pemba, Kilwa and the west. The last rounds there found little, and they take flights or long drives to reach. The strongest few are saved

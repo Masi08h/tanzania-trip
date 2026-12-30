@@ -2,26 +2,32 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:24 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:25 PM (Mountain time). Refresh this page to see what has changed.
 
 ## What is happening now
 
 | Section | Status | Doing now | Places to eat | Things to do | Still checking | Left out | Areas done |
 |---|---|---|---|---|---|---|---|
-| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | **Working** | Added gluten-free listings for Arusha and Moshi places, and Themi Living Garden | 13 | 11 | 4 | 3 | 0 of 4 |
-| [Northern parks](northern-parks.md) | Waiting | Round 3 finished | 3 | 10 | 10 | 2 | 0 of 6 |
-| [Stone Town](stone-town.md) | Waiting | Round 2 finished | 8 | 9 | 12 | 7 | 0 of 3 |
-| [Zanzibar's beaches](zanzibar-beaches.md) | **Working** | Added gluten-free findings and Kiwengwa places to eat | 23 | 11 | 5 | 9 | 0 of 6 |
+| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Waiting | Round 3 finished | 23 | 11 | 10 | 3 | 0 of 4 |
+| [Northern parks](northern-parks.md) | Waiting | Starting the last round on the northern parks | 3 | 10 | 10 | 2 | 0 of 6 |
+| [Stone Town](stone-town.md) | Waiting | Round 2 finished | 8 | 9 | 8 | 4 | 0 of 3 |
+| [Zanzibar's beaches](zanzibar-beaches.md) | Waiting | Round 3 done: gluten-free listings added; May closures still to check | 29 | 11 | 3 | 10 | 3 of 6 |
 | [Dar es Salaam and the coast near it](dar-coast.md) | Waiting | Added Amboni caves and Tanga town; noted coast eateries still to check | 11 | 18 | 14 | 4 | 0 of 5 |
-| [Southern parks](southern-parks.md) | Waiting | Wrapped up the southern parks and highlands | 5 | 6 | 4 | 2 | 6 of 6 |
+| [Southern parks](southern-parks.md) | Finished | Wrapped up the southern parks and highlands | 5 | 6 | 4 | 2 | 6 of 6 |
 | [Mafia, Pemba and Kilwa](islands-south.md) | Finished | Last short round done | 1 | 2 | 2 | 7 | 4 of 4 |
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Out of web calls for this round | 2 | 3 | 3 | 3 | 3 of 6 |
-| **All of Tanzania** | | | **66** | **70** | **54** | **37** | |
+| **All of Tanzania** | | | **82** | **70** | **54** | **35** | |
 
-**Coordinator:** Put gluten first for the next round in Arusha and on Zanzibar's beaches. Very few of the places to eat have any gluten information yet, and it decides where some people can eat
+**Coordinator:** Stopping in the south too. Its last round found one great hike and three cafes. What's left there is hard to confirm and far off most routes
 
 ## Latest activity
 
+- Wed 30 Dec, 5:25 PM · **Northern parks** · Starting the last round on the northern parks. Settling gluten, the Mto wa Mbu walk, the elephant caves and May/June conditions
+- Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Round 3 done: gluten-free listings added; May closures still to check
+- Wed 30 Dec, 5:24 PM · **Coordinator** · Stopping in the south too. Its last round found one great hike and three cafes. What's left there is hard to confirm and far off most routes
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Added three more gluten-free listings and a dated Materuni review
+- Wed 30 Dec, 5:24 PM · **Zanzibar's beaches** · Round 3 done: gluten-free listings added; May closures still to check
+- Wed 30 Dec, 5:24 PM · **Arusha and Kilimanjaro** · Added seven places that list gluten-free food, including Rivertrees
 - Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Added Amboni caves and Tanga town; noted coast eateries still to check
 - Wed 30 Dec, 5:23 PM · **Arusha and Kilimanjaro** · Added gluten-free listings for Arusha and Moshi places, and Themi Living Garden
 - Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Added gluten-free findings and Kiwengwa places to eat
@@ -56,12 +62,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:21 PM · **Coordinator** · Stopping at Mafia, Pemba, Kilwa and the west. The last rounds there found little, and they take flights or long drives to reach. The strongest few are saved
 - Wed 30 Dec, 5:21 PM · **Coordinator** · Checked 28 places against four of the pages behind them. Every score matched, give or take newer reviews, and none of them is marked closed
 - Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Put exact pins on three beaches
-- Wed 30 Dec, 5:21 PM · **Arusha and Kilimanjaro** · Added sights, walks and more food; checked pages for each
-- Wed 30 Dec, 5:20 PM · **Zanzibar's beaches** · Looking for first-hand gluten reports on these coasts. Review lists hardly mention gluten at all
-- Wed 30 Dec, 5:20 PM · **Dar es Salaam and the coast near it** · Added three Dar restaurants, Bagamoyo old town and Magamba forest, and fixed two map pins. Round over
-- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Looking for village tours, walks and music, then places to eat in Kiwengwa and Kizimkazi. Those parts of the coast still have nothing listed
-- Wed 30 Dec, 5:19 PM · **Coordinator** · Checking a sample of the agents' sources myself. Scores and opening details can be misread, and one wrong page can affect several places
-- Wed 30 Dec, 5:19 PM · **Southern parks** · Added Mikumi and Lake Ngozi; web calls used up for this round
 
 Everything since the start is in the [full activity log](activity.md).
 

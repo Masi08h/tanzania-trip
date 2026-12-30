@@ -36,7 +36,7 @@ A round is at most **20 web calls**, counting searches and pages together. Then 
 3. Log each new step with its reason, at least every few web calls:
    `python3 research/save.py log <section> "Checking restaurants in Karatu" "Most families stop here between the crater and the Serengeti"`
    People follow these lines live, so write them in plain words.
-4. Save after every two to four places. Write a JSON file in `/tmp`, then run `python3 research/save.py add <section> /tmp/<file>.json "Checked six cafes, kept three"`. Fix anything it refuses and add it again. Each place's `why` goes in the live log, so make it a clear, specific reason.
+4. Save after every two to four places. Write a JSON file named after your section, such as `/tmp/<section>-1.json`, because other agents write to `/tmp` too. Then run `python3 research/save.py add <section> /tmp/<section>-1.json "Checked six cafes, kept three"`. Fix anything it refuses and add it again. Each place's `why` goes in the live log, so make it a clear, specific reason.
 5. Finish by saving `next`: what the next person should do first.
 
 **Where to look.** Searches mostly return links without any text, so spend calls on pages that cover many places at once:

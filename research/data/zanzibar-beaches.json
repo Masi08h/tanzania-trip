@@ -2,8 +2,8 @@
  "id": "zanzibar-beaches",
  "title": "Zanzibar's beaches",
  "covers": "The north, east and south coasts of Zanzibar",
- "state": "working",
- "now": "Added gluten-free findings and Kiwengwa places to eat",
+ "state": "waiting",
+ "now": "Round 3 done: gluten-free listings added; May closures still to check",
  "areas": [
   {
    "name": "Nungwi and Kendwa",
@@ -11,7 +11,7 @@
     "nungwi",
     "kendwa"
    ],
-   "state": "working",
+   "state": "done",
    "about": "North-tip beaches where the tide moves little, so you can usually swim at any hour.",
    "tips": [
     "In May rain is still likely; June is drier and beach lodges reopen. Drift seaweed is said to be slight here.",
@@ -33,7 +33,8 @@
      "shows": "April to June weather and closures",
      "date": "2026"
     }
-   ]
+   ],
+   "note": "Enough well-rated choices, several with gluten-free listings."
   },
   {
    "name": "Matemwe and Mnemba",
@@ -42,7 +43,7 @@
     "mnemba",
     "muyuni"
    ],
-   "state": "working",
+   "state": "done",
    "about": "A quieter north-east shore facing Mnemba atoll; the sea goes far out at low tide, leaving a wide reef flat.",
    "tips": [
     "Plan swims around high tide. Sources rate May as poor for snorkelling, with rough seas, and June as much better."
@@ -58,7 +59,8 @@
      "shows": "May and June sea conditions, Mnemba crowding",
      "date": "2026-05"
     }
-   ]
+   ],
+   "note": "Beach, snorkelling and places to eat are covered."
   },
   {
    "name": "Kiwengwa and Pongwe",
@@ -67,7 +69,7 @@
     "pongwe",
     "uroa"
    ],
-   "state": "working",
+   "state": "done",
    "about": "East-coast beaches where the sea draws back at low tide, so swimming depends on the tide.",
    "tips": [
     "Check the tide table before planning a swim."
@@ -78,7 +80,8 @@
      "shows": "tides",
      "date": "2026"
     }
-   ]
+   ],
+   "note": "Good choice of places to eat now listed."
   },
   {
    "name": "Paje and Michamvi",
@@ -130,7 +133,8 @@
      "shows": "seaweed",
      "date": "2026"
     }
-   ]
+   ],
+   "note": "Only a bookable village walk is left to find."
   },
   {
    "name": "Kizimkazi and Menai Bay",
@@ -151,7 +155,7 @@
      "date": "2026-05"
     }
    ],
-   "note": "No Kizimkazi restaurant with usable scores found yet."
+   "note": "One restaurant checked and it missed the bar. Safari Blue May dates not confirmed."
   }
  ],
  "places": [
@@ -1732,6 +1736,265 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Matlai Restaurant",
+   "area": "Paje and Michamvi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Ocean-view restaurant at Michamvi Pingwe with seafood and bonfire evenings.",
+   "why": "A highly rated Michamvi meal with sea views; the prawns are recommended.",
+   "mayJune": "Not marked closed; May opening and bonfire nights not confirmed.",
+   "price": "Not found",
+   "at": [
+    -6.144563,
+    39.516313
+   ],
+   "rough": false,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.8,
+    "count": 188,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none"
+   },
+   "sure": [
+    "Tripadvisor 5.0 from 16 reviews",
+    "Offers vegan options"
+   ],
+   "unsure": [
+    "Prices and hours not found",
+    "No review dates seen"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/264855",
+     "shows": "ratings, position code, description",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Zanzibar Sunrise",
+   "area": "Matemwe and Mnemba",
+   "kind": "food",
+   "icon": "food",
+   "what": "Beach hotel restaurant at Matemwe, listed as Zanzibar Sunrise at Bandas.",
+   "why": "Well scored, and reviews mention live music on Tuesdays and Fridays.",
+   "mayJune": "May opening and music nights not confirmed; ask before going.",
+   "price": "Not found",
+   "at": [
+    -5.8569,
+    39.3501
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 465,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none"
+   },
+   "sure": [
+    "Tripadvisor 4.5 from 163 reviews",
+    "Has a beachfront restaurant"
+   ],
+   "unsure": [
+    "Music days come from one review",
+    "Whether non-guests need to book",
+    "Pin is for Matemwe village"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe",
+     "shows": "ratings, live music",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Zanzi Barbar",
+   "area": "Jambiani and Makunduchi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant and bar in Jambiani with a live band.",
+   "why": "A relaxed live music choice in Jambiani, reported on Saturdays.",
+   "mayJune": "May opening and the Saturday band not confirmed.",
+   "price": "Not found",
+   "at": [
+    -6.317563,
+    39.546938
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 163,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none"
+   },
+   "sure": [
+    "Listed as a live music venue",
+    "Not marked closed in late 2026"
+   ],
+   "unsure": [
+    "Saturday music comes from a review with no date seen",
+    "Tripadvisor is lower, 4.0 from 23",
+    "Pin is for Jambiani village"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205546/restaurants",
+     "shows": "ratings, live music",
+     "date": "2026-11"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Blue Pontile Dongwe",
+   "area": "Paje and Michamvi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant at Dongwe, on the way up the Michamvi peninsula.",
+   "why": "Scores 4.9 on Tripadvisor from over 400 reviews.",
+   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "price": "Not found",
+   "at": [
+    -6.1521,
+    39.5194
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.9,
+    "count": 416,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour.",
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
+   },
+   "sure": [
+    "Tripadvisor 4.9 from 416 reviews"
+   ],
+   "unsure": [
+    "No review dates seen",
+    "Prices and hours not found",
+    "Pin is only approximate, near Pingwe"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "shows": "rating, gluten-free list",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Peter Pan Beach Lodge Restaurant",
+   "area": "Jambiani and Makunduchi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Italian restaurant at a beach lodge in Jambiani.",
+   "why": "Well scored from hundreds of reviews and on the gluten-free list.",
+   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "price": "Not found",
+   "at": [
+    -6.317563,
+    39.546938
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 373,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "Shown on Tripadvisor's gluten-free list. An Italian kitchen may handle flour, so ask.",
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
+   },
+   "sure": [
+    "Tripadvisor 4.6 from 373 reviews"
+   ],
+   "unsure": [
+    "Whether non-guests need to book",
+    "Pin is for Jambiani village"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "shows": "rating, gluten-free list",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Bahari Pizza Restaurant",
+   "area": "Jambiani and Makunduchi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Pizza restaurant in Jambiani.",
+   "why": "Well liked, with over 500 reviews, and on the gluten-free list.",
+   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "price": "Not found",
+   "at": [
+    -6.317563,
+    39.546938
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.5,
+    "count": 545,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "Shown on Tripadvisor's gluten-free list. A pizza kitchen likely has flour about, a real cross-contact concern: ask.",
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
+   },
+   "caution": "Pizza kitchen: flour may be in the air and on surfaces.",
+   "sure": [
+    "Tripadvisor 4.5 from 545 reviews"
+   ],
+   "unsure": [
+    "How gluten-free food is prepared",
+    "Pin is for Jambiani village"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "shows": "rating, gluten-free list",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -1779,40 +2042,34 @@
    "name": "Moby Dick Lodge restaurant",
    "area": "Kiwengwa and Pongwe",
    "why": "Listed as permanently closed"
+  },
+  {
+   "name": "Aya Beach Restaurant",
+   "area": "Kizimkazi and Menai Bay",
+   "why": "Scores too low: 3.8 from 57 on Google, 4.0 from 45 on Tripadvisor"
   }
  ],
  "recheck": [],
  "next": [
-  "Find a second page for La Capannina, Poa Poa, Matlai, Mwani, Zanzi Barbar and Zanzibar Sunrise",
-  "Check Nur Beach gluten-free options and other first-hand coeliac reports",
-  "Find Kizimkazi restaurants and more Michamvi ones",
-  "Check May running dates for Safari Blue and Mnemba boats, and a bookable village walk"
+  "Save Mwani seaweed centre with its listing page; it covers the village or seaweed tour",
+  "Check which restaurants and Safari Blue or Mnemba boats stop in April and May (not checked yet)",
+  "Look for first-hand coeliac reports on kitchens; Find Me Gluten Free did not open"
  ],
  "maybe": [
-  {
-   "name": "Mwani Zanzibar seaweed centre",
-   "area": "Paje and Michamvi",
-   "why": "Passes on score (4.7 from 281 on Google); needs a second page."
-  },
-  {
-   "name": "Matlai Restaurant",
-   "area": "Paje and Michamvi",
-   "why": "Passes on score (4.8 from 188 on Google); needs a second page."
-  },
   {
    "name": "Jambiani village tour",
    "area": "Jambiani and Makunduchi",
    "why": "NGO-run walk to seaweed farms with lunch; only seen sold inside one operator's holidays."
   },
   {
-   "name": "Zanzi Barbar",
-   "area": "Jambiani and Makunduchi",
-   "why": "4.6 from 163, live band Saturdays; needs a second page."
+   "name": "Mwani Zanzibar seaweed centre",
+   "area": "Paje and Michamvi",
+   "why": "4.7 from 281 on Google was noted, but the listing link was not recorded. Fetch it or zanzibar.com/?p=189 and save."
   },
   {
-   "name": "Zanzibar Sunrise",
-   "area": "Matemwe and Mnemba",
-   "why": "4.6 from 465, live music Tuesdays and Fridays per reviews; needs a second page."
+   "name": "Corina pastry shop",
+   "area": "Paje and Michamvi",
+   "why": "Listing says it has gluten-free items, but no score checked; a pastry kitchen means flour risk."
   }
  ]
 }

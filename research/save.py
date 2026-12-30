@@ -313,9 +313,20 @@ def undecided(items, *settled):
     return [item for item in items if key(item) not in gone]
 
 
+def owner(section, new):
+    """The other section a file seems to be meant for, if any. Agents share /tmp, so files can get mixed up."""
+    own = {area['name'] for area in load(section)['areas']}
+    named = {area['name'] for area in new.get('areas', [])} | {item.get('area') for part in ('places', 'maybe', 'leftOut') for item in new.get(part, [])}
+    for other in ORDER:
+        if other != section and (named - own) & {area['name'] for area in load(other)['areas']}:
+            return other
+
+
 def add(section, path, text, why=''):
     data = load(section)
     new = json.loads(Path(path).read_text())
+    if other := owner(section, new):
+        return print(f'NOT saved: this file is about {other}. Name your files /tmp/{section}-1.json, -2 and so on, so nobody else writes over them.')
     areas = merge(data['areas'], new.get('areas', []))
     names = [area['name'] for area in areas]
     bad = {}

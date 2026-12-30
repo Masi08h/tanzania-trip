@@ -2,15 +2,16 @@
  "id": "arusha-kilimanjaro",
  "title": "Arusha and Kilimanjaro",
  "covers": "Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro",
- "state": "working",
- "now": "Added gluten-free listings for Arusha and Moshi places, and Themi Living Garden",
+ "state": "waiting",
+ "now": "Round 3 finished",
  "areas": [
   {
    "name": "Arusha",
    "words": [
     "arusha"
    ],
-   "state": "working"
+   "state": "working",
+   "note": "Restaurants well covered; live music and a coffee farm are unsettled"
   },
   {
    "name": "Arusha National Park",
@@ -26,7 +27,8 @@
    "words": [
     "moshi"
    ],
-   "state": "working"
+   "state": "working",
+   "note": "Restaurants well covered; a market is still unchecked"
   },
   {
    "name": "Kilimanjaro foothills",
@@ -393,10 +395,10 @@
    "price": "Not found",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "at": [
-    -3.35,
-    37.34
+    -3.336813,
+    37.317313
    ],
-   "rough": true,
+   "rough": false,
    "rating": {
     "score": 4.9,
     "count": 113,
@@ -411,8 +413,7 @@
    ],
    "unsure": [
     "Hours and prices",
-    "Whether pizza flour is shared with other dishes",
-    "The pin marks only the town, not the spot"
+    "Whether pizza flour is shared with other dishes"
    ],
    "sources": [
     {
@@ -424,6 +425,11 @@
      "url": "https://wanderlog.com/list/geoCategory/205426",
      "shows": "Google score and address",
      "date": "2026-12"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/moshi/print",
+     "shows": "map code",
+     "date": "2026-10"
     }
    ],
    "best": [
@@ -983,7 +989,7 @@
    "icon": "walk",
    "what": "Village walk on Kilimanjaro's slopes to a tall waterfall, with coffee making and lunch.",
    "why": "Very well reviewed: a combined tour scores 5.0 from over 800 TripAdvisor reviews.",
-   "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
+   "mayJune": "Reviewed in May 2026. The path can be muddy, so bring hiking boots.",
    "price": "Private tours from about US$85 to 130 a person",
    "at": [
     -3.25,
@@ -1005,19 +1011,25 @@
      "url": "https://kilimania.co.tz/waterfalls-near-moshi/",
      "shows": "walk time and rain conditions",
      "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317084-d19449068-Reviews-Materuni_Coffee_Waterfalls_Trail-Moshi_Kilimanjaro_Region.html",
+     "shows": "score, May and July 2026 reviews, mud on the path",
+     "date": "2026-07"
     }
    ],
    "sure": [
     "About 45 to 60 minutes' walk each way",
-    "Path gets slippery after rain"
+    "Path gets slippery after rain",
+    "Reviewed in May and July 2026"
    ],
    "unsure": [
     "The score is for a tour, not the waterfall",
     "The pin is approximate"
    ],
    "rating": {
-    "score": 5.0,
-    "count": 828,
+    "score": 4.8,
+    "count": 33,
     "where": "TripAdvisor"
    },
    "caution": "Slick rocks. Fresh water can carry schistosomiasis.",
@@ -1199,6 +1211,442 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Rivertrees Restaurant",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "leaf",
+   "what": "Restaurant at Usa River, east of Arusha.",
+   "why": "Scores 4.6 from 333 TripAdvisor reviews and lists gluten-free options; a lunch stop on the way to Arusha National Park.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.85
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 333,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "Listed with gluten-free options on TripAdvisor"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The garden and riverside setting was not confirmed by a page read",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "More Than A Drop",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant and small hotel in Moshi.",
+   "why": "Scores 4.8 from 170 TripAdvisor reviews and 4.7 from 160 on Google, with gluten-free options listed.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 170,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
+   },
+   "sure": [
+    "Listed with gluten-free options on TripAdvisor"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score, address, not marked closed",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Courage Cafe",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Cafe on Lema Road in Moshi.",
+   "why": "Scores 4.6 from 322 Google reviews and 4.7 from 68 on TripAdvisor, with gluten-free options listed.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 322,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
+   },
+   "sure": [
+    "Listed with gluten-free options on TripAdvisor"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score, address, not marked closed",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Indoitaliano",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Indian and Italian restaurant on Lindi Street in Moshi.",
+   "why": "Scores 4.2 from 616 TripAdvisor reviews and lists gluten-free options.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.2,
+    "count": 616,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
+   },
+   "sure": [
+    "Listed with gluten-free options on TripAdvisor"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score, address, not marked closed",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "The Baobab Restaurant",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant at the African Tulip hotel on Serengeti Road.",
+   "why": "Scores 4.5 from 171 TripAdvisor reviews and lists gluten-free options.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 171,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "Listed with gluten-free options on TripAdvisor"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.atly.com/best/gluten-free/unverified-tanzania",
+     "shows": "address; listed as gluten-free but unverified",
+     "date": "2026"
+    }
+   ],
+   "splurge": false,
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Artisan Coffee and Patissier",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Coffee and pastry shop in Arusha.",
+   "why": "Scores 4.9 from 155 TripAdvisor reviews and lists gluten-free options.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.9,
+    "count": 155,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor lists gluten-free options, but it is a pastry shop, so expect wheat flour in the kitchen. Nothing found on preparation.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "Listed with gluten-free options on TripAdvisor"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "caution": "A pastry shop. Ask about flour before anyone who reacts to traces eats here.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Kitamu Picasso",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Cafe and restaurant in Arusha.",
+   "why": "Scores 4.5 from 353 TripAdvisor reviews and lists gluten-free options.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 353,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "Listed with gluten-free options on TripAdvisor"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Machweo Fine Dining at Onsea House",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Fine dining restaurant at Onsea House, Arusha.",
+   "why": "Scores 4.6 from 232 TripAdvisor reviews and lists gluten-free options; one for a special dinner.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 232,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "Listed with gluten-free options on TripAdvisor"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate",
+    "Whether diners not staying there need to book"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "splurge": true,
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Tandoori Bites",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Indian restaurant in Arusha.",
+   "why": "Scores 4.7 from 77 TripAdvisor reviews and lists gluten-free options.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.7,
+    "count": 77,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "Listed with gluten-free options on TripAdvisor"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Kitamu Coffee",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Coffee shop on Goliondoi Avenue.",
+   "why": "Scores 4.6 from 163 TripAdvisor reviews and lists gluten-free options.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 163,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on preparation or shared fryers, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "Listed with gluten-free options on TripAdvisor"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate",
+    "HappyCow rates it only 3 out of 5"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -1224,17 +1672,17 @@
   "Coffee farm tour"
  ],
  "next": [
-  "Get map codes for exact pins: The Blue Heron, George's Tavern and the other restaurants with rough pins",
-  "Settle live music (Via Via, Pillars) and a coffee farm tour",
-  "Look for gluten findings on each kept restaurant's own review page; none checked beyond lists",
-  "Find the original report of flour near the gluten-free pizza at George's Tavern",
-  "Moshi market (Mbuyuni) and any Moshi museum or history stop, such as the Chagga caves at Marangu"
+  "Find a gluten-free trip report that describes kitchens or fryers; listings only so far",
+  "Settle Via Via live music and a named coffee farm host",
+  "Marangu waterfalls and Chagga caves, Mbuyuni market in Moshi",
+  "Dated reviews for Lake Duluti and Arusha National Park",
+  "Map codes for restaurants still on rough pins"
  ],
  "maybe": [
   {
    "name": "Via Via Cultural Cafe",
    "area": "Arusha",
-   "why": "A 2026 guide says live music on Thursdays; no score or open check yet"
+   "why": "A 2026 guide says live music on Thursdays; a second search found no 2026 proof or score"
   },
   {
    "name": "The Pillars Bar and Lounge",
@@ -1250,6 +1698,36 @@
    "name": "Arusha Coffee Lodge",
    "area": "Arusha",
    "why": "Coffee tour in one guide; no score seen"
+  },
+  {
+   "name": "Marangu waterfalls and Chagga caves",
+   "area": "Kilimanjaro foothills",
+   "why": "Many tour sellers offer it; needs a score or an independent 2025 or 2026 guide"
+  },
+  {
+   "name": "Niyara",
+   "area": "Arusha",
+   "why": "HappyCow rates it 5 on Njiro Road; review count and gluten not seen"
+  },
+  {
+   "name": "Rachy's Cafe",
+   "area": "Arusha",
+   "why": "HappyCow tags it gluten-free and rates it 4; no review count"
+  },
+  {
+   "name": "Brubru Lodge",
+   "area": "Moshi",
+   "why": "HappyCow tags it gluten-free but rates it only 3.5; no count"
+  },
+  {
+   "name": "Legendary Lodge",
+   "area": "Arusha",
+   "why": "Listed as gluten-free but unverified by Atly; no score seen"
+  },
+  {
+   "name": "The Kitchen Flavour",
+   "area": "Moshi",
+   "why": "Lists gluten-free options, but 4.4 from 55 is just short of the bar"
   }
  ]
 }

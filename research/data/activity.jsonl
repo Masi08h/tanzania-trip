@@ -286,13 +286,6 @@
 {"at": "2026-12-30T17:21:02-06:00", "who": "coordinator", "text": "Stopping at Mafia, Pemba, Kilwa and the west", "why": "The last rounds there found little, and they take flights or long drives to reach. The strongest few are saved"}
 {"at": "2026-12-30T17:21:02-06:00", "who": "coordinator", "text": "Sending three sections out for a third round", "why": "The northern parks, Dar es Salaam and the south still have strong leads that need one more fact each"}
 {"at": "2026-12-30T17:21:25-06:00", "who": "stone-town", "text": "Added six places to eat, including a cooking class"}
-{"at": "2026-12-30T17:21:25-06:00", "who": "stone-town", "text": "SJ's Jikoni", "why": "Listed as permanently closed", "kind": "left"}
-{"at": "2026-12-30T17:21:25-06:00", "who": "stone-town", "text": "Mimosa", "why": "Listed as permanently closed", "kind": "left"}
-{"at": "2026-12-30T17:21:25-06:00", "who": "stone-town", "text": "El Rancho", "why": "Listed as temporarily closed", "kind": "left"}
-{"at": "2026-12-30T17:21:25-06:00", "who": "stone-town", "text": "Via Via Cultural Cafe", "why": "A 2026 guide says live music on Thursdays; no score or open check yet", "kind": "maybe"}
-{"at": "2026-12-30T17:21:25-06:00", "who": "stone-town", "text": "The Pillars Bar and Lounge", "why": "One guide lists a live band; no score seen", "kind": "maybe"}
-{"at": "2026-12-30T17:21:25-06:00", "who": "stone-town", "text": "Coffee farm tour", "why": "Rough Guides suggests Burka estate; no score for it yet", "kind": "maybe"}
-{"at": "2026-12-30T17:21:25-06:00", "who": "stone-town", "text": "Arusha Coffee Lodge", "why": "Coffee tour in one guide; no score seen", "kind": "maybe"}
 {"at": "2026-12-30T17:21:25-06:00", "who": "stone-town", "text": "Added Jozani, a spice farm, the sandbank and history stops; out of web calls"}
 {"at": "2026-12-30T17:21:31-06:00", "who": "zanzibar-beaches", "text": "Writing up sea trips and restaurants in Jambiani, Matemwe and Paje", "why": "These have scores from two pages, so they can be listed"}
 {"at": "2026-12-30T17:21:31-06:00", "who": "zanzibar-beaches", "text": "Jambiani village tour", "why": "NGO-run walk to seaweed farms with lunch; only seen sold inside one operator's holidays.", "kind": "maybe"}
@@ -399,3 +392,36 @@
 {"at": "2026-12-30T17:24:12-06:00", "who": "dar-coast", "text": "Amboni Caves", "why": "Scores 4.4 on Google from about 400 reviews, and a guide recommends it.", "kind": "kept"}
 {"at": "2026-12-30T17:24:12-06:00", "who": "dar-coast", "text": "Tanga town and Ndumi Village Market", "why": "Two independent guides describe it as a relaxed stop, and it has the local market the area otherwise lacks.", "kind": "kept"}
 {"at": "2026-12-30T17:24:12-06:00", "who": "dar-coast", "text": "Added Amboni caves and Tanga town; noted coast eateries still to check"}
+{"at": "2026-12-30T17:24:17-06:00", "who": "arusha-kilimanjaro", "text": "Rivertrees Restaurant", "why": "Scores 4.6 from 333 TripAdvisor reviews and lists gluten-free options; a good garden lunch stop near Arusha National Park.", "kind": "kept"}
+{"at": "2026-12-30T17:24:17-06:00", "who": "arusha-kilimanjaro", "text": "More Than A Drop", "why": "Scores 4.8 from 170 TripAdvisor reviews and 4.7 from 160 on Google, with gluten-free options listed.", "kind": "kept"}
+{"at": "2026-12-30T17:24:17-06:00", "who": "arusha-kilimanjaro", "text": "Courage Cafe", "why": "Scores 4.6 from 322 Google reviews and 4.7 from 68 on TripAdvisor, with gluten-free options listed.", "kind": "kept"}
+{"at": "2026-12-30T17:24:17-06:00", "who": "arusha-kilimanjaro", "text": "Indoitaliano", "why": "Scores 4.2 from 616 TripAdvisor reviews and lists gluten-free options.", "kind": "kept"}
+{"at": "2026-12-30T17:24:17-06:00", "who": "arusha-kilimanjaro", "text": "The Baobab Restaurant", "why": "Scores 4.5 from 171 TripAdvisor reviews and lists gluten-free options.", "kind": "kept"}
+{"at": "2026-12-30T17:24:17-06:00", "who": "arusha-kilimanjaro", "text": "Artisan Coffee and Patissier", "why": "Scores 4.9 from 155 TripAdvisor reviews and lists gluten-free options.", "kind": "kept"}
+{"at": "2026-12-30T17:24:17-06:00", "who": "arusha-kilimanjaro", "text": "Kitamu Picasso", "why": "Scores 4.5 from 353 TripAdvisor reviews and lists gluten-free options.", "kind": "kept"}
+{"at": "2026-12-30T17:24:17-06:00", "who": "arusha-kilimanjaro", "text": "Added seven places that list gluten-free food, including Rivertrees"}
+{"at": "2026-12-30T17:24:46-06:00", "who": "zanzibar-beaches", "text": "Mwani Zanzibar seaweed centre", "why": "Promising: 4.7 from 281 Google ratings, about US$15. Only one page read so far.", "kind": "left"}
+{"at": "2026-12-30T17:24:46-06:00", "who": "zanzibar-beaches", "text": "Matlai Restaurant", "why": "Promising: 4.8 on Google at Michamvi Pingwe. Only one page read so far.", "kind": "left"}
+{"at": "2026-12-30T17:24:46-06:00", "who": "zanzibar-beaches", "text": "Round 3 done: gluten-free listings added; May closures still to check"}
+{"at": "2026-12-30T17:24:47-06:00", "who": "arusha-kilimanjaro", "text": "Marangu waterfalls and Chagga caves", "why": "Many tour sellers offer it; needs a score or an independent 2025 or 2026 guide", "kind": "maybe"}
+{"at": "2026-12-30T17:24:47-06:00", "who": "arusha-kilimanjaro", "text": "Niyara", "why": "HappyCow rates it 5 on Njiro Road; review count and gluten not seen", "kind": "maybe"}
+{"at": "2026-12-30T17:24:47-06:00", "who": "arusha-kilimanjaro", "text": "Rachy's Cafe", "why": "HappyCow tags it gluten-free and rates it 4; no review count", "kind": "maybe"}
+{"at": "2026-12-30T17:24:47-06:00", "who": "arusha-kilimanjaro", "text": "Brubru Lodge", "why": "HappyCow tags it gluten-free but rates it only 3.5; no count", "kind": "maybe"}
+{"at": "2026-12-30T17:24:47-06:00", "who": "arusha-kilimanjaro", "text": "Legendary Lodge", "why": "Listed as gluten-free but unverified by Atly; no score seen", "kind": "maybe"}
+{"at": "2026-12-30T17:24:47-06:00", "who": "arusha-kilimanjaro", "text": "The Kitchen Flavour", "why": "Lists gluten-free options, but 4.4 from 55 is just short of the bar", "kind": "maybe"}
+{"at": "2026-12-30T17:24:47-06:00", "who": "arusha-kilimanjaro", "text": "Machweo Fine Dining at Onsea House", "why": "Scores 4.6 from 232 TripAdvisor reviews and lists gluten-free options; one for a special dinner.", "kind": "kept"}
+{"at": "2026-12-30T17:24:47-06:00", "who": "arusha-kilimanjaro", "text": "Tandoori Bites", "why": "Scores 4.7 from 77 TripAdvisor reviews and lists gluten-free options.", "kind": "kept"}
+{"at": "2026-12-30T17:24:47-06:00", "who": "arusha-kilimanjaro", "text": "Kitamu Coffee", "why": "Scores 4.6 from 163 TripAdvisor reviews and lists gluten-free options.", "kind": "kept"}
+{"at": "2026-12-30T17:24:47-06:00", "who": "arusha-kilimanjaro", "text": "Added three more gluten-free listings and a dated Materuni review"}
+{"at": "2026-12-30T17:24:50-06:00", "who": "coordinator", "text": "Stopping in the south too", "why": "Its last round found one great hike and three cafes. What's left there is hard to confirm and far off most routes"}
+{"at": "2026-12-30T17:25:13-06:00", "who": "zanzibar-beaches", "text": "Aya Beach Restaurant", "why": "Scores too low: 3.8 from 57 on Google, 4.0 from 45 on Tripadvisor", "kind": "left"}
+{"at": "2026-12-30T17:25:13-06:00", "who": "zanzibar-beaches", "text": "Mwani Zanzibar seaweed centre", "why": "4.7 from 281 on Google was noted, but the listing link was not recorded. Fetch it or zanzibar.com/?p=189 and save.", "kind": "maybe"}
+{"at": "2026-12-30T17:25:13-06:00", "who": "zanzibar-beaches", "text": "Corina pastry shop", "why": "Listing says it has gluten-free items, but no score checked; a pastry kitchen means flour risk.", "kind": "maybe"}
+{"at": "2026-12-30T17:25:13-06:00", "who": "zanzibar-beaches", "text": "Matlai Restaurant", "why": "A highly rated Michamvi meal with sea views; the prawns are recommended.", "kind": "kept"}
+{"at": "2026-12-30T17:25:13-06:00", "who": "zanzibar-beaches", "text": "Zanzibar Sunrise", "why": "Well scored, and reviews mention live music on Tuesdays and Fridays.", "kind": "kept"}
+{"at": "2026-12-30T17:25:13-06:00", "who": "zanzibar-beaches", "text": "Zanzi Barbar", "why": "A relaxed live music choice in Jambiani, reported on Saturdays.", "kind": "kept"}
+{"at": "2026-12-30T17:25:13-06:00", "who": "zanzibar-beaches", "text": "Blue Pontile Dongwe", "why": "Scores 4.9 on Tripadvisor from over 400 reviews.", "kind": "kept"}
+{"at": "2026-12-30T17:25:13-06:00", "who": "zanzibar-beaches", "text": "Peter Pan Beach Lodge Restaurant", "why": "Well scored from hundreds of reviews and on the gluten-free list.", "kind": "kept"}
+{"at": "2026-12-30T17:25:13-06:00", "who": "zanzibar-beaches", "text": "Bahari Pizza Restaurant", "why": "Well liked, with over 500 reviews, and on the gluten-free list.", "kind": "kept"}
+{"at": "2026-12-30T17:25:13-06:00", "who": "zanzibar-beaches", "text": "Round 3 done: gluten-free listings added; May closures still to check"}
+{"at": "2026-12-30T17:25:39-06:00", "who": "northern-parks", "text": "Starting the last round on the northern parks", "why": "Settling gluten, the Mto wa Mbu walk, the elephant caves and May/June conditions"}
