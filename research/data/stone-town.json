@@ -3,7 +3,7 @@
  "title": "Stone Town",
  "covers": "Stone Town, the islands off it, and the middle of Zanzibar",
  "state": "finished",
- "now": "Checking when Chumbe Island reopens for 2027",
+ "now": "Moved the dhow cruise's start time here from the app",
  "areas": [
   {
    "name": "Stone Town",
@@ -1308,7 +1308,8 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "start": "17:00"
   },
   {
    "name": "Chumbe Island",

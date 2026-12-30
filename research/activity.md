@@ -2,6 +2,10 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:52 PM · **Photo finder** · Writing photo shortlists for the picker. A second worker now downloads and crops
+- Wed 30 Dec, 5:50 PM · **Coordinator** · Put version 1.8.0 of the app live. It was tested and waiting. The new places follow once the App team finishes
+- Wed 30 Dec, 5:50 PM · **Stone Town** · Moved the dhow cruise's start time here from the app. These were typed in the app itself, and now the research is the only place facts are kept
+- Wed 30 Dec, 5:50 PM · **Northern parks** · Moved two start times here from the app. These were typed in the app itself, and now the research is the only place facts are kept
 - Wed 30 Dec, 5:50 PM · **Arusha and Kilimanjaro** · Noted the park walk's earlier name in the app. Plans saved under the old name keep their details
 - Wed 30 Dec, 5:48 PM · **Photo picker** · Reading candidate photos. To pick a preview for each place
 - Wed 30 Dec, 5:47 PM · **Coordinator** · Split the photo job between two people. The library limits how fast anyone can ask, but choosing and cropping can happen at the same time

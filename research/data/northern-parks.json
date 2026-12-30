@@ -3,7 +3,7 @@
  "title": "Northern parks",
  "covers": "Serengeti, Ngorongoro, Tarangire, Lake Manyara, Lake Natron and Lake Eyasi",
  "state": "finished",
- "now": "Finished: village walk added",
+ "now": "Moved two start times here from the app",
  "areas": [
   {
    "name": "Serengeti",
@@ -201,7 +201,8 @@
      "shows": "operator: seasons, price, age, cancellation"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "start": "05:00"
   },
   {
    "name": "Ngorongoro Crater floor game drive",
@@ -557,7 +558,8 @@
     34.2
    ],
    "rough": true,
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "start": "06:30"
   },
   {
    "name": "Tarangire game drive",

@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:50 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:52 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -35,8 +35,8 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | Section | Status | Doing now | Places to eat | Things to do | Still checking | Left out | Areas done |
 |---|---|---|---|---|---|---|---|
 | [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Finished | Noted the park walk's earlier name in the app | 23 | 14 | 0 | 13 | 4 of 4 |
-| [Northern parks](northern-parks.md) | Finished | Finished: village walk added | 3 | 13 | 0 | 9 | 6 of 6 |
-| [Stone Town](stone-town.md) | Finished | Checking when Chumbe Island reopens for 2027 | 15 | 12 | 5 | 4 | 3 of 3 |
+| [Northern parks](northern-parks.md) | Finished | Moved two start times here from the app | 3 | 13 | 0 | 9 | 6 of 6 |
+| [Stone Town](stone-town.md) | Finished | Moved the dhow cruise's start time here from the app | 15 | 12 | 5 | 4 | 3 of 3 |
 | [Zanzibar's beaches](zanzibar-beaches.md) | Finished | Tidied one reason | 29 | 12 | 0 | 13 | 6 of 6 |
 | [Dar es Salaam and the coast near it](dar-coast.md) | Finished | Made gluten notes say only what their source shows | 14 | 19 | 12 | 4 | 5 of 5 |
 | [Southern parks](southern-parks.md) | Finished | Moved the Iringa hotel restaurant back to still checking | 4 | 6 | 5 | 2 | 6 of 6 |
@@ -44,10 +44,14 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Split the photo job between two people. The library limits how fast anyone can ask, but choosing and cropping can happen at the same time
+**Coordinator:** Put version 1.8.0 of the app live. It was tested and waiting. The new places follow once the App team finishes
 
 ## Latest activity
 
+- Wed 30 Dec, 5:52 PM · **Photo finder** · Writing photo shortlists for the picker. A second worker now downloads and crops
+- Wed 30 Dec, 5:50 PM · **Coordinator** · Put version 1.8.0 of the app live. It was tested and waiting. The new places follow once the App team finishes
+- Wed 30 Dec, 5:50 PM · **Stone Town** · Moved the dhow cruise's start time here from the app. These were typed in the app itself, and now the research is the only place facts are kept
+- Wed 30 Dec, 5:50 PM · **Northern parks** · Moved two start times here from the app. These were typed in the app itself, and now the research is the only place facts are kept
 - Wed 30 Dec, 5:50 PM · **Arusha and Kilimanjaro** · Noted the park walk's earlier name in the app. Plans saved under the old name keep their details
 - Wed 30 Dec, 5:48 PM · **Photo picker** · Reading candidate photos. To pick a preview for each place
 - Wed 30 Dec, 5:47 PM · **Coordinator** · Split the photo job between two people. The library limits how fast anyone can ask, but choosing and cropping can happen at the same time
@@ -84,10 +88,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:37 PM · **Mainland facts** · Looking for official park fee lists. Crater, Tarangire and western Serengeti fees rest on one safari company
 - Wed 30 Dec, 5:37 PM · **Zanzibar facts** · Looking for what shuts in Zanzibar in May. Long rains may close bars, restaurants and boat trips
 - Wed 30 Dec, 5:37 PM · **Mainland facts** · Reading mainland places before checking. Need to know what is already recorded
-- Wed 30 Dec, 5:37 PM · **Zanzibar facts** · Reading the Zanzibar research before checking. So searches fill real gaps
-- Wed 30 Dec, 5:37 PM · **Coordinator** · Removed Lukmaan's web address. Nobody could confirm the site really belongs to the restaurant
-- Wed 30 Dec, 5:36 PM · **App** · Deciding how six times more places fit on small screens and the map. Many pins share one spot and the longest lists would have 80 places, so size matters first
-- Wed 30 Dec, 5:36 PM · **Checks** · Ordered a second round: mainland facts and Zanzibar facts. Most popular places are still unchecked
 
 Everything since the start is in the [full activity log](activity.md).
 
