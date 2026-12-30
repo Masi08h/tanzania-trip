@@ -3,7 +3,7 @@
  "title": "Southern parks",
  "covers": "Nyerere, Mikumi, Udzungwa, Ruaha, and the towns and highlands around them",
  "state": "working",
- "now": "Starting round 2",
+ "now": "Checking Mbeya's lake and beach, Udzungwa, and park positions",
  "areas": [
   {
    "name": "Nyerere",
@@ -101,7 +101,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Italian restaurant in a former convent courtyard about 3 km from Iringa's centre.",
-   "why": "Rated highly across several review sites, with reviews from the last few months.",
+   "why": "4.7 from 139 TripAdvisor reviews and 4.5 from 514 on Google for Italian food in a convent courtyard",
    "mayJune": "No seasonal closure found.",
    "price": "About 40,000 to 50,000 shillings a person (our estimate: roughly US$15 to 20)",
    "splurge": false,
@@ -116,9 +116,9 @@
    ],
    "rough": false,
    "rating": {
-    "score": 4.6,
-    "count": 787,
-    "where": "Restaurant Guru (combined votes)"
+    "score": 4.7,
+    "count": 139,
+    "where": "TripAdvisor (shown on Wanderlog)"
    },
    "gluten": {
     "level": "none",
@@ -136,8 +136,13 @@
    "sources": [
     {
      "url": "https://restaurantguru.com/Mama-Iringa-Iringa",
-     "shows": "rating, recent reviews, hours, position",
+     "shows": "recent reviews, hours, position",
      "date": "2026-12"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/208576/restaurants",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026-10"
     },
     {
      "url": "https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants",
@@ -185,9 +190,164 @@
     34.9
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Neema Crafts Cafe",
+   "area": "Ruaha and Iringa",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Daytime cafe at the Neema Crafts centre in Iringa, serving European and Swahili dishes, coffee and baking.",
+   "why": "4.4 from more than 400 Google reviews, and an easy coffee or lunch stop in Iringa town",
+   "mayJune": "No seasonal closure found.",
+   "price": "Not found",
+   "hours": "Monday to Saturday, 8 am to 6:30 pm",
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "rough": true,
+   "at": [
+    -7.77,
+    35.69
+   ],
+   "rating": {
+    "score": 4.4,
+    "count": 428,
+    "where": "Google (shown on Wanderlog)"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "No gluten-free information found. A guidebook mentions cakes, cookies and cinnamon buns, so expect wheat flour in use.",
+    "source": "https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants"
+   },
+   "website": "https://neemacrafts.com/cafe",
+   "sure": [
+    "Listed as open on Wanderlog in October 2026"
+   ],
+   "unsure": [
+    "Current prices and hours",
+    "Map point is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/208576/restaurants",
+     "shows": "Google score, not marked closed",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://neemacrafts.com/cafe",
+     "shows": "hours and food",
+     "date": "undated"
+    },
+    {
+     "url": "https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants",
+     "shows": "what the cafe serves",
+     "date": "undated"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Isimila Stone Age Site",
+   "area": "Ruaha and Iringa",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Stone Age tool finds and tall eroded earth pillars about 22 km south of Iringa, seen on a guided walk of about an hour.",
+   "why": "Human history and odd natural pillars in one short walk near Iringa, scored 4.4 from 207 Google reviews",
+   "mayJune": "Reachable from Iringa. Ground conditions after the rains were not checked.",
+   "price": "25,000 shillings entry for foreign visitors (roughly US$10, our estimate); transport extra",
+   "hours": "8 am to 6 pm",
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "rough": true,
+   "at": [
+    -7.9,
+    35.6
+   ],
+   "rating": {
+    "score": 4.4,
+    "count": 207,
+    "where": "Google (shown on Wanderlog)"
+   },
+   "sure": [
+    "A guide is required",
+    "A travel blog page updated December 2026 gives the fee and hours"
+   ],
+   "unsure": [
+    "Map point is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://cycloscope.net/isimila-stone-age-site/",
+     "shows": "fee, hours, guide, distance",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://wanderlog.com/tp/90893/iringa-region-trip-planner",
+     "shows": "Google score",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Nyerere boat safari",
+   "area": "Nyerere",
+   "kind": "todo",
+   "icon": "boat",
+   "what": "Wildlife viewing by boat on the Rufiji River and nearby lakes, inside Nyerere National Park.",
+   "why": "Hippos, crocodiles and birds seen from the water; the park scores 4.6 from 105 SafariBookings reviews and June suits boating",
+   "mayJune": "Go in June. Many camps close from about mid-March to mid-May or through May, and reopen around June.",
+   "price": "Not found",
+   "splurge": true,
+   "rough": true,
+   "at": [
+    -7.8,
+    38.2
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 105,
+    "where": "SafariBookings (whole park)"
+   },
+   "caution": "Crocodiles and hippos live in the water. Do not swim, and keep to the boat guide's rules. Book the national park side, not the hunting reserve.",
+   "sure": [
+    "A camp operator says June boating is very good",
+    "Many lodges close in April and May"
+   ],
+   "unsure": [
+    "Which camps and boats will run on your dates",
+    "Map point is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/nyerere",
+     "shows": "score, boat trips, lodge closures",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.asiliaafrica.com/destinations/nyerere/when-to-go/",
+     "shows": "rains, closures, June boating (a camp operator)",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
- "leftOut": [],
+ "leftOut": [
+  {
+   "name": "Morogoro town restaurants (Red Chilli, Al Baluch, Rock Garden, Tex Palace)",
+   "area": "Morogoro",
+   "why": "Google scores of 3.9 to 4.0, below the bar"
+  },
+  {
+   "name": "The Barbeque Hut",
+   "area": "Ruaha and Iringa",
+   "why": "Marked permanently closed on Wanderlog"
+  }
+ ],
  "recheck": [],
  "next": [
   "Find a second source for Mikumi, Sanje waterfall, Isimila and the Nyerere boat safari; all four are likely to pass",
@@ -207,19 +367,19 @@
    "why": "Very promising (4.6 from 836 TripAdvisor reviews, recent in 2026), but needs a second source, and May conditions are unchecked"
   },
   {
-   "name": "Nyerere boat safari",
-   "area": "Nyerere",
-   "why": "Very promising for June, but only a camp operator read so far; needs independent recent visitors"
+   "name": "Clock Tower Cafe",
+   "area": "Ruaha and Iringa",
+   "why": "4.2 from 285 Google reviews, but only one source"
   },
   {
-   "name": "Isimila Stone Age Site",
+   "name": "Iringa Sunset Hotel restaurant",
    "area": "Ruaha and Iringa",
-   "why": "Very promising (about an hour with a guide, about 22 km from Iringa), but only one travel blog read; needs a second source"
+   "why": "4.4 from 1,185 Google reviews, but only one source and the food is unchecked"
   },
   {
-   "name": "Neema Crafts Cafe",
-   "area": "Ruaha and Iringa",
-   "why": "Only its own site and an undated guidebook entry read; nothing recent confirms it"
+   "name": "Maua Cafe",
+   "area": "Southern highlands",
+   "why": "Mbeya, 4.7 from 32 TripAdvisor reviews, but only one source and no sign of its date"
   }
  ]
 }

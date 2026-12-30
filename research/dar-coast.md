@@ -6,6 +6,102 @@ Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains. Bac
 
 *Not started yet. Candidates found; most need a dated recent source*
 
+### Things to do
+
+#### Mbudya Island
+
+Uninhabited island off Dar with sandy beaches, snorkelling and grilled seafood, about half an hour by boat.
+
+- **Why it made the list:** Scores 4.5 on Google and 4.3 from about 500 TripAdvisor reviews: the best-reviewed easy beach day from the city.
+- **May and June:** Boats may be rough or cancelled on rainy May days. June is a better bet.
+- **Careful:** At low tide you may wade barefoot to the boat. Ask for life jackets.
+- **Price:** Boat and reserve fees vary
+- **Reviews:** 4.5 from 242 on Google
+- **Sure of:** Recommended by a guide and listed with both scores
+- **Not sure of:** Current boat and reserve fees; No dated recent review seen; Map pin is a rough placement, not taken from a source
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide)
+- **Checked:** 2026-12-30
+
+#### Bongoyo Island
+
+Small uninhabited island with a white sand beach and clear water, reached by boat from the Slipway.
+
+- **Why it made the list:** Scores 4.5 on Google, and a guide recommends it for a simple swim and seafood lunch away from the city.
+- **May and June:** Check that boats are running on rainy May days. June is a better bet.
+- **Careful:** Ask for life jackets.
+- **Price:** Reviews mention about US$10 to 18 for boat and entry
+- **Reviews:** 4.5 from 96 on Google
+- **Sure of:** Boats leave from the Slipway
+- **Not sure of:** Current fares; No dated recent review seen; Map pin is a rough placement, not taken from a source
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide)
+- **Checked:** 2026-12-30
+
+#### Village Museum
+
+Open-air museum of traditional homesteads from many Tanzanian peoples, with traditional dance.
+
+- **Why it made the list:** Scores 4.4 from over 2,400 Google reviews, and gives a quick, lively view of the country's cultures.
+- **May and June:** Mostly outdoors, so bring rain cover in May.
+- **Price:** A review cites about 46,000 shillings (about US$18) with a guide
+- **Reviews:** 4.4 from 2427 on Google
+- **Sure of:** TripAdvisor describes dance and homestead displays
+- **Not sure of:** Dance show times; Current fee; No dated recent review seen
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026)
+- **Checked:** 2026-12-30
+
+#### National Museum and House of Culture
+
+Central museum covering human origins, colonial and independence history, and Tanzanian art.
+
+- **Why it made the list:** Scores 4.3 from about 2,000 Google reviews and was recommended in a December 2026 review. TripAdvisor is cooler at 3.3.
+- **May and June:** Mostly a good rainy-day choice.
+- **Price:** A review cites about 15,300 shillings (about US$6) for foreign adults
+- **Reviews:** 4.3 from 2078 on Google
+- **Sure of:** Recommended in a December 2026 TripAdvisor review
+- **Not sure of:** Opening hours; Current fee; Map pin is a rough placement, not taken from a source
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026)
+- **Checked:** 2026-12-30
+
+#### Nafasi Art Space
+
+Contemporary art centre in Mikocheni with studios, exhibitions and concerts.
+
+- **Why it made the list:** Scores 4.7 on Google and 4.6 on TripAdvisor, praised in November 2026, and it is a non-club place to hear music.
+- **May and June:** Check what is on before going; rain may affect outdoor events.
+- **Price:** Not found
+- **Reviews:** 4.7 from 92 on Google
+- **Sure of:** Hosts concerts and performances; Praised in a November 2026 review
+- **Not sure of:** Concert dates in May and June 2027; Map pin is a rough placement, not taken from a source
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026)
+- **Checked:** 2026-12-30
+
+#### Mzizima (Kivukoni) Fish Market
+
+Busy waterfront fish market with daily auctions.
+
+- **Why it made the list:** Scores 4.2 from over 1,100 Google reviews: a real working market, close to the old city centre.
+- **May and June:** Works as a short visit between showers. Wear shoes that can get wet.
+- **Careful:** Watch belongings, especially after dark. Strong smell.
+- **Price:** Free to look
+- **Reviews:** 4.2 from 1144 on Google
+- **Sure of:** Daily auctions, per the listing
+- **Not sure of:** Best time of day; Pin is the nearby Ferry Fish Market listing
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026)
+- **Checked:** 2026-12-30
+
+#### Pugu Hills Forest Reserve
+
+Old coastal forest about 20 km from the city, with walks, birds, monkeys and a city viewpoint.
+
+- **Why it made the list:** A guide recommends it, it scores 4.4 on Google and 4.8 on TripAdvisor, and it is a real hike near Dar.
+- **May and June:** Trails are likely muddy in May. June should be easier.
+- **Price:** Not found; a guided day tour is listed from US$99 per adult
+- **Reviews:** 4.4 from 59 on Google
+- **Sure of:** TripAdvisor reviews describe a hike ending in lunch
+- **Not sure of:** Entry fee; Trail conditions; No dated recent review seen
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide)
+- **Checked:** 2026-12-30
+
 ## Bagamoyo
 
 *Not started yet. Candidates found; need a dated recent source*
@@ -128,6 +224,8 @@ Rainforest reserve in the East Usambaras with short forest paths, night walks, w
 |---|---|---|
 | Lushoto to Mtae trek | Usambara Mountains | Takes three to four days |
 | Kariakoo Market | Dar es Salaam | Canada advises a high degree of caution around this market area |
+| Coco Beach | Dar es Salaam | TripAdvisor 3.5, and Canada advises a high degree of caution there |
+| Botanical Garden | Dar es Salaam | Weak scores (3.9 Google, 2.9 TripAdvisor) and described as neglected |
 
 ## Still checking
 
@@ -136,12 +234,7 @@ Rainforest reserve in the East Usambaras with short forest paths, night walks, w
 | Soni Falls | Usambara Mountains | Only one source found, with no recent visitor reviews |
 | Lushoto market | Usambara Mountains | Only one source describes it. Worth a look if already in town; the same source warns of petty theft there |
 | Magamba Forest Reserve | Usambara Mountains | Guides describe it, but no recent visitor reviews were checked |
-| Mbudya Island | Dar es Salaam | Strong candidate (4.3 from 501 TripAdvisor reviews, also in a guide), but no dated recent source seen yet. |
-| Bongoyo Island | Dar es Salaam | Strong candidate (4.1 from 409 TripAdvisor reviews, also in a guide), but no dated recent source seen yet. |
-| Pugu Hills Forest Reserve | Dar es Salaam | Good candidate (4.8 from 21 TripAdvisor reviews, also in a guide), but no dated recent source seen yet. |
-| Village Museum | Dar es Salaam | 3.9 from 210 TripAdvisor reviews, but only one source and no dated review. |
 | National Museum of Tanzania | Dar es Salaam | Recommended in a December 2026 review, but only one source and a middling 3.3 rating. |
-| Nafasi Art Space | Dar es Salaam | Arts space with concerts, praised in November 2026, but only one source so far. |
 | Kivukoni Fish Market | Dar es Salaam | Only one source and no dated review; a visitor was warned to watch belongings |
 | Bagamoyo old town and museums | Bagamoyo | Strong candidate in a guide, with well-rated day tours, but no dated recent source seen yet. |
 | Mambo View Point Eco Lodge | Usambara Mountains | No recent reviews or rating of the lodge itself found. |

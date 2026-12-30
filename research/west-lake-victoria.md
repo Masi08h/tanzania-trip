@@ -13,6 +13,36 @@ Sources: [safiritanzania.com](https://www.safiritanzania.com/destinations/lake-w
 
 *Still going*
 
+### Places to eat
+
+#### Salma Cone
+
+Casual Italian and American food on Bantu Street in central Mwanza.
+
+- **Why it made the list:** Scores 4.8 from 67 Tripadvisor reviews and 4.0 from 1,010 in a business directory, with nothing seen suggesting it has closed.
+- **May and June:** Nothing seen suggests a seasonal closure.
+- **Price:** Mid-range
+- **Reviews:** 4.8 from 67 on TripAdvisor
+- **Gluten:** Nothing found
+- **Sure of:** Listed on Tripadvisor's Mwanza restaurant page; Address on Bantu Street with a map code
+- **Not sure of:** No dated recent review was seen; Opening hours and prices
+- **Sources:** [tripadvisor.com.my](https://www.tripadvisor.com.my/Restaurants-g678707-Mwanza_Mwanza_Region.html) (score and cuisine, 2026), [synara.ar](https://synara.ar/en/business-directory/company/salma-cone-60965166) (address and second score)
+- **Checked:** 2026-12-30
+
+#### Mo & Pragz Kitchen
+
+Lakeside restaurant by the yacht club with a long menu including Chinese, Indian and Italian dishes.
+
+- **Why it made the list:** Scores 4.9 from 54 Tripadvisor reviews, and travellers on iOverlander like the lake view and food, with mixed word on prawns.
+- **May and June:** Nothing seen suggests a seasonal closure.
+- **Price:** Mid-range
+- **Reviews:** 4.9 from 54 on TripAdvisor
+- **Gluten:** Nothing found
+- **Sure of:** Listed on Tripadvisor's Mwanza restaurant page; Traveller comments place it on the lake next to a yacht club
+- **Not sure of:** The map pin marks Mwanza only, not the restaurant; No dated recent review was seen; Opening hours and prices
+- **Sources:** [tripadvisor.com.my](https://www.tripadvisor.com.my/Restaurants-g678707-Mwanza_Mwanza_Region.html) (score and cuisine, 2026), [app.ioverlander.com](https://app.ioverlander.com/places/158589-mo-pragz-kitchen) (traveller comments)
+- **Checked:** 2026-12-30
+
 ## Rubondo Island
 
 Forested island park in southwestern Lake Victoria with chimpanzee tracking, forest walks and boat safaris.
@@ -22,7 +52,22 @@ Forested island park in southwestern Lake Victoria with chimpanzee tracking, for
 
 Sources: [asiliaafrica.com](https://asiliaafrica.com/camps-lodges/rubondo-island-camp/) (season, age limit, stay rule, 2026), [travel.africageographic.com](https://travel.africageographic.com/destinations/tanzania/western-circuit/rubondo-island-national-park) (activities and scheduled flights, 2026)
 
-*Still going*
+*Done. The chimp and forest walks are the reason to come and are listed.*
+
+### Things to do
+
+#### Rubondo Island chimpanzee and forest walks · splurge
+
+Guided chimpanzee tracking and forest walks on a forested island in Lake Victoria, with boat safaris.
+
+- **Why it made the list:** Guidebook writers rate the island 4, 4 and 3 out of 5, and an April 2025 visitor gave 5, though the chimps can be wary.
+- **May and June:** June works. The main camp is closed April and May.
+- **Careful:** Tracking can mean pushing through dense undergrowth. The lake is fresh water, so swimming carries a schistosomiasis risk.
+- **Price:** Camp about US$690 to 940 a person a night; permit, park fees, flights extra
+- **Sure of:** Camp open June to March; Chimp trekking is for ages 12 and up, with at least two nights at the camp; Visitor review from April 2025
+- **Not sure of:** Whether you will get a clear view of chimps; Chimp permit price
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/rubondo-island/user-reviews) (recent visitor praise, 2025-04), [safaribookings.com](https://www.safaribookings.com/rubondo-island/expert-reviews) (guidebook writers' ratings and chimp viewing), [asiliaafrica.com](https://asiliaafrica.com/camps-lodges/rubondo-island-camp/) (season, age limit, rates, 2026), [en.wikipedia.org](https://en.wikipedia.org/wiki/Rubondo_Island_National_Park) (position)
+- **Checked:** 2026-12-30
 
 ## Gombe and Kigoma
 
@@ -90,27 +135,25 @@ Game viewing in a large, remote and little visited national park.
 
 ## Bukoba
 
-*Not started yet*
+*Done. The guide page checked named no sight worth a detour.*
 
 ## Left out
 
 | Place | Area | Why |
 |---|---|---|
 | Saanane Island National Park | Mwanza | Not listed yet: the visitor reviews read are from 2017 and 2018, some upset by caged lions; the one newer guide has inconsistent dates. |
+| Hotel Tilapia restaurant | Mwanza | Scores 4.0 from 222 Tripadvisor reviews, under the bar, with a split between recent reviews. |
+| New Rose Cafe | Bukoba | One guide listing, with no score or recent review. |
 
 ## Still checking
 
 | Place | Area | What is missing |
 |---|---|---|
-| Rubondo Island chimpanzee and forest walks | Rubondo Island | Close to passing. One site has recent praise (April 2025, 5 of 5); Expert Africa's reviews run only to 2019. Camp open June to March, ages 12 and up for chimps. |
-| Gombe chimpanzee trek | Gombe and Kigoma | Not passing: SafariBookings has only two recent visits, 4 of 5 in December 2026 and 1 of 5 in February 2026, mostly faulting lodging. No second source read. |
-| Bulabo Sukuma dance festival, Bujora | Mwanza | One source only, with no 2027 dates or recent visitor accounts. |
-| Mo & Pragz Kitchen | Mwanza | Rated 4.9 from 54 reviews on Tripadvisor, but no review dates or second source. |
-| Salma Cone | Mwanza | Rated 4.8 from 67 reviews on Tripadvisor, but no review dates or second source. |
-| Hotel Tilapia restaurant | Mwanza | Recent Tripadvisor reviews are split: 4 of 5 in January 2026 and 1 of 5 in July 2025 for slow service and high prices. No second source; no gluten information. |
+| Gombe chimpanzee trek | Gombe and Kigoma | Needs a second good recent account: visits seen scored 4 of 5 (December 2026) and 1 of 5 (February 2026, mostly about lodging). |
+| Bulabo Sukuma dance festival, Bujora | Mwanza | Lonely Planet describes the Sukuma museum, 18 km east of Mwanza, and its June festival. Needs visitor opinion, a position and 2027 dates. |
+| Livingstone memorial, Ujiji | Gombe and Kigoma | Needs recent visitor opinion and an exact position. |
 
 ## Still to do
 
-- Find a second recent source for Rubondo (the closest to passing), then Gombe.
-- Research Mwanza restaurants, Bujora and its June festival, and Ujiji; none is confirmed.
-- Kipili, Ukerewe and Bukoba are still unresearched.
+- Settle Gombe, Bujora and Ujiji.
+- Kipili and Ukerewe are still unresearched.

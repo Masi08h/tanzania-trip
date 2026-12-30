@@ -2,6 +2,57 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:19 PM · **Stone Town** · Checking Jozani, Chumbe, the gluten leads and the film festival. Jozani and Chumbe are the main nature days, and safe eating needs more options
+- Wed 30 Dec, 5:19 PM · **Mafia, Pemba and Kilwa** · Added one Mafia restaurant and closed the four areas. Further searching is unlikely to find places worth a detour
+- Wed 30 Dec, 5:19 PM · **Mafia, Pemba and Kilwa** · Kept: Swahili Local Restaurants. Rated 4.9 from 58 Tripadvisor reviews, reviewed into August 2026, and close to the Chole Bay boats.
+- Wed 30 Dec, 5:19 PM · **Mafia, Pemba and Kilwa** · Still checking: Beach Fire Kitchen - Chef Pamela. Utende, 5.0 on Tripadvisor but from 29 reviews, one short of the bar. No gluten information found.
+- Wed 30 Dec, 5:19 PM · **Mafia, Pemba and Kilwa** · Left out: Mikindani old town. No recent visitor account found, and it is in the high-caution south near Mtwara.
+- Wed 30 Dec, 5:19 PM · **Mafia, Pemba and Kilwa** · Left out: Songo Mnara. Not listed separately; it is covered as an add-on to Kilwa Kisiwani.
+- Wed 30 Dec, 5:19 PM · **Mafia, Pemba and Kilwa** · Left out: Ngezi Forest Reserve. Not enough proof: no visitor score or trip report read.
+- Wed 30 Dec, 5:19 PM · **Mafia, Pemba and Kilwa** · Left out: Misali Island. Mixed: a January 2025 snorkel trip was disappointing, and the praise read is older.
+- Wed 30 Dec, 5:19 PM · **Mafia, Pemba and Kilwa** · Left out: Chole island ruins and village walk. Not enough proof: newest visitor reports read are from February 2023.
+- Wed 30 Dec, 5:19 PM · **Mafia, Pemba and Kilwa** · Left out: Turtle hatching on Juani. Not enough proof: no dated page or visitor report found. Season would fit from mid-June.
+- Wed 30 Dec, 5:19 PM · **The west and Lake Victoria** · Added the Rubondo chimp and forest walks
+- Wed 30 Dec, 5:19 PM · **The west and Lake Victoria** · Kept: Rubondo Island chimpanzee and forest walks. Guidebook writers rate the island 4, 4 and 3 out of 5, and an April 2025 visitor gave 5, though the chimps can be wary.
+- Wed 30 Dec, 5:19 PM · **Dar es Salaam and the coast near it** · Added seven Dar sights, including two islands and a music-friendly art space
+- Wed 30 Dec, 5:19 PM · **Dar es Salaam and the coast near it** · Kept: Pugu Hills Forest Reserve. A guide recommends it, it scores 4.4 on Google and 4.8 on TripAdvisor, and it is a real hike near Dar.
+- Wed 30 Dec, 5:19 PM · **Dar es Salaam and the coast near it** · Kept: Mzizima (Kivukoni) Fish Market. Scores 4.2 from over 1,100 Google reviews: a real working market, close to the old city centre.
+- Wed 30 Dec, 5:19 PM · **Dar es Salaam and the coast near it** · Kept: Nafasi Art Space. Scores 4.7 on Google and 4.6 on TripAdvisor, praised in November 2026, and it is a non-club place to hear music.
+- Wed 30 Dec, 5:19 PM · **Dar es Salaam and the coast near it** · Kept: National Museum and House of Culture. Scores 4.3 from about 2,000 Google reviews and was recommended in a December 2026 review. TripAdvisor is cooler at 3.3.
+- Wed 30 Dec, 5:19 PM · **Dar es Salaam and the coast near it** · Kept: Village Museum. Scores 4.4 from over 2,400 Google reviews, and gives a quick, lively view of the country's cultures.
+- Wed 30 Dec, 5:19 PM · **Dar es Salaam and the coast near it** · Kept: Bongoyo Island. Scores 4.5 on Google, and a guide recommends it for a simple swim and seafood lunch away from the city.
+- Wed 30 Dec, 5:19 PM · **Dar es Salaam and the coast near it** · Kept: Mbudya Island. Scores 4.5 on Google and 4.3 from about 500 TripAdvisor reviews: the best-reviewed easy beach day from the city.
+- Wed 30 Dec, 5:19 PM · **Dar es Salaam and the coast near it** · Left out: Botanical Garden. Weak scores (3.9 Google, 2.9 TripAdvisor) and described as neglected
+- Wed 30 Dec, 5:19 PM · **Dar es Salaam and the coast near it** · Left out: Coco Beach. TripAdvisor 3.5, and Canada advises a high degree of caution there
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Checking Mbeya's lake and beach, Udzungwa, and park positions. Ngozi and Matema are the south's best chance of a hike and a beach
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Added Neema cafe, Isimila and the Nyerere boat safari
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Kept: Nyerere boat safari. Hippos, crocodiles and birds seen from the water; the park scores 4.6 from 105 SafariBookings reviews and June suits boating
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Kept: Isimila Stone Age Site. Human history and odd natural pillars in one short walk near Iringa, scored 4.4 from 207 Google reviews
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Kept: Neema Crafts Cafe. 4.4 from more than 400 Google reviews, and an easy coffee or lunch stop in Iringa town
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Still checking: Maua Cafe. Mbeya, 4.7 from 32 TripAdvisor reviews, but only one source and no sign of its date
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Still checking: Iringa Sunset Hotel restaurant. 4.4 from 1,185 Google reviews, but only one source and the food is unchecked
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Still checking: Clock Tower Cafe. 4.2 from 285 Google reviews, but only one source
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Left out: The Barbeque Hut. Marked permanently closed on Wanderlog
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Left out: Morogoro town restaurants (Red Chilli, Al Baluch, Rock Garden, Tex Palace). Google scores of 3.9 to 4.0, below the bar
+- Wed 30 Dec, 5:19 PM · **The west and Lake Victoria** · Last round: added Rubondo, Salma Cone and Mo & Pragz; Gombe, Bujora and Ujiji stay as maybes
+- Wed 30 Dec, 5:19 PM · **The west and Lake Victoria** · Kept: Mo & Pragz Kitchen. Scores 4.9 from 54 Tripadvisor reviews, and travellers on iOverlander like the lake view and food, with mixed word on prawns.
+- Wed 30 Dec, 5:19 PM · **The west and Lake Victoria** · Kept: Salma Cone. Scores 4.8 from 67 Tripadvisor reviews and 4.0 from 1,010 in a business directory, with nothing seen suggesting it has closed.
+- Wed 30 Dec, 5:19 PM · **The west and Lake Victoria** · Still checking: Livingstone memorial, Ujiji. Needs recent visitor opinion and an exact position.
+- Wed 30 Dec, 5:19 PM · **The west and Lake Victoria** · Left out: New Rose Cafe. One guide listing, with no score or recent review.
+- Wed 30 Dec, 5:19 PM · **The west and Lake Victoria** · Left out: Hotel Tilapia restaurant. Scores 4.0 from 222 Tripadvisor reviews, under the bar, with a split between recent reviews.
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Found scores for eight beaches, now finding pins and places to eat. One review list covers most of the beaches with tide warnings
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Reading visitor reviews for Tarangire and Lake Manyara, and reports on Lake Natron. These are the areas with nothing saved yet
+- Wed 30 Dec, 5:18 PM · **Dar es Salaam and the coast near it** · Found scores for Dar sights and restaurants on Wanderlog; now saving them. One page gives Google and TripAdvisor scores together
+- Wed 30 Dec, 5:18 PM · **Arusha and Kilimanjaro** · Settling the places still being checked, starting with town lists for Arusha and Moshi. One list page shows scores for many places at once
+- Wed 30 Dec, 5:18 PM · **Zanzibar's beaches** · Looking for review scores for each beach. Beaches are the main reason to come to these coasts and none is listed yet
+- Wed 30 Dec, 5:18 PM · **Zanzibar's beaches** · Added four places that now pass on their scores
+- Wed 30 Dec, 5:18 PM · **Mafia, Pemba and Kilwa** · Looking for restaurant lists for Pemba, Kilwa Masoko and Mafia. The easier bar lets a strong score count, and food is the biggest gap here
+- Wed 30 Dec, 5:18 PM · **Southern parks** · Settling the places still being checked, starting with Nyerere, Udzungwa and Iringa. They were one source short, so they are the quickest wins
+- Wed 30 Dec, 5:18 PM · **Northern parks** · Added Lilac Cafe in Karatu
+- Wed 30 Dec, 5:18 PM · **Northern parks** · Kept: Lilac Cafe. Rated 4.9 from 139 Tripadvisor reviews, with one from December 2026, and ranked first for restaurants in Karatu.
+- Wed 30 Dec, 5:18 PM · **Northern parks** · Looking for places to eat in Karatu and Mto wa Mbu. Lilac Cafe passes on its score, and most visitors stop in these two towns
+- Wed 30 Dec, 5:18 PM · **Stone Town** · Reading big listing pages for scores and map codes. The easier bar means one good score page can settle several places
+- Wed 30 Dec, 5:18 PM · **Dar es Salaam and the coast near it** · Settling the places still being checked. The bar is now easier, so Mbudya, Bagamoyo and others may pass
 - Wed 30 Dec, 5:18 PM · **Coordinator** · Sent all eight agents back out. Most sections still have good leads. Mafia and the west get a shorter last round, because they turned up little and are the hardest to reach
 - Wed 30 Dec, 5:17 PM · **Coordinator** · Added a way to turn Google's map codes into exact pins. Several restaurants only had a pin for the whole village
 - Wed 30 Dec, 5:17 PM · **Coordinator** · Split "left out" in two. Most of those places were promising and only missing one fact. They now show as still checking, and only real misses count as left out

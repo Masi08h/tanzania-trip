@@ -3,7 +3,7 @@
  "title": "Dar es Salaam and the coast near it",
  "covers": "Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains",
  "state": "working",
- "now": "Starting round 2",
+ "now": "Added seven Dar sights, including two islands and a music-friendly art space",
  "areas": [
   {
    "name": "Dar es Salaam",
@@ -340,6 +340,328 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Mbudya Island",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "Uninhabited island off Dar with sandy beaches, snorkelling and grilled seafood, about half an hour by boat.",
+   "why": "Scores 4.5 on Google and 4.3 from about 500 TripAdvisor reviews: the best-reviewed easy beach day from the city.",
+   "mayJune": "Boats may be rough or cancelled on rainy May days. June is a better bet.",
+   "price": "Boat and reserve fees vary",
+   "at": [
+    -6.67,
+    39.25
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 242,
+    "where": "Google"
+   },
+   "sure": [
+    "Recommended by a guide and listed with both scores"
+   ],
+   "unsure": [
+    "Current boat and reserve fees",
+    "No dated recent review seen",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "independent guide"
+    }
+   ],
+   "best": [
+    "morning"
+   ],
+   "caution": "At low tide you may wade barefoot to the boat. Ask for life jackets.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Bongoyo Island",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "Small uninhabited island with a white sand beach and clear water, reached by boat from the Slipway.",
+   "why": "Scores 4.5 on Google, and a guide recommends it for a simple swim and seafood lunch away from the city.",
+   "mayJune": "Check that boats are running on rainy May days. June is a better bet.",
+   "price": "Reviews mention about US$10 to 18 for boat and entry",
+   "at": [
+    -6.7,
+    39.27
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 96,
+    "where": "Google"
+   },
+   "sure": [
+    "Boats leave from the Slipway"
+   ],
+   "unsure": [
+    "Current fares",
+    "No dated recent review seen",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "independent guide"
+    }
+   ],
+   "best": [
+    "morning"
+   ],
+   "caution": "Ask for life jackets.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Village Museum",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Open-air museum of traditional homesteads from many Tanzanian peoples, with traditional dance.",
+   "why": "Scores 4.4 from over 2,400 Google reviews, and gives a quick, lively view of the country's cultures.",
+   "mayJune": "Mostly outdoors, so bring rain cover in May.",
+   "price": "A review cites about 46,000 shillings (about US$18) with a guide",
+   "at": [
+    -6.775188,
+    39.246313
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.4,
+    "count": 2427,
+    "where": "Google"
+   },
+   "sure": [
+    "TripAdvisor describes dance and homestead displays"
+   ],
+   "unsure": [
+    "Dance show times",
+    "Current fee",
+    "No dated recent review seen"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    }
+   ],
+   "best": [
+    "afternoon"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "National Museum and House of Culture",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Central museum covering human origins, colonial and independence history, and Tanzanian art.",
+   "why": "Scores 4.3 from about 2,000 Google reviews and was recommended in a December 2026 review. TripAdvisor is cooler at 3.3.",
+   "mayJune": "Mostly a good rainy-day choice.",
+   "price": "A review cites about 15,300 shillings (about US$6) for foreign adults",
+   "at": [
+    -6.815,
+    39.291
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.3,
+    "count": 2078,
+    "where": "Google"
+   },
+   "sure": [
+    "Recommended in a December 2026 TripAdvisor review"
+   ],
+   "unsure": [
+    "Opening hours",
+    "Current fee",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    }
+   ],
+   "best": [
+    "morning"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Nafasi Art Space",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "todo",
+   "what": "Contemporary art centre in Mikocheni with studios, exhibitions and concerts.",
+   "why": "Scores 4.7 on Google and 4.6 on TripAdvisor, praised in November 2026, and it is a non-club place to hear music.",
+   "mayJune": "Check what is on before going; rain may affect outdoor events.",
+   "price": "Not found",
+   "at": [
+    -6.766,
+    39.245
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.7,
+    "count": 92,
+    "where": "Google"
+   },
+   "sure": [
+    "Hosts concerts and performances",
+    "Praised in a November 2026 review"
+   ],
+   "unsure": [
+    "Concert dates in May and June 2027",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    }
+   ],
+   "best": [
+    "evening"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Mzizima (Kivukoni) Fish Market",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "todo",
+   "what": "Busy waterfront fish market with daily auctions.",
+   "why": "Scores 4.2 from over 1,100 Google reviews: a real working market, close to the old city centre.",
+   "mayJune": "Works as a short visit between showers. Wear shoes that can get wet.",
+   "price": "Free to look",
+   "at": [
+    -6.817813,
+    39.292813
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.2,
+    "count": 1144,
+    "where": "Google"
+   },
+   "sure": [
+    "Daily auctions, per the listing"
+   ],
+   "unsure": [
+    "Best time of day",
+    "Pin is the nearby Ferry Fish Market listing"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    }
+   ],
+   "best": [
+    "morning"
+   ],
+   "caution": "Watch belongings, especially after dark. Strong smell.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Pugu Hills Forest Reserve",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Old coastal forest about 20 km from the city, with walks, birds, monkeys and a city viewpoint.",
+   "why": "A guide recommends it, it scores 4.4 on Google and 4.8 on TripAdvisor, and it is a real hike near Dar.",
+   "mayJune": "Trails are likely muddy in May. June should be easier.",
+   "price": "Not found; a guided day tour is listed from US$99 per adult",
+   "at": [
+    -6.910313,
+    39.093688
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.4,
+    "count": 59,
+    "where": "Google"
+   },
+   "sure": [
+    "TripAdvisor reviews describe a hike ending in lunch"
+   ],
+   "unsure": [
+    "Entry fee",
+    "Trail conditions",
+    "No dated recent review seen"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "independent guide"
+    }
+   ],
+   "best": [
+    "morning"
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -352,6 +674,16 @@
    "name": "Kariakoo Market",
    "area": "Dar es Salaam",
    "why": "Canada advises a high degree of caution around this market area"
+  },
+  {
+   "name": "Coco Beach",
+   "area": "Dar es Salaam",
+   "why": "TripAdvisor 3.5, and Canada advises a high degree of caution there"
+  },
+  {
+   "name": "Botanical Garden",
+   "area": "Dar es Salaam",
+   "why": "Weak scores (3.9 Google, 2.9 TripAdvisor) and described as neglected"
   }
  ],
  "recheck": [],
@@ -377,34 +709,9 @@
    "why": "Guides describe it, but no recent visitor reviews were checked"
   },
   {
-   "name": "Mbudya Island",
-   "area": "Dar es Salaam",
-   "why": "Strong candidate (4.3 from 501 TripAdvisor reviews, also in a guide), but no dated recent source seen yet."
-  },
-  {
-   "name": "Bongoyo Island",
-   "area": "Dar es Salaam",
-   "why": "Strong candidate (4.1 from 409 TripAdvisor reviews, also in a guide), but no dated recent source seen yet."
-  },
-  {
-   "name": "Pugu Hills Forest Reserve",
-   "area": "Dar es Salaam",
-   "why": "Good candidate (4.8 from 21 TripAdvisor reviews, also in a guide), but no dated recent source seen yet."
-  },
-  {
-   "name": "Village Museum",
-   "area": "Dar es Salaam",
-   "why": "3.9 from 210 TripAdvisor reviews, but only one source and no dated review."
-  },
-  {
    "name": "National Museum of Tanzania",
    "area": "Dar es Salaam",
    "why": "Recommended in a December 2026 review, but only one source and a middling 3.3 rating."
-  },
-  {
-   "name": "Nafasi Art Space",
-   "area": "Dar es Salaam",
-   "why": "Arts space with concerts, praised in November 2026, but only one source so far."
   },
   {
    "name": "Kivukoni Fish Market",

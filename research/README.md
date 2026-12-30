@@ -2,26 +2,45 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:18 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:19 PM (Mountain time). Refresh this page to see what has changed.
 
 ## What is happening now
 
 | Section | Status | Doing now | Places to eat | Things to do | Still checking | Left out | Areas done |
 |---|---|---|---|---|---|---|---|
-| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | **Working** | Starting round 2 | 2 | 0 | 8 | 0 | 0 of 4 |
-| [Northern parks](northern-parks.md) | **Working** | Starting round 2 | 0 | 2 | 4 | 0 | 0 of 6 |
-| [Stone Town](stone-town.md) | **Working** | Starting round 2 | 4 | 3 | 0 | 3 | 0 of 3 |
-| [Zanzibar's beaches](zanzibar-beaches.md) | **Working** | Starting round 2: beaches first | 7 | 0 | 6 | 5 | 0 of 6 |
-| [Dar es Salaam and the coast near it](dar-coast.md) | **Working** | Starting round 2 | 1 | 5 | 14 | 2 | 0 of 5 |
-| [Southern parks](southern-parks.md) | **Working** | Starting round 2 | 1 | 1 | 5 | 0 | 0 of 6 |
-| [Mafia, Pemba and Kilwa](islands-south.md) | **Working** | Starting the last short round | 0 | 2 | 8 | 1 | 0 of 4 |
-| [The west and Lake Victoria](west-lake-victoria.md) | **Working** | Last short round: settling the unconfirmed places under the new bar | 0 | 2 | 6 | 1 | 1 of 6 |
-| **All of Tanzania** | | | **15** | **15** | **51** | **12** | |
+| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | **Working** | Settling the places still being checked, starting with town lists for Arusha and Moshi | 2 | 0 | 8 | 0 | 0 of 4 |
+| [Northern parks](northern-parks.md) | **Working** | Reading visitor reviews for Tarangire and Lake Manyara, and reports on Lake Natron | 1 | 2 | 4 | 0 | 0 of 6 |
+| [Stone Town](stone-town.md) | **Working** | Checking Jozani, Chumbe, the gluten leads and the film festival | 4 | 3 | 0 | 3 | 0 of 3 |
+| [Zanzibar's beaches](zanzibar-beaches.md) | **Working** | Found scores for eight beaches, now finding pins and places to eat | 7 | 0 | 6 | 5 | 0 of 6 |
+| [Dar es Salaam and the coast near it](dar-coast.md) | **Working** | Added seven Dar sights, including two islands and a music-friendly art space | 1 | 12 | 9 | 4 | 0 of 5 |
+| [Southern parks](southern-parks.md) | **Working** | Checking Mbeya's lake and beach, Udzungwa, and park positions | 2 | 3 | 5 | 2 | 0 of 6 |
+| [Mafia, Pemba and Kilwa](islands-south.md) | Waiting | Last short round done | 1 | 2 | 2 | 7 | 4 of 4 |
+| [The west and Lake Victoria](west-lake-victoria.md) | Waiting | Out of web calls for this round | 2 | 3 | 3 | 3 | 3 of 6 |
+| **All of Tanzania** | | | **20** | **25** | **37** | **24** | |
 
 **Coordinator:** Sent all eight agents back out. Most sections still have good leads. Mafia and the west get a shorter last round, because they turned up little and are the hardest to reach
 
 ## Latest activity
 
+- Wed 30 Dec, 5:19 PM · **Stone Town** · Checking Jozani, Chumbe, the gluten leads and the film festival. Jozani and Chumbe are the main nature days, and safe eating needs more options
+- Wed 30 Dec, 5:19 PM · **Mafia, Pemba and Kilwa** · Added one Mafia restaurant and closed the four areas. Further searching is unlikely to find places worth a detour
+- Wed 30 Dec, 5:19 PM · **The west and Lake Victoria** · Added the Rubondo chimp and forest walks
+- Wed 30 Dec, 5:19 PM · **Dar es Salaam and the coast near it** · Added seven Dar sights, including two islands and a music-friendly art space
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Checking Mbeya's lake and beach, Udzungwa, and park positions. Ngozi and Matema are the south's best chance of a hike and a beach
+- Wed 30 Dec, 5:19 PM · **Southern parks** · Added Neema cafe, Isimila and the Nyerere boat safari
+- Wed 30 Dec, 5:19 PM · **The west and Lake Victoria** · Last round: added Rubondo, Salma Cone and Mo & Pragz; Gombe, Bujora and Ujiji stay as maybes
+- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Found scores for eight beaches, now finding pins and places to eat. One review list covers most of the beaches with tide warnings
+- Wed 30 Dec, 5:19 PM · **Northern parks** · Reading visitor reviews for Tarangire and Lake Manyara, and reports on Lake Natron. These are the areas with nothing saved yet
+- Wed 30 Dec, 5:18 PM · **Dar es Salaam and the coast near it** · Found scores for Dar sights and restaurants on Wanderlog; now saving them. One page gives Google and TripAdvisor scores together
+- Wed 30 Dec, 5:18 PM · **Arusha and Kilimanjaro** · Settling the places still being checked, starting with town lists for Arusha and Moshi. One list page shows scores for many places at once
+- Wed 30 Dec, 5:18 PM · **Zanzibar's beaches** · Looking for review scores for each beach. Beaches are the main reason to come to these coasts and none is listed yet
+- Wed 30 Dec, 5:18 PM · **Zanzibar's beaches** · Added four places that now pass on their scores
+- Wed 30 Dec, 5:18 PM · **Mafia, Pemba and Kilwa** · Looking for restaurant lists for Pemba, Kilwa Masoko and Mafia. The easier bar lets a strong score count, and food is the biggest gap here
+- Wed 30 Dec, 5:18 PM · **Southern parks** · Settling the places still being checked, starting with Nyerere, Udzungwa and Iringa. They were one source short, so they are the quickest wins
+- Wed 30 Dec, 5:18 PM · **Northern parks** · Added Lilac Cafe in Karatu
+- Wed 30 Dec, 5:18 PM · **Northern parks** · Looking for places to eat in Karatu and Mto wa Mbu. Lilac Cafe passes on its score, and most visitors stop in these two towns
+- Wed 30 Dec, 5:18 PM · **Stone Town** · Reading big listing pages for scores and map codes. The easier bar means one good score page can settle several places
+- Wed 30 Dec, 5:18 PM · **Dar es Salaam and the coast near it** · Settling the places still being checked. The bar is now easier, so Mbudya, Bagamoyo and others may pass
 - Wed 30 Dec, 5:18 PM · **Coordinator** · Sent all eight agents back out. Most sections still have good leads. Mafia and the west get a shorter last round, because they turned up little and are the hardest to reach
 - Wed 30 Dec, 5:17 PM · **Coordinator** · Added a way to turn Google's map codes into exact pins. Several restaurants only had a pin for the whole village
 - Wed 30 Dec, 5:17 PM · **Coordinator** · Split "left out" in two. Most of those places were promising and only missing one fact. They now show as still checking, and only real misses count as left out
@@ -43,25 +62,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:11 PM · **Stone Town** · Saved the cathedral and Darajani market. Round over, out of web calls (2 saved)
 - Wed 30 Dec, 5:11 PM · **Stone Town** · Saved four Stone Town restaurants with rough map points (4 saved)
 - Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Saved the coast notes and 11 places; a few need a second source
-- Wed 30 Dec, 5:11 PM · **Zanzibar's beaches** · Web budget for this round nearly used. Writing up the coasts and the places that passed
-- Wed 30 Dec, 5:11 PM · **Stone Town** · Added cathedral, Darajani market and music academy; Old Fort and palace museum listed as closed. Out of web calls (1 saved)
-- Wed 30 Dec, 5:11 PM · **Stone Town** · Checked four Stone Town restaurants, kept four
-- Wed 30 Dec, 5:11 PM · **Northern parks** · Noted what is still thin about the balloon flight (1 saved)
-- Wed 30 Dec, 5:10 PM · **Northern parks** · Added the Ngorongoro crater drive; four unconfirmed Serengeti stops set aside; web calls used up for this round (1 saved)
-- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Kept two Arusha restaurants; noted what to check next (2 saved)
-- Wed 30 Dec, 5:10 PM · **Southern parks** · Added Ruaha for June; web calls used up for this round (1 saved)
-- Wed 30 Dec, 5:10 PM · **Southern parks** · Kept Ruaha (June) and one Iringa restaurant; four promising places need a second source. Web calls used up (1 saved)
-- Wed 30 Dec, 5:10 PM · **The west and Lake Victoria** · Round over: season and access notes saved; no place confirmed by recent reviews yet
-- Wed 30 Dec, 5:10 PM · **Mafia, Pemba and Kilwa** · Saved the Kilwa ruins. Round finished (1 saved)
-- Wed 30 Dec, 5:10 PM · **Mafia, Pemba and Kilwa** · Saved Kilwa ruins and Mafia snorkelling. Round finished (1 saved)
-- Wed 30 Dec, 5:10 PM · **Mafia, Pemba and Kilwa** · First round: kept Kilwa ruins and Mafia snorkelling, noted six to skip or recheck
-- Wed 30 Dec, 5:10 PM · **Arusha and Kilimanjaro** · Last checks of this round: Moshi places to eat, Arusha vegetarian spots and the Kikuletwa hot springs
-- Wed 30 Dec, 5:10 PM · **Dar es Salaam and the coast near it** · Moving to the coast: reading pages on Dar, Bagamoyo, Pangani and Saadani
-- Wed 30 Dec, 5:10 PM · **Dar es Salaam and the coast near it** · Kept three Lushoto finds: a guiding outfit, Irente viewpoint and Irente Farm lunch
-- Wed 30 Dec, 5:09 PM · **Arusha and Kilimanjaro** · Rechecked The Blue Heron in Arusha and kept it
-- Wed 30 Dec, 5:09 PM · **Northern parks** · Now looking at Karatu, Ngorongoro, Tarangire and Lake Manyara
-- Wed 30 Dec, 5:09 PM · **Northern parks** · Balloon safari confirmed; added May and June notes for the Serengeti (1 saved)
-- Wed 30 Dec, 5:09 PM · **Southern parks** · Four web calls left: checking Isimila, Kondoa rock art and Iringa food
 
 Everything since the start is in the [full activity log](activity.md).
 

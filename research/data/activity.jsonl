@@ -148,3 +148,54 @@
 {"at": "2026-12-30T17:17:18-06:00", "who": "coordinator", "text": "Split \"left out\" in two", "why": "Most of those places were promising and only missing one fact. They now show as still checking, and only real misses count as left out"}
 {"at": "2026-12-30T17:17:18-06:00", "who": "coordinator", "text": "Added a way to turn Google's map codes into exact pins", "why": "Several restaurants only had a pin for the whole village"}
 {"at": "2026-12-30T17:18:15-06:00", "who": "coordinator", "text": "Sent all eight agents back out", "why": "Most sections still have good leads. Mafia and the west get a shorter last round, because they turned up little and are the hardest to reach"}
+{"at": "2026-12-30T17:18:25-06:00", "who": "dar-coast", "text": "Settling the places still being checked", "why": "The bar is now easier, so Mbudya, Bagamoyo and others may pass"}
+{"at": "2026-12-30T17:18:25-06:00", "who": "stone-town", "text": "Reading big listing pages for scores and map codes", "why": "The easier bar means one good score page can settle several places"}
+{"at": "2026-12-30T17:18:25-06:00", "who": "northern-parks", "text": "Looking for places to eat in Karatu and Mto wa Mbu", "why": "Lilac Cafe passes on its score, and most visitors stop in these two towns"}
+{"at": "2026-12-30T17:18:25-06:00", "who": "northern-parks", "text": "Lilac Cafe", "why": "Rated 4.9 from 139 Tripadvisor reviews, with one from December 2026, and ranked first for restaurants in Karatu.", "kind": "kept"}
+{"at": "2026-12-30T17:18:25-06:00", "who": "northern-parks", "text": "Added Lilac Cafe in Karatu"}
+{"at": "2026-12-30T17:18:26-06:00", "who": "southern-parks", "text": "Settling the places still being checked, starting with Nyerere, Udzungwa and Iringa", "why": "They were one source short, so they are the quickest wins"}
+{"at": "2026-12-30T17:18:29-06:00", "who": "islands-south", "text": "Looking for restaurant lists for Pemba, Kilwa Masoko and Mafia", "why": "The easier bar lets a strong score count, and food is the biggest gap here"}
+{"at": "2026-12-30T17:18:33-06:00", "who": "zanzibar-beaches", "text": "Added four places that now pass on their scores"}
+{"at": "2026-12-30T17:18:33-06:00", "who": "zanzibar-beaches", "text": "Looking for review scores for each beach", "why": "Beaches are the main reason to come to these coasts and none is listed yet"}
+{"at": "2026-12-30T17:18:41-06:00", "who": "arusha-kilimanjaro", "text": "Settling the places still being checked, starting with town lists for Arusha and Moshi", "why": "One list page shows scores for many places at once"}
+{"at": "2026-12-30T17:18:56-06:00", "who": "dar-coast", "text": "Found scores for Dar sights and restaurants on Wanderlog; now saving them", "why": "One page gives Google and TripAdvisor scores together"}
+{"at": "2026-12-30T17:19:02-06:00", "who": "northern-parks", "text": "Reading visitor reviews for Tarangire and Lake Manyara, and reports on Lake Natron", "why": "These are the areas with nothing saved yet"}
+{"at": "2026-12-30T17:19:05-06:00", "who": "zanzibar-beaches", "text": "Found scores for eight beaches, now finding pins and places to eat", "why": "One review list covers most of the beaches with tide warnings"}
+{"at": "2026-12-30T17:19:12-06:00", "who": "west-lake-victoria", "text": "Hotel Tilapia restaurant", "why": "Scores 4.0 from 222 Tripadvisor reviews, under the bar, with a split between recent reviews.", "kind": "left"}
+{"at": "2026-12-30T17:19:12-06:00", "who": "west-lake-victoria", "text": "New Rose Cafe", "why": "One guide listing, with no score or recent review.", "kind": "left"}
+{"at": "2026-12-30T17:19:12-06:00", "who": "west-lake-victoria", "text": "Livingstone memorial, Ujiji", "why": "Needs recent visitor opinion and an exact position.", "kind": "maybe"}
+{"at": "2026-12-30T17:19:12-06:00", "who": "west-lake-victoria", "text": "Salma Cone", "why": "Scores 4.8 from 67 Tripadvisor reviews and 4.0 from 1,010 in a business directory, with nothing seen suggesting it has closed.", "kind": "kept"}
+{"at": "2026-12-30T17:19:12-06:00", "who": "west-lake-victoria", "text": "Mo & Pragz Kitchen", "why": "Scores 4.9 from 54 Tripadvisor reviews, and travellers on iOverlander like the lake view and food, with mixed word on prawns.", "kind": "kept"}
+{"at": "2026-12-30T17:19:12-06:00", "who": "west-lake-victoria", "text": "Last round: added Rubondo, Salma Cone and Mo & Pragz; Gombe, Bujora and Ujiji stay as maybes"}
+{"at": "2026-12-30T17:19:13-06:00", "who": "southern-parks", "text": "Morogoro town restaurants (Red Chilli, Al Baluch, Rock Garden, Tex Palace)", "why": "Google scores of 3.9 to 4.0, below the bar", "kind": "left"}
+{"at": "2026-12-30T17:19:13-06:00", "who": "southern-parks", "text": "The Barbeque Hut", "why": "Marked permanently closed on Wanderlog", "kind": "left"}
+{"at": "2026-12-30T17:19:13-06:00", "who": "southern-parks", "text": "Clock Tower Cafe", "why": "4.2 from 285 Google reviews, but only one source", "kind": "maybe"}
+{"at": "2026-12-30T17:19:13-06:00", "who": "southern-parks", "text": "Iringa Sunset Hotel restaurant", "why": "4.4 from 1,185 Google reviews, but only one source and the food is unchecked", "kind": "maybe"}
+{"at": "2026-12-30T17:19:13-06:00", "who": "southern-parks", "text": "Maua Cafe", "why": "Mbeya, 4.7 from 32 TripAdvisor reviews, but only one source and no sign of its date", "kind": "maybe"}
+{"at": "2026-12-30T17:19:13-06:00", "who": "southern-parks", "text": "Neema Crafts Cafe", "why": "4.4 from more than 400 Google reviews, and an easy coffee or lunch stop in Iringa town", "kind": "kept"}
+{"at": "2026-12-30T17:19:13-06:00", "who": "southern-parks", "text": "Isimila Stone Age Site", "why": "Human history and odd natural pillars in one short walk near Iringa, scored 4.4 from 207 Google reviews", "kind": "kept"}
+{"at": "2026-12-30T17:19:13-06:00", "who": "southern-parks", "text": "Nyerere boat safari", "why": "Hippos, crocodiles and birds seen from the water; the park scores 4.6 from 105 SafariBookings reviews and June suits boating", "kind": "kept"}
+{"at": "2026-12-30T17:19:13-06:00", "who": "southern-parks", "text": "Added Neema cafe, Isimila and the Nyerere boat safari"}
+{"at": "2026-12-30T17:19:13-06:00", "who": "southern-parks", "text": "Checking Mbeya's lake and beach, Udzungwa, and park positions", "why": "Ngozi and Matema are the south's best chance of a hike and a beach"}
+{"at": "2026-12-30T17:19:14-06:00", "who": "dar-coast", "text": "Coco Beach", "why": "TripAdvisor 3.5, and Canada advises a high degree of caution there", "kind": "left"}
+{"at": "2026-12-30T17:19:14-06:00", "who": "dar-coast", "text": "Botanical Garden", "why": "Weak scores (3.9 Google, 2.9 TripAdvisor) and described as neglected", "kind": "left"}
+{"at": "2026-12-30T17:19:14-06:00", "who": "dar-coast", "text": "Mbudya Island", "why": "Scores 4.5 on Google and 4.3 from about 500 TripAdvisor reviews: the best-reviewed easy beach day from the city.", "kind": "kept"}
+{"at": "2026-12-30T17:19:14-06:00", "who": "dar-coast", "text": "Bongoyo Island", "why": "Scores 4.5 on Google, and a guide recommends it for a simple swim and seafood lunch away from the city.", "kind": "kept"}
+{"at": "2026-12-30T17:19:14-06:00", "who": "dar-coast", "text": "Village Museum", "why": "Scores 4.4 from over 2,400 Google reviews, and gives a quick, lively view of the country's cultures.", "kind": "kept"}
+{"at": "2026-12-30T17:19:14-06:00", "who": "dar-coast", "text": "National Museum and House of Culture", "why": "Scores 4.3 from about 2,000 Google reviews and was recommended in a December 2026 review. TripAdvisor is cooler at 3.3.", "kind": "kept"}
+{"at": "2026-12-30T17:19:14-06:00", "who": "dar-coast", "text": "Nafasi Art Space", "why": "Scores 4.7 on Google and 4.6 on TripAdvisor, praised in November 2026, and it is a non-club place to hear music.", "kind": "kept"}
+{"at": "2026-12-30T17:19:14-06:00", "who": "dar-coast", "text": "Mzizima (Kivukoni) Fish Market", "why": "Scores 4.2 from over 1,100 Google reviews: a real working market, close to the old city centre.", "kind": "kept"}
+{"at": "2026-12-30T17:19:14-06:00", "who": "dar-coast", "text": "Pugu Hills Forest Reserve", "why": "A guide recommends it, it scores 4.4 on Google and 4.8 on TripAdvisor, and it is a real hike near Dar.", "kind": "kept"}
+{"at": "2026-12-30T17:19:14-06:00", "who": "dar-coast", "text": "Added seven Dar sights, including two islands and a music-friendly art space"}
+{"at": "2026-12-30T17:19:14-06:00", "who": "west-lake-victoria", "text": "Rubondo Island chimpanzee and forest walks", "why": "Guidebook writers rate the island 4, 4 and 3 out of 5, and an April 2025 visitor gave 5, though the chimps can be wary.", "kind": "kept"}
+{"at": "2026-12-30T17:19:14-06:00", "who": "west-lake-victoria", "text": "Added the Rubondo chimp and forest walks"}
+{"at": "2026-12-30T17:19:24-06:00", "who": "islands-south", "text": "Turtle hatching on Juani", "why": "Not enough proof: no dated page or visitor report found. Season would fit from mid-June.", "kind": "left"}
+{"at": "2026-12-30T17:19:24-06:00", "who": "islands-south", "text": "Chole island ruins and village walk", "why": "Not enough proof: newest visitor reports read are from February 2023.", "kind": "left"}
+{"at": "2026-12-30T17:19:24-06:00", "who": "islands-south", "text": "Misali Island", "why": "Mixed: a January 2025 snorkel trip was disappointing, and the praise read is older.", "kind": "left"}
+{"at": "2026-12-30T17:19:24-06:00", "who": "islands-south", "text": "Ngezi Forest Reserve", "why": "Not enough proof: no visitor score or trip report read.", "kind": "left"}
+{"at": "2026-12-30T17:19:24-06:00", "who": "islands-south", "text": "Songo Mnara", "why": "Not listed separately; it is covered as an add-on to Kilwa Kisiwani.", "kind": "left"}
+{"at": "2026-12-30T17:19:24-06:00", "who": "islands-south", "text": "Mikindani old town", "why": "No recent visitor account found, and it is in the high-caution south near Mtwara.", "kind": "left"}
+{"at": "2026-12-30T17:19:24-06:00", "who": "islands-south", "text": "Beach Fire Kitchen - Chef Pamela", "why": "Utende, 5.0 on Tripadvisor but from 29 reviews, one short of the bar. No gluten information found.", "kind": "maybe"}
+{"at": "2026-12-30T17:19:24-06:00", "who": "islands-south", "text": "Swahili Local Restaurants", "why": "Rated 4.9 from 58 Tripadvisor reviews, reviewed into August 2026, and close to the Chole Bay boats.", "kind": "kept"}
+{"at": "2026-12-30T17:19:24-06:00", "who": "islands-south", "text": "Added one Mafia restaurant and closed the four areas", "why": "Further searching is unlikely to find places worth a detour"}
+{"at": "2026-12-30T17:19:26-06:00", "who": "stone-town", "text": "Checking Jozani, Chumbe, the gluten leads and the film festival", "why": "Jozani and Chumbe are the main nature days, and safe eating needs more options"}

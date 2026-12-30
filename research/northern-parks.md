@@ -65,6 +65,23 @@ A full day game drive on the crater floor, reached by steep winding roads, takin
 
 *Not started yet*
 
+### Places to eat
+
+#### Lilac Cafe
+
+Cafe in central Karatu, next to Exim Bank on the main road, with coffee, juices, pizza, burgers and local rice dishes.
+
+- **Why it made the list:** Rated 4.9 from 139 Tripadvisor reviews, with one from December 2026, and ranked first for restaurants in Karatu.
+- **May and June:** A town cafe, so an easy stop between the crater and Lake Manyara. Nothing found about May or June closures.
+- **Hours:** Sunday to Wednesday 8 am to 7 pm, Thursday to Saturday 8 am to 10 pm
+- **Price:** Budget; one visitor put a large main and a drink at about GBP 12
+- **Reviews:** 4.9 from 139 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. The listing shows gluten-free options. Reviews do not describe them, and nothing was found about fryers or flour handling. [Source](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html)
+- **Sure of:** Open: reviewed in December 2026; Listing shows gluten-free options
+- **Not sure of:** How gluten-free food is prepared; Map point is only the town; Only Tripadvisor was checked
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html) (rating, recent reviews, hours, gluten-free options, 2026-12), [tripadvisor.com](https://www.tripadvisor.com/Tourism-g790144-Karatu_Arusha_Region-Vacations.html) (Karatu restaurant ratings)
+- **Checked:** 2026-12-30
+
 ## Lake Natron
 
 *Not started yet*
