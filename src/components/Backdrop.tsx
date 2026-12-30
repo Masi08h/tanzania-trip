@@ -1,4 +1,4 @@
-import { createContext, Fragment, useCallback, useContext, useLayoutEffect, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useLayoutEffect, useState, type ReactNode } from 'react';
 import type { Photo } from '../data/photos';
 
 const BackdropContext = createContext<(photo: Photo) => void>(() => {});
@@ -12,12 +12,12 @@ export function BackdropProvider({ children }: { children: ReactNode }) {
 
   return (
     <BackdropContext value={show}>
-      {shown.map((photo, i) => (
-        <Fragment key={photo.large}>
-          <img className="photo-soft" src={photo.large} alt="" />
-          <img className="photo" src={photo.large} alt={i === shown.length - 1 ? photo.alt : ''} />
-        </Fragment>
-      ))}
+      <div className="backdrop">
+        {shown.map((photo) => <img key={photo.large} className="photo" src={photo.large} alt={photo === shown.at(-1) ? photo.alt : ''} />)}
+        <div className="sheet">
+          {shown.map((photo) => <img key={photo.large} className="photo-soft" src={photo.large} alt="" />)}
+        </div>
+      </div>
       {children}
     </BackdropContext>
   );

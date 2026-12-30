@@ -32,6 +32,6 @@
    A squircle fills more of its corner, so it needs a larger radius to look as soft. */
 @supports (corner-shape: squircle) {
   .app { --r-sheet: 40px; --r-panel: 32px; --r-control: 18px; --r-tick: 11px; }
-  .app *, .app::before { corner-shape: squircle; }
+  .app *, .sheet::after { corner-shape: squircle; }
   .app .pill, .event::before { corner-shape: round; }
 }
