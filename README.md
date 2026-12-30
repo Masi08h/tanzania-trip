@@ -32,7 +32,12 @@ Pushing to `main` tests the app and publishes it to GitHub Pages. Turn that on o
 - **Add a photo:** follow the note in `src/data/photos.ts`. Stops pick up a photo by name.
 - **Add researched suggestions:** add them to `src/data/suggestions.ts`.
 - **Put a new place on the map:** add its position to `src/data/places.ts`.
+- **The plain map** (`outlineMap.json` and `towns.json` in `src/data`) comes from Natural Earth's public-domain data, simplified to about 1 km.
 - **Change who can see or edit what:** edit the rules in `supabase/schema.sql`, run `npm test`, then run the file in Supabase.
+
+## What's kept on the phone
+
+The first visit saves the app, photos, fonts, suggestions and a plain map of Tanzania with roads, towns and lakes. Streets are saved as people look at them, for six months. After that, the internet is only needed for new streets, for finding a new idea on the map, and for sharing with the family.
 
 ## The shared trip
 

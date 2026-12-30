@@ -3,6 +3,7 @@ import 'leaflet/dist/leaflet.css';
 import { useEffect, useRef } from 'react';
 import { positionOf } from '../../data/places';
 import outline from '../../data/outlineMap.json';
+import towns from '../../data/towns.json';
 import type { Idea, Stop } from '../../data/types';
 import { initial, type Whereabouts } from '../../lib/family';
 
@@ -16,6 +17,11 @@ const AREA = 9.5;
 /** Zoom levels where ideas appear, and then their names. */
 const IDEAS_FROM = 8;
 const NAMES_FROM = 12;
+/** Smaller towns on the plain map appear from this zoom. Cities always show. */
+const TOWNS_FROM = 7.5;
+const CITY_RANK = 4;
+/** In degrees, about 20 km. */
+const SAME_PLACE = 0.2;
 
 export interface MapFocus {
   at: [lat: number, lng: number];
@@ -35,11 +41,12 @@ interface TripMapProps {
   onOpenIdea: (ideaId: string) => void;
 }
 
-/** The route and everyone's pins. Without signal it falls back to plain outlines (Natural Earth, public domain). */
+/** The route and everyone's pins. Without signal it falls back to a plain map kept in the app (Natural Earth, public domain). */
 export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: TripMapProps) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map>(null);
   const hasStreets = useRef(false);
+  const townLayer = useRef<L.LayerGroup>(null);
   const routeLayer = useRef<L.LayerGroup>(null);
   const peopleLayer = useRef<L.LayerGroup>(null);
   const ideaLayer = useRef<L.LayerGroup>(null);
@@ -61,7 +68,7 @@ export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: T
     view.addControl(L.control.zoom({ position: 'topright' }));
     view.attributionControl.setPrefix(false);
 
-    // Outlines sit under the streets, so they show wherever streets haven't loaded.
+    // The plain map sits under the streets, so it shows wherever streets haven't loaded.
     view.createPane('outlines').style.zIndex = '100';
     L.geoJSON(outline as GeoJSON.FeatureCollection, {
       pane: 'outlines',
@@ -77,12 +84,14 @@ export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: T
       keepBuffer: 6,
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     }).once('tileload', () => { hasStreets.current = true; }).addTo(view);
+    townLayer.current = L.layerGroup().addTo(view);
     routeLayer.current = L.layerGroup().addTo(view);
     ideaLayer.current = L.layerGroup().addTo(view);
     peopleLayer.current = L.layerGroup().addTo(view);
     // Far out, ideas would pile up on top of each other, so show them in steps.
     const showIdeas = () => {
       box.current?.classList.toggle('hide-ideas', view.getZoom() < IDEAS_FROM);
+      box.current?.classList.toggle('hide-towns', view.getZoom() < TOWNS_FROM);
       box.current?.classList.toggle('hide-idea-names', view.getZoom() < NAMES_FROM);
     };
     view.on('zoomend', showIdeas);
@@ -104,6 +113,19 @@ export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: T
     placed.forEach(({ stop, at }) => L.marker(at, { icon: icon('stop-dot', '', stop.name), interactive: false, keyboard: false }).addTo(layer));
     if (line.length > 1) map.current!.fitBounds(line, { padding: [48, 48], animate: false });
     else if (line.length) map.current!.setView(line[0], 8, { animate: false });
+  }, [stops]);
+
+  // Town names on the plain map, except where a stop's own name already shows.
+  useEffect(() => {
+    const layer = townLayer.current!.clearLayers();
+    const taken = stops.flatMap((stop) => positionOf(stop.name) ? [positionOf(stop.name)!] : []);
+    towns.forEach(({ name, at: [lat, lng], rank }) => {
+      if (taken.some(([stopLat, stopLng]) => Math.hypot(lat - stopLat, lng - stopLng) < SAME_PLACE)) return;
+      const label = document.createElement('span');
+      label.className = `town ${rank <= CITY_RANK ? 'city' : ''}`;
+      label.textContent = name;
+      L.marker([lat, lng], { pane: 'outlines', icon: L.divIcon({ html: label, className: '', iconSize: [0, 0] }), interactive: false, keyboard: false }).addTo(layer);
+    });
   }, [stops]);
 
   useEffect(() => {

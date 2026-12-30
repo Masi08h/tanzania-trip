@@ -11,12 +11,12 @@ export default defineConfig({
       registerType: 'autoUpdate',
       workbox: {
         globPatterns: ['**/*.{html,js,css,webp,png,svg,woff2}'],
-        // Map pieces someone has looked at stay on the phone for a month.
+        // Streets someone has looked at stay on the phone for six months, so home planning still helps on the trip.
         runtimeCaching: [
           {
             urlPattern: ({ url }) => url.hostname === 'tile.openstreetmap.org',
             handler: 'CacheFirst',
-            options: { cacheName: 'map', expiration: { maxEntries: 600, maxAgeSeconds: 30 * 24 * 60 * 60 } },
+            options: { cacheName: 'map', expiration: { maxEntries: 2000, maxAgeSeconds: 180 * 24 * 60 * 60 } },
           },
         ],
       },

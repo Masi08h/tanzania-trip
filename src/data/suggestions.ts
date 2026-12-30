@@ -24,7 +24,7 @@ export const suggestions: { words: string[]; items: Suggestion[] }[] = [
       { kind: 'food', name: "George's Tavern", note: "Greek-style grills, seafood, pizza and a kids' menu. Closed Mondays.", price: '', link: 'http://www.georges.co.tz/' },
       { kind: 'todo', name: 'Arusha National Park', note: 'Small park with forest, plains and a crater. Has walking safaris.', price: '', link: 'https://www.tanzaniaparks.go.tz/arusha/attractions' },
       { kind: 'todo', name: 'Cultural Heritage Centre', note: 'East African art, crafts and gemstones in one place.', price: '', link: '' },
-      { kind: 'todo', name: 'Shanga workshop', note: 'Watch glass-blowing and beading by artists with disabilities.', price: '', link: 'https://elewanacollection.com/news-information/latest-news/empower-us-to-empower-others' },
+      { kind: 'todo', name: 'Shanga workshop', note: 'Watch glass-blowing and beading by artists with disabilities.', price: '', link: 'https://elewanacollection.com/news-information/latest-news/empower-us-to-empower-others', at: [-3.3747, 36.6438] },
     ],
   },
   {

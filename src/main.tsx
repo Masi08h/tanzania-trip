@@ -1,12 +1,14 @@
 import { StrictMode, type ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './app/App';
+import { keepFirstMap } from './app/keepFirstMap';
 import { sharedDatabase } from './shared/config';
 import { deviceStorage } from './state/tripStorage';
 import { createTripStore } from './state/tripStore';
 import { TripProvider } from './state/TripContext';
 import './styles/index.css';
 
+keepFirstMap();
 const show = (app: ReactNode) => createRoot(document.getElementById('root')!).render(<StrictMode>{app}</StrictMode>);
 
 if (sharedDatabase) {
