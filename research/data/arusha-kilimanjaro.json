@@ -41,7 +41,7 @@
     "chala"
    ],
    "state": "done",
-   "note": "Materuni and Mandara Hut listed; Marangu day lacked proof"
+   "note": "Materuni, Mandara Hut and Ndoro waterfall listed; no score found for the Chagga caves"
   }
  ],
  "places": [
@@ -1703,6 +1703,82 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Tengeru Cultural Tourism Programme",
+   "area": "Arusha",
+   "icon": "walk",
+   "at": [
+    -3.367,
+    36.7808
+   ],
+   "what": "Village walk with Meru guides, coffee made from bean to cup, a hike to Songota waterfall and a local lunch.",
+   "why": "Scored 4.4 from 93 reviews, and combines coffee, village life and a short hike in one outing.",
+   "mayJune": "No May or June information found. The long rains often last into May, so paths may be muddy.",
+   "rating": {
+    "score": 4.4,
+    "count": 93,
+    "where": "Airial"
+   },
+   "caution": "Do not swim or wade at the waterfall without checking: fresh water can carry schistosomiasis. Lunch is included, so ask about gluten first.",
+   "sure": [
+    "Scored 4.4 from 93 reviews",
+    "Includes coffee making, a village walk with Meru guides, a hike to Songota waterfall and a lunch with ugali",
+    "In Patandi, near Arusha"
+   ],
+   "unsure": [
+    "The reviews are undated, so nothing confirms it is still running",
+    "Price not listed",
+    "May and June conditions",
+    "Map point is the listing's, for the village"
+   ],
+   "sources": [
+    {
+     "url": "https://airial.travel/attractions/tanzania/arusha/tengeru-cultural-tourism-3i1s8RXF",
+     "shows": "score, what is included, position"
+    }
+   ],
+   "kind": "todo",
+   "rough": true,
+   "price": "Not found",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Ndoro waterfall",
+   "area": "Kilimanjaro foothills",
+   "icon": "walk",
+   "at": [
+    -3.29,
+    37.52
+   ],
+   "what": "A waterfall at Marangu, on the lower slopes of Kilimanjaro, that can be part of a village day.",
+   "why": "Scored 4.0 from 55 Tripadvisor reviews, which just meets the bar for things to do.",
+   "mayJune": "No May or June information found. The long rains often last into May, so paths may be slippery.",
+   "rating": {
+    "score": 4.0,
+    "count": 55,
+    "where": "Tripadvisor"
+   },
+   "caution": "Fresh water can carry schistosomiasis, so think twice before swimming or wading.",
+   "sure": [
+    "Tripadvisor lists Ndoro Waterfall at Marangu with 4.0 from 55 reviews"
+   ],
+   "unsure": [
+    "Score seen only in the nearby list on the Marangu Falls page; the waterfall's own page was not read",
+    "No review dates seen",
+    "Entry price",
+    "Map point is only Marangu village and is not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.in/Attraction_Review-g1155109-d15748285-Reviews-Marangu_Falls-Marangu_Kilimanjaro_Region.html",
+     "shows": "Ndoro Waterfall score in the nearby list"
+    }
+   ],
+   "kind": "todo",
+   "rough": true,
+   "price": "Not found",
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -1732,11 +1808,6 @@
    "why": "No farm with a named host met the bar; the Materuni day already includes coffee making"
   },
   {
-   "name": "Tengeru Cultural Tourism Programme",
-   "area": "Arusha",
-   "why": "Coffee and village walks, scored 4.4 from 93 reviews on a listing with no dates: just short of the bar"
-  },
-  {
    "name": "Arusha Coffee Lodge",
    "area": "Arusha",
    "why": "Coffee tour in one guide; no score or second recent source"
@@ -1744,7 +1815,7 @@
   {
    "name": "Marangu waterfalls and Chagga caves",
    "area": "Kilimanjaro foothills",
-   "why": "No score or solid independent 2025 or 2026 guide found; one undated page puts entry near US$10 a sight"
+   "why": "No score for the caves or the full day; the village tour page has 7 reviews, newest 2022. Ndoro waterfall is listed on its own"
   },
   {
    "name": "Mbuyuni market",
@@ -1781,8 +1852,8 @@
   "Arusha National Park"
  ],
  "next": [
-  "Before booking, confirm Via Via's music night, and May canoeing at Lake Duluti and Arusha National Park",
-  "If more work is wanted: a dated score for the Marangu caves and waterfalls, and a gluten-free trip report about kitchens"
+  "Before booking, confirm Via Via's music night, May canoeing at Lake Duluti and Arusha National Park, and that Tengeru's programme still runs",
+  "If more work is wanted: a dated score for the Chagga caves, and a gluten-free trip report about kitchens"
  ],
  "maybe": []
 }

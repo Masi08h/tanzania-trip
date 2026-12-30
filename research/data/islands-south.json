@@ -279,11 +279,6 @@
    "why": "Not enough proof: no dated page or visitor report found. Season would fit from mid-June."
   },
   {
-   "name": "Chole island ruins and village walk",
-   "area": "Mafia",
-   "why": "Not enough proof: newest visitor reports read are from February 2023."
-  },
-  {
    "name": "Misali Island",
    "area": "Pemba",
    "why": "Mixed: a January 2025 snorkel trip was disappointing, and the praise read is older."
@@ -306,7 +301,8 @@
  ],
  "recheck": [],
  "next": [
-  "If returning: confirm non-guests can eat at Kilwa Dreams; Pemba still has no place to eat"
+  "If returning: confirm non-guests can eat at Kilwa Dreams; Pemba still has no place to eat",
+  "Find a recent account or score for the Chole ruins walk"
  ],
  "maybe": [
   {
@@ -318,6 +314,11 @@
    "name": "Beach Fire Kitchen - Chef Pamela",
    "area": "Mafia",
    "why": "Utende, 5.0 on Tripadvisor but from 29 reviews, one short of the bar. No gluten information found."
+  },
+  {
+   "name": "Chole island ruins and village walk",
+   "area": "Mafia",
+   "why": "2025 lodge reviews praise the village and mention the ruins, but none describes the walk and no score was found. Go with a guide"
   }
  ]
 }

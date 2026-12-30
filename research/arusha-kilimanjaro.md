@@ -313,6 +313,20 @@ Cultural cafe beside the history museum in the old German fort, with live Tanzan
 - **Sources:** [thebeastofafrica.co.tz](https://thebeastofafrica.co.tz/guides/arusha-nightlife-bars/) (Thursday live music and where it is, 2026-09), [gnadesafaris.com](https://www.gnadesafaris.com/post/nightlife-in-arusha) (praise and acoustic nights, 2026-10)
 - **Checked:** 2026-12-30
 
+#### Tengeru Cultural Tourism Programme
+
+Village walk with Meru guides, coffee made from bean to cup, a hike to Songota waterfall and a local lunch.
+
+- **Why it made the list:** Scored 4.4 from 93 reviews, and combines coffee, village life and a short hike in one outing.
+- **May and June:** No May or June information found. The long rains often last into May, so paths may be muddy.
+- **Careful:** Do not swim or wade at the waterfall without checking: fresh water can carry schistosomiasis. Lunch is included, so ask about gluten first.
+- **Price:** Not found
+- **Reviews:** 4.4 from 93 on Airial
+- **Sure of:** Scored 4.4 from 93 reviews; Includes coffee making, a village walk with Meru guides, a hike to Songota waterfall and a lunch with ugali; In Patandi, near Arusha
+- **Not sure of:** The reviews are undated, so nothing confirms it is still running; Price not listed; May and June conditions; Map point is the listing's, for the village
+- **Sources:** [airial.travel](https://airial.travel/attractions/tanzania/arusha/tengeru-cultural-tourism-3i1s8RXF) (score, what is included, position)
+- **Checked:** 2026-12-30
+
 ## Arusha National Park
 
 *Done. Walk and canoeing listed; May canoeing and fees unconfirmed*
@@ -500,7 +514,7 @@ Deep crater lake on the Kenya border, for rim walks and views.
 
 ## Kilimanjaro foothills
 
-*Done. Materuni and Mandara Hut listed; Marangu day lacked proof*
+*Done. Materuni, Mandara Hut and Ndoro waterfall listed; no score found for the Chagga caves*
 
 ### Things to do
 
@@ -532,6 +546,20 @@ Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi C
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/AttractionProductReview-g317084-d26723541-6_Hours_Kilimanjaro_Day_Hike_to_Mandara_Hut_and_Maundi_Crater-Moshi_Kilimanjaro_Re.html) (tour scores and prices, 2026), [kilimania.co.tz](https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/) (distance and time, 2026-10)
 - **Checked:** 2026-12-30
 
+#### Ndoro waterfall
+
+A waterfall at Marangu, on the lower slopes of Kilimanjaro, that can be part of a village day.
+
+- **Why it made the list:** Scored 4.0 from 55 Tripadvisor reviews, which just meets the bar for things to do.
+- **May and June:** No May or June information found. The long rains often last into May, so paths may be slippery.
+- **Careful:** Fresh water can carry schistosomiasis, so think twice before swimming or wading.
+- **Price:** Not found
+- **Reviews:** 4.0 from 55 on Tripadvisor
+- **Sure of:** Tripadvisor lists Ndoro Waterfall at Marangu with 4.0 from 55 reviews
+- **Not sure of:** Score seen only in the nearby list on the Marangu Falls page; the waterfall's own page was not read; No review dates seen; Entry price; Map point is only Marangu village and is not from a source
+- **Sources:** [tripadvisor.in](https://www.tripadvisor.in/Attraction_Review-g1155109-d15748285-Reviews-Marangu_Falls-Marangu_Kilimanjaro_Region.html) (Ndoro Waterfall score in the nearby list)
+- **Checked:** 2026-12-30
+
 ## Left out
 
 | Place | Area | Why |
@@ -541,9 +569,8 @@ Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi C
 | El Rancho | Moshi | Listed as temporarily closed |
 | The Pillars Bar and Lounge | Arusha | Guides disagree on whether it has a live band, and no regular night or score was found |
 | Coffee farm tour | Arusha | No farm with a named host met the bar; the Materuni day already includes coffee making |
-| Tengeru Cultural Tourism Programme | Arusha | Coffee and village walks, scored 4.4 from 93 reviews on a listing with no dates: just short of the bar |
 | Arusha Coffee Lodge | Arusha | Coffee tour in one guide; no score or second recent source |
-| Marangu waterfalls and Chagga caves | Kilimanjaro foothills | No score or solid independent 2025 or 2026 guide found; one undated page puts entry near US$10 a sight |
+| Marangu waterfalls and Chagga caves | Kilimanjaro foothills | No score for the caves or the full day; the village tour page has 7 reviews, newest 2022. Ndoro waterfall is listed on its own |
 | Mbuyuni market | Moshi | No dated review or score found |
 | Niyara | Arusha | Review count and gluten details never confirmed |
 | Rachy's Cafe | Arusha | No review count found |
@@ -553,5 +580,5 @@ Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi C
 
 ## Still to do
 
-- Before booking, confirm Via Via's music night, and May canoeing at Lake Duluti and Arusha National Park
-- If more work is wanted: a dated score for the Marangu caves and waterfalls, and a gluten-free trip report about kitchens
+- Before booking, confirm Via Via's music night, May canoeing at Lake Duluti and Arusha National Park, and that Tengeru's programme still runs
+- If more work is wanted: a dated score for the Chagga caves, and a gluten-free trip report about kitchens

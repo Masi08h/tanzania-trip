@@ -551,3 +551,18 @@
 {"at": "2026-12-30T17:36:41-06:00", "who": "checks-manager", "text": "Tidied a pin note and two gluten entries", "why": "Each claim should link its source and not read as safe"}
 {"at": "2026-12-30T17:36:41-06:00", "who": "checks-manager", "text": "Flagged park fees as coming from one seller", "why": "An official fee list still needs checking"}
 {"at": "2026-12-30T17:36:54-06:00", "who": "checks-manager", "text": "Ordered a second round: mainland facts and Zanzibar facts", "why": "Most popular places are still unchecked"}
+{"at": "2026-12-30T17:36:59-06:00", "who": "app-manager", "text": "Deciding how six times more places fit on small screens and the map", "why": "Many pins share one spot and the longest lists would have 80 places, so size matters first"}
+{"at": "2026-12-30T17:37:17-06:00", "who": "coordinator", "text": "Removed Lukmaan's web address", "why": "Nobody could confirm the site really belongs to the restaurant"}
+{"at": "2026-12-30T17:37:20-06:00", "who": "facts-zanzibar", "text": "Reading the Zanzibar research before checking", "why": "So searches fill real gaps"}
+{"at": "2026-12-30T17:37:20-06:00", "who": "facts-mainland", "text": "Reading mainland places before checking", "why": "Need to know what is already recorded"}
+{"at": "2026-12-30T17:37:26-06:00", "who": "facts-zanzibar", "text": "Looking for what shuts in Zanzibar in May", "why": "Long rains may close bars, restaurants and boat trips"}
+{"at": "2026-12-30T17:37:30-06:00", "who": "facts-mainland", "text": "Looking for official park fee lists", "why": "Crater, Tarangire and western Serengeti fees rest on one safari company"}
+{"at": "2026-12-30T17:37:41-06:00", "who": "near-misses", "text": "Tengeru Cultural Tourism Programme", "why": "Scored 4.4 from 93 reviews, and combines coffee, village life and a short hike in one outing.", "kind": "kept"}
+{"at": "2026-12-30T17:37:41-06:00", "who": "near-misses", "text": "Ndoro waterfall", "why": "Scored 4.0 from 55 Tripadvisor reviews, which just meets the bar for things to do.", "kind": "kept"}
+{"at": "2026-12-30T17:37:41-06:00", "who": "near-misses", "text": "Added Tengeru walks and Ndoro waterfall", "why": "Both pass the new bar for things to do"}
+{"at": "2026-12-30T17:37:42-06:00", "who": "near-misses", "text": "Naabi Hill viewpoint", "why": "Scored 4.1 from 199 Tripadvisor reviews, and it is an easy stop on the way in from Ngorongoro.", "kind": "kept"}
+{"at": "2026-12-30T17:37:42-06:00", "who": "near-misses", "text": "Lake Manyara game drive", "why": "Praised in a 2025 trip report and a December 2026 review; SafariBookings visitors average 3.97 from 323.", "kind": "kept"}
+{"at": "2026-12-30T17:37:42-06:00", "who": "near-misses", "text": "Added Naabi Hill and the Manyara drive", "why": "Naabi passes on score; Manyara has recent praise"}
+{"at": "2026-12-30T17:37:42-06:00", "who": "near-misses", "text": "Chole island ruins and village walk", "why": "2025 lodge reviews praise the village and mention the ruins, but none describes the walk and no score was found. Go with a guide", "kind": "maybe"}
+{"at": "2026-12-30T17:37:42-06:00", "who": "near-misses", "text": "Moved Chole walk back to still checking", "why": "Recent praise for the village, none for the walk itself"}
+{"at": "2026-12-30T17:37:42-06:00", "who": "near-misses", "text": "Soni Falls and Lushoto market still need proof", "why": "The web call limit was reached"}

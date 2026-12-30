@@ -443,7 +443,7 @@ def main():
                 sys.exit(f"{who} isn't on the team. Use one of: {', '.join([COORDINATOR, *team()])}")
             note(who, text, *why[:1])
         elif command == 'add':
-            if len(args) > 4 and args[4] not in team():
+            if len(args) > 4 and args[4] not in [COORDINATOR, *team()]:
                 sys.exit(f"{args[4]} isn't on the team. Use one of: {', '.join(team())}")
             add(*args)
         elif command == 'drop':

@@ -2,6 +2,21 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:37 PM · **Near misses** · Soni Falls and Lushoto market still need proof. The web call limit was reached
+- Wed 30 Dec, 5:37 PM · **Near misses** · Moved Chole walk back to still checking. Recent praise for the village, none for the walk itself
+- Wed 30 Dec, 5:37 PM · **Near misses** · Still checking: Chole island ruins and village walk. 2025 lodge reviews praise the village and mention the ruins, but none describes the walk and no score was found. Go with a guide
+- Wed 30 Dec, 5:37 PM · **Near misses** · Added Naabi Hill and the Manyara drive. Naabi passes on score; Manyara has recent praise
+- Wed 30 Dec, 5:37 PM · **Near misses** · Kept: Lake Manyara game drive. Praised in a 2025 trip report and a December 2026 review; SafariBookings visitors average 3.97 from 323.
+- Wed 30 Dec, 5:37 PM · **Near misses** · Kept: Naabi Hill viewpoint. Scored 4.1 from 199 Tripadvisor reviews, and it is an easy stop on the way in from Ngorongoro.
+- Wed 30 Dec, 5:37 PM · **Near misses** · Added Tengeru walks and Ndoro waterfall. Both pass the new bar for things to do
+- Wed 30 Dec, 5:37 PM · **Near misses** · Kept: Ndoro waterfall. Scored 4.0 from 55 Tripadvisor reviews, which just meets the bar for things to do.
+- Wed 30 Dec, 5:37 PM · **Near misses** · Kept: Tengeru Cultural Tourism Programme. Scored 4.4 from 93 reviews, and combines coffee, village life and a short hike in one outing.
+- Wed 30 Dec, 5:37 PM · **Mainland facts** · Looking for official park fee lists. Crater, Tarangire and western Serengeti fees rest on one safari company
+- Wed 30 Dec, 5:37 PM · **Zanzibar facts** · Looking for what shuts in Zanzibar in May. Long rains may close bars, restaurants and boat trips
+- Wed 30 Dec, 5:37 PM · **Mainland facts** · Reading mainland places before checking. Need to know what is already recorded
+- Wed 30 Dec, 5:37 PM · **Zanzibar facts** · Reading the Zanzibar research before checking. So searches fill real gaps
+- Wed 30 Dec, 5:37 PM · **Coordinator** · Removed Lukmaan's web address. Nobody could confirm the site really belongs to the restaurant
+- Wed 30 Dec, 5:36 PM · **App** · Deciding how six times more places fit on small screens and the map. Many pins share one spot and the longest lists would have 80 places, so size matters first
 - Wed 30 Dec, 5:36 PM · **Checks** · Ordered a second round: mainland facts and Zanzibar facts. Most popular places are still unchecked
 - Wed 30 Dec, 5:36 PM · **Checks** · Flagged park fees as coming from one seller. An official fee list still needs checking
 - Wed 30 Dec, 5:36 PM · **Checks** · Tidied a pin note and two gluten entries. Each claim should link its source and not read as safe

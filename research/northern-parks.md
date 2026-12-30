@@ -58,6 +58,19 @@ A pool in the Serengeti where crowds of hippos can be watched from the bank on a
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html) (hippo pool score)
 - **Checked:** 2026-12-30
 
+#### Naabi Hill viewpoint
+
+Rocky hill at the entrance from Ngorongoro, with views over the plains, picnic tables and toilets.
+
+- **Why it made the list:** Scored 4.1 from 199 Tripadvisor reviews, and it is an easy stop on the way in from Ngorongoro.
+- **May and June:** No May or June information found for the hill itself.
+- **Price:** Not found
+- **Reviews:** 4.1 from 199 on Tripadvisor
+- **Sure of:** Scored 4.1 from 199 reviews; Visitors describe it as the main entrance from Ngorongoro, with parking, picnic tables, toilets, a small refreshment stall and viewpoints
+- **Not sure of:** No review dates seen; Waiting time at the gate; Map point is approximate and not from a source
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html) (score and visitor descriptions)
+- **Checked:** 2026-12-30
+
 ## Ngorongoro
 
 A huge volcanic crater with dense wildlife, inside a conservation area that also holds Olduvai Gorge and smaller craters.
@@ -221,6 +234,20 @@ Guided walk in Mto wa Mbu village, taking in banana farms, woodcarvers and the l
 - **Sources:** [missknikki.blogspot.com](https://missknikki.blogspot.com/2025/12/tanzania-part-four-lake-manyara-arusha.html) (independent visitor's account of the guided walk, 2025-12), [africa.com](https://africa.com/top-10-news/tanzanian-town-offers-closer-look-at-local-life) (village walks offered in Mto wa Mbu, 2026-09), [expertafrica.com](https://www.expertafrica.com/tanzania/excursions/mto-wa-mbu-village-walk) (traveller reviews, length and what is seen (the company books the walk), 2026-10), [paradise-wilderness.com](https://paradise-wilderness.com/excursion/village-walk-market-tour-in-mto-wa-mbu/) (price and length (seller), 2025-05)
 - **Checked:** 2026-12-30
 
+#### Lake Manyara game drive
+
+Game drive in a compact, green park beside Lake Manyara, with monkeys, baboons, elephants and many birds.
+
+- **Why it made the list:** Praised in a 2025 trip report and a December 2026 review; SafariBookings visitors average 3.97 from 323.
+- **May and June:** SafariBookings puts March to May in the rains, with March and April very wet. June is dry, with cool early mornings.
+- **Careful:** Expect less than in bigger parks: high water removed the shore track, there are no rhinos, and it can be crowded in the afternoon.
+- **Price:** Not found
+- **Reviews:** 3.97 from 323 on SafariBookings
+- **Sure of:** SafariBookings visitors average 3.97 from 323 reviews, and its newest is a 5 out of 5 from December 2026; A trip report posted December 2025 describes elephants, giraffes, hippos, baboons and blue monkeys and is mostly delighted; High lake water has removed the shore track, which hurts wildlife and bird viewing
+- **Not sure of:** The score is a shade under 4.0; The trip report does not state the year of the September visit; Park fees for 2027; Map point is approximate and not from a source
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/manyara) (visitor score, seasons, drawbacks, 2026-12), [missknikki.blogspot.com](https://missknikki.blogspot.com/2025/12/tanzania-part-four-lake-manyara-arusha.html) (independent visitor account of a game drive, 2025-12)
+- **Checked:** 2026-12-30
+
 ## Lake Natron
 
 A remote, very hot soda lake below Ol Doinyo Lengai, known for flamingos, a gorge walk and ancient footprints.
@@ -272,8 +299,6 @@ A site near Lake Natron with hundreds of ancient human footprints preserved in h
 | Madiba Cafe | Karatu and Lake Manyara | Wanderlog shows it as temporarily closed |
 | Bougainvillea Safari Lodge restaurant | Karatu and Lake Manyara | 4.1 from 17 Tripadvisor reviews, under the bar |
 | Seronera Visitor Centre | Serengeti | Only one guide found, and no visitor score for the centre |
-| Naabi Hill viewpoint | Serengeti | 4.1 from 199 Tripadvisor reviews, under the bar; most drives pass it anyway |
-| Lake Manyara game drive | Karatu and Lake Manyara | About 4.0 from 323 SafariBookings reviews, under the bar |
 | Lake Manyara treetop walkway | Karatu and Lake Manyara | Nothing recent checked |
 | Five Chutneys - Mambo Cafe | Karatu and Lake Manyara | Only 24 Tripadvisor reviews, and no dated praise found |
 | Rhotia Valley Coffee Corner | Karatu and Lake Manyara | Too few reviews and no second source |

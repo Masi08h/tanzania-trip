@@ -526,8 +526,8 @@ A quiet port city to stroll, with a local market for spices, baskets, fresh juic
 
 | Place | Area | What is missing |
 |---|---|---|
-| Soni Falls | Usambara Mountains | Still one source; no score on the Wanderlog regional page |
-| Lushoto market | Usambara Mountains | Only one source describes it. Worth a look if already in town; the same source warns of petty theft there |
+| Soni Falls | Usambara Mountains | Still one source and no score; no web calls were left to read a second guide |
+| Lushoto market | Usambara Mountains | Still one source, which warns of petty theft; no web calls were left to read a second guide |
 | Mambo View Point Eco Lodge | Usambara Mountains | No recent reviews or rating of the lodge itself found. |
 | Saadani National Park | Saadani and Pangani | SafariBookings 3.7 from 13, few recent reports, sparse wildlife and high grass in rains |
 | Mike's Beach Restaurant | Saadani and Pangani | Only one source; no recent reviews checked. |
@@ -542,5 +542,6 @@ A quiet port city to stroll, with a local market for spices, baskets, fresh juic
 ## Still to do
 
 - Ask Dar restaurants directly about flour, shared fryers and injera
+- Find a second source for Soni Falls and Lushoto market
 - Scores for Tanga, Pangani and Lushoto places to eat, if wanted
 - Better pins for places still marked rough

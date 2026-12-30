@@ -820,6 +820,87 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Naabi Hill viewpoint",
+   "area": "Serengeti",
+   "icon": "view",
+   "at": [
+    -2.83,
+    34.99
+   ],
+   "what": "Rocky hill at the entrance from Ngorongoro, with views over the plains, picnic tables and toilets.",
+   "why": "Scored 4.1 from 199 Tripadvisor reviews, and it is an easy stop on the way in from Ngorongoro.",
+   "mayJune": "No May or June information found for the hill itself.",
+   "rating": {
+    "score": 4.1,
+    "count": 199,
+    "where": "Tripadvisor"
+   },
+   "sure": [
+    "Scored 4.1 from 199 reviews",
+    "Visitors describe it as the main entrance from Ngorongoro, with parking, picnic tables, toilets, a small refreshment stall and viewpoints"
+   ],
+   "unsure": [
+    "No review dates seen",
+    "Waiting time at the gate",
+    "Map point is approximate and not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html",
+     "shows": "score and visitor descriptions"
+    }
+   ],
+   "kind": "todo",
+   "rough": true,
+   "price": "Not found",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Lake Manyara game drive",
+   "area": "Karatu and Lake Manyara",
+   "icon": "wildlife",
+   "at": [
+    -3.4,
+    35.83
+   ],
+   "what": "Game drive in a compact, green park beside Lake Manyara, with monkeys, baboons, elephants and many birds.",
+   "why": "Praised in a 2025 trip report and a December 2026 review; SafariBookings visitors average 3.97 from 323.",
+   "mayJune": "SafariBookings puts March to May in the rains, with March and April very wet. June is dry, with cool early mornings.",
+   "rating": {
+    "score": 3.97,
+    "count": 323,
+    "where": "SafariBookings"
+   },
+   "caution": "Expect less than in bigger parks: high water removed the shore track, there are no rhinos, and it can be crowded in the afternoon.",
+   "sure": [
+    "SafariBookings visitors average 3.97 from 323 reviews, and its newest is a 5 out of 5 from December 2026",
+    "A trip report posted December 2025 describes elephants, giraffes, hippos, baboons and blue monkeys and is mostly delighted",
+    "High lake water has removed the shore track, which hurts wildlife and bird viewing"
+   ],
+   "unsure": [
+    "The score is a shade under 4.0",
+    "The trip report does not state the year of the September visit",
+    "Park fees for 2027",
+    "Map point is approximate and not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/manyara",
+     "shows": "visitor score, seasons, drawbacks",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://missknikki.blogspot.com/2025/12/tanzania-part-four-lake-manyara-arusha.html",
+     "shows": "independent visitor account of a game drive",
+     "date": "2025-12"
+    }
+   ],
+   "kind": "todo",
+   "rough": true,
+   "price": "Not found",
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -837,16 +918,6 @@
    "name": "Seronera Visitor Centre",
    "area": "Serengeti",
    "why": "Only one guide found, and no visitor score for the centre"
-  },
-  {
-   "name": "Naabi Hill viewpoint",
-   "area": "Serengeti",
-   "why": "4.1 from 199 Tripadvisor reviews, under the bar; most drives pass it anyway"
-  },
-  {
-   "name": "Lake Manyara game drive",
-   "area": "Karatu and Lake Manyara",
-   "why": "About 4.0 from 323 SafariBookings reviews, under the bar"
   },
   {
    "name": "Lake Manyara treetop walkway",

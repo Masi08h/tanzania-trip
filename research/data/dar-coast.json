@@ -1634,6 +1634,7 @@
  "recheck": [],
  "next": [
   "Ask Dar restaurants directly about flour, shared fryers and injera",
+  "Find a second source for Soni Falls and Lushoto market",
   "Scores for Tanga, Pangani and Lushoto places to eat, if wanted",
   "Better pins for places still marked rough"
  ],
@@ -1641,12 +1642,12 @@
   {
    "name": "Soni Falls",
    "area": "Usambara Mountains",
-   "why": "Still one source; no score on the Wanderlog regional page"
+   "why": "Still one source and no score; no web calls were left to read a second guide"
   },
   {
    "name": "Lushoto market",
    "area": "Usambara Mountains",
-   "why": "Only one source describes it. Worth a look if already in town; the same source warns of petty theft there"
+   "why": "Still one source, which warns of petty theft; no web calls were left to read a second guide"
   },
   {
    "name": "Mambo View Point Eco Lodge",

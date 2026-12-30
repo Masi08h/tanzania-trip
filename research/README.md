@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:36 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:37 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -16,7 +16,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
     - **Southern parks** (finished)
     - **Mafia, Pemba and Kilwa** (finished)
     - **The west** (finished)
-    - **Near misses** (working)
+    - **Near misses** (finished)
   - **Checks** (waiting)
     - **Gluten sources** (finished)
     - **Map positions** (finished)
@@ -32,20 +32,30 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 | Section | Status | Doing now | Places to eat | Things to do | Still checking | Left out | Areas done |
 |---|---|---|---|---|---|---|---|
-| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Finished | Added Via Via for live music and closed off the open items | 23 | 12 | 0 | 14 | 4 of 4 |
-| [Northern parks](northern-parks.md) | Finished | Finished: village walk added | 3 | 11 | 0 | 11 | 6 of 6 |
+| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Finished | Added Via Via for live music and closed off the open items | 23 | 14 | 0 | 13 | 4 of 4 |
+| [Northern parks](northern-parks.md) | Finished | Finished: village walk added | 3 | 13 | 0 | 9 | 6 of 6 |
 | [Stone Town](stone-town.md) | Finished | Checking when Chumbe Island reopens for 2027 | 15 | 12 | 5 | 4 | 3 of 3 |
 | [Zanzibar's beaches](zanzibar-beaches.md) | Finished | Tidied one reason | 29 | 12 | 0 | 13 | 6 of 6 |
 | [Dar es Salaam and the coast near it](dar-coast.md) | Finished | Made gluten notes say only what their source shows | 14 | 19 | 12 | 4 | 5 of 5 |
 | [Southern parks](southern-parks.md) | Finished | Moved the Iringa hotel restaurant back to still checking | 4 | 6 | 5 | 2 | 6 of 6 |
-| [Mafia, Pemba and Kilwa](islands-south.md) | Finished | Finished here | 1 | 2 | 2 | 7 | 4 of 4 |
+| [Mafia, Pemba and Kilwa](islands-south.md) | Finished | Finished here | 1 | 2 | 3 | 6 | 4 of 4 |
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
-| **All of Tanzania** | | | **91** | **77** | **27** | **58** | |
+| **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Kept George's Tavern marked not safe for gluten. An earlier check found a report of flour beside its gluten-free pizza, and nothing since then clears it
+**Coordinator:** Removed Lukmaan's web address. Nobody could confirm the site really belongs to the restaurant
 
 ## Latest activity
 
+- Wed 30 Dec, 5:37 PM · **Near misses** · Soni Falls and Lushoto market still need proof. The web call limit was reached
+- Wed 30 Dec, 5:37 PM · **Near misses** · Moved Chole walk back to still checking. Recent praise for the village, none for the walk itself
+- Wed 30 Dec, 5:37 PM · **Near misses** · Added Naabi Hill and the Manyara drive. Naabi passes on score; Manyara has recent praise
+- Wed 30 Dec, 5:37 PM · **Near misses** · Added Tengeru walks and Ndoro waterfall. Both pass the new bar for things to do
+- Wed 30 Dec, 5:37 PM · **Mainland facts** · Looking for official park fee lists. Crater, Tarangire and western Serengeti fees rest on one safari company
+- Wed 30 Dec, 5:37 PM · **Zanzibar facts** · Looking for what shuts in Zanzibar in May. Long rains may close bars, restaurants and boat trips
+- Wed 30 Dec, 5:37 PM · **Mainland facts** · Reading mainland places before checking. Need to know what is already recorded
+- Wed 30 Dec, 5:37 PM · **Zanzibar facts** · Reading the Zanzibar research before checking. So searches fill real gaps
+- Wed 30 Dec, 5:37 PM · **Coordinator** · Removed Lukmaan's web address. Nobody could confirm the site really belongs to the restaurant
+- Wed 30 Dec, 5:36 PM · **App** · Deciding how six times more places fit on small screens and the map. Many pins share one spot and the longest lists would have 80 places, so size matters first
 - Wed 30 Dec, 5:36 PM · **Checks** · Ordered a second round: mainland facts and Zanzibar facts. Most popular places are still unchecked
 - Wed 30 Dec, 5:36 PM · **Checks** · Flagged park fees as coming from one seller. An official fee list still needs checking
 - Wed 30 Dec, 5:36 PM · **Checks** · Tidied a pin note and two gluten entries. Each claim should link its source and not read as safe
@@ -76,16 +86,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:34 PM · **Stone Town** · Rechecked the Old Fort and palace museum; both stay off the list. No late 2026 proof that either has reopened
 - Wed 30 Dec, 5:34 PM · **Places** · Rechecked near misses and closed Arusha. None could move yet: each lacks a second source link or the link was never recorded
 - Wed 30 Dec, 5:34 PM · **Stone Town** · Checking whether the Old Fort and palace museum reopened. Both were listed as temporarily closed in autumn 2026
-- Wed 30 Dec, 5:34 PM · **Stone Town** · Added Prison Island with fees, boat and tortoise cautions. Google score passes; Tripadvisor is lower, so the welfare complaints are stated
-- Wed 30 Dec, 5:34 PM · **Northern parks** · Finished: village walk added. A second, independent source was found
-- Wed 30 Dec, 5:34 PM · **Northern parks** · Trimmed the May note on the village walk. No source says what the walk is like in the rains
-- Wed 30 Dec, 5:34 PM · **Stone Town** · Added Prison Island with fees, boat and tortoise cautions. Google score passes; Tripadvisor is lower, so the welfare complaints are stated
-- Wed 30 Dec, 5:34 PM · **Northern parks** · Added the Mto wa Mbu village walk. A 2025 trip report gave the independent second source
-- Wed 30 Dec, 5:33 PM · **Map positions** · Overpass refused; using Wanderlog map codes and Wikipedia. The map data site does not allow automated reading
-- Wed 30 Dec, 5:33 PM · **Gluten sources** · Opening the gluten guide for Stone Town. Every gluten note should match its source
-- Wed 30 Dec, 5:33 PM · **Stone Town** · Checking Prison Island off Stone Town. Visitors expect it; need its score, fee, tortoise rules and boat safety
-- Wed 30 Dec, 5:33 PM · **Fact checking** · Picking the most visited places to check. A second source catches mistakes before the family plans around them
-- Wed 30 Dec, 5:33 PM · **Photo finder** · Reading the photo list. Start of the photo job
 
 Everything since the start is in the [full activity log](activity.md).
 

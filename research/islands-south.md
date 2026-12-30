@@ -98,7 +98,6 @@ Sources: [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (travel advi
 |---|---|---|
 | Whale shark trips | Mafia | Out of season: generally November to March |
 | Turtle hatching on Juani | Mafia | Not enough proof: no dated page or visitor report found. Season would fit from mid-June. |
-| Chole island ruins and village walk | Mafia | Not enough proof: newest visitor reports read are from February 2023. |
 | Misali Island | Pemba | Mixed: a January 2025 snorkel trip was disappointing, and the praise read is older. |
 | Ngezi Forest Reserve | Pemba | Not enough proof: no visitor score or trip report read. |
 | Songo Mnara | Kilwa | Not listed separately; it is covered as an add-on to Kilwa Kisiwani. |
@@ -110,7 +109,9 @@ Sources: [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (travel advi
 |---|---|---|
 | Kilwa Dreams Beach Resort restaurant | Kilwa | Resort scores 4.8 from 42 and food was praised in October 2026. Unknown whether non-guests can eat there. No gluten information found. |
 | Beach Fire Kitchen - Chef Pamela | Mafia | Utende, 5.0 on Tripadvisor but from 29 reviews, one short of the bar. No gluten information found. |
+| Chole island ruins and village walk | Mafia | 2025 lodge reviews praise the village and mention the ruins, but none describes the walk and no score was found. Go with a guide |
 
 ## Still to do
 
 - If returning: confirm non-guests can eat at Kilwa Dreams; Pemba still has no place to eat
+- Find a recent account or score for the Chole ruins walk

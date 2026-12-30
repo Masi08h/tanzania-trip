@@ -27,7 +27,6 @@ Busy local eatery where you pick Zanzibari dishes at the counter: biryani, cocon
 - **Gluten:** Has gluten-free food, kitchen not confirmed. Only one guide vouches for it: a March 2026 gluten-free guide says there are a number of gluten-free options, with nothing on labels or training. Ask about bread: Lonely Planet was noted as listing fresh naan (not reopened). Ask before ordering. [Source](https://globallysauced.com/gluten-free-zanzibar/)
 - **Sure of:** By the Mkunazini baobab tree, New Mkunazini Road; Rated 4.2 on Google (5,753) and 4.1 on Tripadvisor (1,486), seen October 2026; Listed as operating in a guide revised May 2026
 - **Not sure of:** Hours come from one source; No prices found
-- **Website:** https://lukmaanrestaurant.shop/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (ratings and address, 2026-10), [altezzatravel.com](https://altezzatravel.com/articles/restaurants-in-zanzibar) (food, hours, address, 2026-05), [lonelyplanet.com](https://www.lonelyplanet.com/pois/1501073) (counter service and dishes, including naan), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten-free note, 2026-03)
 - **Checked:** 2026-12-30
 
