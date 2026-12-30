@@ -1,33 +1,23 @@
 import { Card } from '../../components/Card';
 import type { Share } from '../../data/types';
 import { ago, directionsLink, initial, type Whereabouts } from '../../lib/family';
-import { useToast } from '../../state/ToastContext';
 import { useMe } from '../people/MeProvider';
-import { useSharing } from './SharingProvider';
 
 interface FamilyCardProps {
   everyone: Whereabouts[];
   now: number;
-  onShare: () => void;
   onGoing: () => void;
   onFind: (share: Share) => void;
 }
 
 /** Who is where, and where they're heading. */
-export function FamilyCard({ everyone, now, onShare, onGoing, onFind }: FamilyCardProps) {
+export function FamilyCard({ everyone, now, onGoing, onFind }: FamilyCardProps) {
   const { me, editMe } = useMe();
-  const { mine, stop } = useSharing();
-  const toast = useToast();
   const myOuting = everyone.find(({ person }) => person.id === me?.id)?.outing;
 
   return (
-    <Card title="Family">
-      <div className="choices">
-        {mine
-          ? <button className="btn" onClick={() => { stop(); toast('Stopped sharing'); }}>Stop sharing</button>
-          : <button className="btn" onClick={onShare}>Share where I am</button>}
-        <button className="btn" onClick={onGoing}>{myOuting ? "Change where I'm going" : "Say where I'm going"}</button>
-      </div>
+    <Card title="Who's where">
+      <button className="btn" onClick={onGoing}>{myOuting ? "Change where I'm going" : "Say where I'm going"}</button>
       {!everyone.length && <p className="sub">Nobody has shared anything yet.</p>}
       <ul className="rows">
         {everyone.map(({ person, share, outing }) => (

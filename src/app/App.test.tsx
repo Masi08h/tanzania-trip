@@ -1,10 +1,12 @@
-import { act, render, screen } from '@testing-library/react';
+import { act, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { expect, test } from 'vitest';
+import { afterEach, expect, test, vi } from 'vitest';
 import type { Idea } from '../data/types';
 import { createTripStore } from '../state/tripStore';
 import { TripProvider } from '../state/TripContext';
 import { App } from './App';
+
+afterEach(() => void vi.useRealTimers());
 
 const idea: Idea = { id: 'i1', stopId: 's1', kind: 'food', name: 'Spice cafe', note: '', price: '', link: '', addedBy: '' };
 
@@ -21,10 +23,14 @@ const type = (label: string, text: string) => userEvent.type(screen.getByLabelTe
 test('opens on Explore and moves between pages', async () => {
   open('');
   expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Explore');
-  await act(async () => { window.location.hash = '#days'; window.dispatchEvent(new HashChangeEvent('hashchange')); });
+  await goTo('days');
   expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Days');
   expect(screen.getByRole('link', { name: 'Days' }).getAttribute('aria-current')).toBe('page');
 });
+
+async function goTo(page: string) {
+  await act(async () => { window.location.hash = `#${page}`; window.dispatchEvent(new HashChangeEvent('hashchange')); });
+}
 
 async function sayWho(user: ReturnType<typeof userEvent.setup>, name: string) {
   await type('Your name', name);
@@ -51,9 +57,11 @@ test('votes once per person, and taking a vote back works', async () => {
   await user.click(button('Vote for Spice cafe, 0 votes'));
   await sayWho(user, 'Ana');
   expect(button('Vote for Spice cafe, 1 vote').getAttribute('aria-pressed')).toBe('true');
+  await goTo('family');
   await user.click(button('Change'));
   await type('Someone else', 'Ben');
   await user.click(button('Continue'));
+  await goTo('explore');
   await user.click(button('Vote for Spice cafe, 1 vote'));
   expect(screen.getByText('Ana, Ben')).toBeTruthy();
   await user.click(button('Vote for Spice cafe, 2 votes'));
@@ -65,7 +73,7 @@ test('adds a thing to do to a day', async () => {
   await act(async () => void store.put('ideas', { ...idea, kind: 'todo', name: 'Coffee tour' }));
   await user.click(screen.getByRole('button', { name: /^Coffee tour/ }));
   await user.click(button('Add to a day'));
-  await user.click(button('Add plan'));
+  await user.click(button('Add to this day'));
   expect(store.get().dayPlans.at(-1)).toMatchObject({ title: 'Coffee tour', date: '2027-05-28', ideaId: 'i1' });
   expect(screen.getByText('28 May')).toBeTruthy();
 });
@@ -111,7 +119,8 @@ test('adds a researched suggestion, and stops offering it', async () => {
   await user.click(button('Things to do'));
   await user.click(button('Add Shanga workshop'));
   expect(store.get().ideas).toMatchObject([{ name: 'Shanga workshop', kind: 'todo', stopId: 's1' }]);
-  await user.click(button('Add to Things to do in Arusha'));
+  await user.click(button('Add an idea'));
+  await user.click(button('Things to do'));
   expect(screen.queryByRole('button', { name: 'Add Shanga workshop' })).toBeNull();
   expect(button('Add Arusha National Park')).toBeTruthy();
 });
@@ -133,7 +142,7 @@ function phoneLocation(answer: (ok: PositionCallback, fail: PositionErrorCallbac
 
 test('shares the phone\'s location, then stops', async () => {
   phoneLocation((ok) => ok({ coords: { latitude: -6.16, longitude: 39.19 } } as GeolocationPosition));
-  const { user, store } = open('explore');
+  const { user, store } = open('family');
   await user.click(button('Share where I am'));
   await sayWho(user, 'Ana');
   await user.click(button('Use my location'));
@@ -145,7 +154,7 @@ test('shares the phone\'s location, then stops', async () => {
 
 test('explains when location is blocked', async () => {
   phoneLocation((_, fail) => fail({ code: 1, PERMISSION_DENIED: 1 } as GeolocationPositionError));
-  const { user, store } = open('explore');
+  const { user, store } = open('family');
   await user.click(button('Share where I am'));
   await sayWho(user, 'Ana');
   await user.click(button('Use my location'));
@@ -154,7 +163,7 @@ test('explains when location is blocked', async () => {
 });
 
 test('says where I\'m going, using one of our ideas', async () => {
-  const { user, store } = open('explore');
+  const { user, store } = open('family');
   await act(async () => void store.put('ideas', idea));
   await user.click(button("Say where I'm going"));
   await sayWho(user, 'Ana');
@@ -164,16 +173,17 @@ test('says where I\'m going, using one of our ideas', async () => {
   expect(screen.getByText('Going to Spice cafe, back by 18:00')).toBeTruthy();
 });
 
-test('chooses a food idea for dinner from Explore', async () => {
+test('chooses a food idea for lunch from Explore', async () => {
   const { user, store } = open();
   await act(async () => void store.put('ideas', idea));
   await user.click(screen.getByRole('button', { name: /^Spice cafe/ }));
-  await user.click(button('Choose for a meal'));
+  await user.click(button('Add to a day'));
   await userEvent.selectOptions(screen.getByLabelText('Day'), '2027-05-29');
-  await user.click(button('Choose for dinner'));
+  await user.click(button('Lunch'));
+  await user.click(button('Add to this day'));
   await sayWho(user, 'Ana');
-  expect(store.get().meals).toMatchObject([{ id: '2027-05-29:dinner', ideaId: 'i1', chosenBy: store.get().people[0].id }]);
-  expect(screen.getByText('Dinner, 29 May')).toBeTruthy();
+  expect(store.get().meals).toMatchObject([{ id: '2027-05-29:lunch', ideaId: 'i1', chosenBy: store.get().people[0].id }]);
+  expect(screen.getByText('Lunch, 29 May')).toBeTruthy();
 });
 
 test('opens the details of a chosen meal from Days', async () => {
@@ -216,4 +226,21 @@ test('a longer stop moves the ones after it, unless we say not to', async () => 
   await user.click(screen.getByRole('checkbox'));
   await user.click(button('Save stop'));
   expect(arrivals()).toEqual(['2027-05-28', '2027-05-30', '2027-06-03']);
+});
+
+test('adds an idea at a time on the day it was opened from', async () => {
+  const { user, store } = open('days');
+  await act(async () => void store.put('ideas', { ...idea, kind: 'todo', name: 'Coffee tour' }));
+  await user.click(screen.getAllByRole('button', { name: 'Add Coffee tour to this day' })[0]);
+  await type('Time (optional)', '09:30');
+  await user.click(button('Add to this day'));
+  expect(store.get().dayPlans).toMatchObject([{ title: 'Coffee tour', date: '2027-05-28', time: '09:30', ideaId: 'i1' }]);
+});
+
+test('during the trip, today is at the top', async () => {
+  vi.useFakeTimers({ now: new Date(2027, 5, 4, 12), toFake: ['Date'] });
+  open('days');
+  const top = screen.getAllByRole('heading', { level: 2 })[0];
+  expect(top.textContent).toBe('Today, Fri 4 June');
+  expect(within(top.closest('section')!).getByRole('button', { name: 'Choose dinner for Fri 4 June' })).toBeTruthy();
 });

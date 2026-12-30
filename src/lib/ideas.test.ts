@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest';
 import { sampleTrip } from '../data/sampleTrip';
 import type { Idea, Trip } from '../data/types';
-import { beenTo, mapsLink, plannedFor, rankedIdeas, webLink } from './ideas';
+import { beenTo, hasBeen, mapsLink, plannedFor, rankedIdeas, webLink } from './ideas';
 
 const idea = (id: string, stopId = 's3'): Idea => ({ id, stopId, kind: 'food', name: id, note: '', price: '', link: '', addedBy: 'a' });
 const vote = (ideaId: string, personId: string) => ({ id: `${ideaId}:${personId}`, ideaId, personId });
@@ -38,4 +38,15 @@ test('places we have been leave the list to vote on', () => {
   const after = { ...trip, ideas: trip.ideas.map((item) => item.id === 'Grill' ? { ...item, done: true } : item) };
   expect(rankedIdeas(after, 's3', 'food').map((item) => item.name)).toEqual(['Cafe', 'Market']);
   expect(beenTo(after, 's3', 'food').map((item) => item.name)).toEqual(['Grill']);
+});
+
+test('a planned place counts as visited once its last day has passed, unless we say otherwise', () => {
+  const plan = (date: string) => ({ id: date, date, time: '', title: 'Grill', ideaId: 'Grill' });
+  const planned = { ...trip, dayPlans: [plan('2027-06-04'), plan('2027-06-06')] };
+  const grill = trip.ideas[2];
+  expect(hasBeen(trip, grill, '2027-07-01')).toBe(false);
+  expect(hasBeen(planned, grill, '2027-06-05')).toBe(false);
+  expect(hasBeen(planned, grill, '2027-06-06')).toBe(false);
+  expect(hasBeen(planned, grill, '2027-06-07')).toBe(true);
+  expect(hasBeen(planned, { ...grill, done: false }, '2027-06-07')).toBe(false);
 });

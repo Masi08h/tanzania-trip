@@ -20,6 +20,7 @@ const NAMES_FROM = 12;
 /** Smaller towns on the plain map appear from this zoom. Cities always show. */
 const TOWNS_FROM = 7.5;
 const CITY_RANK = 4;
+const NO_IDEAS: Idea[] = [];
 /** In degrees, about 20 km. */
 const SAME_PLACE = 0.2;
 
@@ -33,19 +34,19 @@ interface TripMapProps {
   /** In route order. */
   stops: Stop[];
   everyone: Whereabouts[];
-  ideas: Idea[];
+  ideas?: Idea[];
   /** Set to move the map. A new object moves it again. */
   focus: MapFocus | null;
   onTap: (lat: number, lng: number) => void;
   /** True while the next tap chooses a spot for something. */
   picking: boolean;
   /** Marks where someone just tapped. */
-  spot: [lat: number, lng: number] | null;
-  onOpenIdea: (ideaId: string) => void;
+  spot?: [lat: number, lng: number] | null;
+  onOpenIdea?: (ideaId: string) => void;
 }
 
 /** The route and everyone's pins. Without signal it falls back to a plain map kept in the app (Natural Earth, public domain). */
-export function TripMap({ stops, ideas, everyone, focus, onTap, picking, spot, onOpenIdea }: TripMapProps) {
+export function TripMap({ stops, ideas = NO_IDEAS, everyone, focus, onTap, picking, spot, onOpenIdea }: TripMapProps) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map>(null);
   const hasStreets = useRef(false);
@@ -140,7 +141,7 @@ export function TripMap({ stops, ideas, everyone, focus, onTap, picking, spot, o
     ideas.forEach((idea) => {
       if (idea.lat === undefined || idea.lng === undefined || !onRoute.has(idea.stopId)) return;
       L.marker([idea.lat, idea.lng], { icon: icon(`idea-pin ${idea.kind} ${idea.done ? 'done' : ''}`, '', idea.name), title: idea.name, interactive: !picking })
-        .on('click', () => onOpenIdea(idea.id))
+        .on('click', () => onOpenIdea?.(idea.id))
         .addTo(layer);
     });
   }, [ideas, stops, picking]);

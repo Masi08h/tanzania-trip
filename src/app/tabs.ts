@@ -2,6 +2,7 @@ import type { ComponentType } from 'react';
 import type { IconName } from '../components/Icon';
 import { DaysPage } from '../features/days/DaysPage';
 import { ExplorePage } from '../features/explore/ExplorePage';
+import { FamilyPage } from '../features/family/FamilyPage';
 
 export interface Tab {
   id: string;
@@ -16,4 +17,5 @@ export interface Tab {
 export const tabs: Tab[] = [
   { id: 'explore', label: 'Explore', icon: 'map', accent: '#0b6e70', Page: ExplorePage },
   { id: 'days', label: 'Days', icon: 'days', accent: '#a8430a', Page: DaysPage },
+  { id: 'family', label: 'Family', icon: 'family', accent: '#1e4e9c', Page: FamilyPage },
 ];

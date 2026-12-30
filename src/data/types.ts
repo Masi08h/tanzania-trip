@@ -29,7 +29,7 @@ export interface Idea {
   /** Where it is on the map, once known. */
   lat?: number;
   lng?: number;
-  /** True once we've been. */
+  /** Whether we've been. Until someone says, the app goes by the days it was planned for. */
   done?: boolean;
   /** Person id. */
   addedBy: string;

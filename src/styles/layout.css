@@ -71,7 +71,6 @@ ol, ul { list-style: none; }
   .panels.grid { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); align-items: stretch; }
   .panels > .full { grid-column: 1 / -1; }
   .card:not(.map-card) { padding: 24px; }
-  .column { gap: 16px; }
   .map-card { position: sticky; top: 0; }
   .map { height: clamp(320px, calc(100vh - var(--hero) - 90px), 760px); }
 }

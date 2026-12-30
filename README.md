@@ -18,7 +18,7 @@ Pushing to `main` tests the app and publishes it to GitHub Pages. Turn that on o
 | Folder | What's in it |
 | --- | --- |
 | `src/app` | The app frame and the list of pages (`tabs.ts`) |
-| `src/features` | `explore` and `days` are the pages. `ideas`, `map` and `people` are the parts they use |
+| `src/features` | `explore`, `days` and `family` are the pages. `ideas`, `map` and `people` are the parts they use |
 | `src/components` | Parts shared by the pages, such as the form dialog |
 | `src/state` | The trip itself: saving, changing and undoing |
 | `src/shared` | Signing in and keeping everyone's phones the same |
@@ -34,7 +34,7 @@ Pushing to `main` tests the app and publishes it to GitHub Pages. Turn that on o
 - **Put a new place on the map:** the app looks it up once, or people tap its spot on the map. For places we use often, add a position to `src/data/places.ts`.
 - **The plain map** (`outlineMap.json` and `towns.json` in `src/data`) comes from Natural Earth's public-domain data, simplified to about 1 km.
 - **How stops, plans and meals move together** when dates change is in `src/lib/moveRoute.ts`.
-- **What you can do with one idea** (details, plan it, choose it for a meal, mark it as visited) is in `src/features/ideas/IdeaSheet.tsx`, which any page can open.
+- **What you can do with one idea** (details, add it to a day, mark it as visited) is in `src/features/ideas/IdeaSheet.tsx`, which any page can open.
 - **Change who can see or edit what:** edit the rules in `supabase/schema.sql`, run `npm test`, then run the file in Supabase.
 
 ## What's kept on the phone

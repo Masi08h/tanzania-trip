@@ -1,5 +1,5 @@
 import type { Idea, IdeaKind, Person, Stop, Trip } from '../data/types';
-import { shortDate } from './dates';
+import { localNow, shortDate } from './dates';
 import { byDate, mealSlots } from './itinerary';
 
 export interface RankedIdea extends Idea {
@@ -10,16 +10,24 @@ export const voteId = (ideaId: string, personId: string) => `${ideaId}:${personI
 
 export const nameOf = ({ people }: Trip, personId: string) => people.find((person) => person.id === personId)?.name ?? '';
 
+/** True once someone says we've been, or once every day we planned it for has passed. */
+export function hasBeen({ dayPlans, meals }: Trip, idea: Idea, today = localNow().date) {
+  if (idea.done !== undefined) return idea.done;
+  const dates = [...dayPlans, ...meals].filter((item) => item.ideaId === idea.id).map((item) => item.date);
+  return dates.length > 0 && dates.every((date) => date < today);
+}
+
 /** A stop's ideas of one kind that we haven't been to, most votes first. Ties stay in the order they were added. */
-export function rankedIdeas(trip: Trip, stopId: string, kind: IdeaKind): RankedIdea[] {
+export function rankedIdeas(trip: Trip, stopId: string, kind: IdeaKind, today?: string): RankedIdea[] {
   return trip.ideas
-    .filter((idea) => idea.stopId === stopId && idea.kind === kind && !idea.done)
+    .filter((idea) => idea.stopId === stopId && idea.kind === kind && !hasBeen(trip, idea, today))
     .map((idea) => ({ ...idea, voters: trip.people.filter((person) => trip.votes.some((vote) => vote.id === voteId(idea.id, person.id))) }))
     .sort((a, b) => b.voters.length - a.voters.length);
 }
 
 /** A stop's ideas of one kind that we've been to. */
-export const beenTo = ({ ideas }: Trip, stopId: string, kind: IdeaKind) => ideas.filter((idea) => idea.stopId === stopId && idea.kind === kind && idea.done);
+export const beenTo = (trip: Trip, stopId: string, kind: IdeaKind, today?: string) =>
+  trip.ideas.filter((idea) => idea.stopId === stopId && idea.kind === kind && hasBeen(trip, idea, today));
 
 /** When we're doing an idea, such as ['Dinner, 4 June']. */
 export function plannedFor({ dayPlans, meals }: Trip, ideaId: string): string[] {

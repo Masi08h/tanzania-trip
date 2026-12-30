@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react';
 import { BackdropProvider } from '../components/Backdrop';
 import { Icon } from '../components/Icon';
-import { SharingProvider } from '../features/map/SharingProvider';
+import { SharingProvider } from '../features/family/SharingProvider';
 import { MeProvider } from '../features/people/MeProvider';
 import { ToastProvider } from '../state/ToastContext';
 import { tabs } from './tabs';

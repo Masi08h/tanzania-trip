@@ -15,9 +15,9 @@ type IdeaField = 'name' | 'note' | 'price' | 'link';
 const blank: Record<IdeaField, string> = { name: '', note: '', price: '', link: '' };
 const fields: Field<IdeaField>[] = [
   { name: 'name', label: 'Name', required: 'Type a name first.' },
-  { name: 'note', label: 'Note (optional)' },
-  { name: 'price', label: 'Rough price (optional)' },
-  { name: 'link', label: 'Link (optional)' },
+  { name: 'note', label: 'Note', more: true },
+  { name: 'price', label: 'Rough price', more: true },
+  { name: 'link', label: 'Link', more: true },
 ];
 
 /** `editor.preset` must hold the stop and the person adding the idea, and the spot if it was picked on the map. */
@@ -47,7 +47,7 @@ export function IdeaForm({ editor, stops }: { editor: Editor<'ideas'>; stops: St
 
   return (
     <FormDialog
-      title={editor.current ? 'Edit idea' : 'Add an idea'}
+      title={editor.current ? 'Edit idea' : stop ? `Add an idea in ${stop.name}` : 'Add an idea'}
       fields={fields}
       initial={{ ...blank, ...start }}
       saveLabel={editor.current ? 'Save idea' : 'Add idea'}
@@ -55,14 +55,17 @@ export function IdeaForm({ editor, stops }: { editor: Editor<'ideas'>; stops: St
       onSave={(values) => save({ ...values, link: webLink(values.link) ?? '' })}
       onDelete={editor.remove}
       onClose={editor.close}
+      detailsOpen={editor.current !== undefined}
+      details={(
+        <div className="form-label">
+          <label htmlFor={stopFieldId}>Stop</label>
+          <select id={stopFieldId} className="field" value={stopId} onChange={(event) => setStopId(event.target.value)}>
+            {stops.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
+          </select>
+        </div>
+      )}
     >
       <Choices label="Type of idea" value={kind} options={ideaKinds} onChange={setKind} />
-      <div className="form-label">
-        <label htmlFor={stopFieldId}>Stop</label>
-        <select id={stopFieldId} className="field" value={stopId} onChange={(event) => setStopId(event.target.value)}>
-          {stops.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
-        </select>
-      </div>
       {stop && <SuggestionList stopName={stop.name} suggestions={suggestions} action="Add" onPick={addSuggestion} />}
       {suggestions.length > 0 && <h3>Or add your own</h3>}
     </FormDialog>

@@ -13,7 +13,7 @@ export function IdeasForDay({ stop, onAdd }: { stop: Stop; onAdd: (idea: Idea) =
   return (
     <section>
       <h3>Top ideas for {stop.name}</h3>
-      {!ideas.length && <p className="sub">Nothing left to add. Suggest more on Explore.</p>}
+      {!ideas.length && <p className="sub">No ideas waiting. Suggest some on Explore.</p>}
       <ul className="rows">
         {ideas.map((idea) => (
           <li key={idea.id} className="idea">
