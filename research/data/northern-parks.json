@@ -2,8 +2,8 @@
  "id": "northern-parks",
  "title": "Northern parks",
  "covers": "Serengeti, Ngorongoro, Tarangire, Lake Manyara, Lake Natron and Lake Eyasi",
- "state": "waiting",
- "now": "Starting the last round on the northern parks",
+ "state": "working",
+ "now": "Last round done: added May and June at Lake Natron and closed the open items",
  "areas": [
   {
    "name": "Serengeti",
@@ -14,7 +14,7 @@
     "kogatende",
     "ndutu"
    ],
-   "state": "working",
+   "state": "done",
    "about": "Tanzania's best known park, reached mostly for game drives and the wildebeest migration.",
    "tips": [
     "In May the herds are usually in the centre and moving northwest; by June many are in the Western Corridor, with first Grumeti River crossings possible.",
@@ -29,7 +29,8 @@
      "url": "https://travel.africageographic.com/destinations/tanzania/northern-circuit/serengeti-national-park/serengeti-month-by-month-guide",
      "shows": "herds and rain in May and June"
     }
-   ]
+   ],
+   "note": "Last round finished."
   },
   {
    "name": "Ngorongoro",
@@ -38,10 +39,11 @@
     "olduvai",
     "empakaai"
    ],
-   "state": "working",
+   "state": "done",
    "about": "A huge volcanic crater with dense wildlife, inside a conservation area that also holds Olduvai Gorge and smaller craters.",
    "tips": [
-    "June falls in the dry season, when shorter grass makes smaller animals easier to see. May is counted in the wet season, so pack a rain jacket."
+    "June falls in the dry season, when shorter grass makes smaller animals easier to see. May is counted in the wet season, so pack a rain jacket.",
+    "A parent reported in January 2024 that guide and lodges handled their celiac teenager's food well on a route including Tarangire, Ngorongoro and central Serengeti, arranged ahead with the operator. One account only."
    ],
    "sources": [
     {
@@ -53,15 +55,21 @@
      "url": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
      "shows": "crater floor, museum and crater hikes",
      "date": "2026-11"
+    },
+    {
+     "url": "https://celiac.com/forums/topic/159005-traveling-to-tanzania-on-safari",
+     "shows": "a parent's account of a safari with a celiac teenager",
+     "date": "2024-01"
     }
-   ]
+   ],
+   "note": "Last round finished."
   },
   {
    "name": "Tarangire",
    "words": [
     "tarangire"
    ],
-   "state": "working",
+   "state": "done",
    "about": "A park of baobabs and elephants along the Tarangire River.",
    "tips": [
     "The June to November dry season draws large herds to the river, so June should be better for animals than May."
@@ -76,7 +84,8 @@
      "shows": "visitor rating and late 2026 reviews",
      "date": "2026-11"
     }
-   ]
+   ],
+   "note": "Last round finished. Nothing new found for May."
   },
   {
    "name": "Karatu and Lake Manyara",
@@ -85,7 +94,7 @@
     "manyara",
     "mto wa mbu"
    ],
-   "state": "working",
+   "state": "done",
    "about": "Highland town and lakeside village on the road to Ngorongoro, with cafes, farm visits and Lake Manyara park.",
    "tips": [
     "At Lake Manyara, May is still in the wet season and June starts the dry months that are better for spotting animals. High water has removed the lake shore game-drive track."
@@ -95,7 +104,8 @@
      "url": "https://www.safaribookings.com/manyara",
      "shows": "wet and dry seasons, shore track, visitor score"
     }
-   ]
+   ],
+   "note": "Last round finished. No TripAdvisor gluten-free list for Karatu turned up."
   },
   {
    "name": "Lake Natron",
@@ -103,11 +113,11 @@
     "natron",
     "lengai"
    ],
-   "state": "working",
+   "state": "done",
    "about": "A remote, very hot soda lake below Ol Doinyo Lengai, known for flamingos, a gorge walk and ancient footprints.",
    "tips": [
-    "June is in the cooler months. Go out early or near sunset, as midday can pass 40C.",
-    "The drive from Arusha takes up to 5 hours through Mto wa Mbu; the rough road on to the Serengeti takes about half a day."
+    "May still has the long rains, with hard roads early in the month and few flamingos. June is drier, the roads firm up and flamingos start to build.",
+    "It is very hot: one guide gives low to mid 30s C in the dry season, another says midday can pass 40C. Go out early or near sunset. The drive from Arusha takes up to 5 hours."
    ],
    "sources": [
     {
@@ -119,15 +129,21 @@
      "url": "https://www.journeyera.com/ngare-sero-waterfall/",
      "shows": "trip report on the walk",
      "date": "2025-09"
+    },
+    {
+     "url": "https://footslopestours.com/lake-natron/best-time-to-visit",
+     "shows": "May and June rain, roads, heat and flamingos"
     }
-   ]
+   ],
+   "note": "Last round finished."
   },
   {
    "name": "Lake Eyasi",
    "words": [
     "eyasi"
    ],
-   "state": "todo"
+   "state": "done",
+   "note": "Skipped: visits there are built around hunting."
   }
  ],
  "places": [
@@ -417,7 +433,7 @@
    "icon": "walk",
    "what": "A guided walk of about 5 km return up a narrow river gorge to waterfalls, wading the river several times.",
    "why": "A recent trip report and a July 2026 guide both describe a rewarding walk to a natural pool below the falls.",
-   "mayJune": "June is in the cooler season. We found nothing about May, when river level and the road should be checked.",
+   "mayJune": "June is drier and roads firm up. In early May the long rains can make the road hard; we found nothing on the river level.",
    "price": "Not found; park fees and a permit apply",
    "splurge": false,
    "best": [
@@ -445,6 +461,10 @@
      "url": "https://www.safaribookings.com/blog/guide-to-visiting-lake-natron",
      "shows": "waterfall walk, footprints, roads, heat",
      "date": "2026-07"
+    },
+    {
+     "url": "https://footslopestours.com/lake-natron/best-time-to-visit",
+     "shows": "May and June rain, roads, heat and flamingos"
     }
    ],
    "at": [
@@ -682,7 +702,7 @@
    "icon": "walk",
    "what": "A site near Lake Natron with hundreds of ancient human footprints preserved in hardened volcanic ash.",
    "why": "A rare piece of human history beside the waterfall walk, described in a 2026 guide and scored 4.2 on Tripadvisor.",
-   "mayJune": "June is in the cooler months. Go early or late, as midday at Natron can pass 40C.",
+   "mayJune": "June is drier with firmer roads; early May can have heavy rain. Go early or late in the day.",
    "price": "Not found",
    "splurge": false,
    "best": [
@@ -699,7 +719,7 @@
     "count": 16,
     "where": "Tripadvisor"
    },
-   "caution": "Very hot and exposed. Carry water.",
+   "caution": "Very hot and exposed. Carry water. The exposed prints are eroding, so keep to where the guide allows.",
    "sure": [
     "Over 400 footprints, according to a July 2026 guide",
     "Listed on Tripadvisor at 4.2 from 16 reviews"
@@ -718,6 +738,10 @@
     {
      "url": "https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html",
      "shows": "score"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7224389",
+     "shows": "site just south of the lake; exposed prints are eroding"
     }
    ],
    "checked": "2026-12-30"
@@ -733,31 +757,21 @@
    "name": "Bougainvillea Safari Lodge restaurant",
    "area": "Karatu and Lake Manyara",
    "why": "4.1 from 17 Tripadvisor reviews, under the bar"
-  }
- ],
- "recheck": [],
- "next": [
-  "Elephant caves hike: find a visitor report with length and fee.",
-  "Find a second independent source for the Mto wa Mbu village walk and Seronera Visitor Centre.",
-  "May and June conditions for Tarangire and Lake Natron are still thin; better positions from Wikipedia or map codes for all rough places.",
-  "Five Chutneys, Rhotia Coffee Corner, Happy Days and Ngorongoro Farm House need dated praise or a score.",
-  "Lake Eyasi is not started (no hunt-based visits)."
- ],
- "maybe": [
+  },
   {
    "name": "Seronera Visitor Centre",
    "area": "Serengeti",
-   "why": "Only one guide; Tripadvisor scores Seronera 4.8 but does not list the visitor centre itself"
+   "why": "Only one guide found, and no visitor score for the centre"
   },
   {
    "name": "Naabi Hill viewpoint",
    "area": "Serengeti",
-   "why": "4.1 from 199 Tripadvisor reviews, just under the bar, plus a December 2025 article on the short climb; it is a gate most drives pass anyway"
+   "why": "4.1 from 199 Tripadvisor reviews, under the bar; most drives pass it anyway"
   },
   {
    "name": "Lake Manyara game drive",
    "area": "Karatu and Lake Manyara",
-   "why": "SafariBookings visitor score is about 4.0 (323 reviews), under the bar; some report few animals"
+   "why": "About 4.0 from 323 SafariBookings reviews, under the bar"
   },
   {
    "name": "Lake Manyara treetop walkway",
@@ -767,32 +781,37 @@
   {
    "name": "Five Chutneys - Mambo Cafe",
    "area": "Karatu and Lake Manyara",
-   "why": "4.7 from 24 Tripadvisor and 4.3 from 79 Google reviews, closed Wednesdays, lists gluten-free options; needs dated praise"
+   "why": "Only 24 Tripadvisor reviews, and no dated praise found"
   },
   {
    "name": "Rhotia Valley Coffee Corner",
    "area": "Karatu and Lake Manyara",
-   "why": "4.6 from 25 Tripadvisor and only 3 Google reviews; needs a second recent source"
+   "why": "Too few reviews and no second source"
   },
   {
    "name": "Happy Days Lounge",
    "area": "Karatu and Lake Manyara",
-   "why": "4.5 from only 22 Tripadvisor reviews; no second source found"
+   "why": "Only 22 Tripadvisor reviews and no second source"
   },
   {
    "name": "Elephant caves hike",
    "area": "Karatu and Lake Manyara",
-   "why": "A guide describes caves dug by elephants and waterfalls; still needs a visitor report, length and fee"
+   "why": "No visitor report with length and fee found; one tour ad lists US$90 per person for a half day"
   },
   {
    "name": "Mto wa Mbu village and market walk",
    "area": "Karatu and Lake Manyara",
-   "why": "Expert Africa travellers rate it 90% from 10 reviews to October 2026 (banana farm, market, home lunch); needs an independent second source, price and length"
+   "why": "Promising (90% from 10 Expert Africa travellers to October 2026), but no independent second source; worth asking the operator"
   },
   {
    "name": "Ngorongoro Farm House restaurant",
    "area": "Karatu and Lake Manyara",
-   "why": "Needs a score and whether non-guests can eat"
+   "why": "No score, and unclear whether non-guests can eat"
   }
- ]
+ ],
+ "recheck": [],
+ "next": [
+  "Nothing required. If reopened: a second source for the Mto wa Mbu village walk, and gluten handling in Karatu kitchens (ask them directly)."
+ ],
+ "maybe": []
 }

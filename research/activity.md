@@ -2,6 +2,18 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:26 PM · **Northern parks** · Last round done: added May and June at Lake Natron and closed the open items. Nothing more is likely to be worth another round
+- Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Ngorongoro Farm House restaurant. No score, and unclear whether non-guests can eat
+- Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Mto wa Mbu village and market walk. Promising (90% from 10 Expert Africa travellers to October 2026), but no independent second source; worth asking the operator
+- Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Elephant caves hike. No visitor report with length and fee found; one tour ad lists US$90 per person for a half day
+- Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Happy Days Lounge. Only 22 Tripadvisor reviews and no second source
+- Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Rhotia Valley Coffee Corner. Too few reviews and no second source
+- Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Five Chutneys - Mambo Cafe. Only 24 Tripadvisor reviews, and no dated praise found
+- Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Lake Manyara treetop walkway. Nothing recent checked
+- Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Lake Manyara game drive. About 4.0 from 323 SafariBookings reviews, under the bar
+- Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Naabi Hill viewpoint. 4.1 from 199 Tripadvisor reviews, under the bar; most drives pass it anyway
+- Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Seronera Visitor Centre. Only one guide found, and no visitor score for the centre
+- Wed 30 Dec, 5:25 PM · **Stone Town** · Looking for gluten-free places to eat in Stone Town. One traveller gets very sick from a trace of gluten, so this is the biggest gap
 - Wed 30 Dec, 5:25 PM · **Northern parks** · Starting the last round on the northern parks. Settling gluten, the Mto wa Mbu walk, the elephant caves and May/June conditions
 - Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Round 3 done: gluten-free listings added; May closures still to check
 - Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Kept: Bahari Pizza Restaurant. Well liked, with over 500 reviews, and on the gluten-free list.
