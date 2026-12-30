@@ -16,7 +16,7 @@
    "state": "done",
    "about": "The old stone quarter of Zanzibar City, visited for its history, music, food and lanes.",
    "tips": [
-    "March to May is the main rainy season and lanes can flood briefly; June starts the dry season.",
+    "Rain can flood lanes until May. Eid al-Adha, about 16 May 2027, shortens Stone Town hours.",
     "Dress modestly, and watch bags and phones in crowds and after dark."
    ],
    "sources": [
@@ -28,6 +28,11 @@
     {
      "url": "https://travel.gc.ca/destinations/tanzania",
      "shows": "official safety and dress advice"
+    },
+    {
+     "url": "https://vivreazanzibar.fr/voyage/zanzibar-en-mai",
+     "shows": "May 2027: Eid al-Adha hours",
+     "date": "2026-12"
     }
    ],
    "note": "The main food and sights are covered. Left to confirm: festival dates, Emerson Spice rooftop dinner and Firefly."
@@ -374,7 +379,7 @@
    "why": "A real local market rather than a souvenir strip, with many visitor ratings.",
    "mayJune": "Expect wet, muddy going after rain.",
    "price": "Free to walk through",
-   "hours": "Not found",
+   "hours": "No fixed hours; liveliest early morning to mid-afternoon",
    "best": [
     "morning"
    ],
@@ -392,7 +397,8 @@
    "unsure": [
     "Hours",
     "Whether building work affects any part of it",
-    "Map point marks the neighbourhood only and did not come from a source"
+    "Map point marks the neighbourhood only and did not come from a source",
+    "A 2026 guide mentions a heritage review of the bazaar but describes no building works"
    ],
    "sources": [
     {
@@ -403,6 +409,11 @@
     {
      "url": "https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do",
      "shows": "busy market; crowd safety",
+     "date": "2026"
+    },
+    {
+     "url": "https://stone-town.org/darajani-market/",
+     "shows": "hours and works status",
      "date": "2026"
     }
    ],
@@ -616,7 +627,7 @@
    "what": "Guided forest and mangrove boardwalk walks to see the Zanzibar red colobus monkey, found only on Zanzibar.",
    "why": "The island's main wildlife walk, flat and short, with a monkey you cannot see elsewhere.",
    "mayJune": "Dry season starts in June. In May, check the forecast and avoid walking while it rains.",
-   "price": "About US$10 a person with guide",
+   "price": "About US$10 to 15 an adult, with ranger guide and boardwalk",
    "hours": "Daily, 7:30 am to 5 pm, last entry 4:30",
    "best": [
     "morning"
@@ -635,11 +646,12 @@
    "sure": [
     "About 35 km southeast of Stone Town",
     "Google 4.2 (3,578), Tripadvisor 4.0 (1,032)",
-    "Crowds build from about 9 am"
+    "Crowds build from about 9 am",
+    "A guide checked December 2026 gives US$10 to 15 an adult and 7:30 am to 5 pm"
    ],
    "unsure": [
-    "Current fee",
-    "Map point is approximate and did not come from a source"
+    "Map point is approximate and did not come from a source",
+    "Exact gate fee and child price; bring cash and ask at the gate"
    ],
    "sources": [
     {
@@ -655,6 +667,11 @@
     {
      "url": "https://www.safaribookings.com/zanzibar/things-to-do/jozani-forest",
      "shows": "rain advice and timing",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://pongwe.com/jozani-forest/",
+     "shows": "fee range and hours",
      "date": "2026-12"
     }
    ],
@@ -709,8 +726,8 @@
    "icon": "beach",
    "what": "A white sandbank off Stone Town reached by boat.",
    "why": "Very highly scored: 4.7 on Tripadvisor from 1,464 reviews.",
-   "mayJune": "Boat trips depend on weather; agree on cancellation terms, especially in May.",
-   "price": "Not found",
+   "mayJune": "Above water only at low tide, so time the boat by the tide. May running not confirmed: agree cancellation terms.",
+   "price": "Shared trip about US$45 to 55 a person; private for two about US$70 each (2026)",
    "at": [
     -6.197,
     39.15
@@ -723,12 +740,14 @@
    },
    "caution": "Use an operator with life jackets. Expect strong sun.",
    "sure": [
-    "Tripadvisor 4.7 (1,464), Google 4.6 (473)"
+    "Tripadvisor 4.7 (1,464), Google 4.6 (473)",
+    "The sandbank shows only at low tide"
    ],
    "unsure": [
-    "Price, operator and tide timing",
     "May boat cancellations",
-    "Map point is approximate, not from a source"
+    "Map point is approximate, not from a source",
+    "Operator and tide times for your dates",
+    "Whether a separate conservation fee is included"
    ],
    "sources": [
     {
@@ -740,6 +759,11 @@
      "url": "https://wanderlog.com/list/geoCategory/105772",
      "shows": "scores",
      "date": "2026-11"
+    },
+    {
+     "url": "https://traveltheworldpages.com/?p=3547",
+     "shows": "tour prices and tide",
+     "date": "2026-03"
     }
    ],
    "checked": "2026-12-30"
@@ -1135,7 +1159,7 @@
    "icon": "food",
    "what": "Evening food stalls on the seafront in Forodhani Gardens, with grilled seafood, Zanzibar pizza and sugarcane juice.",
    "why": "The town's best-known evening, praised for cheap, lively eating in October 2026. Scores are only middling: go to see it, not as a safe meal.",
-   "mayJune": "Outdoor stalls, so go on a dry evening.",
+   "mayJune": "Outdoor stalls: a downpour ends the evening early, so go on a dry one.",
    "price": "Cheap; agree the price before ordering",
    "best": [
     "evening"
@@ -1158,7 +1182,8 @@
    "caution": "Gluten: shared frying oil and wheat batter. Reviews report overcharging, one about US$100 for skewers, and pushy sellers. Ask prices first; watch bags.",
    "sure": [
     "Tripadvisor 3.8 (1,934) for the gardens, reviews up to October 2026",
-    "A 2026 guide describes the market opening around sunset"
+    "A 2026 guide describes the market opening around sunset",
+    "A guide checked October 2026 says it runs daily, about 6 to 9 pm"
    ],
    "unsure": [
     "Food hygiene, though no 2025 or 2026 review seen reports sickness"
@@ -1183,9 +1208,15 @@
      "url": "https://wanderlog.com/list/geoCategory/106173/",
      "shows": "map code R5QQ+QHJ for the night food market",
      "date": "2026"
+    },
+    {
+     "url": "https://wildtosea.com/en/zanzibar/rainy-season/",
+     "shows": "hours and rain",
+     "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "hours": "Daily, about 6 to 9 pm"
   },
   {
    "name": "Sunset dhow cruise",

@@ -217,7 +217,7 @@
    "icon": "food",
    "what": "Beachfront seafood and sushi restaurant mixing African and European cooking.",
    "why": "Seafood and sushi on the beach: 4.8 on Tripadvisor from 1,740 reviews, though Google is lower at 4.2 from 400.",
-   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "mayJune": "Plan on June. Its hotel shut its restaurants 1 April to 31 May 2026; 2027 dates not posted.",
    "price": "Not found",
    "at": [
     -5.7306,
@@ -239,11 +239,14 @@
    },
    "sure": [
     "Google 4.2 from 400 reviews",
-    "Not marked closed on a list read in late 2026"
+    "Not marked closed on a list read in late 2026",
+    "The Z Hotel's own site: its restaurants closed 1 April to 31 May 2026",
+    "Hotel lists daily lunch and dinner; booking advised"
    ],
    "unsure": [
     "No recent review dates seen",
-    "Prices and hours not found"
+    "Prices not found",
+    "2027 closure dates, and whether non-guests can book"
    ],
    "sources": [
     {
@@ -255,10 +258,16 @@
      "url": "https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi",
      "shows": "gluten-free tag",
      "date": "2026-10"
+    },
+    {
+     "url": "https://www.thezhotel.com/facilities/restaurants",
+     "shows": "hours and 2026 closure",
+     "date": "2026"
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://www.thezhotel.com/facilities/restaurants#Sexy-Fish"
+   "website": "https://www.thezhotel.com/facilities/restaurants#Sexy-Fish",
+   "hours": "Daily, 12 to 3 pm and 6:30 to 10:30 pm"
   },
   {
    "name": "Passion & Thyme",
@@ -647,7 +656,8 @@
     "Seaweed is farmed here and gathered at low tide"
    ],
    "unsure": [
-    "Pin is for Paje village"
+    "Pin is for Paje village",
+    "A tour seller says east-coast seaweed shows more in May than on the north coast"
    ],
    "sources": [
     {
@@ -659,6 +669,11 @@
      "url": "https://travelzanzibar.io/beaches/",
      "shows": "tide, wind and seaweed",
      "date": "2026"
+    },
+    {
+     "url": "https://bluegreenzanzibartours.com/zanzibar-may-travel-guide/",
+     "shows": "May seaweed (a tour seller)",
+     "date": "2026-08"
     }
    ],
    "checked": "2026-12-30"
@@ -692,7 +707,8 @@
     "Good for swimming at high tide"
    ],
    "unsure": [
-    "No May conditions report"
+    "No May conditions report",
+    "A tour seller says east-coast seaweed shows more in May than on the north coast"
    ],
    "sources": [
     {
@@ -704,6 +720,11 @@
      "url": "https://www.safaribookings.com/zanzibar/beaches",
      "shows": "tide and what it suits",
      "date": "2026"
+    },
+    {
+     "url": "https://bluegreenzanzibartours.com/zanzibar-may-travel-guide/",
+     "shows": "May seaweed (a tour seller)",
+     "date": "2026-08"
     }
    ],
    "checked": "2026-12-30"
@@ -937,10 +958,10 @@
    "kind": "todo",
    "icon": "walk",
    "what": "Coral cave with a freshwater pool to swim in, plus drumming and music sessions.",
-   "why": "A swim that does not depend on the tide, with some music, rated 4.3 from nearly 1,300 Google ratings.",
+   "why": "A swim that does not depend on the tide, with drumming some evenings, rated 4.3 from nearly 1,300 Google ratings.",
    "mayJune": "Listed as open daily. Rocks can be slippery, more so when wet.",
-   "price": "About US$10 an adult",
-   "hours": "Daily, 8:30 am to 6:30 pm",
+   "price": "US$5 to 15 a person on its own site",
+   "hours": "Daily, 7:30 am to 8:30 pm, per its own site",
    "at": [
     -6.3034,
     39.534
@@ -958,10 +979,13 @@
    "website": "https://www.kuzacave.com/",
    "sure": [
     "Tripadvisor 4.3 from 235 reviews",
-    "Not marked closed"
+    "Not marked closed",
+    "Own site: pool up to 3 m deep, non-swimmers stay out, children supervised",
+    "Own site: drum circle Wednesdays 7 pm; party with live acts Sundays 7 to 11 pm"
    ],
    "unsure": [
-    "Days and times of music sessions not found"
+    "A listing gives shorter hours, 8:30 am to 6:30 pm",
+    "Hours, price and music nights rest on its own site"
    ],
    "sources": [
     {
@@ -973,6 +997,10 @@
      "url": "https://wanderlog.com/list/geoCategory/1491671/",
      "shows": "ratings and music sessions",
      "date": "2026"
+    },
+    {
+     "url": "https://www.kuzacave.com/",
+     "shows": "price, hours, swimming, music"
     }
    ],
    "checked": "2026-12-30"
@@ -1773,7 +1801,7 @@
    "icon": "food",
    "what": "Ocean-view restaurant at Michamvi Pingwe with seafood and bonfire evenings.",
    "why": "A highly rated Michamvi meal with sea views; the prawns are recommended.",
-   "mayJune": "Not marked closed; May opening and bonfire nights not confirmed.",
+   "mayJune": "Boutique Hotel Matlai is shut mid-April to mid-May 2027, per a guide. Expect this closed too.",
    "price": "Not found",
    "at": [
     -6.144563,
@@ -1797,12 +1825,18 @@
    ],
    "unsure": [
     "Prices and hours not found",
-    "No review dates seen"
+    "No review dates seen",
+    "Whether the restaurant closes with the hotel"
    ],
    "sources": [
     {
      "url": "https://wanderlog.com/list/geoCategory/264855",
      "shows": "ratings, position code, description",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://wildtosea.com/en/zanzibar/rainy-season/",
+     "shows": "hotel closure for 2027",
      "date": "2026-10"
     }
    ],

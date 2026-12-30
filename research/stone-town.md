@@ -6,10 +6,10 @@ Stone Town, the islands off it, and the middle of Zanzibar. Back to [all section
 
 The old stone quarter of Zanzibar City, visited for its history, music, food and lanes.
 
-- March to May is the main rainy season and lanes can flood briefly; June starts the dry season.
+- Rain can flood lanes until May. Eid al-Adha, about 16 May 2027, shortens Stone Town hours.
 - Dress modestly, and watch bags and phones in crowds and after dark.
 
-Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (rain season and safety, 2026), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (official safety and dress advice)
+Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (rain season and safety, 2026), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (official safety and dress advice), [vivreazanzibar.fr](https://vivreazanzibar.fr/voyage/zanzibar-en-mai) (May 2027: Eid al-Adha hours, 2026-12)
 
 *Done. The main food and sights are covered. Left to confirm: festival dates, Emerson Spice rooftop dinner and Firefly.*
 
@@ -234,14 +234,15 @@ Italian restaurant and pizzeria on Benjamin Mkapa Road.
 Evening food stalls on the seafront in Forodhani Gardens, with grilled seafood, Zanzibar pizza and sugarcane juice.
 
 - **Why it made the list:** The town's best-known evening, praised for cheap, lively eating in October 2026. Scores are only middling: go to see it, not as a safe meal.
-- **May and June:** Outdoor stalls, so go on a dry evening.
+- **May and June:** Outdoor stalls: a downpour ends the evening early, so go on a dry one.
 - **Careful:** Gluten: shared frying oil and wheat batter. Reviews report overcharging, one about US$100 for skewers, and pushy sellers. Ask prices first; watch bags.
+- **Hours:** Daily, about 6 to 9 pm
 - **Price:** Cheap; agree the price before ordering
 - **Reviews:** 3.8 from 1934 on Tripadvisor (Forodhani Gardens as a whole)
 - **Gluten:** **Not safe**. A March 2026 gluten-free guide says the market fryers are shared, batter is almost always wheat, and Zanzibar pizza and urojo soup may contain wheat. [Source](https://globallysauced.com/gluten-free-zanzibar/)
-- **Sure of:** Tripadvisor 3.8 (1,934) for the gardens, reviews up to October 2026; A 2026 guide describes the market opening around sunset
+- **Sure of:** Tripadvisor 3.8 (1,934) for the gardens, reviews up to October 2026; A 2026 guide describes the market opening around sunset; A guide checked October 2026 says it runs daily, about 6 to 9 pm
 - **Not sure of:** Food hygiene, though no 2025 or 2026 review seen reports sickness
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g488129-d1936927-Reviews-Forodhani_Gardens-Stone_Town_Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html) (score, praise and complaints, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (what the market is, 2026), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten risks, 2026-03), [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (map code R5QQ+QHJ for the night food market, 2026)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g488129-d1936927-Reviews-Forodhani_Gardens-Stone_Town_Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html) (score, praise and complaints, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (what the market is, 2026), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten risks, 2026-03), [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (map code R5QQ+QHJ for the night food market, 2026), [wildtosea.com](https://wildtosea.com/en/zanzibar/rainy-season/) (hours and rain, 2026-10)
 - **Checked:** 2026-12-30
 
 ### Things to do
@@ -282,12 +283,12 @@ The town's everyday market for fish, produce and spices.
 - **Why it made the list:** A real local market rather than a souvenir strip, with many visitor ratings.
 - **May and June:** Expect wet, muddy going after rain.
 - **Careful:** Crowded: keep valuables out of reach.
-- **Hours:** Not found
+- **Hours:** No fixed hours; liveliest early morning to mid-afternoon
 - **Price:** Free to walk through
 - **Reviews:** 4.2 from 2630 on Google, shown on Wanderlog
 - **Sure of:** Darajani Street; Rated 4.2 on Google (2,630), seen September 2026
-- **Not sure of:** Hours; Whether building work affects any part of it; Map point marks the neighbourhood only and did not come from a source
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/134957) (rating, address, what is sold, 2026-09), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (busy market; crowd safety, 2026)
+- **Not sure of:** Hours; Whether building work affects any part of it; Map point marks the neighbourhood only and did not come from a source; A 2026 guide mentions a heritage review of the bazaar but describes no building works
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/134957) (rating, address, what is sold, 2026-09), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (busy market; crowd safety, 2026), [stone-town.org](https://stone-town.org/darajani-market/) (hours and works status, 2026)
 - **Checked:** 2026-12-30
 
 #### Stone Town walking tour
@@ -342,13 +343,13 @@ Sunset sail on a wooden dhow from Stone Town. The Sultan Tours runs a private tr
 A white sandbank off Stone Town reached by boat.
 
 - **Why it made the list:** Very highly scored: 4.7 on Tripadvisor from 1,464 reviews.
-- **May and June:** Boat trips depend on weather; agree on cancellation terms, especially in May.
+- **May and June:** Above water only at low tide, so time the boat by the tide. May running not confirmed: agree cancellation terms.
 - **Careful:** Use an operator with life jackets. Expect strong sun.
-- **Price:** Not found
+- **Price:** Shared trip about US$45 to 55 a person; private for two about US$70 each (2026)
 - **Reviews:** 4.7 from 1464 on Tripadvisor, shown on Wanderlog
-- **Sure of:** Tripadvisor 4.7 (1,464), Google 4.6 (473)
-- **Not sure of:** Price, operator and tide timing; May boat cancellations; Map point is approximate, not from a source
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (scores, 2026-09), [wanderlog.com](https://wanderlog.com/list/geoCategory/105772) (scores, 2026-11)
+- **Sure of:** Tripadvisor 4.7 (1,464), Google 4.6 (473); The sandbank shows only at low tide
+- **Not sure of:** May boat cancellations; Map point is approximate, not from a source; Operator and tide times for your dates; Whether a separate conservation fee is included
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (scores, 2026-09), [wanderlog.com](https://wanderlog.com/list/geoCategory/105772) (scores, 2026-11), [traveltheworldpages.com](https://traveltheworldpages.com/?p=3547) (tour prices and tide, 2026-03)
 - **Checked:** 2026-12-30
 
 #### Chumbe Island · splurge
@@ -394,11 +395,11 @@ Guided forest and mangrove boardwalk walks to see the Zanzibar red colobus monke
 - **May and June:** Dry season starts in June. In May, check the forecast and avoid walking while it rains.
 - **Careful:** Stay at least 3 m from the monkeys. Bring repellent, long sleeves and water.
 - **Hours:** Daily, 7:30 am to 5 pm, last entry 4:30
-- **Price:** About US$10 a person with guide
+- **Price:** About US$10 to 15 an adult, with ranger guide and boardwalk
 - **Reviews:** 4.2 from 3578 on Google, shown on Wanderlog
-- **Sure of:** About 35 km southeast of Stone Town; Google 4.2 (3,578), Tripadvisor 4.0 (1,032); Crowds build from about 9 am
-- **Not sure of:** Current fee; Map point is approximate and did not come from a source
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/105772) (scores, 2026-11), [altezzatravel.com](https://altezzatravel.com/articles/jozani-forest-zanzibar) (hours, fee, trails, cautions, 2026-05), [safaribookings.com](https://www.safaribookings.com/zanzibar/things-to-do/jozani-forest) (rain advice and timing, 2026-12)
+- **Sure of:** About 35 km southeast of Stone Town; Google 4.2 (3,578), Tripadvisor 4.0 (1,032); Crowds build from about 9 am; A guide checked December 2026 gives US$10 to 15 an adult and 7:30 am to 5 pm
+- **Not sure of:** Map point is approximate and did not come from a source; Exact gate fee and child price; bring cash and ask at the gate
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/105772) (scores, 2026-11), [altezzatravel.com](https://altezzatravel.com/articles/jozani-forest-zanzibar) (hours, fee, trails, cautions, 2026-05), [safaribookings.com](https://www.safaribookings.com/zanzibar/things-to-do/jozani-forest) (rain advice and timing, 2026-12), [pongwe.com](https://pongwe.com/jozani-forest/) (fee range and hours, 2026-12)
 - **Checked:** 2026-12-30
 
 #### Spice farm tour

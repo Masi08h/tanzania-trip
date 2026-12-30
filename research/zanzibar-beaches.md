@@ -34,14 +34,15 @@ Beach restaurant on Aluna Road serving seafood and cocktails with sunset views.
 Beachfront seafood and sushi restaurant mixing African and European cooking.
 
 - **Why it made the list:** Seafood and sushi on the beach: 4.8 on Tripadvisor from 1,740 reviews, though Google is lower at 4.2 from 400.
-- **May and June:** No May closure found, but not confirmed open through the rains.
+- **May and June:** Plan on June. Its hotel shut its restaurants 1 April to 31 May 2026; 2027 dates not posted.
+- **Hours:** Daily, 12 to 3 pm and 6:30 to 10:30 pm
 - **Price:** Not found
 - **Reviews:** 4.8 from 1740 on TripAdvisor
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Sushi sauces often contain wheat. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
-- **Sure of:** Google 4.2 from 400 reviews; Not marked closed on a list read in late 2026
-- **Not sure of:** No recent review dates seen; Prices and hours not found
+- **Sure of:** Google 4.2 from 400 reviews; Not marked closed on a list read in late 2026; The Z Hotel's own site: its restaurants closed 1 April to 31 May 2026; Hotel lists daily lunch and dinner; booking advised
+- **Not sure of:** No recent review dates seen; Prices not found; 2027 closure dates, and whether non-guests can book
 - **Website:** https://www.thezhotel.com/facilities/restaurants#Sexy-Fish
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings, open status, position code, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings, open status, position code, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10), [thezhotel.com](https://www.thezhotel.com/facilities/restaurants) (hours and 2026 closure, 2026)
 - **Checked:** 2026-12-30
 
 #### Passion & Thyme
@@ -437,14 +438,14 @@ Paje restaurant with live music on some Fridays.
 Ocean-view restaurant at Michamvi Pingwe with seafood and bonfire evenings.
 
 - **Why it made the list:** A highly rated Michamvi meal with sea views; the prawns are recommended.
-- **May and June:** Not marked closed; May opening and bonfire nights not confirmed.
+- **May and June:** Boutique Hotel Matlai is shut mid-April to mid-May 2027, per a guide. Expect this closed too.
 - **Price:** Not found
 - **Reviews:** 4.8 from 188 on Google
 - **Gluten:** Nothing found
 - **Sure of:** Tripadvisor 5.0 from 16 reviews; Offers vegan options
-- **Not sure of:** Prices and hours not found; No review dates seen
+- **Not sure of:** Prices and hours not found; No review dates seen; Whether the restaurant closes with the hotel
 - **Website:** https://www.hotelmatlai.com/bar-restaurant
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, position code, description, 2026-10)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, position code, description, 2026-10), [wildtosea.com](https://wildtosea.com/en/zanzibar/rainy-season/) (hotel closure for 2027, 2026-10)
 - **Checked:** 2026-12-30
 
 #### Blue Pontile Dongwe
@@ -473,8 +474,8 @@ Wide south-east beach with a shallow lagoon, the island's kitesurfing spot.
 - **Price:** Free
 - **Reviews:** 4.5 from 1200 on TripAdvisor
 - **Sure of:** Google 4.5 from 864 ratings; Seaweed is farmed here and gathered at low tide
-- **Not sure of:** Pin is for Paje village
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tide, wind and seaweed, 2026)
+- **Not sure of:** Pin is for Paje village; A tour seller says east-coast seaweed shows more in May than on the north coast
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tide, wind and seaweed, 2026), [bluegreenzanzibartours.com](https://bluegreenzanzibartours.com/zanzibar-may-travel-guide/) (May seaweed (a tour seller), 2026-08)
 - **Checked:** 2026-12-30
 
 #### Michamvi Sunset Beach
@@ -633,24 +634,24 @@ Long, wide and quieter village beach with seaweed farms.
 - **Price:** Free
 - **Reviews:** 4.6 from 696 on TripAdvisor
 - **Sure of:** Google 4.5 from 634 ratings; Good for swimming at high tide
-- **Not sure of:** No May conditions report
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [safaribookings.com](https://www.safaribookings.com/zanzibar/beaches) (tide and what it suits, 2026)
+- **Not sure of:** No May conditions report; A tour seller says east-coast seaweed shows more in May than on the north coast
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [safaribookings.com](https://www.safaribookings.com/zanzibar/beaches) (tide and what it suits, 2026), [bluegreenzanzibartours.com](https://bluegreenzanzibartours.com/zanzibar-may-travel-guide/) (May seaweed (a tour seller), 2026-08)
 - **Checked:** 2026-12-30
 
 #### Kuza Cave
 
 Coral cave with a freshwater pool to swim in, plus drumming and music sessions.
 
-- **Why it made the list:** A swim that does not depend on the tide, with some music, rated 4.3 from nearly 1,300 Google ratings.
+- **Why it made the list:** A swim that does not depend on the tide, with drumming some evenings, rated 4.3 from nearly 1,300 Google ratings.
 - **May and June:** Listed as open daily. Rocks can be slippery, more so when wet.
 - **Careful:** Fresh water in Tanzania can carry schistosomiasis. Rocks are slippery. Some visitors find the fee high for a small cave.
-- **Hours:** Daily, 8:30 am to 6:30 pm
-- **Price:** About US$10 an adult
+- **Hours:** Daily, 7:30 am to 8:30 pm, per its own site
+- **Price:** US$5 to 15 a person on its own site
 - **Reviews:** 4.3 from 1286 on Google
-- **Sure of:** Tripadvisor 4.3 from 235 reviews; Not marked closed
-- **Not sure of:** Days and times of music sessions not found
+- **Sure of:** Tripadvisor 4.3 from 235 reviews; Not marked closed; Own site: pool up to 3 m deep, non-swimmers stay out, children supervised; Own site: drum circle Wednesdays 7 pm; party with live acts Sundays 7 to 11 pm
+- **Not sure of:** A listing gives shorter hours, 8:30 am to 6:30 pm; Hours, price and music nights rest on its own site
 - **Website:** https://www.kuzacave.com/
-- **Sources:** [wanderlog.com](https://wanderlog.com/place/details/238662/kuza-cave) (ratings, hours, price, position, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/1491671/) (ratings and music sessions, 2026)
+- **Sources:** [wanderlog.com](https://wanderlog.com/place/details/238662/kuza-cave) (ratings, hours, price, position, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/1491671/) (ratings and music sessions, 2026), [kuzacave.com](https://www.kuzacave.com/) (price, hours, swimming, music)
 - **Checked:** 2026-12-30
 
 ## Kizimkazi and Menai Bay

@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:38 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:40 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -23,7 +23,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
     - **Map positions** (finished)
     - **Fact checking** (finished)
     - **Mainland facts** (finished)
-    - **Zanzibar facts** (working)
+    - **Zanzibar facts** (finished)
   - **Photos** (waiting)
     - **Photo finder** (working)
     - **Website finder** (finished)
@@ -47,6 +47,8 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Flagged May closures; updated Kuza Cave. Two places to eat are likely shut in part of May
+- Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Checked May hours, fees and Eid in Stone Town. Families need May facts before picking days
 - Wed 30 Dec, 5:38 PM · **Places** · Lists closed; last job is area introductions. Nine areas still need a short welcome and tips
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Finished checking mainland facts. Web call limit reached; 2027 fees are still not published in what I found
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Added a hot springs entry price. Price was missing; one undated guide
@@ -85,8 +87,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:35 PM · **Places** · Wrote orders to bring back seven near misses. Sights visitors come for now pass the new, fairer bar
 - Wed 30 Dec, 5:35 PM · **Places** · Checked the village walk entry and tidied its notes. The trip report gives no year for the visit
 - Wed 30 Dec, 5:34 PM · **Website finder** · Added restaurant websites. Shown on the listing pages in sources
-- Wed 30 Dec, 5:34 PM · **Fact checking** · Added park fees and checked balloon seasons. Fees were missing, and the balloon operator says where it flies in May
-- Wed 30 Dec, 5:34 PM · **Fact checking** · Corrected The Rock reviews and added sea trip fees. The Rock has thousands of reviews, and Mnemba charges an area fee
 
 Everything since the start is in the [full activity log](activity.md).
 

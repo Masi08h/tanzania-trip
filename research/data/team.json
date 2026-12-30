@@ -89,7 +89,7 @@
  "facts-zanzibar": {
   "title": "Zanzibar facts",
   "boss": "checks-manager",
-  "state": "working"
+  "state": "finished"
  },
  "area-guides": {
   "title": "Area introductions",
