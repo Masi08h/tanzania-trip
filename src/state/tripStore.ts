@@ -1,4 +1,4 @@
-import { emptyTrip, isSampleItem, sampleTrip } from '../data/sampleTrip';
+import { isSampleItem, sampleTrip } from '../data/sampleTrip';
 import type { Collection, ItemOf, Trip } from '../data/types';
 import type { TripStorage } from './tripStorage';
 
@@ -7,9 +7,7 @@ export type Undo = () => void;
 
 /** Holds the trip, saves every change and tells the pages about it. */
 export function createTripStore(storage: TripStorage) {
-  // Spreading over the empty trip fills in lists that an older saved trip didn't have.
-  const saved = storage.load();
-  let trip: Trip = saved ? { ...emptyTrip, ...saved } : sampleTrip;
+  let trip: Trip = storage.load() ?? sampleTrip;
   const listeners = new Set<() => void>();
 
   function set(next: Trip) {

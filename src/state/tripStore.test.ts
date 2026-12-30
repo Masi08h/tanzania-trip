@@ -22,23 +22,18 @@ test('undo reverses adding, editing and deleting', () => {
   const before = store.get();
   store.put('ideas', balloon)();
   expect(store.get()).toEqual(before);
-  store.put('packing', { id: 'p2', name: 'Hat', packed: true })();
+  store.put('stops', { ...before.stops[1], note: 'Balloon ride' })();
   expect(store.get()).toEqual(before);
-  store.remove('packing', 'p2')();
+  store.remove('stops', 's2')();
   expect(store.get()).toEqual(before);
 });
 
 test('undo leaves later changes alone', () => {
   const { store } = setup();
-  const undo = store.remove('packing', 'p1');
-  store.put('packing', { id: 'p9', name: 'Hat', packed: false });
+  const undo = store.remove('stops', 's1');
+  store.put('stops', { id: 's9', name: 'Moshi', arrive: '', leave: '', note: '' });
   undo();
-  expect(store.get().packing.map((item) => item.id)).toEqual(['p1', 'p2', 'p3', 'p4', 'p9']);
-});
-
-test('a trip saved by an older version still opens', () => {
-  const { store } = setup({ stops: [] });
-  expect(store.get().packing).toEqual([]);
+  expect(store.get().stops.map((stop) => stop.id)).toEqual(['s1', 's2', 's3', 's9']);
 });
 
 test('removing the sample keeps a sample stop that has ideas', () => {

@@ -1,4 +1,4 @@
-import { useId, useState, type FormEvent, type ReactNode } from 'react';
+import { Fragment, useId, useState, type FormEvent, type ReactNode } from 'react';
 import { Dialog } from './Dialog';
 
 export interface Field<Name extends string> {
@@ -7,6 +7,8 @@ export interface Field<Name extends string> {
   type?: 'text' | 'date' | 'time';
   /** Gives a list to pick from instead of a box to type in. */
   options?: { value: string; label: string }[];
+  /** Quick picks shown under a text box. */
+  suggestions?: string[];
   /** Message shown when a required field is left empty. */
   required?: string;
 }
@@ -54,25 +56,32 @@ export function FormDialog<Name extends string>({ title, fields, initial, saveLa
       <form className="form" onSubmit={submit} noValidate>
         {children}
         <div className="fields">
-          {fields.map(({ name, label, type = 'text', options }) => (
-            <label key={name} className={type === 'text' ? undefined : 'half'}>
-              {label}
-              {options ? (
-                <select className="field" name={name} value={values[name]} onChange={(event) => change(name, event.target.value)}>
-                  {options.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
-                </select>
-              ) : (
-                <input
-                  className="field"
-                  name={name}
-                  type={type}
-                  autoComplete="off"
-                  aria-describedby={error ? errorId : undefined}
-                  value={values[name]}
-                  onChange={(event) => change(name, event.target.value)}
-                />
+          {fields.map(({ name, label, type = 'text', options, suggestions }) => (
+            <Fragment key={name}>
+              <label className={type === 'text' ? undefined : 'half'}>
+                {label}
+                {options ? (
+                  <select className="field" name={name} value={values[name]} onChange={(event) => change(name, event.target.value)}>
+                    {options.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
+                  </select>
+                ) : (
+                  <input
+                    className="field"
+                    name={name}
+                    type={type}
+                    autoComplete="off"
+                    aria-describedby={error ? errorId : undefined}
+                    value={values[name]}
+                    onChange={(event) => change(name, event.target.value)}
+                  />
+                )}
+              </label>
+              {suggestions && suggestions.length > 0 && (
+                <div className="suggestions" role="group" aria-label="Our ideas">
+                  {suggestions.map((text) => <button key={text} type="button" className={`btn ${values[name] === text ? 'on' : ''}`} onClick={() => change(name, text)}>{text}</button>)}
+                </div>
               )}
-            </label>
+            </Fragment>
           ))}
         </div>
         {error && <p id={errorId} role="alert" className="error">{error}</p>}

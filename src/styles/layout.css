@@ -1,6 +1,6 @@
-body, h1, h2, h3, p, ol, dl, dd { margin: 0; padding: 0; }
+body, h1, h2, h3, p, ol, ul { margin: 0; padding: 0; }
 body { background: #f4f4f5; }
-ol { list-style: none; }
+ol, ul { list-style: none; }
 
 /* Layers, back to front: clear photo, shading behind the title, sheet of glass, page. */
 .app {
@@ -70,5 +70,6 @@ ol { list-style: none; }
   .panels.split { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
   .panels.grid { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); align-items: stretch; }
   .panels > .full { grid-column: 1 / -1; }
-  .card:not(.ticket) { padding: 24px; }
+  .card:not(.map-card) { padding: 24px; }
+  .map { height: clamp(320px, calc(100vh - var(--hero) - 90px), 760px); }
 }

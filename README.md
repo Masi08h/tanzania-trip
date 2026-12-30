@@ -1,6 +1,6 @@
 # Tanzania Trip
 
-Our family's trip planner: route and ideas, the plan for each day, bookings and a packing list. Works offline once opened.
+Our family's trip planner: the route with ideas to vote on, the plan for each day, and a map of where everyone is. Works offline once opened.
 
 ## Run it
 
@@ -29,11 +29,10 @@ Pushing to `main` tests the app and publishes it to GitHub Pages. Turn that on o
 
 - **Add a page:** make a folder in `src/features`, then add it to `src/app/tabs.ts`.
 - **Add a photo:** follow the note in `src/data/photos.ts`. Stops pick up a photo by name.
-- **Add a kind of booking:** add it to `BookingKind` in `src/data/types.ts`, then to `bookingKinds.ts`.
+- **Put a new place on the map:** add its position to `src/data/places.ts`.
 - **Share the trip between phones:** write another `TripStorage` (`src/state/tripStorage.ts`) that uses a shared database. It will also need a way to receive other people's changes.
 
 ## Not done yet
 
 - Changes are saved on one device only, and people pick their own name. Next: sign-in by email code and live sharing.
-- Location sharing.
-- Photos for Arusha and Packing.
+- A photo for Arusha.

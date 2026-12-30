@@ -1,3 +1,4 @@
+import { emptyTrip } from '../data/sampleTrip';
 import type { Trip } from '../data/types';
 
 /**
@@ -10,12 +11,16 @@ export interface TripStorage {
   save(trip: Trip): void;
 }
 
-/** Trips saved before ideas belonged to a stop only had a line of text. Put those under the first stop. */
-function upgrade(trip: Trip | null): Trip | null {
-  if (!trip?.ideas) return trip;
+/** Brings a trip saved by an older version up to date. */
+function upgrade(saved: Partial<Trip> | null): Trip | null {
+  if (!saved) return null;
+  // Drops lists the app no longer has, and adds the ones it didn't have yet.
+  const lists = Object.keys(emptyTrip).map((key) => [key, saved[key as keyof Trip] ?? []]);
+  const trip = Object.fromEntries(lists) as Trip;
+  // Ideas used to be a line of text without a stop. Put those under the first stop.
   const ideas = trip.ideas.map((idea) =>
     'text' in idea
-      ? { id: idea.id, stopId: trip.stops?.[0]?.id ?? '', kind: 'todo' as const, name: String(idea.text), note: '', price: '', link: '', addedBy: '' }
+      ? { id: idea.id, stopId: trip.stops[0]?.id ?? '', kind: 'todo' as const, name: String(idea.text), note: '', price: '', link: '', addedBy: '' }
       : idea,
   );
   return { ...trip, ideas };

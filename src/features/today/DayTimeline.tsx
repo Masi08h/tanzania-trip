@@ -21,7 +21,7 @@ export function DayTimeline({ events, nowTime, onOpen }: DayTimelineProps) {
         return (
           <li key={event.id} className={`event ${isNext ? 'next' : isPast ? 'past' : ''}`}>
             <div className="row">
-              <span className={isNext ? 'big' : 'time'}>{event.label ?? (event.time || 'Any time')}</span>
+              <span className={isNext ? `big ${event.kind}` : 'time'}>{event.label ?? (event.time || 'Any time')}</span>
               {isNext && <span className="pill">Next</span>}
               {!isNext && <EventTitle event={event} />}
               <EventAction event={event} onOpen={() => onOpen(event)} />
@@ -46,7 +46,6 @@ function EventTitle({ event }: { event: DayEvent }) {
 }
 
 function EventAction({ event, onOpen }: { event: DayEvent; onOpen: () => void }) {
-  if (event.kind === 'booking') return <span className="sub event-edit">Booked</span>;
   if (event.kind === 'plan') return <button className="btn quiet event-edit" aria-label={`Edit ${event.title}`} onClick={onOpen}>Edit</button>;
   const label = event.label!.toLowerCase();
   return event.meal ? (

@@ -19,7 +19,6 @@
   --r-sheet: 26px;
   --r-panel: 20px;
   --r-control: 12px;
-  --r-tick: 7px;
 
   --hero: clamp(120px, 21vh, 220px);           /* height of the clear photo strip */
   --photo: 90vh;                               /* height of the photo, before it flips */
@@ -32,7 +31,7 @@
 /* Squircle corners where the browser can draw them. Others keep the round corners above.
    A squircle fills more of its corner, so it needs a larger radius to look as soft. */
 @supports (corner-shape: squircle) {
-  .app { --r-sheet: 40px; --r-panel: 32px; --r-control: 18px; --r-tick: 11px; }
+  .app { --r-sheet: 40px; --r-panel: 32px; --r-control: 18px; }
   .app *, .sheet::after { corner-shape: squircle; }
-  .app .pill, .event::before { corner-shape: round; }
+  .app .pill, .app .pin, .app .stop-dot, .event::before { corner-shape: round; }
 }

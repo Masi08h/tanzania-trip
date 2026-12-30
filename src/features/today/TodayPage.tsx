@@ -4,19 +4,20 @@ import { Icon } from '../../components/Icon';
 import { Screen } from '../../components/Screen';
 import { photoForPlace, photos } from '../../data/photos';
 import type { MealSlot } from '../../data/types';
-import { addDays, count, daysBetween, longDate } from '../../lib/dates';
-import { eventsOn, stayOn, stopOn, tripDates } from '../../lib/itinerary';
+import { addDays, count, daysBetween, localNow, longDate } from '../../lib/dates';
+import { eventsOn, stopOn, tripDates } from '../../lib/itinerary';
+import { useNow } from '../../lib/useNow';
 import { useTrip } from '../../state/TripContext';
 import { useEditor } from '../../state/useEditor';
 import { DayPlanForm } from './DayPlanForm';
 import { DayTimeline } from './DayTimeline';
+import { IdeasForDay } from './IdeasForDay';
 import { MealDialog } from './MealDialog';
-import { useNow } from './useNow';
 
 /** Shows today during the trip, and the first day before it. The arrows move through the days. */
 export function TodayPage() {
   const trip = useTrip();
-  const now = useNow();
+  const now = localNow(new Date(useNow()));
   const plans = useEditor('dayPlans', 'Plan');
   const [mealSlot, setMealSlot] = useState<MealSlot | null>(null);
   const [picked, setPicked] = useState<string | null>(null);
@@ -26,7 +27,6 @@ export function TodayPage() {
   const day = picked ?? (onTrip || !dates ? now.date : dates.start);
   const isToday = day === now.date;
   const stop = stopOn(trip, day);
-  const stay = stayOn(trip, day);
   const daysToGo = dates ? daysBetween(now.date, dates.start) : 0;
 
   return (
@@ -51,13 +51,7 @@ export function TodayPage() {
             }}
           />
         </Card>
-        <Card>
-          <div>
-            <div className="sub">{isToday ? 'Staying tonight' : 'Staying that night'}</div>
-            <div className="name">{stay?.title ?? 'No stay booked'}</div>
-            {stay && <div className="sub">{stay.place}</div>}
-          </div>
-        </Card>
+        {stop && <IdeasForDay stop={stop} onAdd={(idea) => plans.add({ title: idea.name, ideaId: idea.id, date: day })} />}
       </Screen>
       {mealSlot && <MealDialog date={day} slot={mealSlot} onClose={() => setMealSlot(null)} />}
       {plans.isOpen && <DayPlanForm editor={plans} day={day} />}

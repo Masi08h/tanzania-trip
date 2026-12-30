@@ -18,18 +18,9 @@
 .btn.vote { flex: none; gap: 4px; min-width: 60px; padding: 0 10px; font-variant-numeric: tabular-nums; }
 .btn.wide { justify-content: space-between; width: 100%; text-align: left; overflow-wrap: anywhere; }
 
-.check-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 12px 24px; }
-.check-row { display: flex; gap: 4px; }
-.btn.check { flex: 1; min-width: 0; justify-content: flex-start; gap: 12px; text-align: left; overflow-wrap: anywhere; }
-.tick {
-  flex: none; display: grid; place-items: center; box-sizing: border-box; width: 24px; height: 24px;
-  border: 2px solid var(--muted); border-radius: var(--r-tick); color: transparent; transition: background var(--medium), border-color var(--medium);
-}
-[aria-checked='true'] > .tick { border-color: var(--accent); background: var(--accent); color: #fff; }
-
-
 .field {
   box-sizing: border-box; width: 100%; min-width: 0; height: 3rem; padding: 0 14px;
   border: 1px solid var(--btn-line); border-radius: var(--r-control); background: var(--btn); color: var(--text); font: 400 1rem var(--mono);
 }
 .choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr)); gap: 8px; }
+.suggestions { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 8px; }

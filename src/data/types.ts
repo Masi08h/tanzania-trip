@@ -48,25 +48,7 @@ export interface Meal {
   chosenBy: string;
 }
 
-export type BookingKind = 'flight' | 'stay' | 'tour';
-
-export interface Booking {
-  id: string;
-  kind: BookingKind;
-  /** Name of the stay or tour. Flights use `from` and `to` instead. */
-  title: string;
-  place: string;
-  from: string;
-  to: string;
-  /** Flight or tour date, or check-in date for a stay. */
-  date: string;
-  /** Check-out date. Stays only. */
-  endDate: string;
-  time: string;
-  confirmation: string;
-}
-
-/** Something planned for a day that isn't a booking, such as a swim. */
+/** Something planned for a day that isn't a meal. */
 export interface DayPlan {
   id: string;
   date: string;
@@ -76,10 +58,25 @@ export interface DayPlan {
   ideaId?: string;
 }
 
-export interface PackingItem {
+/** Where someone is. The id is the person's id, so each person has one at most. */
+export interface Share {
   id: string;
-  name: string;
-  packed: boolean;
+  lat: number;
+  lng: number;
+  /** True when it follows the phone, false when they picked a spot on the map. */
+  live: boolean;
+  /** Milliseconds, as from Date.now(). */
+  updatedAt: number;
+  expiresAt: number;
+}
+
+/** Where someone is going today. The id is the person's id. */
+export interface Outing {
+  id: string;
+  place: string;
+  backBy: string;
+  /** Only shown on this date. */
+  date: string;
 }
 
 export interface Trip {
@@ -88,9 +85,9 @@ export interface Trip {
   ideas: Idea[];
   votes: Vote[];
   meals: Meal[];
-  bookings: Booking[];
   dayPlans: DayPlan[];
-  packing: PackingItem[];
+  shares: Share[];
+  outings: Outing[];
 }
 
 export type Collection = keyof Trip;

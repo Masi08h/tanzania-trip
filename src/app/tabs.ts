@@ -1,7 +1,6 @@
 import type { ComponentType } from 'react';
 import type { IconName } from '../components/Icon';
-import { BookingsPage } from '../features/bookings/BookingsPage';
-import { PackingPage } from '../features/packing/PackingPage';
+import { MapPage } from '../features/map/MapPage';
 import { PlanPage } from '../features/plan/PlanPage';
 import { TodayPage } from '../features/today/TodayPage';
 
@@ -18,6 +17,5 @@ export interface Tab {
 export const tabs: Tab[] = [
   { id: 'plan', label: 'Plan', icon: 'plan', accent: '#0b6e70', Page: PlanPage },
   { id: 'today', label: 'Today', icon: 'today', accent: '#a8430a', Page: TodayPage },
-  { id: 'bookings', label: 'Bookings', icon: 'bookings', accent: '#1e4e9c', Page: BookingsPage },
-  { id: 'packing', label: 'Packing', icon: 'packing', accent: '#2b6a3d', Page: PackingPage },
+  { id: 'map', label: 'Map', icon: 'map', accent: '#1e4e9c', Page: MapPage },
 ];

@@ -2,7 +2,7 @@ import { expect, test } from 'vitest';
 import { emptyTrip, sampleTrip } from '../data/sampleTrip';
 import type { Meal } from '../data/types';
 import { addDays, dateRange, daysBetween, longDate } from './dates';
-import { eventsOn, stayOn, stopOn, tripDates } from './itinerary';
+import { eventsOn, stopOn, tripDates } from './itinerary';
 
 test('dates read naturally', () => {
   expect(dateRange('2027-05-28', '2027-05-30')).toBe('28 to 30 May');
@@ -27,14 +27,14 @@ test('a travel day belongs to the place we arrive in', () => {
   expect(stopOn(sampleTrip, '2027-07-01')).toBeUndefined();
 });
 
-test('a stay covers its nights but not the check-out day', () => {
-  expect(stayOn(sampleTrip, '2027-06-08')?.title).toBe('Sample beach lodge');
-  expect(stayOn(sampleTrip, '2027-06-09')).toBeUndefined();
-});
-
-test('a day mixes bookings, plans and meals in time order', () => {
-  expect(eventsOn(sampleTrip, '2027-06-04').map((event) => event.title)).toEqual([
-    'Morning swim', 'Not chosen yet', 'Sunset dhow sail', 'Not chosen yet',
+test('a day mixes plans and meals in time order', () => {
+  const dayPlans = [
+    { id: 'd1', date: '2027-06-04', time: '16:30', title: 'Dhow sail' },
+    { id: 'd2', date: '2027-06-04', time: '', title: 'Buy postcards' },
+    { id: 'd3', date: '2027-06-04', time: '09:00', title: 'Swim' },
+  ];
+  expect(eventsOn({ ...sampleTrip, dayPlans }, '2027-06-04').map((event) => event.label ?? event.title)).toEqual([
+    'Swim', 'Lunch', 'Dhow sail', 'Dinner', 'Buy postcards',
   ]);
 });
 

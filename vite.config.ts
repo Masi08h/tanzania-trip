@@ -9,7 +9,17 @@ export default defineConfig({
     // Saves the whole app on the phone, so it opens without signal on safari.
     VitePWA({
       registerType: 'autoUpdate',
-      workbox: { globPatterns: ['**/*.{html,js,css,webp,png,svg,woff2}'] },
+      workbox: {
+        globPatterns: ['**/*.{html,js,css,webp,png,svg,woff2}'],
+        // Map pieces someone has looked at stay on the phone for a month.
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.hostname === 'tile.openstreetmap.org',
+            handler: 'CacheFirst',
+            options: { cacheName: 'map', expiration: { maxEntries: 600, maxAgeSeconds: 30 * 24 * 60 * 60 } },
+          },
+        ],
+      },
       manifest: {
         name: 'Tanzania Trip',
         short_name: 'Tanzania',

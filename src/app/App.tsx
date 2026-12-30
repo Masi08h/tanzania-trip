@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react';
 import { BackdropProvider } from '../components/Backdrop';
 import { Icon } from '../components/Icon';
+import { SharingProvider } from '../features/map/SharingProvider';
 import { MeProvider } from '../features/people/MeProvider';
 import { ToastProvider } from '../state/ToastContext';
 import { tabs } from './tabs';
@@ -14,14 +15,16 @@ export function App() {
       <BackdropProvider>
         <ToastProvider>
           <MeProvider>
-            <tab.Page key={tab.id} />
-            <nav className="glass nav" aria-label="Main">
-              {tabs.map(({ id, label, icon }) => (
-                <a key={id} className="btn quiet" href={`#${id}`} aria-current={id === tab.id ? 'page' : undefined}>
-                  <Icon name={icon} />{label}
-                </a>
-              ))}
-            </nav>
+            <SharingProvider>
+              <tab.Page key={tab.id} />
+              <nav className="glass nav" aria-label="Main">
+                {tabs.map(({ id, label, icon }) => (
+                  <a key={id} className="btn quiet" href={`#${id}`} aria-current={id === tab.id ? 'page' : undefined}>
+                    <Icon name={icon} />{label}
+                  </a>
+                ))}
+              </nav>
+            </SharingProvider>
           </MeProvider>
         </ToastProvider>
       </BackdropProvider>
