@@ -32,7 +32,7 @@
 /* Home: the next plan, then what comes after it */
 .elsewhere { padding: 0 4px; font-weight: 600; }
 .next-plan { position: relative; overflow: hidden; animation: rise var(--slow) var(--settle) both; }
-.next-plan > img { display: block; width: 100%; height: clamp(110px, 18vh, 200px); object-fit: cover; }
+.next-plan, .day-guide { --picture: clamp(110px, 18vh, 200px); }
 .when { font-weight: 600; color: var(--on-picked); }
 .next-text { display: flex; flex-direction: column; gap: 6px; padding: 16px 20px 20px; }
 .next-text .btn { position: relative; margin-top: 8px; }
@@ -44,7 +44,6 @@
 
 /* The guide's idea for a day: tap a line for other ideas, or swap it */
 .day-guide { overflow: hidden; animation: rise var(--slow) var(--settle) both; }
-.day-guide > img { display: block; width: 100%; height: clamp(110px, 18vh, 200px); object-fit: cover; }
 .guide-rows li { display: flex; align-items: center; gap: 8px; border-top: 1px solid var(--line); }
 .guide-rows .entry { flex: 1; min-width: 0; padding: 10px 0; }
 .guide-rows .entry-title { font-weight: 600; }
@@ -57,12 +56,22 @@
 .suggested { display: flex; flex-direction: column; gap: 20px; }
 .suggested h3 { margin-bottom: 4px; }
 
-/* A place to consider: tap it for everything we know */
-.places li { display: flex; align-items: center; gap: 8px; min-height: 60px; }
+/* A place to consider: what it is, and its picture beside it. Tapping anywhere on it shows everything we know. */
+.places li { position: relative; display: flex; align-items: center; gap: 12px; padding: 12px 0; }
 .places li + li { border-top: 1px solid var(--line); }
-.place { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 10px 0; border: 0; border-radius: var(--r-control); background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
-.place svg { flex: none; }
-.place-text { flex: 1; min-width: 0; display: flex; flex-direction: column; overflow-wrap: anywhere; }
+.place { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; min-height: 48px; padding: 0; border: 0; border-radius: var(--r-control); background: none; color: inherit; font: inherit; text-align: left; overflow-wrap: anywhere; cursor: pointer; }
+.place::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+.place-side { flex: none; align-self: flex-start; display: flex; flex-direction: column; gap: 8px; width: 96px; }
+.place-side .btn { z-index: 1; position: relative; }
+.place-thumb { display: grid; place-items: center; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--r-control); background: color-mix(in srgb, var(--accent) 12%, #fff); color: var(--accent); }
+.place-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* The start of a longer text. The details have all of it. */
+.note { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+
+/* What we know about a place */
+.facts { display: flex; flex-direction: column; gap: 10px; margin: 0; }
+.facts dt { font-weight: 600; }
+.facts dd { margin: 0; }
 .link { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; color: var(--on-picked); font-weight: 600; font-size: .875rem; text-decoration: none; }
 
 /* A slot as one line, with its state on the right */
@@ -85,7 +94,10 @@
 .with-button { display: flex; gap: 8px; }
 .with-button .btn { flex: none; }
 
-.picture { display: block; width: 100%; height: clamp(120px, 24vh, 220px); object-fit: cover; }
+/* The wide picture on top of a card */
+.picture { margin: 0; }
+.picture img { display: block; width: 100%; height: var(--picture, clamp(120px, 24vh, 220px)); object-fit: cover; }
+.picture figcaption { padding: 6px 20px 0; color: var(--muted); font-size: .8125rem; }
 
 /* A destination */
 .stop { display: flex; align-items: flex-start; gap: 14px; }
@@ -110,11 +122,13 @@
 .btn.answer.on svg { fill: color-mix(in srgb, var(--accent) 45%, #fff); }
 
 /* Gluten checks: a sign and words, never colour alone */
-.gluten { display: inline-flex; align-items: flex-start; gap: 6px; font-size: .875rem; }
-.gluten svg { flex: none; margin-top: 1px; }
+.gluten, .careful { display: inline-flex; align-items: flex-start; gap: 6px; font-size: .875rem; }
+.gluten svg, .careful svg { flex: none; margin-top: 1px; }
 .gluten.kitchen { color: #1d5a2e; font-weight: 600; }
 .gluten.unsafe { color: #a01212; font-weight: 600; }
-.gluten:is(.food, .none) { color: #7c3000; font-weight: 600; }
+.gluten:is(.food, .none), span.careful { color: #7c3000; font-weight: 600; }
+p.careful { font-size: inherit; }
+p.careful svg { margin-top: 2px; color: #7c3000; }
 .btn.on .gluten { color: inherit; }
 
 .ask-first { display: flex; flex-direction: column; gap: 6px; padding-top: 12px; border-top: 1px solid var(--line); }

@@ -1,39 +1,41 @@
 import { Dialog } from '../../components/Dialog';
-import { Icon } from '../../components/Icon';
 import type { Stop } from '../../data/types';
-import { directionsLink, mapsLink } from '../../lib/googleMaps';
+import { checkOf } from '../../lib/gluten';
 import { bestTimes, type Place } from '../../lib/guide';
-import { webLink } from '../../lib/ideas';
+import { howFar, researchOn } from '../../lib/suggestions';
 import { GlutenLabel } from '../gluten/GlutenLabel';
+import { PlaceCaution, PlaceFacts } from './PlaceFacts';
+import { PlaceLinks } from './PlaceLinks';
+import { PlacePicture } from './PlacePicture';
 
 interface PlaceDetailsProps {
   place: Place;
   stop?: Stop;
   suggestLabel: string;
-  onSuggest: () => void;
+  /** Missing when it's too far from our stops to do on any of our days. */
+  onSuggest?: () => void;
   onClose: () => void;
 }
 
 /** Everything we know about a place before anyone has suggested it. */
 export function PlaceDetails({ place, stop, suggestLabel, onSuggest, onClose }: PlaceDetailsProps) {
   const best = bestTimes(place);
-  const link = webLink(place.link);
+  const gluten = checkOf(place);
+  const facts = [place.price, best && `Best in the ${best.join(' or ')}`, howFar(stop, place)].filter(Boolean).join(' · ');
   return (
-    <Dialog title={place.name} onClose={onClose}>
+    <Dialog title={place.name} picture={researchOn(place)?.photo && <PlacePicture place={place} />} onClose={onClose}>
       {place.note && <p>{place.note}</p>}
-      {(place.price || best) && <p className="sub">{[place.price, best && `Best in the ${best.join(' or ')}.`].filter(Boolean).join(' ')}</p>}
+      {facts && <p className="sub">{facts}</p>}
       {place.kind === 'food' && (
         <div>
           <GlutenLabel place={place} />
-          {place.gluten?.note && <p>{place.gluten.note}</p>}
+          {gluten?.note && <p>{gluten.note}</p>}
         </div>
       )}
-      <button className="btn primary" onClick={onSuggest}>{suggestLabel}</button>
-      <ul className="menu">
-        <li><a className="menu-row" href={mapsLink(place, stop)} target="_blank" rel="noreferrer">Hours, photos and reviews<Icon name="out" /></a></li>
-        <li><a className="menu-row" href={directionsLink(place, stop)} target="_blank" rel="noreferrer">Directions in Google Maps<Icon name="out" /></a></li>
-        {link && <li><a className="menu-row" href={link} target="_blank" rel="noreferrer">More info<Icon name="out" /></a></li>}
-      </ul>
+      <PlaceCaution place={place} />
+      {onSuggest && <button className="btn primary" onClick={onSuggest}>{suggestLabel}</button>}
+      <PlaceFacts place={place} />
+      <PlaceLinks place={place} stop={stop} />
       <button className="btn quiet" onClick={onClose}>Back</button>
     </Dialog>
   );

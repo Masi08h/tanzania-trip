@@ -11,6 +11,7 @@ import { IdeaSheet } from '../ideas/IdeaSheet';
 import { useHere } from '../where/HereProvider';
 import { AboutPlace } from './AboutPlace';
 import { PlaceDetails } from './PlaceDetails';
+import { PlaceList } from './PlaceList';
 import { PlaceRow } from './PlaceRow';
 
 const sections: { kind: SlotKind; title: string; empty: string }[] = [
@@ -28,9 +29,9 @@ export function IdeasPage() {
   const close = () => { setOpen(undefined); setIsSuggesting(false); };
 
   const renderList = (places: Place[]) => (
-    <ul className="places">
-      {places.map((place) => <PlaceRow key={isSaved(place) ? place.id : place.name} place={place} status={isSaved(place) ? where.get(place.id) : undefined} onOpen={() => setOpen(place)} />)}
-    </ul>
+    <PlaceList places={places}>
+      {(place, key) => <PlaceRow key={key} place={place} stop={stop} status={isSaved(place) ? where.get(place.id) : undefined} onOpen={() => setOpen(place)} />}
+    </PlaceList>
   );
 
   return (

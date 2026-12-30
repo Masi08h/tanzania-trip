@@ -80,7 +80,7 @@ test('it says how far a place is only when that matters', () => {
   const stoneTown = stop('Stone Town');
   expect(howFar(stoneTown, place('Darajani Market'))).toBe('');
   expect(howFar(stoneTown, place('Paje Beach'))).toBe('Paje and Michamvi, about 40 km away');
-  expect(howFar(stop('Serengeti'), place('Western Corridor game drive'))).toBe('about 70 km away');
+  expect(howFar(stop('Serengeti'), place('Western Corridor game drive'))).toBe('About 70 km away');
 });
 
 test('what to know about a place comes from its name, or else from what is closest', () => {

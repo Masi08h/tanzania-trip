@@ -1,6 +1,6 @@
 import { Dialog } from '../../components/Dialog';
 import { clock, localNow, onDay } from '../../lib/dates';
-import { checkedPlace } from '../../lib/gluten';
+import { checkedPlace, checkOf } from '../../lib/gluten';
 import { choiceOf, choose, voteSummary } from '../../lib/ideas';
 import { keepAnswers, needsMe, optionsOf, pickTime, timesOf, turnout, type Entry } from '../../lib/slots';
 import { useTrip, useTripStore } from '../../state/TripContext';
@@ -64,7 +64,7 @@ export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onChange, onRival, o
                   <Faces people={[...idea.lovers, ...idea.happy]} label={voteSummary(idea)} />
                 </div>
                 {idea.kind === 'food' && <GlutenLabel place={checkedPlace(trip, idea)} />}
-                {idea.gluten?.note && <p className="sub">{idea.gluten.note}</p>}
+                {checkOf(idea)?.note && <p className="sub">{checkOf(idea)!.note}</p>}
                 <Answers mine={choiceOf(trip, idea.id, me?.id)} about={idea.name} onAnswer={(choice) => asMe((person) => store.change(choose(idea.id, person.id, choice)))} />
               </li>
             ))}

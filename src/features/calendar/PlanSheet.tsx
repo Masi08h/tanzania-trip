@@ -1,15 +1,17 @@
 import { Dialog } from '../../components/Dialog';
 import { Icon } from '../../components/Icon';
 import { More } from '../../components/More';
-import { pictureFor } from '../../data/photos';
 import { itemFor } from '../../lib/calendarFile';
 import { absenceId, whoComes } from '../../lib/coming';
 import { clock, dayName, localNow } from '../../lib/dates';
+import { checkOf } from '../../lib/gluten';
 import { directionsLink, mapsLink } from '../../lib/googleMaps';
 import { stopOn } from '../../lib/itinerary';
 import { placeOf, reopen, type Entry } from '../../lib/slots';
 import { useToast } from '../../state/ToastContext';
 import { useTrip, useTripStore } from '../../state/TripContext';
+import { PlaceCaution } from '../guide/PlaceFacts';
+import { PlacePicture } from '../guide/PlacePicture';
 import { useMe } from '../people/MeProvider';
 import { AddToCalendar } from './AddToCalendar';
 import { FoodWarning } from './FoodWarning';
@@ -35,6 +37,7 @@ export function PlanSheet({ entry, onOpenEntry, onOpenIdea, onChange, onClose }:
   const { slot, idea, title, label, time } = entry;
   const stop = stopOn(trip, slot.date);
   const place = placeOf(entry, stop);
+  const gluten = idea && checkOf(idea);
   const { coming, away } = whoComes(trip, slot.id);
   const isAway = away.some((person) => person.id === me?.id);
   const day = dayName(slot.date, localNow().date);
@@ -46,7 +49,7 @@ export function PlanSheet({ entry, onOpenEntry, onOpenIdea, onChange, onClose }:
   });
 
   return (
-    <Dialog title={title} className="plan-sheet" picture={<img className="picture" src={pictureFor(title, stop?.name).large} alt="" />} onClose={onClose}>
+    <Dialog title={title} className="plan-sheet" picture={<PlacePicture place={idea ?? { name: title }} stop={stop} />} onClose={onClose}>
       <p className="sub">{[[day, clock(time)].filter(Boolean).join(', '), label !== title && label].filter(Boolean).join(' · ')}</p>
       {trip.people.length > 0 && (
         <div className="going">
@@ -55,8 +58,9 @@ export function PlanSheet({ entry, onOpenEntry, onOpenIdea, onChange, onClose }:
         </div>
       )}
       <FoodWarning entry={entry} />
-      {idea?.gluten?.note && <p>{idea.gluten.note}</p>}
+      {gluten?.note && <p>{gluten.note}</p>}
       {idea?.note && <p>{idea.note}</p>}
+      {idea && <PlaceCaution place={idea} />}
       <div className="tools">
         <a className="btn primary" href={directionsLink(place, stop)} target="_blank" rel="noreferrer" aria-label="Directions in Google Maps">Directions</a>
         <button className="btn" onClick={onChange}>Change</button>
