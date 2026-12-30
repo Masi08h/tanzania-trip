@@ -88,7 +88,12 @@ export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: T
     view.on('zoomend', showIdeas);
     showIdeas();
     map.current = view;
-    return () => { view.remove(); map.current = null; };
+    return () => {
+      // Leaflet finishes a zoom on a timer, and fails if the map is gone by then. This tells it the zoom is over.
+      (view as unknown as { _animatingZoom: boolean })._animatingZoom = false;
+      view.remove();
+      map.current = null;
+    };
   }, []);
 
   useEffect(() => {
@@ -97,8 +102,8 @@ export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: T
     const line = placed.map(({ at }) => at);
     L.polyline(line, { className: 'route-line', interactive: false }).addTo(layer);
     placed.forEach(({ stop, at }) => L.marker(at, { icon: icon('stop-dot', '', stop.name), interactive: false, keyboard: false }).addTo(layer));
-    if (line.length > 1) map.current!.fitBounds(line, { padding: [48, 48] });
-    else if (line.length) map.current!.setView(line[0], 8);
+    if (line.length > 1) map.current!.fitBounds(line, { padding: [48, 48], animate: false });
+    else if (line.length) map.current!.setView(line[0], 8, { animate: false });
   }, [stops]);
 
   useEffect(() => {
