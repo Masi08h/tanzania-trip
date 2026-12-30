@@ -160,7 +160,7 @@ Uninhabited island off Dar with sandy beaches, snorkelling and grilled seafood, 
 
 - **Why it made the list:** Scores 4.5 on Google and 4.3 from about 500 TripAdvisor reviews: the best-reviewed easy beach day from the city.
 - **May and June:** Boats may be rough or cancelled on rainy May days. June is a better bet.
-- **Careful:** At low tide you may wade barefoot to the boat. Ask for life jackets.
+- **Careful:** At low tide you may wade barefoot to the boat. Ask for life jackets. Canada warns of strong currents along the coast.
 - **Price:** Boat and reserve fees vary
 - **Reviews:** 4.5 from 242 on Google
 - **Sure of:** Recommended by a guide and listed with both scores
@@ -174,7 +174,7 @@ Small uninhabited island with a white sand beach and clear water, reached by boa
 
 - **Why it made the list:** Scores 4.5 on Google, and a guide recommends it for a simple swim and seafood lunch away from the city.
 - **May and June:** Check that boats are running on rainy May days. June is a better bet.
-- **Careful:** Ask for life jackets.
+- **Careful:** Ask for life jackets. Canada warns of strong currents along the coast.
 - **Price:** Reviews mention about US$10 to 18 for boat and entry
 - **Reviews:** 4.5 from 96 on Google
 - **Sure of:** Boats leave from the Slipway
@@ -310,7 +310,7 @@ Long, quiet white-sand beach with coconut palms near Pangani, reached over the P
 
 - **Why it made the list:** A calm beach stop, far less busy than Zanzibar's.
 - **May and June:** May is in the long rains. June starts the dry season.
-- **Careful:** The last ferry leaves around 6:00 to 6:30 pm. Avoid walking alone at night.
+- **Careful:** Canada warns of strong currents along the coast. The last ferry leaves around 6:00 to 6:30 pm. Avoid walking alone at night.
 - **Price:** Free; the ferry is about US$3 a car and US$0.15 a person
 - **Sure of:** Described in a 2026 guide
 - **Not sure of:** Swimming conditions and tides; No recent individual visitor reviews were checked; Map pin is a rough placement, not taken from a source
@@ -421,6 +421,34 @@ Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-
 
 *Still going*
 
+### Things to do
+
+#### Amboni Caves
+
+Large limestone cave system a few kilometres north of Tanga, seen on a guided torch-lit tour.
+
+- **Why it made the list:** Scores 4.4 on Google from about 400 reviews, and a guide recommends it.
+- **May and June:** Expect mud and slippery ground after May rain; June should be easier.
+- **Careful:** Cave floors can be slippery. Wear shoes with grip and stay with the guide.
+- **Price:** Not found
+- **Reviews:** 4.4 from 411 on Google
+- **Sure of:** Guided torch-lit tours are described by a guide
+- **Not sure of:** Fee and hours; Whether tours run after heavy rain; No dated recent review seen; Map pin is only approximate
+- **Sources:** [wanderlog.com](https://wanderlog.com/tp/90895/tanga-region-trip-planner) (Google score), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/tanga/) (guided cave tours), [en.wikipedia.org](https://en.wikipedia.org/wiki/Amboni_Caves) (position)
+- **Checked:** 2026-12-30
+
+#### Tanga town and Ndumi Village Market
+
+A quiet port city to stroll, with a local market for spices, baskets, fresh juice and grilled meat skewers.
+
+- **Why it made the list:** Two independent guides describe it as a relaxed stop, and it has the local market the area otherwise lacks.
+- **May and June:** Long rains can last into May. June is easier for walking.
+- **Price:** Free to walk around
+- **Sure of:** Sights and market described by two guides
+- **Not sure of:** Market days and hours; Whether market food is safe for a gluten-free diet; Map pin is a rough placement, not taken from a source
+- **Sources:** [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-tanga/) (town and seasons, 2026-12), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/tanga/) (market and sights)
+- **Checked:** 2026-12-30
+
 ## Left out
 
 | Place | Area | Why |
@@ -434,17 +462,23 @@ Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-
 
 | Place | Area | What is missing |
 |---|---|---|
-| Soni Falls | Usambara Mountains | Only one source found, with no recent visitor reviews |
+| Soni Falls | Usambara Mountains | Still one source; no score on the Wanderlog regional page |
 | Lushoto market | Usambara Mountains | Only one source describes it. Worth a look if already in town; the same source warns of petty theft there |
 | Mambo View Point Eco Lodge | Usambara Mountains | No recent reviews or rating of the lodge itself found. |
 | Saadani National Park | Saadani and Pangani | SafariBookings 3.7 from 13, few recent reports, sparse wildlife and high grass in rains |
 | Mike's Beach Restaurant | Saadani and Pangani | Only one source; no recent reviews checked. |
-| Kaole Ruins | Bagamoyo | 13th to 16th century ruins with a small museum, 6.4634 S 38.9468 E per Wikipedia; only one recommending guide read and no score |
-| Amboni Caves | Tanga | Guide and Wikipedia describe them (about 5.00 S 39.05 E); no visitor scores or praise read |
+| Kaole Ruins | Bagamoyo | Ruins with a small museum, 6.4634 S 38.9468 E per Wikipedia. Still one recommending guide and no score; a second guide page checked does not mention it |
 | Kitambaa Cheupe Sinza | Dar es Salaam | Local bar with live performances, 4.3 on Google from about 1,100, but the night and type of music are not known |
+| The Kitchen Café | Tanga | Indian and mixed menu on Mkwakwani Road; one guide only, no score. It serves pastries, so ask about flour |
+| D'Amour Bar and Grill | Tanga | Beach bar with seafood and Italian food; one guide only, no score |
+| Poa Poa Restaurant | Bagamoyo | Swahili and continental food in a garden; one guide only, no score |
+| Nashe's Café | Bagamoyo | Coffee and rooftop seating; one guide only, no score |
+| The Funky Squids Beach Bar and Grill | Bagamoyo | Beachfront seafood; one guide only, no score |
+| The Lawns Hotel restaurant | Usambara Mountains | Historic Lushoto hotel serving hearty meals; one guide only, no score |
+| Capricorn Beach Cottages | Saadani and Pangani | Pizza under baobabs near Pangani; one guide only, and unclear if non-guests can eat. Pizza means flour |
 
 ## Still to do
 
-- Find a second source for Epi d'or, Grand, Chef's Pride and Chili and Lime, and any gluten findings in Dar
-- Settle Kaole ruins, Amboni caves and Saadani with visitor scores
-- Source pins for Irente viewpoint, Ushongo, Bagamoyo and the Dar islands
+- Get scores for the Bagamoyo, Pangani, Tanga and Lushoto places to eat listed under still checking
+- Settle Kaole ruins with a score or second page
+- Gluten findings in Dar, and Wikipedia or map-code pins for rough places

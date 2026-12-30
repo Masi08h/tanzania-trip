@@ -2,6 +2,30 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Added Amboni caves and Tanga town; noted coast eateries still to check
+- Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Kept: Tanga town and Ndumi Village Market. Two independent guides describe it as a relaxed stop, and it has the local market the area otherwise lacks.
+- Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Kept: Amboni Caves. Scores 4.4 on Google from about 400 reviews, and a guide recommends it.
+- Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Still checking: Capricorn Beach Cottages. Pizza under baobabs near Pangani; one guide only, and unclear if non-guests can eat. Pizza means flour
+- Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Still checking: The Lawns Hotel restaurant. Historic Lushoto hotel serving hearty meals; one guide only, no score
+- Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Still checking: The Funky Squids Beach Bar and Grill. Beachfront seafood; one guide only, no score
+- Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Still checking: Nashe's Café. Coffee and rooftop seating; one guide only, no score
+- Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Still checking: Poa Poa Restaurant. Swahili and continental food in a garden; one guide only, no score
+- Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Still checking: D'Amour Bar and Grill. Beach bar with seafood and Italian food; one guide only, no score
+- Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Still checking: The Kitchen Café. Indian and mixed menu on Mkwakwani Road; one guide only, no score. It serves pastries, so ask about flour
+- Wed 30 Dec, 5:23 PM · **Arusha and Kilimanjaro** · Added gluten-free listings for Arusha and Moshi places, and Themi Living Garden
+- Wed 30 Dec, 5:23 PM · **Arusha and Kilimanjaro** · Kept: Themi Living Garden. Scores 4.5 from 232 Google reviews and 4.7 from 19 on TripAdvisor, and HappyCow tags it gluten-free.
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Added gluten-free findings and Kiwengwa places to eat
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Kept: Eciaa local restaurant. A small local choice scored 4.7 on Tripadvisor.
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Kept: MOYO Restaurant & Bar. Scores 4.7 on both Google and Tripadvisor.
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Kept: Poa Poa. Well scored, and a review reports live music on Mondays and Thursdays.
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Kept: La Capannina. Near-perfect scores on both Google and Tripadvisor from hundreds of people.
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Kept: The Island - Pongwe Restaurant. The best-scored meal found at Pongwe, 4.8 from about 500 reviews.
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Kept: Cinnamon And Rooftops Restaurant. Very highly rated by nearly 1,900 people, and a reviewer notes its gluten-free options.
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Kept: Fisherman's Seafood & Grill. One of the strongest scores on the coast, from nearly 2,900 reviews.
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Left out: Moby Dick Lodge restaurant. Listed as permanently closed
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Left out: Simba Beach Lodge restaurant. Listed as permanently closed
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Left out: PAPAYA Beach Bar. Listed as permanently closed
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Left out: Nur Beach Restaurant. Lists gluten-free options, but scores are too thin: 4.4 from 9 on Google, 4.0 from 45 on Tripadvisor
 - Wed 30 Dec, 5:23 PM · **Northern parks** · Added the hippo pool and Natron footprints
 - Wed 30 Dec, 5:23 PM · **Northern parks** · Kept: Engare Sero footprints. A rare piece of human history beside the waterfall walk, described in a 2026 guide and scored 4.2 on Tripadvisor.
 - Wed 30 Dec, 5:23 PM · **Northern parks** · Kept: Retina Hippo Pool. Tripadvisor's Serengeti hippo pool listing scores 4.6 from 1,299 reviews, and a 2026-updated guide praises Retina pool.

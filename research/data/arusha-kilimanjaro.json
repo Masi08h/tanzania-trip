@@ -3,7 +3,7 @@
  "title": "Arusha and Kilimanjaro",
  "covers": "Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro",
  "state": "working",
- "now": "Looking for gluten-free places in Arusha, Moshi and Usa River",
+ "now": "Added gluten-free listings for Arusha and Moshi places, and Themi Living Garden",
  "areas": [
   {
    "name": "Arusha",
@@ -183,8 +183,9 @@
     "where": "TripAdvisor"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found. Ask before ordering."
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
     "On Mosque Street",
@@ -204,6 +205,11 @@
     {
      "url": "https://wanderlog.com/list/geoCategory/557572",
      "shows": "Google score, address and what it is",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "gluten-free options listing",
      "date": "2026"
     }
    ],
@@ -233,8 +239,9 @@
     "where": "TripAdvisor"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found. Ask before ordering."
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
     "Cash only",
@@ -259,6 +266,11 @@
     {
      "url": "https://www.happycow.net/africa/tanzania/arusha/print",
      "shows": "hours and cash only",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "gluten-free options listing",
      "date": "2026"
     }
    ],
@@ -289,8 +301,9 @@
     "where": "TripAdvisor"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found. Ask before ordering."
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "sure": [
     "Mid to upper price band",
@@ -309,6 +322,11 @@
     {
      "url": "https://wanderlog.com/list/geoCategory/557572",
      "shows": "Google score and address",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "gluten-free options listing",
      "date": "2026"
     }
    ],
@@ -433,8 +451,9 @@
     "where": "TripAdvisor"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found. Ask before ordering."
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "sure": [
     "Cheap price band",
@@ -454,6 +473,11 @@
      "url": "https://wanderlog.com/list/geoCategory/205426",
      "shows": "Google score and address",
      "date": "2026-12"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
+     "shows": "gluten-free options listing",
+     "date": "2026"
     }
    ],
    "best": [
@@ -533,6 +557,11 @@
      "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
      "shows": "Google score and address",
      "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "gluten-free options listing",
+     "date": "2026"
     }
    ],
    "sure": [
@@ -548,8 +577,9 @@
     "where": "TripAdvisor"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found. Ask before ordering."
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "checked": "2026-12-30"
   },
@@ -577,6 +607,11 @@
      "url": "https://wanderlog.com/list/geoCategory/205426",
      "shows": "Google score and address",
      "date": "2026-12"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
+     "shows": "gluten-free options listing",
+     "date": "2026"
     }
    ],
    "sure": [
@@ -592,8 +627,9 @@
     "where": "TripAdvisor"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found. Ask before ordering."
+    "level": "food",
+    "note": "TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "checked": "2026-12-30"
   },
@@ -621,6 +657,11 @@
      "url": "https://wanderlog.com/list/geoCategory/205426",
      "shows": "Google score and address",
      "date": "2026-12"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/moshi/print",
+     "shows": "gluten-free tag",
+     "date": "2026"
     }
    ],
    "sure": [
@@ -637,8 +678,9 @@
    },
    "website": "https://moshidelightrestaurant.com",
    "gluten": {
-    "level": "none",
-    "note": "Nothing found. Ask before ordering."
+    "level": "food",
+    "note": "HappyCow tags it gluten-free. Nothing found on preparation, so ask.",
+    "source": "https://www.happycow.net/africa/tanzania/moshi/print"
    },
    "checked": "2026-12-30"
   },
@@ -1105,6 +1147,57 @@
     "where": "TripAdvisor"
    },
    "caution": "Tell the guide at once if you feel unwell at height.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Themi Living Garden",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "leaf",
+   "what": "Daytime garden restaurant with an outdoor gallery on Old Moshi Road, by the Themi bridge.",
+   "why": "Scores 4.5 from 232 Google reviews and 4.7 from 19 on TripAdvisor, and HappyCow tags it gluten-free.",
+   "mayJune": "No seasonal closure found. It is a garden spot, so expect to want cover on a wet day.",
+   "price": "Not found",
+   "hours": "Monday to Saturday about 9 am to 4 pm, closed Sunday",
+   "best": [
+    "afternoon"
+   ],
+   "at": [
+    -3.37389,
+    36.696093
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.5,
+    "count": 232,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "HappyCow tags it gluten-free. Nothing found on preparation, so ask.",
+    "source": "https://www.happycow.net/africa/tanzania/arusha/print"
+   },
+   "sure": [
+    "Reviewed on Google in August 2026",
+    "Tagged gluten-free on HappyCow"
+   ],
+   "unsure": [
+    "Lunch may only be served about 1 to 3 pm",
+    "No live music night found",
+    "Prices"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/place/details/3228553/themi-living-garden",
+     "shows": "scores, hours, map position, 2026 review",
+     "date": "2026-08"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/arusha/print",
+     "shows": "gluten-free tag",
+     "date": "2026-10"
+    }
+   ],
    "checked": "2026-12-30"
   }
  ],

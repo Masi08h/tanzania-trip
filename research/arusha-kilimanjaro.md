@@ -47,11 +47,11 @@ Street barbecue on Mosque Street, a motor-parts shop by day, serving chicken, ke
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
 - **Reviews:** 4.6 from 1075 on TripAdvisor
-- **Gluten:** Nothing found
+- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** On Mosque Street; Cheap price band
 - **Not sure of:** No date seen for the latest review; Opening time: said to start around sunset; The pin marks only the town, not the spot
 - **Website:** https://khansbbq.com
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score, address and what it is, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score, address and what it is, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
 - **Checked:** 2026-12-30
 
 #### Five Chutneys
@@ -63,11 +63,11 @@ Small vegetarian and vegan Indian eatery on Azimio Street with dosas and other s
 - **Hours:** About 8:30 am to 8:30 pm, Sunday 9 am to 5 pm
 - **Price:** Not found
 - **Reviews:** 4.8 from 302 on TripAdvisor
-- **Gluten:** Nothing found
+- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** Cash only; Vegetarian and vegan
 - **Not sure of:** No date seen for the latest review; Wednesday hours not listed; The pin marks only the town, not the spot
 - **Website:** https://fivechutneys.com
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (hours and cash only, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (hours and cash only, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
 - **Checked:** 2026-12-30
 
 #### Chinese Whispers
@@ -78,11 +78,11 @@ Chinese and international restaurant upstairs at Njiro Complex.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
 - **Reviews:** 4.8 from 710 on TripAdvisor
-- **Gluten:** Nothing found
+- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** Mid to upper price band; First floor of Njiro Complex, Njiro Road
 - **Not sure of:** No date seen for the latest review; The pin marks only the town, not the spot
 - **Website:** https://chinesewhispers.co.tz
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
 - **Checked:** 2026-12-30
 
 #### Africafe
@@ -93,10 +93,25 @@ Cafe and restaurant on Boma Road with a mixed menu.
 - **May and June:** No May or June closure found.
 - **Price:** Not found
 - **Reviews:** 4.2 from 521 on TripAdvisor
-- **Gluten:** Nothing found
+- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** On Boma Road
 - **Not sure of:** Hours and prices; The pin is approximate
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (Google score and address, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (Google score and address, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
+- **Checked:** 2026-12-30
+
+#### Themi Living Garden
+
+Daytime garden restaurant with an outdoor gallery on Old Moshi Road, by the Themi bridge.
+
+- **Why it made the list:** Scores 4.5 from 232 Google reviews and 4.7 from 19 on TripAdvisor, and HappyCow tags it gluten-free.
+- **May and June:** No seasonal closure found. It is a garden spot, so expect to want cover on a wet day.
+- **Hours:** Monday to Saturday about 9 am to 4 pm, closed Sunday
+- **Price:** Not found
+- **Reviews:** 4.5 from 232 on Google
+- **Gluten:** Has gluten-free food, kitchen not confirmed. HappyCow tags it gluten-free. Nothing found on preparation, so ask. [Source](https://www.happycow.net/africa/tanzania/arusha/print)
+- **Sure of:** Reviewed on Google in August 2026; Tagged gluten-free on HappyCow
+- **Not sure of:** Lunch may only be served about 1 to 3 pm; No live music night found; Prices
+- **Sources:** [wanderlog.com](https://wanderlog.com/place/details/3228553/themi-living-garden) (scores, hours, map position, 2026 review, 2026-08), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (gluten-free tag, 2026-10)
 - **Checked:** 2026-12-30
 
 ### Things to do
@@ -244,10 +259,10 @@ Cheap Indian restaurant on Mawenzi Road that also does pizza.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
 - **Reviews:** 4.7 from 765 on TripAdvisor
-- **Gluten:** Nothing found
+- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
 - **Sure of:** Cheap price band; Listed as open in December 2026
 - **Not sure of:** Hours; The pin marks only the town, not the spot
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (gluten-free options listing, 2026)
 - **Checked:** 2026-12-30
 
 #### Union Coffee
@@ -272,10 +287,10 @@ Korean and Asian food with a coffee shop, on Boma Road.
 - **May and June:** No May or June closure found.
 - **Price:** Not found
 - **Reviews:** 4.7 from 161 on TripAdvisor
-- **Gluten:** Nothing found
+- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists it under gluten-free options. Nothing found on how food is prepared or whether fryers are shared, so ask. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
 - **Sure of:** Listed as open in December 2026
 - **Not sure of:** Hours and prices; The pin is approximate
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (gluten-free options listing, 2026)
 - **Checked:** 2026-12-30
 
 #### Moshi Delight
@@ -286,11 +301,11 @@ Italian and Indian restaurant on Boma Road.
 - **May and June:** No May or June closure found.
 - **Price:** Not found
 - **Reviews:** 4.6 from 268 on Google
-- **Gluten:** Nothing found
+- **Gluten:** Has gluten-free food, kitchen not confirmed. HappyCow tags it gluten-free. Nothing found on preparation, so ask. [Source](https://www.happycow.net/africa/tanzania/moshi/print)
 - **Sure of:** Listed as open in December 2026
 - **Not sure of:** Hours and prices; The pin is approximate
 - **Website:** https://moshidelightrestaurant.com
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [happycow.net](https://www.happycow.net/africa/tanzania/moshi/print) (gluten-free tag, 2026)
 - **Checked:** 2026-12-30
 
 ### Things to do

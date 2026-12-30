@@ -2,26 +2,29 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:23 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:24 PM (Mountain time). Refresh this page to see what has changed.
 
 ## What is happening now
 
 | Section | Status | Doing now | Places to eat | Things to do | Still checking | Left out | Areas done |
 |---|---|---|---|---|---|---|---|
-| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | **Working** | Looking for gluten-free places in Arusha, Moshi and Usa River | 12 | 11 | 4 | 3 | 0 of 4 |
+| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | **Working** | Added gluten-free listings for Arusha and Moshi places, and Themi Living Garden | 13 | 11 | 4 | 3 | 0 of 4 |
 | [Northern parks](northern-parks.md) | Waiting | Round 3 finished | 3 | 10 | 10 | 2 | 0 of 6 |
 | [Stone Town](stone-town.md) | Waiting | Round 2 finished | 8 | 9 | 12 | 7 | 0 of 3 |
-| [Zanzibar's beaches](zanzibar-beaches.md) | **Working** | Starting round 3: saving strong places, then gluten-free options | 16 | 11 | 8 | 5 | 0 of 6 |
-| [Dar es Salaam and the coast near it](dar-coast.md) | **Working** | Checking scores for Kaole, Amboni, Tanga and Soni Falls | 11 | 16 | 8 | 4 | 0 of 5 |
+| [Zanzibar's beaches](zanzibar-beaches.md) | **Working** | Added gluten-free findings and Kiwengwa places to eat | 23 | 11 | 5 | 9 | 0 of 6 |
+| [Dar es Salaam and the coast near it](dar-coast.md) | Waiting | Added Amboni caves and Tanga town; noted coast eateries still to check | 11 | 18 | 14 | 4 | 0 of 5 |
 | [Southern parks](southern-parks.md) | Waiting | Wrapped up the southern parks and highlands | 5 | 6 | 4 | 2 | 6 of 6 |
 | [Mafia, Pemba and Kilwa](islands-south.md) | Finished | Last short round done | 1 | 2 | 2 | 7 | 4 of 4 |
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Out of web calls for this round | 2 | 3 | 3 | 3 | 3 of 6 |
-| **All of Tanzania** | | | **58** | **68** | **51** | **33** | |
+| **All of Tanzania** | | | **66** | **70** | **54** | **37** | |
 
 **Coordinator:** Put gluten first for the next round in Arusha and on Zanzibar's beaches. Very few of the places to eat have any gluten information yet, and it decides where some people can eat
 
 ## Latest activity
 
+- Wed 30 Dec, 5:24 PM · **Dar es Salaam and the coast near it** · Added Amboni caves and Tanga town; noted coast eateries still to check
+- Wed 30 Dec, 5:23 PM · **Arusha and Kilimanjaro** · Added gluten-free listings for Arusha and Moshi places, and Themi Living Garden
+- Wed 30 Dec, 5:23 PM · **Zanzibar's beaches** · Added gluten-free findings and Kiwengwa places to eat
 - Wed 30 Dec, 5:23 PM · **Northern parks** · Added the hippo pool and Natron footprints
 - Wed 30 Dec, 5:23 PM · **Dar es Salaam and the coast near it** · Checking scores for Kaole, Amboni, Tanga and Soni Falls. Each needs a score or a second page to make the list
 - Wed 30 Dec, 5:23 PM · **Dar es Salaam and the coast near it** · Found a weekly Wednesday concert and a rooftop with live music
@@ -59,9 +62,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Looking for village tours, walks and music, then places to eat in Kiwengwa and Kizimkazi. Those parts of the coast still have nothing listed
 - Wed 30 Dec, 5:19 PM · **Coordinator** · Checking a sample of the agents' sources myself. Scores and opening details can be misread, and one wrong page can affect several places
 - Wed 30 Dec, 5:19 PM · **Southern parks** · Added Mikumi and Lake Ngozi; web calls used up for this round
-- Wed 30 Dec, 5:19 PM · **Zanzibar's beaches** · Added eight beaches with tide notes, plus one Jambiani restaurant
-- Wed 30 Dec, 5:19 PM · **Northern parks** · Added Tarangire, the crater walks, the Natron waterfall and the Western Corridor
-- Wed 30 Dec, 5:19 PM · **Arusha and Kilimanjaro** · Reading independent guides to things to do in Moshi and Arusha. Waterfalls, the hot springs and museums need a second opinion
 
 Everything since the start is in the [full activity log](activity.md).
 

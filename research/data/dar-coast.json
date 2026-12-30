@@ -2,8 +2,8 @@
  "id": "dar-coast",
  "title": "Dar es Salaam and the coast near it",
  "covers": "Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains",
- "state": "working",
- "now": "Checking scores for Kaole, Amboni, Tanga and Soni Falls",
+ "state": "waiting",
+ "now": "Added Amboni caves and Tanga town; noted coast eateries still to check",
  "areas": [
   {
    "name": "Dar es Salaam",
@@ -291,7 +291,7 @@
     38.99
    ],
    "rough": true,
-   "caution": "The last ferry leaves around 6:00 to 6:30 pm. Avoid walking alone at night.",
+   "caution": "Canada warns of strong currents along the coast. The last ferry leaves around 6:00 to 6:30 pm. Avoid walking alone at night.",
    "sure": [
     "Described in a 2026 guide"
    ],
@@ -406,7 +406,7 @@
    "best": [
     "morning"
    ],
-   "caution": "At low tide you may wade barefoot to the boat. Ask for life jackets.",
+   "caution": "At low tide you may wade barefoot to the boat. Ask for life jackets. Canada warns of strong currents along the coast.",
    "checked": "2026-12-30"
   },
   {
@@ -455,7 +455,7 @@
    "best": [
     "morning"
    ],
-   "caution": "Ask for life jackets.",
+   "caution": "Ask for life jackets. Canada warns of strong currents along the coast.",
    "checked": "2026-12-30"
   },
   {
@@ -1299,6 +1299,93 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Amboni Caves",
+   "area": "Tanga",
+   "kind": "todo",
+   "icon": "mountain",
+   "what": "Large limestone cave system a few kilometres north of Tanga, seen on a guided torch-lit tour.",
+   "why": "Scores 4.4 on Google from about 400 reviews, and a guide recommends it.",
+   "mayJune": "Expect mud and slippery ground after May rain; June should be easier.",
+   "price": "Not found",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -5.0,
+    39.05
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 411,
+    "where": "Google"
+   },
+   "caution": "Cave floors can be slippery. Wear shoes with grip and stay with the guide.",
+   "sure": [
+    "Guided torch-lit tours are described by a guide"
+   ],
+   "unsure": [
+    "Fee and hours",
+    "Whether tours run after heavy rain",
+    "No dated recent review seen",
+    "Map pin is only approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/tp/90895/tanga-region-trip-planner",
+     "shows": "Google score"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/tanga/",
+     "shows": "guided cave tours"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Amboni_Caves",
+     "shows": "position"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Tanga town and Ndumi Village Market",
+   "area": "Tanga",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "A quiet port city to stroll, with a local market for spices, baskets, fresh juice and grilled meat skewers.",
+   "why": "Two independent guides describe it as a relaxed stop, and it has the local market the area otherwise lacks.",
+   "mayJune": "Long rains can last into May. June is easier for walking.",
+   "price": "Free to walk around",
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "at": [
+    -5.07,
+    39.1
+   ],
+   "rough": true,
+   "sure": [
+    "Sights and market described by two guides"
+   ],
+   "unsure": [
+    "Market days and hours",
+    "Whether market food is safe for a gluten-free diet",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-tanga/",
+     "shows": "town and seasons",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/tanga/",
+     "shows": "market and sights"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -1325,15 +1412,15 @@
  ],
  "recheck": [],
  "next": [
-  "Find a second source for Epi d'or, Grand, Chef's Pride and Chili and Lime, and any gluten findings in Dar",
-  "Settle Kaole ruins, Amboni caves and Saadani with visitor scores",
-  "Source pins for Irente viewpoint, Ushongo, Bagamoyo and the Dar islands"
+  "Get scores for the Bagamoyo, Pangani, Tanga and Lushoto places to eat listed under still checking",
+  "Settle Kaole ruins with a score or second page",
+  "Gluten findings in Dar, and Wikipedia or map-code pins for rough places"
  ],
  "maybe": [
   {
    "name": "Soni Falls",
    "area": "Usambara Mountains",
-   "why": "Only one source found, with no recent visitor reviews"
+   "why": "Still one source; no score on the Wanderlog regional page"
   },
   {
    "name": "Lushoto market",
@@ -1358,17 +1445,47 @@
   {
    "name": "Kaole Ruins",
    "area": "Bagamoyo",
-   "why": "13th to 16th century ruins with a small museum, 6.4634 S 38.9468 E per Wikipedia; only one recommending guide read and no score"
-  },
-  {
-   "name": "Amboni Caves",
-   "area": "Tanga",
-   "why": "Guide and Wikipedia describe them (about 5.00 S 39.05 E); no visitor scores or praise read"
+   "why": "Ruins with a small museum, 6.4634 S 38.9468 E per Wikipedia. Still one recommending guide and no score; a second guide page checked does not mention it"
   },
   {
    "name": "Kitambaa Cheupe Sinza",
    "area": "Dar es Salaam",
    "why": "Local bar with live performances, 4.3 on Google from about 1,100, but the night and type of music are not known"
+  },
+  {
+   "name": "The Kitchen Café",
+   "area": "Tanga",
+   "why": "Indian and mixed menu on Mkwakwani Road; one guide only, no score. It serves pastries, so ask about flour"
+  },
+  {
+   "name": "D'Amour Bar and Grill",
+   "area": "Tanga",
+   "why": "Beach bar with seafood and Italian food; one guide only, no score"
+  },
+  {
+   "name": "Poa Poa Restaurant",
+   "area": "Bagamoyo",
+   "why": "Swahili and continental food in a garden; one guide only, no score"
+  },
+  {
+   "name": "Nashe's Café",
+   "area": "Bagamoyo",
+   "why": "Coffee and rooftop seating; one guide only, no score"
+  },
+  {
+   "name": "The Funky Squids Beach Bar and Grill",
+   "area": "Bagamoyo",
+   "why": "Beachfront seafood; one guide only, no score"
+  },
+  {
+   "name": "The Lawns Hotel restaurant",
+   "area": "Usambara Mountains",
+   "why": "Historic Lushoto hotel serving hearty meals; one guide only, no score"
+  },
+  {
+   "name": "Capricorn Beach Cottages",
+   "area": "Saadani and Pangani",
+   "why": "Pizza under baobabs near Pangani; one guide only, and unclear if non-guests can eat. Pizza means flour"
   }
  ]
 }

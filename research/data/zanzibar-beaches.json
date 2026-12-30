@@ -3,7 +3,7 @@
  "title": "Zanzibar's beaches",
  "covers": "The north, east and south coasts of Zanzibar",
  "state": "working",
- "now": "Starting round 3: saving strong places, then gluten-free options",
+ "now": "Added gluten-free findings and Kiwengwa places to eat",
  "areas": [
   {
    "name": "Nungwi and Kendwa",
@@ -178,9 +178,9 @@
     "where": "TripAdvisor"
    },
    "gluten": {
-    "level": "none",
-    "note": "A coeliac map tags it gluten-free but calls the listing unverified, with no detail on preparation. Ask directly.",
-    "source": "https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi"
+    "level": "food",
+    "note": "Shown on Tripadvisor's gluten-free list; a coeliac map (unverified) says staff help with gluten-free needs. Nothing on fryers or flour.",
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
     "Not marked closed on a review list read in late 2026",
@@ -228,9 +228,9 @@
     "where": "TripAdvisor"
    },
    "gluten": {
-    "level": "none",
-    "note": "A coeliac map tags it gluten-free but calls the listing unverified. Sushi sauces often contain wheat, so ask directly.",
-    "source": "https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi"
+    "level": "food",
+    "note": "Shown on Tripadvisor's gluten-free list for Zanzibar. Nothing seen on fryers or flour; sushi sauces often contain wheat, so ask.",
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
     "Google 4.2 from 400 reviews",
@@ -278,9 +278,9 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "note": "A coeliac map tags it gluten-free but calls the listing unverified. It serves sandwiches, so ask about shared surfaces.",
-    "source": "https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi"
+    "level": "food",
+    "note": "Shown on Tripadvisor's gluten-free list and praised for it on an unverified coeliac map. It serves sandwiches, so ask about shared surfaces.",
+    "source": "https://www.atly.com/best/gluten-free/unverified-tanzania"
    },
    "sure": [
     "Tripadvisor 4.9 from 107 reviews",
@@ -330,9 +330,9 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found. A breakfast buffet brings a cross-contact risk.",
-    "source": "https://worldoflina.com/?p=32006"
+    "level": "food",
+    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on preparation; a breakfast buffet brings a cross-contact risk.",
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "website": "https://hellocapitanozanzibar.com",
    "sure": [
@@ -381,9 +381,9 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found.",
-    "source": "https://worldoflina.com/?p=32006"
+    "level": "food",
+    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour.",
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "website": "https://mrkahawa.com",
    "sure": [
@@ -1215,9 +1215,9 @@
     "where": "TripAdvisor"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found.",
-    "source": "https://wanderlog.com/list/geoCategory/205636/restaurants"
+    "level": "food",
+    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour.",
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
     "Google 4.7 from 228 ratings"
@@ -1407,9 +1407,9 @@
     "where": "TripAdvisor"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found.",
-    "source": "https://wanderlog.com/list/geoCategory/205522/restaurants"
+    "level": "food",
+    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour.",
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
     "Google 4.4 from about 400 ratings"
@@ -1428,6 +1428,307 @@
      "url": "https://wanderlog.com/list/geoCategory/208511/restaurants",
      "shows": "ratings, open status, music",
      "date": "2026-11"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Fisherman's Seafood & Grill",
+   "area": "Nungwi and Kendwa",
+   "kind": "food",
+   "icon": "food",
+   "what": "Seafood and grill restaurant in Nungwi.",
+   "why": "One of the strongest scores on the coast, from nearly 2,900 reviews.",
+   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "price": "Not found",
+   "at": [
+    -5.7306,
+    39.2915
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.9,
+    "count": 2885,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour.",
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
+   },
+   "sure": [
+    "Tripadvisor 4.9 from 2,885 reviews"
+   ],
+   "unsure": [
+    "No review dates seen",
+    "Prices and hours not found",
+    "Pin is for Nungwi village"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "shows": "rating, gluten-free list",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Cinnamon And Rooftops Restaurant",
+   "area": "Nungwi and Kendwa",
+   "kind": "food",
+   "icon": "food",
+   "what": "Rooftop restaurant in Nungwi.",
+   "why": "Very highly rated by nearly 1,900 people, and a reviewer notes its gluten-free options.",
+   "mayJune": "No May closure found. Cover from rain not checked.",
+   "price": "Not found",
+   "at": [
+    -5.7306,
+    39.2915
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.7,
+    "count": 1888,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "A review shown on Tripadvisor mentions gluten-free options. Nothing seen on fryers or flour.",
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
+   },
+   "sure": [
+    "Tripadvisor 4.7 from 1,888 reviews"
+   ],
+   "unsure": [
+    "No review dates seen",
+    "Prices and hours not found",
+    "Pin is for Nungwi village"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "shows": "rating, gluten-free mention",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "The Island - Pongwe Restaurant",
+   "area": "Kiwengwa and Pongwe",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant at Pongwe.",
+   "why": "The best-scored meal found at Pongwe, 4.8 from about 500 reviews.",
+   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "price": "Not found",
+   "at": [
+    -6.0508,
+    39.4094
+   ],
+   "rough": true,
+   "best": [
+    "afternoon",
+    "evening"
+   ],
+   "rating": {
+    "score": 4.8,
+    "count": 504,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "Shown on Tripadvisor's gluten-free list. Nothing seen on fryers or flour.",
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
+   },
+   "sure": [
+    "Tripadvisor 4.8 from 504 reviews"
+   ],
+   "unsure": [
+    "How to get there and whether booking is needed",
+    "No review dates seen",
+    "Pin is for Pongwe beach"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "shows": "rating, gluten-free list",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "La Capannina",
+   "area": "Kiwengwa and Pongwe",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant at the Lapili residence in Kairo village, Kiwengwa.",
+   "why": "Near-perfect scores on both Google and Tripadvisor from hundreds of people.",
+   "mayJune": "Listed as open in late 2026; May opening not confirmed.",
+   "price": "Not found",
+   "at": [
+    -5.987688,
+    39.378438
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 5.0,
+    "count": 205,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none"
+   },
+   "sure": [
+    "Google 4.9 from 264 reviews on the list read",
+    "Not marked closed"
+   ],
+   "unsure": [
+    "Prices and hours not found",
+    "Pin is for Kiwengwa beach"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205596",
+     "shows": "ratings, address, open status",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Poa Poa",
+   "area": "Kiwengwa and Pongwe",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant on Kiwengwa beach with live music on some nights.",
+   "why": "Well scored, and a review reports live music on Mondays and Thursdays.",
+   "mayJune": "Music and opening in May and June not confirmed.",
+   "price": "Not found",
+   "hours": "Music reported Mondays and Thursdays, 7:30 pm",
+   "at": [
+    -5.982062,
+    39.376812
+   ],
+   "rough": false,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.7,
+    "count": 52,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none"
+   },
+   "sure": [
+    "Tripadvisor 4.6 from 33 reviews",
+    "Its listing says it has live music on select nights"
+   ],
+   "unsure": [
+    "The music days come from one review"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205596",
+     "shows": "ratings, music, position code",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "MOYO Restaurant & Bar",
+   "area": "Kiwengwa and Pongwe",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant and bar in Kiwengwa.",
+   "why": "Scores 4.7 on both Google and Tripadvisor.",
+   "mayJune": "Listed as open in late 2026; May opening not confirmed.",
+   "price": "Not found",
+   "at": [
+    -6.003187,
+    39.384062
+   ],
+   "rough": false,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.7,
+    "count": 132,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none"
+   },
+   "sure": [
+    "Tripadvisor 4.7 from 48 reviews",
+    "Not marked closed"
+   ],
+   "unsure": [
+    "Menu, prices and hours not found"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205596",
+     "shows": "ratings, position code",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Eciaa local restaurant",
+   "area": "Kiwengwa and Pongwe",
+   "kind": "food",
+   "icon": "food",
+   "what": "Local restaurant in Kiwengwa.",
+   "why": "A small local choice scored 4.7 on Tripadvisor.",
+   "mayJune": "Listed as open in late 2026; May opening not confirmed.",
+   "price": "Not found",
+   "at": [
+    -5.987688,
+    39.378438
+   ],
+   "rough": true,
+   "best": [
+    "afternoon",
+    "evening"
+   ],
+   "rating": {
+    "score": 4.7,
+    "count": 62,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none"
+   },
+   "sure": [
+    "Google 4.4 from 98 reviews",
+    "Not marked closed"
+   ],
+   "unsure": [
+    "Menu, prices and hours not found",
+    "Pin is for Kiwengwa beach"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205596",
+     "shows": "ratings",
+     "date": "2026-10"
     }
    ],
    "checked": "2026-12-30"
@@ -1458,6 +1759,26 @@
    "name": "Cholo's Beach Bar",
    "area": "Nungwi and Kendwa",
    "why": "Listed as permanently closed."
+  },
+  {
+   "name": "Nur Beach Restaurant",
+   "area": "Jambiani and Makunduchi",
+   "why": "Lists gluten-free options, but scores are too thin: 4.4 from 9 on Google, 4.0 from 45 on Tripadvisor"
+  },
+  {
+   "name": "PAPAYA Beach Bar",
+   "area": "Kiwengwa and Pongwe",
+   "why": "Listed as permanently closed"
+  },
+  {
+   "name": "Simba Beach Lodge restaurant",
+   "area": "Kiwengwa and Pongwe",
+   "why": "Listed as permanently closed"
+  },
+  {
+   "name": "Moby Dick Lodge restaurant",
+   "area": "Kiwengwa and Pongwe",
+   "why": "Listed as permanently closed"
   }
  ],
  "recheck": [],
@@ -1484,16 +1805,6 @@
    "why": "NGO-run walk to seaweed farms with lunch; only seen sold inside one operator's holidays."
   },
   {
-   "name": "La Capannina",
-   "area": "Kiwengwa and Pongwe",
-   "why": "4.9 from 314 on Google, 5.0 from 205 on Tripadvisor; needs a second page."
-  },
-  {
-   "name": "Poa Poa",
-   "area": "Kiwengwa and Pongwe",
-   "why": "4.7 from 52 on Google, live music Mondays and Thursdays per one review; needs a second page."
-  },
-  {
    "name": "Zanzi Barbar",
    "area": "Jambiani and Makunduchi",
    "why": "4.6 from 163, live band Saturdays; needs a second page."
@@ -1502,11 +1813,6 @@
    "name": "Zanzibar Sunrise",
    "area": "Matemwe and Mnemba",
    "why": "4.6 from 465, live music Tuesdays and Fridays per reviews; needs a second page."
-  },
-  {
-   "name": "Nur Beach Restaurant",
-   "area": "Jambiani and Makunduchi",
-   "why": "Listed with gluten-free options, but only 9 Google and 45 Tripadvisor reviews (4.4 and 4.0)."
   }
  ]
 }
