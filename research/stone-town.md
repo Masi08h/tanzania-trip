@@ -11,7 +11,7 @@ The old stone quarter of Zanzibar City, visited for its history, music, food and
 
 Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (rain season and safety, 2026), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (official safety and dress advice)
 
-*Still going*
+*Done. The main food and sights are covered. Left to confirm: festival dates, Emerson Spice rooftop dinner and Firefly.*
 
 ### Places to eat
 
@@ -221,6 +221,21 @@ Italian restaurant and pizzeria on Benjamin Mkapa Road.
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores, address, gluten-free options, 2026-06)
 - **Checked:** 2026-12-30
 
+#### Forodhani night market
+
+Evening food stalls on the seafront in Forodhani Gardens, with grilled seafood, Zanzibar pizza and sugarcane juice.
+
+- **Why it made the list:** The town's best-known evening, praised for cheap, lively eating in October 2026. Scores are only middling: go to see it, not as a safe meal.
+- **May and June:** Outdoor stalls, so go on a dry evening.
+- **Careful:** Gluten: shared frying oil and wheat batter. Reviews report overcharging, one about US$100 for skewers, and pushy sellers. Ask prices first; watch bags.
+- **Price:** Cheap; agree the price before ordering
+- **Reviews:** 3.8 from 1934 on Tripadvisor (Forodhani Gardens as a whole)
+- **Gluten:** **Not safe**. A gluten guide says shared fryers are the norm, batter is almost always wheat, pizza dough is wheat, and soup and marinades may contain wheat. [Source](https://globallysauced.com/gluten-free-zanzibar/)
+- **Sure of:** Tripadvisor 3.8 (1,934) for the gardens, reviews up to October 2026; A 2026 guide describes the market opening around sunset
+- **Not sure of:** Food hygiene, though no 2025 or 2026 review seen reports sickness; Map point marks the gardens roughly, not from a source
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g488129-d1936927-Reviews-Forodhani_Gardens-Stone_Town_Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html) (score, praise and complaints, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (what the market is, 2026), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten risks, 2026-03)
+- **Checked:** 2026-12-30
+
 ### Things to do
 
 #### Dhow Countries Music Academy
@@ -294,6 +309,20 @@ Small museum about a sultan's daughter who eloped with a German merchant, shown 
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (score and address, 2026-09), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/zanzibar-archipelago/attractions) (what it covers)
 - **Checked:** 2026-12-30
 
+#### Sunset dhow cruise
+
+Sunset sail on a wooden dhow from Stone Town. The Sultan Tours runs a private trip of about two and a half hours.
+
+- **Why it made the list:** The classic evening on the water; this operator scores 4.2 from 214 Tripadvisor reviews across its trips.
+- **May and June:** Depends on wind and rain, more so in May. Agree cancellation terms.
+- **Careful:** Ask for life jackets for everyone before boarding.
+- **Price:** From US$89 an adult for the private trip
+- **Reviews:** 4.2 from 214 on Tripadvisor (The Sultan Tours, all trips)
+- **Sure of:** Operator 4.2 (214); this cruise 4.1 from only 7 reviews, the newest November 2026
+- **Not sure of:** Life jackets and boat condition; Departure point; map point marks the Shangani area
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/AttractionProductReview-g488129-d23454999-Private_Sunset_Dhow_Cruise_in_Stone_Town_Zanzibar-Stone_Town_Zanzibar_City_Zanziba.html) (operator, score and price, 2026-11), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (what a sunset cruise is like, 2026)
+- **Checked:** 2026-12-30
+
 ## Islands off Stone Town
 
 *Still going*
@@ -314,9 +343,23 @@ A white sandbank off Stone Town reached by boat.
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (scores, 2026-09), [wanderlog.com](https://wanderlog.com/list/geoCategory/105772) (scores, 2026-11)
 - **Checked:** 2026-12-30
 
+#### Chumbe Island · splurge
+
+Protected coral island with a guided day trip of snorkelling, walks and lunch.
+
+- **Why it made the list:** Scores 4.8 from 79 Tripadvisor reviews, with a day visitor praising it in February 2026.
+- **May and June:** It shuts for part of the rains: sources differ between reopening in early and mid-June. Do not plan on May.
+- **Careful:** Day places are limited, so ask early. Ask about gluten for the lunch.
+- **Price:** US$90 listed; a January 2026 visitor paid US$110 plus US$25 tax, plus taxi
+- **Reviews:** 4.8 from 79 on Tripadvisor
+- **Sure of:** Tripadvisor 4.8 (79), reviews up to August 2026; Day trip includes boat, lunch, snorkelling and walks
+- **Not sure of:** 2027 reopening date and price; Map point is approximate, not from a source
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g482884-d8788273-Reviews-Chumbe_Island_Coral_Park-Zanzibar_Island_Zanzibar_Archipelago.html) (score, day price and recent reviews, 2026-08)
+- **Checked:** 2026-12-30
+
 ## Central Zanzibar
 
-*Still going*
+*Done. Forest, spice farm and palace ruins are covered. Mangapwani and Kidichi are minor and unproven.*
 
 ### Things to do
 
@@ -369,25 +412,22 @@ Ruins of a sultan's palace of the 1830s just north of town, seen with a guide.
 | Old Fort | Stone Town | Listed as temporarily closed in September and October 2026. One 2026 guide still says entry is free, so check again before the trip. |
 | Sultan's Palace Museum (Beit al-Sahel) | Stone Town | Listed as temporarily closed in October 2026 |
 | House of Wonders | Stone Town | Partly collapsed in 2020; a 2026 guide says you can only see the outside |
-| Forodhani night market | Stone Town | A night food market listing scores 3.0 (240), and a gluten guide warns of shared frying oil and wheat batter |
+| Sunset Cruise Dhow Safaris | Stone Town | Only 2.8 from 11 Tripadvisor reviews |
 
 ## Still checking
 
 | Place | Area | What is missing |
 |---|---|---|
-| Prison Island (Changuu) | Islands off Stone Town | Giant tortoises a short boat ride out, but only 4.0 (207) on Google. Needs recent trip reports and a check on tortoise handling. |
-| Sunset dhow cruise | Stone Town | No well-rated Stone Town operator found yet |
-| Chumbe Island | Islands off Stone Town | Google 4.4 (91). Expert Africa says closed mid-April to mid-June; a 2024 official notice said open from early June. Need 2027 date and day price. |
+| Prison Island (Changuu) | Islands off Stone Town | A 2026 guide says visitors feed the giant tortoises and can swim, but the only score seen is 4.0 (207). Needs the Tripadvisor score and tortoise handling rules. |
 | Zanzibar International Film Festival | Stone Town | Ran 25 to 29 June in 2025; 2027 dates and visitor opinion not found |
 | Kidichi Persian Baths | Central Zanzibar | Lonely Planet says poorly kept, usually seen on a spice tour; no score found |
-| Mangapwani | Central Zanzibar | Nothing found yet |
+| Mangapwani | Central Zanzibar | Coral cave and slave chamber north of town; a Tripadvisor page exists but its score was not read |
 | Firefly | Stone Town | A guide reports a buffet whose staff understand gluten-free needs (Kajificheni Street hotel), but only 2 reviews on Find Me Gluten Free and no overall score found |
+| Emerson Spice rooftop | Stone Town | The hotel scores 4.6 (574) on Google and 4.5 (837) on Tripadvisor, but nothing read confirms a rooftop dinner open to non-guests |
 
 ## Still to do
 
-- Remove stray Arusha/Moshi entries saved here by mistake: Via Via, Pillars, coffee farm tour, Arusha Coffee Lodge, SJ's Jikoni, Mimosa, El Rancho
-- Chumbe: confirm June 2027 opening and day price
-- Sunset dhow cruise: find a rated Stone Town operator
-- Prison Island: recent trip reports and tortoise handling
-- Mangapwani, Kidichi and ZIFF 2027 dates
-- Map points still rough: Beach House, 6 Degrees South, cathedral, Darajani, Jozani, Nakupenda, spice farm, Mtoni, Coffee House, Da Luigi
+- Prison Island: read its Tripadvisor page and pongwe.com/prison-island-changuu/ for score, fee and tortoise rules
+- Ask Abyssinian Maritim whether injera is pure teff; no review says
+- Confirm Chumbe's 2027 reopening date
+- Remove stray Arusha/Moshi entries if any remain in this section

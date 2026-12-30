@@ -2,6 +2,12 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:28 PM · **Stone Town** · Added the night market with a gluten warning, a sunset dhow and Chumbe Island
+- Wed 30 Dec, 5:28 PM · **Stone Town** · Kept: Chumbe Island. Scores 4.8 from 79 Tripadvisor reviews, with a day visitor praising it in February 2026.
+- Wed 30 Dec, 5:28 PM · **Stone Town** · Kept: Sunset dhow cruise. The classic evening on the water; this operator scores 4.2 from 214 Tripadvisor reviews across its trips.
+- Wed 30 Dec, 5:28 PM · **Stone Town** · Kept: Forodhani night market. The town's best-known evening, praised for cheap, lively eating in October 2026. Scores are only middling: go to see it, not as a safe meal.
+- Wed 30 Dec, 5:28 PM · **Stone Town** · Still checking: Emerson Spice rooftop. The hotel scores 4.6 (574) on Google and 4.5 (837) on Tripadvisor, but nothing read confirms a rooftop dinner open to non-guests
+- Wed 30 Dec, 5:28 PM · **Stone Town** · Left out: Sunset Cruise Dhow Safaris. Only 2.8 from 11 Tripadvisor reviews
 - Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Checking places to eat in Tanga, Pangani and Lushoto. They still have no scores
 - Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Updated gluten notes for Dar, added Kind Earth Eatery and confirmed the fish market is one place
 - Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Still checking: Moyo Kitchen & Bar. TripAdvisor 4.8 from 152 and on its gluten-free list, but no address or open status checked
