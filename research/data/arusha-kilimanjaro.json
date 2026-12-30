@@ -127,23 +127,22 @@
     "where": "TripAdvisor"
    },
    "gluten": {
-    "level": "food",
-    "note": "An undated Wanderlog listing mentions gluten-free pizza made from rice flour, and TripAdvisor lists it under gluten-free options. An older report of flour near where that pizza is made has not been traced. Neither page says how the kitchen avoids cross-contact. Ask before ordering.",
+    "level": "unsafe",
+    "note": "A 2019 report of flour beside the gluten-free pizza was found in an earlier check. It stands, though nobody could open the review again. An undated Wanderlog listing mentions rice-flour pizza, and TripAdvisor tags gluten-free options.",
     "source": "https://wanderlog.com/list/geoCategory/557572"
    },
-   "caution": "If gluten matters, ask how and where the pizza is made: there is an older, untraced report of flour nearby.",
+   "caution": "Not safe for a strict gluten-free diet: a 2019 report put flour beside the gluten-free pizza.",
    "sure": [
     "Open: reviewed in November 2026",
     "A listing reports gluten-free options",
-    "A visitor in September 2024 said gluten-free diners were catered for",
     "A 2026 guide lists live bands, best on Friday and Saturday"
    ],
    "unsure": [
     "Opening time: one site says 10 am, another 11 am",
-    "The old flour report",
     "A smaller vegetarian site rates it only 3 out of 5",
     "The pin marks only Arusha town, not the restaurant",
-    "The 2024 visitor account was not reopened in the gluten check"
+    "A 2024 visitor account of gluten-free catering was not reopened",
+    "The 2019 flour report could not be reopened"
    ],
    "sources": [
     {

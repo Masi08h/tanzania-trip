@@ -40,7 +40,7 @@ Game drives along the Grumeti River in the west of the park.
 - **Price:** Park fee US$82.60 an adult per 24 hours (2026), plus nightly fee if staying in
 - **Reviews:** 4.9 from 596 on SafariBookings (whole Serengeti)
 - **Sure of:** Grumeti crossings usually fall in June to early July
-- **Not sure of:** Herd timing shifts with the rains; The rating covers the whole park; Exact position; Map point is approximate and not taken from a source for this spot; 2027 fees
+- **Not sure of:** Herd timing shifts with the rains; The rating covers the whole park; Exact position; Map point is approximate and not taken from a source for this spot; 2027 fees; Fee comes from one safari company, not an official list
 - **Sources:** [safaribookings.com](https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc) (park rating, reviews from late 2026, 2026-12), [footslopestours.com](https://footslopestours.com/when-to-go/serengeti-in-may) (May herds, roads, tsetse), [travel.africageographic.com](https://travel.africageographic.com/destinations/tanzania/serengeti-national-park/serengeti-month-by-month-guide) (June herds and crossings), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (a safari company: 2026 park fees, 2026)
 - **Checked:** 2026-12-30
 
@@ -82,7 +82,7 @@ A full day game drive on the crater floor, reached by steep winding roads, takin
 - **Reviews:** 4.8 from 649 on SafariBookings (whole Ngorongoro area)
 - **Gluten:** Nothing found
 - **Sure of:** Open: visitor review dated December 2026; Picnic spot at a hippo pool on the floor; 2026 fees with VAT, as listed by a safari company
-- **Not sure of:** Map point is approximate and not taken from a source; The visitor rating covers the whole area, and the second source is a tour company's guide rather than visitor reviews; Gate times, time limit on the floor and 2027 fees
+- **Not sure of:** Map point is approximate and not taken from a source; The visitor rating covers the whole area, and the second source is a tour company's guide rather than visitor reviews; Gate times, time limit on the floor and 2027 fees; Fee comes from one safari company, not an official list
 - **Sources:** [safaribookings.com](https://safaribookings.com/ngorongoro) (visitor rating and December 2026 review, 2026-12), [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the drive involves, 2026-11), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (a safari company: 2026 park fees, 2026)
 - **Checked:** 2026-12-30
 
@@ -144,7 +144,7 @@ Game drives among baobab trees, known for large numbers of elephants.
 - **Price:** Park fee about US$59 an adult per 24 hours (2026), tour extra
 - **Reviews:** 4.6 from 415 on SafariBookings
 - **Sure of:** Reviews from visits in late 2026
-- **Not sure of:** What May is like on the ground; No May or June reviews were seen; 2027 fees
+- **Not sure of:** What May is like on the ground; No May or June reviews were seen; 2027 fees; Fee comes from one safari company, not an official list
 - **Sources:** [safaribookings.com](https://www.safaribookings.com/tarangire/user-reviews) (visitor rating and late 2026 reviews, 2026-11), [en.wikipedia.org](https://en.wikipedia.org/wiki/Tarangire_National_Park) (position and dry season wildlife), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (a safari company: 2026 park fees, 2026)
 - **Checked:** 2026-12-30
 

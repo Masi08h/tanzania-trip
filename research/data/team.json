@@ -80,5 +80,15 @@
   "title": "Near misses",
   "boss": "places-manager",
   "state": "working"
+ },
+ "facts-mainland": {
+  "title": "Mainland facts",
+  "boss": "checks-manager",
+  "state": "working"
+ },
+ "facts-zanzibar": {
+  "title": "Zanzibar facts",
+  "boss": "checks-manager",
+  "state": "working"
  }
 }

@@ -239,7 +239,8 @@
    "unsure": [
     "Map point is approximate and not taken from a source",
     "The visitor rating covers the whole area, and the second source is a tour company's guide rather than visitor reviews",
-    "Gate times, time limit on the floor and 2027 fees"
+    "Gate times, time limit on the floor and 2027 fees",
+    "Fee comes from one safari company, not an official list"
    ],
    "sources": [
     {
@@ -510,7 +511,8 @@
     "The rating covers the whole park",
     "Exact position",
     "Map point is approximate and not taken from a source for this spot",
-    "2027 fees"
+    "2027 fees",
+    "Fee comes from one safari company, not an official list"
    ],
    "sources": [
     {
@@ -568,7 +570,8 @@
    "unsure": [
     "What May is like on the ground",
     "No May or June reviews were seen",
-    "2027 fees"
+    "2027 fees",
+    "Fee comes from one safari company, not an official list"
    ],
    "sources": [
     {

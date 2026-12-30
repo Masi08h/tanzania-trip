@@ -24,7 +24,7 @@ Busy local eatery where you pick Zanzibari dishes at the counter: biryani, cocon
 - **Hours:** 8 am to 10 pm, per a tour company's guide
 - **Price:** Cheap; no figures found
 - **Reviews:** 4.2 from 5753 on Google, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. A March 2026 gluten-free guide says it has a number of gluten-free options, and says nothing about labels or training. Lonely Planet was noted as listing fresh naan (not reopened in this check), so expect wheat flour on the premises. Ask before ordering. [Source](https://globallysauced.com/gluten-free-zanzibar/)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Only one guide vouches for it: a March 2026 gluten-free guide says there are a number of gluten-free options, with nothing on labels or training. Ask about bread: Lonely Planet was noted as listing fresh naan (not reopened). Ask before ordering. [Source](https://globallysauced.com/gluten-free-zanzibar/)
 - **Sure of:** By the Mkunazini baobab tree, New Mkunazini Road; Rated 4.2 on Google (5,753) and 4.1 on Tripadvisor (1,486), seen October 2026; Listed as operating in a guide revised May 2026
 - **Not sure of:** Hours come from one source; No prices found
 - **Website:** https://lukmaanrestaurant.shop/
@@ -97,7 +97,7 @@ Rooftop dinner in an old merchant house, with Persian, Omani and East African di
 
 Garden restaurant belonging to the Emerson Spice hotel.
 
-- **Why it made the list:** Well scored from 667 Google reviews. A gluten-free guide reports a labelled menu and trained staff; not confirmed.
+- **Why it made the list:** Well scored from 667 Google reviews. A gluten-free guide praises a 'Secret Garden', which may not be this one; not confirmed.
 - **May and June:** No closure found. Ask about cover if it rains.
 - **Hours:** Daily, noon to 10 pm
 - **Price:** Not found
@@ -241,7 +241,7 @@ Evening food stalls on the seafront in Forodhani Gardens, with grilled seafood, 
 - **Reviews:** 3.8 from 1934 on Tripadvisor (Forodhani Gardens as a whole)
 - **Gluten:** **Not safe**. A March 2026 gluten-free guide says the market fryers are shared, batter is almost always wheat, and Zanzibar pizza and urojo soup may contain wheat. [Source](https://globallysauced.com/gluten-free-zanzibar/)
 - **Sure of:** Tripadvisor 3.8 (1,934) for the gardens, reviews up to October 2026; A 2026 guide describes the market opening around sunset
-- **Not sure of:** Food hygiene, though no 2025 or 2026 review seen reports sickness; Map point marks the gardens roughly, not from a source
+- **Not sure of:** Food hygiene, though no 2025 or 2026 review seen reports sickness
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g488129-d1936927-Reviews-Forodhani_Gardens-Stone_Town_Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html) (score, praise and complaints, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (what the market is, 2026), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten risks, 2026-03), [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (map code R5QQ+QHJ for the night food market, 2026)
 - **Checked:** 2026-12-30
 
@@ -272,7 +272,7 @@ The cathedral built on the old slave market site, with holding chambers below th
 - **Price:** Not found
 - **Reviews:** 4.3 from 341 on Google (Christ Church Cathedral), shown on Wanderlog
 - **Sure of:** Mkunazini Street; Cathedral: Google 4.3 (341), Tripadvisor 4.2 (219); Slave trade exhibition: Google 4.4 (1,533)
-- **Not sure of:** Entry price and opening hours; Map point marks the neighbourhood only and did not come from a source
+- **Not sure of:** Entry price and opening hours
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/143952) (ratings and address, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (what you see, 2026), [en.wikipedia.org](https://en.wikipedia.org/wiki/Christ_Church,_Zanzibar) (position of the cathedral, 2026)
 - **Checked:** 2026-12-30
 

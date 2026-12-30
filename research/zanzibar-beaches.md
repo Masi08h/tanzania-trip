@@ -52,7 +52,7 @@ Small casual spot near Nungwi House for local street food, coffee and sandwiches
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.8 from 448 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists it under gluten-free options, and an unverified coeliac map calls it suitable for gluten-free diners. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.atly.com/best/gluten-free/unverified-tanzania)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists it under gluten-free options, and an unverified coeliac map speaks well of it. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.atly.com/best/gluten-free/unverified-tanzania)
 - **Sure of:** Tripadvisor 4.9 from 107 reviews; Not marked closed on a list read in late 2026
 - **Not sure of:** No recent review dates seen; Prices and hours not found; Map pin is only for Nungwi village
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings and open status, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10)
@@ -385,7 +385,7 @@ Beach cafe-restaurant with breakfast, juices, seafood and plenty of vegetarian d
 - **Sure of:** Tripadvisor 4.4 from 743 reviews; In a Paje guide updated February 2026
 - **Not sure of:** Full opening hours not found; Map pin is only for Paje village
 - **Website:** https://mrkahawa.com
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (ratings, 2026-12), [worldoflina.com](https://worldoflina.com/?p=32006) (menu type, 2026-02)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (ratings, 2026-12), [worldoflina.com](https://worldoflina.com/?p=32006) (menu type, 2026-02), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten-free items marked; ask about cross-contamination, 2026-03)
 - **Checked:** 2026-12-30
 
 #### Bento Paje Food Court
@@ -428,7 +428,7 @@ Paje restaurant with live music on some Fridays.
 - **Reviews:** 4.5 from 561 on TripAdvisor
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.4 from about 400 ratings
-- **Not sure of:** Music comes from a single review; Pin is only for Paje
+- **Not sure of:** Music comes from a single review
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (ratings and Friday music, and map code PGMP+9GM, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/208511/restaurants) (ratings, open status, music, 2026-11)
 - **Checked:** 2026-12-30
 

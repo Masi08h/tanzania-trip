@@ -141,7 +141,6 @@ Seafood restaurant by the sea on Msasani Bay with a South African style menu, su
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide; One list names it as Dar Fish Market (Cape Town Fish Market), so they are one place
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
-- **Website:** http://www.ctfm.co.tz/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide naming it), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
 - **Checked:** 2026-12-30
 

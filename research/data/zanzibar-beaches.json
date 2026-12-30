@@ -285,7 +285,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "TripAdvisor lists it under gluten-free options, and an unverified coeliac map calls it suitable for gluten-free diners. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "note": "TripAdvisor lists it under gluten-free options, and an unverified coeliac map speaks well of it. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.atly.com/best/gluten-free/unverified-tanzania"
    },
    "sure": [
@@ -410,6 +410,11 @@
      "url": "https://worldoflina.com/?p=32006",
      "shows": "menu type",
      "date": "2026-02"
+    },
+    {
+     "url": "https://globallysauced.com/gluten-free-zanzibar/",
+     "shows": "gluten-free items marked; ask about cross-contamination",
+     "date": "2026-03"
     }
    ],
    "checked": "2026-12-30"
@@ -1443,8 +1448,7 @@
     "Google 4.4 from about 400 ratings"
    ],
    "unsure": [
-    "Music comes from a single review",
-    "Pin is only for Paje"
+    "Music comes from a single review"
    ],
    "sources": [
     {

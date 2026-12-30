@@ -21,6 +21,8 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
     - **Gluten sources** (finished)
     - **Map positions** (finished)
     - **Fact checking** (finished)
+    - **Mainland facts** (working)
+    - **Zanzibar facts** (working)
   - **Photos** (waiting)
     - **Photo finder** (working)
     - **Website finder** (finished)
@@ -44,6 +46,13 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Wed 30 Dec, 5:36 PM · **Checks** · Ordered a second round: mainland facts and Zanzibar facts. Most popular places are still unchecked
+- Wed 30 Dec, 5:36 PM · **Checks** · Flagged park fees as coming from one seller. An official fee list still needs checking
+- Wed 30 Dec, 5:36 PM · **Checks** · Tidied a pin note and two gluten entries. Each claim should link its source and not read as safe
+- Wed 30 Dec, 5:36 PM · **Checks** · Tidied gluten notes and two exact map pins. Notes should not claim more than their sources
+- Wed 30 Dec, 5:36 PM · **Checks** · Marked George's Tavern not safe for gluten. An earlier check found a 2019 report of flour beside the gluten-free pizza
+- Wed 30 Dec, 5:36 PM · **Checks** · Spot-checking what the three checkers changed. Every change should match what its source can show
+- Wed 30 Dec, 5:36 PM · **Photos** · Removed one unconfirmed website. The site would not open for checking, so it may show the wrong place
 - Wed 30 Dec, 5:36 PM · **Coordinator** · Kept George's Tavern marked not safe for gluten. An earlier check found a report of flour beside its gluten-free pizza, and nothing since then clears it
 - Wed 30 Dec, 5:35 PM · **Near misses** · Rechecking seven places that nearly made the list. The bar for things to do is now 4.0 from 50 reviews
 - Wed 30 Dec, 5:35 PM · **Map positions** · Finished: three pins made exact, 120 still approximate. Most listings give only a street, so those stay approximate
@@ -77,13 +86,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:33 PM · **Stone Town** · Checking Prison Island off Stone Town. Visitors expect it; need its score, fee, tortoise rules and boat safety
 - Wed 30 Dec, 5:33 PM · **Fact checking** · Picking the most visited places to check. A second source catches mistakes before the family plans around them
 - Wed 30 Dec, 5:33 PM · **Photo finder** · Reading the photo list. Start of the photo job
-- Wed 30 Dec, 5:33 PM · **Map positions** · Listing places with rough pins. To start with Stone Town
-- Wed 30 Dec, 5:33 PM · **Northern parks** · Looking for a second source on the Mto wa Mbu walk. Travellers rate it, but one source is not enough
-- Wed 30 Dec, 5:33 PM · **Coordinator** · Asked Places to bring back the near misses. Coffee and village walks near Arusha were dropped for being seven reviews short, which is too strict
-- Wed 30 Dec, 5:33 PM · **Coordinator** · Started seven workers with their managers' orders. Photos, map positions, gluten notes and May and June facts can all be done at once
-- Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Added Via Via for live music and closed off the open items
-- Wed 30 Dec, 5:32 PM · **Places** · Wrote orders for two short checks: Stone Town and Mto wa Mbu. Prison Island and the village walk are the gaps visitors would notice
-- Wed 30 Dec, 5:32 PM · **The west and Lake Victoria** · Closed the west
 
 Everything since the start is in the [full activity log](activity.md).
 
