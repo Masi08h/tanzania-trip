@@ -4,7 +4,8 @@ import { suggestions } from '../data/suggestions';
 import type { Idea, Trip } from '../data/types';
 import { applyChanges } from '../state/tripStore';
 import { dayToPlan, guide, placesFor, suggestDay } from './guide';
-import { entriesOn } from './slots';
+import { entriesOn, startOf } from './slots';
+import { kmFrom, researchOn } from './suggestions';
 
 const NOW = { date: '2027-01-10', time: '12:00' };
 const trip: Trip = { ...sampleTrip, people: [{ id: 'a', name: 'Ana' }, { id: 'b', name: 'Ben' }], ideas: [], votes: [], slots: [], options: [] };
@@ -68,6 +69,31 @@ test('putting a day to the vote fills each slot, as someone happy to go', () => 
   expect(after.votes.map(({ choice }) => choice)).toEqual(['ok', 'ok', 'ok']);
 });
 
-test('each destination has something to say for itself', () => {
-  for (const { about, tips, items } of suggestions) expect([about.length > 0, tips.length > 0, items.length > 0]).toEqual([true, true, true]);
+test('a place that closes in May waits for June, and dinner is never a day trip away', () => {
+  const chumbe = (arrive: string, leave: string) => guide({ ...trip, stops: [{ ...zanzibar, arrive, leave }] }, NOW).flatMap(({ gaps }) => gaps.flatMap(({ picks }) => picks.map(({ name }) => name)));
+  expect(chumbe('2027-05-10', '2027-05-14')).not.toContain('Chumbe Island');
+  expect(chumbe('2027-06-10', '2027-06-14')).toContain('Chumbe Island');
+  // The Rock is across the island from Stone Town. It's in the list, but nobody is sent there for dinner.
+  expect(chumbe('2027-06-10', '2027-06-14')).not.toContain('The Rock Restaurant');
+  expect(placesFor(trip, zanzibar, { kind: 'dinner', time: '' }).map(({ name }) => name)).toContain('The Rock Restaurant');
+});
+
+test('food comes nearest first, and things to do best liked first, with the dear ones last', () => {
+  const food = placesFor(trip, zanzibar, { kind: 'lunch', time: '' }).map((place) => Math.round(kmFrom(zanzibar, place) / 10));
+  expect(food).toEqual([...food].sort((a, b) => a - b));
+  const things = placesFor(trip, zanzibar, { kind: 'activity', time: '' });
+  const isDear = things.map((place) => Boolean(researchOn(place)?.splurge));
+  expect(isDear).toEqual([...isDear].sort());
+  expect(things[0].name).toBe('Nakupenda sandbank');
+});
+
+test('something for the evening starts in the evening, unless the research knows better', () => {
+  const slot = { id: 'x', date: '2027-06-04', time: '', kind: 'activity' as const, title: '' };
+  expect(startOf(slot, { name: 'Michamvi Sunset Beach' })).toBe('17:00');
+  expect(startOf(slot, { name: 'Hot air balloon safari' })).toBe('05:00');
+  expect(startOf(slot, { name: 'Jozani Chwaka Bay National Park' })).toBe('10:00');
+});
+
+test('each part of the country has something to say for itself', () => {
+  for (const { name, about, words } of suggestions) expect([about.length > 0, words.length > 0], name).toEqual([true, true]);
 });

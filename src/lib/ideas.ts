@@ -1,6 +1,7 @@
 import type { Idea, IdeaKind, Person, Trip, Vote } from '../data/types';
 import type { Suggestion } from '../data/suggestions';
 import { newId } from './newId';
+import { slugOf } from './slug';
 import { localNow, shortDate } from './dates';
 import type { Change } from '../state/tripStore';
 import { byDate, meals } from './itinerary';
@@ -21,7 +22,7 @@ export const nameOf = ({ people }: Trip, personId: string) => people.find((perso
 
 /** A new idea made from a suggestion. */
 export const ideaFrom = ({ kind, name, note, price, link, at, rough, gluten }: Suggestion, stopId: string, addedBy: string): Idea =>
-  ({ id: newId(), stopId, kind, name, note, price, link, addedBy, ...(!rough && { lat: at[0], lng: at[1] }), ...(gluten && { gluten }) });
+  ({ id: newId(), stopId, kind, name, note, price, link, addedBy, from: slugOf(name), ...(!rough && { lat: at[0], lng: at[1] }), ...(gluten && { gluten }) });
 
 const choiceIn = (vote: Vote) => vote.choice ?? 'love';
 

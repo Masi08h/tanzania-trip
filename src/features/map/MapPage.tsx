@@ -9,7 +9,7 @@ import type { Idea, Stop } from '../../data/types';
 import { localNow } from '../../lib/dates';
 import { whereWeShouldBe, type Expected } from '../../lib/expected';
 import { whereEveryoneIs } from '../../lib/family';
-import { spotOf } from '../../lib/suggestions';
+import { keyOf, spotOf } from '../../lib/suggestions';
 import { routeOf } from '../../lib/itinerary';
 import { useNow } from '../../lib/useNow';
 import { useToast } from '../../state/ToastContext';
@@ -26,7 +26,7 @@ import { IdeaSheet } from '../ideas/IdeaSheet';
 import { useMe } from '../people/MeProvider';
 import { useHere } from '../where/HereProvider';
 import { MapHint } from './MapHint';
-import { keyOf, mapPlaces } from './mapPlaces';
+import { mapPlaces } from './mapPlaces';
 import { PlaceCard, PlaceChoice } from './PlaceCard';
 import { TripMap, type MapFocus } from './TripMap';
 
