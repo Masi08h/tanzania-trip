@@ -18,7 +18,7 @@ Pushing to `main` tests the app and publishes it to GitHub Pages. Turn that on o
 | Folder | What's in it |
 | --- | --- |
 | `src/app` | The app frame and the list of pages (`tabs.ts`) |
-| `src/features` | One folder per page |
+| `src/features` | One folder per page, plus `ideas` (lists and voting) and `people` (who is voting) |
 | `src/components` | Parts shared by the pages, such as the form dialog |
 | `src/state` | The trip itself: saving, changing and undoing |
 | `src/data` | Data types, the sample trip and the photos |
@@ -34,5 +34,6 @@ Pushing to `main` tests the app and publishes it to GitHub Pages. Turn that on o
 
 ## Not done yet
 
-- Changes are saved on one device only.
+- Changes are saved on one device only, and people pick their own name. Next: sign-in by email code and live sharing.
+- Location sharing.
 - Photos for Arusha and Packing.

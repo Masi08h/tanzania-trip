@@ -1,13 +1,15 @@
 import type { DayEvent } from '../../lib/itinerary';
+import { nameOf } from '../../lib/ideas';
+import { useTrip } from '../../state/TripContext';
 
 interface DayTimelineProps {
   events: DayEvent[];
   /** The time now, or null when the day shown isn't today. */
   nowTime: string | null;
-  onEdit: (id: string) => void;
+  onOpen: (event: DayEvent) => void;
 }
 
-export function DayTimeline({ events, nowTime, onEdit }: DayTimelineProps) {
+export function DayTimeline({ events, nowTime, onOpen }: DayTimelineProps) {
   if (!events.length) return <p className="sub">Nothing planned yet.</p>;
   const next = nowTime === null ? undefined : events.find((event) => event.time >= nowTime);
 
@@ -19,17 +21,37 @@ export function DayTimeline({ events, nowTime, onEdit }: DayTimelineProps) {
         return (
           <li key={event.id} className={`event ${isNext ? 'next' : isPast ? 'past' : ''}`}>
             <div className="row">
-              <span className={isNext ? 'big' : 'time'}>{event.time || 'Any time'}</span>
+              <span className={isNext ? 'big' : 'time'}>{event.label ?? (event.time || 'Any time')}</span>
               {isNext && <span className="pill">Next</span>}
-              {!isNext && <span className="event-title">{event.title}</span>}
-              {event.booked ? <span className="sub">Booked</span> : (
-                <button className="btn quiet event-edit" aria-label={`Edit ${event.title}`} onClick={() => onEdit(event.id)}>Edit</button>
-              )}
+              {!isNext && <EventTitle event={event} />}
+              <EventAction event={event} onOpen={() => onOpen(event)} />
             </div>
-            {isNext && <p className="lead">{event.title}</p>}
+            {isNext && <div className="lead"><EventTitle event={event} /></div>}
           </li>
         );
       })}
     </ol>
+  );
+}
+
+function EventTitle({ event }: { event: DayEvent }) {
+  const trip = useTrip();
+  const chosenBy = event.meal && nameOf(trip, event.meal.chosenBy);
+  return (
+    <span className="event-title">
+      {event.kind === 'meal' && !event.meal ? <span className="sub">{event.title}</span> : event.title}
+      {chosenBy && <span className="sub by">Chosen by {chosenBy}</span>}
+    </span>
+  );
+}
+
+function EventAction({ event, onOpen }: { event: DayEvent; onOpen: () => void }) {
+  if (event.kind === 'booking') return <span className="sub event-edit">Booked</span>;
+  if (event.kind === 'plan') return <button className="btn quiet event-edit" aria-label={`Edit ${event.title}`} onClick={onOpen}>Edit</button>;
+  const label = event.label!.toLowerCase();
+  return event.meal ? (
+    <button className="btn quiet event-edit" aria-label={`Change ${label}`} onClick={onOpen}>Change</button>
+  ) : (
+    <button className="btn event-edit" aria-label={`Choose ${label}`} onClick={onOpen}>Choose</button>
   );
 }

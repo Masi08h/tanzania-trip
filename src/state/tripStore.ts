@@ -41,7 +41,7 @@ export function createTripStore(storage: TripStorage) {
   /** Removes the sample items nobody has changed, and keeps everything else. */
   function removeSample(): Undo {
     const before = trip;
-    const kept = Object.entries(trip).map(([collection, list]) => [collection, list.filter((item: object) => !isSampleItem(item))]);
+    const kept = Object.entries(trip).map(([collection, list]) => [collection, list.filter((item: { id: string }) => !isSampleItem(before, item))]);
     set(Object.fromEntries(kept) as Trip);
     return () => set(before);
   }

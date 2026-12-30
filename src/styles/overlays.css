@@ -7,7 +7,7 @@
 .dialog-body, .form { display: flex; flex-direction: column; gap: 14px; }
 .dialog-body { padding: 20px; }
 .fields { display: flex; flex-wrap: wrap; gap: 14px; }
-.fields label { flex: 1 1 100%; display: flex; flex-direction: column; gap: 6px; }
+.fields label, .form-label { flex: 1 1 100%; display: flex; flex-direction: column; gap: 6px; }
 .fields .half { flex: 1 1 9.5rem; min-width: 0; }
 .form-end { display: flex; justify-content: center; gap: 8px; }
 .error { color: #a01212; font-weight: 600; }

@@ -10,12 +10,23 @@ export interface TripStorage {
   save(trip: Trip): void;
 }
 
+/** Trips saved before ideas belonged to a stop only had a line of text. Put those under the first stop. */
+function upgrade(trip: Trip | null): Trip | null {
+  if (!trip?.ideas) return trip;
+  const ideas = trip.ideas.map((idea) =>
+    'text' in idea
+      ? { id: idea.id, stopId: trip.stops?.[0]?.id ?? '', kind: 'todo' as const, name: String(idea.text), note: '', price: '', link: '', addedBy: '' }
+      : idea,
+  );
+  return { ...trip, ideas };
+}
+
 const KEY = 'tanzania-trip/v1';
 
 export const deviceStorage: TripStorage = {
   load() {
     try {
-      return JSON.parse(localStorage.getItem(KEY) ?? 'null');
+      return upgrade(JSON.parse(localStorage.getItem(KEY) ?? 'null'));
     } catch {
       return null;
     }

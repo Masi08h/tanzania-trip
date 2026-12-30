@@ -1,11 +1,22 @@
-import { useId, useState } from 'react';
+import { useId } from 'react';
 import { Icon } from '../../components/Icon';
 import { photoForPlace } from '../../data/photos';
-import type { Stop } from '../../data/types';
+import type { Idea, IdeaKind, Stop } from '../../data/types';
 import { count, dateRange, daysBetween, localNow } from '../../lib/dates';
+import { ideaKinds } from '../ideas/ideaKinds';
+import { IdeaList } from '../ideas/IdeaList';
 
-export function RouteStop({ stop, onEdit }: { stop: Stop; onEdit: () => void }) {
-  const [open, setOpen] = useState(false);
+interface RouteStopProps {
+  stop: Stop;
+  open: boolean;
+  onToggle: () => void;
+  onEdit: () => void;
+  onAddIdea: (kind: IdeaKind) => void;
+  onOpenIdea: (idea: Idea) => void;
+}
+
+/** A place on the route. Opens to show its notes and its lists of ideas. */
+export function RouteStop({ stop, open, onToggle, onEdit, onAddIdea, onOpenIdea }: RouteStopProps) {
   const detailId = useId();
   const photo = photoForPlace(stop.name);
   const today = localNow().date;
@@ -13,7 +24,7 @@ export function RouteStop({ stop, onEdit }: { stop: Stop; onEdit: () => void }) 
 
   return (
     <li className="stop">
-      <button className="stop-toggle" aria-expanded={open} aria-controls={detailId} onClick={() => setOpen(!open)}>
+      <button className="stop-toggle" aria-expanded={open} aria-controls={detailId} onClick={onToggle}>
         <span className="thumb" style={photo && { backgroundImage: `url(${photo.small})` }}>{!photo && <Icon name="mountain" />}</span>
         <span className="stop-text">
           <span className="row">
@@ -30,8 +41,13 @@ export function RouteStop({ stop, onEdit }: { stop: Stop; onEdit: () => void }) 
       </button>
       <div id={detailId} className={`stop-detail ${open ? 'open' : ''}`} inert={!open}>
         <div>
-          <p>{stop.note || 'No notes yet.'}</p>
-          <button className="btn" onClick={onEdit}>Edit {stop.name}</button>
+          <div className="section">
+            <p>{stop.note || 'No notes yet.'}</p>
+            <button className="btn quiet" onClick={onEdit}>Edit {stop.name}</button>
+          </div>
+          <div className="idea-lists">
+            {ideaKinds.map(({ value }) => <IdeaList key={value} stop={stop} kind={value} onAdd={() => onAddIdea(value)} onOpen={onOpenIdea} />)}
+          </div>
         </div>
       </div>
     </li>

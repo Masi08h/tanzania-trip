@@ -1,5 +1,5 @@
 import { FormDialog, type Field } from '../../components/FormDialog';
-import type { useEditor } from '../../state/useEditor';
+import type { Editor } from '../../state/useEditor';
 
 const fields: Field<'title' | 'date' | 'time'>[] = [
   { name: 'title', label: 'What are we doing?', required: 'Type a plan first.' },
@@ -7,12 +7,12 @@ const fields: Field<'title' | 'date' | 'time'>[] = [
   { name: 'time', label: 'Time', type: 'time' },
 ];
 
-export function DayPlanForm({ editor, day }: { editor: ReturnType<typeof useEditor<'dayPlans'>>; day: string }) {
+export function DayPlanForm({ editor, day }: { editor: Editor<'dayPlans'>; day: string }) {
   return (
     <FormDialog
       title={editor.current ? 'Edit plan' : 'Add to this day'}
       fields={fields}
-      initial={editor.current ?? { title: '', date: day, time: '' }}
+      initial={editor.current ?? { title: '', date: day, time: '', ...editor.preset }}
       saveLabel={editor.current ? 'Save plan' : 'Add plan'}
       onSave={editor.save}
       onDelete={editor.remove}

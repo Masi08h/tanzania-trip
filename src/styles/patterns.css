@@ -23,8 +23,16 @@
 .stop-detail { display: grid; grid-template-rows: 0fr; padding-left: 66px; opacity: 0; transition: grid-template-rows var(--medium) var(--settle), opacity var(--medium); }
 .stop-detail.open { grid-template-rows: 1fr; opacity: 1; }
 .stop-detail > div { min-height: 0; overflow: hidden; }
-.stop-detail p { padding-top: 6px; }
-.stop-detail .btn { margin: 8px 0 4px; }
+
+/* Ideas: a vote button, then the name and who voted */
+.stop-detail .section .quiet { flex: none; margin-right: -12px; }
+.idea-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 8px 32px; padding-bottom: 12px; }
+.section h3 { font: 600 1rem var(--ui); }
+.rows { display: flex; flex-direction: column; gap: 8px; }
+.idea { display: flex; align-items: center; gap: 12px; }
+.idea-text { flex: 1; min-width: 0; min-height: 44px; display: flex; flex-direction: column; justify-content: center; padding: 0; border: 0; border-radius: var(--r-control); background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.idea-name { font-weight: 600; overflow-wrap: anywhere; }
+.voting-as { justify-content: space-between; border-top: 1px solid var(--line); padding-top: 8px; }
 .thumb { flex: none; align-self: flex-start; display: grid; place-items: center; width: 52px; height: 52px; border-radius: var(--r-control); background: center/cover color-mix(in srgb, var(--accent) 14%, #fff); color: var(--accent); }
 .chevron { flex: none; transition: transform var(--medium) var(--settle); }
 [aria-expanded='true'] .chevron { transform: rotate(180deg); }
@@ -36,7 +44,8 @@
 .event::before { content: ''; position: absolute; left: 3px; top: 17px; box-sizing: border-box; width: 10px; height: 10px; border: 2px solid var(--accent); border-radius: 50%; }
 .event:not(:last-child)::after { content: ''; position: absolute; left: 7px; top: 27px; bottom: -17px; width: 2px; background: var(--accent); }
 .event .row { min-height: 44px; }
-.event-title { flex: 1; min-width: 40%; }
+.event-title { flex: 1; min-width: 40%; overflow-wrap: anywhere; }
+.event-title .by { display: block; }
 .event-edit { margin-left: auto; }
 .event.past { color: var(--muted); }
 .event.past::before, .event.next::before { background: var(--accent); }

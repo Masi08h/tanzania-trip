@@ -1,5 +1,5 @@
 import { FormDialog, type Field } from '../../components/FormDialog';
-import type { useEditor } from '../../state/useEditor';
+import type { Editor } from '../../state/useEditor';
 
 const fields: Field<'name' | 'arrive' | 'leave' | 'note'>[] = [
   { name: 'name', label: 'Place', required: 'Type a place first.' },
@@ -8,7 +8,7 @@ const fields: Field<'name' | 'arrive' | 'leave' | 'note'>[] = [
   { name: 'note', label: 'Notes' },
 ];
 
-export function StopForm({ editor }: { editor: ReturnType<typeof useEditor<'stops'>> }) {
+export function StopForm({ editor }: { editor: Editor<'stops'> }) {
   return (
     <FormDialog
       title={editor.current ? 'Edit stop' : 'Add a stop'}

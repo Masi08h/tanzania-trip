@@ -34,7 +34,7 @@ ol { list-style: none; }
 .screen { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px; padding-bottom: 10px; }
 .head { flex: none; display: flex; align-items: flex-end; box-sizing: border-box; height: var(--hero); padding: 0 var(--gutter) 14px; }
 .title { color: #fff; font: 600 min(3rem, 14vw)/1.05 var(--title); letter-spacing: .04em; text-transform: uppercase; animation: rise var(--slow) var(--settle) both; }
-.scroll { flex: 1; min-height: 0; overflow: auto; padding: 6px var(--gutter) 20px; -webkit-mask-image: var(--end); mask-image: var(--end); --end: linear-gradient(#000 calc(100% - 20px), transparent); }
+.scroll { flex: 1; min-height: 0; overflow: auto; padding: 12px var(--gutter) 20px; -webkit-mask-image: var(--ends); mask-image: var(--ends); --ends: linear-gradient(transparent, #000 12px calc(100% - 20px), transparent); }
 .panels { display: flex; flex-direction: column; gap: 12px; }
 .credit { width: fit-content; margin-top: 12px; padding: 6px 14px; color: var(--muted); font-size: .8125rem; }
 .screen > .primary { margin: 0 var(--gutter); animation: fade var(--slow) ease both; }

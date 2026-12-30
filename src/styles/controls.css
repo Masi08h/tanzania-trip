@@ -15,6 +15,7 @@
 .btn.quiet { border-color: transparent; background: transparent; box-shadow: none; color: var(--muted); }
 .btn.on, .nav [aria-current='page'] { border-color: var(--accent); background: var(--accent); color: #fff; }
 .btn.icon { flex: none; width: 44px; padding: 0; }
+.btn.vote { flex: none; gap: 4px; min-width: 60px; padding: 0 10px; font-variant-numeric: tabular-nums; }
 .btn.wide { justify-content: space-between; width: 100%; text-align: left; overflow-wrap: anywhere; }
 
 .check-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 12px 24px; }

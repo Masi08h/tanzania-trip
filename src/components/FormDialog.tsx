@@ -5,6 +5,8 @@ export interface Field<Name extends string> {
   name: Name;
   label: string;
   type?: 'text' | 'date' | 'time';
+  /** Gives a list to pick from instead of a box to type in. */
+  options?: { value: string; label: string }[];
   /** Message shown when a required field is left empty. */
   required?: string;
 }
@@ -31,6 +33,11 @@ export function FormDialog<Name extends string>({ title, fields, initial, saveLa
   const [error, setError] = useState('');
   const errorId = useId();
 
+  function change(name: Name, value: string) {
+    setValues({ ...values, [name]: value });
+    setError('');
+  }
+
   function submit(event: FormEvent) {
     event.preventDefault();
     const trimmed = { ...values };
@@ -47,18 +54,24 @@ export function FormDialog<Name extends string>({ title, fields, initial, saveLa
       <form className="form" onSubmit={submit} noValidate>
         {children}
         <div className="fields">
-          {fields.map(({ name, label, type = 'text' }) => (
+          {fields.map(({ name, label, type = 'text', options }) => (
             <label key={name} className={type === 'text' ? undefined : 'half'}>
               {label}
-              <input
-                className="field"
-                name={name}
-                type={type}
-                autoComplete="off"
-                aria-describedby={error ? errorId : undefined}
-                value={values[name]}
-                onChange={(event) => { setValues({ ...values, [name]: event.target.value }); setError(''); }}
-              />
+              {options ? (
+                <select className="field" name={name} value={values[name]} onChange={(event) => change(name, event.target.value)}>
+                  {options.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
+                </select>
+              ) : (
+                <input
+                  className="field"
+                  name={name}
+                  type={type}
+                  autoComplete="off"
+                  aria-describedby={error ? errorId : undefined}
+                  value={values[name]}
+                  onChange={(event) => change(name, event.target.value)}
+                />
+              )}
             </label>
           ))}
         </div>

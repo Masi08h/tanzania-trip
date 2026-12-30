@@ -1,5 +1,6 @@
 import { expect, test } from 'vitest';
 import { emptyTrip, sampleTrip } from '../data/sampleTrip';
+import type { Meal } from '../data/types';
 import { addDays, dateRange, daysBetween, longDate } from './dates';
 import { eventsOn, stayOn, stopOn, tripDates } from './itinerary';
 
@@ -31,6 +32,14 @@ test('a stay covers its nights but not the check-out day', () => {
   expect(stayOn(sampleTrip, '2027-06-09')).toBeUndefined();
 });
 
-test('a day mixes bookings and plans in time order', () => {
-  expect(eventsOn(sampleTrip, '2027-06-04').map((event) => event.title)).toEqual(['Breakfast', 'Sunset dhow sail', 'Family dinner']);
+test('a day mixes bookings, plans and meals in time order', () => {
+  expect(eventsOn(sampleTrip, '2027-06-04').map((event) => event.title)).toEqual([
+    'Morning swim', 'Not chosen yet', 'Sunset dhow sail', 'Not chosen yet',
+  ]);
+});
+
+test('meal slots only show on trip days, unless something was chosen', () => {
+  expect(eventsOn(sampleTrip, '2027-07-01')).toEqual([]);
+  const meal: Meal = { id: '2027-07-01:lunch', date: '2027-07-01', slot: 'lunch', title: 'Airport', ideaId: '', chosenBy: '' };
+  expect(eventsOn({ ...sampleTrip, meals: [meal] }, '2027-07-01').map((event) => event.title)).toEqual(['Airport']);
 });

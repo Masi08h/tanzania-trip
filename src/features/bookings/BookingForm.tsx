@@ -1,13 +1,13 @@
 import { useState } from 'react';
+import { Choices } from '../../components/Choices';
 import { FormDialog } from '../../components/FormDialog';
-import { Icon } from '../../components/Icon';
 import type { BookingKind } from '../../data/types';
-import type { useEditor } from '../../state/useEditor';
+import type { Editor } from '../../state/useEditor';
 import { bookingKinds, type BookingField } from './bookingKinds';
 
 const blank: Record<BookingField, string> = { title: '', place: '', from: '', to: '', date: '', endDate: '', time: '', confirmation: '' };
 
-export function BookingForm({ editor }: { editor: ReturnType<typeof useEditor<'bookings'>> }) {
+export function BookingForm({ editor }: { editor: Editor<'bookings'> }) {
   const [kind, setKind] = useState<BookingKind>(editor.current?.kind ?? 'flight');
 
   return (
@@ -21,13 +21,12 @@ export function BookingForm({ editor }: { editor: ReturnType<typeof useEditor<'b
       onDelete={editor.remove}
       onClose={editor.close}
     >
-      <div className="choices" role="group" aria-label="Type of booking">
-        {(Object.keys(bookingKinds) as BookingKind[]).map((option) => (
-          <button key={option} type="button" className={`btn ${option === kind ? 'on' : ''}`} aria-pressed={option === kind} onClick={() => setKind(option)}>
-            <Icon name={bookingKinds[option].icon} />{bookingKinds[option].label}
-          </button>
-        ))}
-      </div>
+      <Choices
+        label="Type of booking"
+        value={kind}
+        options={(Object.keys(bookingKinds) as BookingKind[]).map((value) => ({ value, ...bookingKinds[value] }))}
+        onChange={setKind}
+      />
     </FormDialog>
   );
 }

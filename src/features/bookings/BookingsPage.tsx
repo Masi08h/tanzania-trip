@@ -14,7 +14,7 @@ export function BookingsPage() {
 
   return (
     <>
-      <Screen title="Bookings" photo={photos.stoneTown} layout="grid" action={{ label: 'Add a booking', onClick: editor.add }}>
+      <Screen title="Bookings" photo={photos.stoneTown} layout="grid" action={{ label: 'Add a booking', onClick: () => editor.add() }}>
         {sorted.map((booking) => <Ticket key={booking.id} booking={booking} onEdit={() => editor.edit(booking)} />)}
         {!sorted.length && <Card><p className="sub">No bookings yet. Add a flight, stay or tour.</p></Card>}
       </Screen>

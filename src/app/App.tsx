@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react';
 import { BackdropProvider } from '../components/Backdrop';
 import { Icon } from '../components/Icon';
+import { MeProvider } from '../features/people/MeProvider';
 import { ToastProvider } from '../state/ToastContext';
 import { tabs } from './tabs';
 import { useTab } from './useTab';
@@ -12,14 +13,16 @@ export function App() {
     <div className="app" style={{ '--accent': tab.accent } as CSSProperties}>
       <BackdropProvider>
         <ToastProvider>
-          <tab.Page key={tab.id} />
-          <nav className="glass nav" aria-label="Main">
-            {tabs.map(({ id, label, icon }) => (
-              <a key={id} className="btn quiet" href={`#${id}`} aria-current={id === tab.id ? 'page' : undefined}>
-                <Icon name={icon} />{label}
-              </a>
-            ))}
-          </nav>
+          <MeProvider>
+            <tab.Page key={tab.id} />
+            <nav className="glass nav" aria-label="Main">
+              {tabs.map(({ id, label, icon }) => (
+                <a key={id} className="btn quiet" href={`#${id}`} aria-current={id === tab.id ? 'page' : undefined}>
+                  <Icon name={icon} />{label}
+                </a>
+              ))}
+            </nav>
+          </MeProvider>
         </ToastProvider>
       </BackdropProvider>
     </div>

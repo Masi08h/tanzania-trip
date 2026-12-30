@@ -21,7 +21,7 @@ export function PackingPage() {
 
   return (
     <>
-      <Screen title="Packing" photo={photos.nungwi} action={{ label: 'Add an item', onClick: editor.add }}>
+      <Screen title="Packing" photo={photos.nungwi} action={{ label: 'Add an item', onClick: () => editor.add() }}>
         <Card title={packing.length ? `${packed} of ${packing.length} packed` : 'Packing list'}>
           {packing.length ? (
             <div className="bar"><div style={{ transform: `scaleX(${packed / packing.length})` }} /></div>

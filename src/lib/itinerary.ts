@@ -1,11 +1,23 @@
-import type { Booking, Stop, Trip } from '../data/types';
+import type { Booking, Meal, MealSlot, Stop, Trip } from '../data/types';
 
 export interface DayEvent {
   id: string;
+  kind: 'booking' | 'plan' | 'meal';
+  /** Used for order and for working out what's next. */
   time: string;
+  /** Shown in place of the time, for meals. */
+  label?: string;
   title: string;
-  booked: boolean;
+  /** Set for meal slots. `meal` is missing until someone chooses. */
+  slot?: MealSlot;
+  meal?: Meal;
 }
+
+/** Every day of the trip gets these. The times only place them among the day's other plans. */
+export const mealSlots: { slot: MealSlot; label: string; time: string }[] = [
+  { slot: 'lunch', label: 'Lunch', time: '12:30' },
+  { slot: 'dinner', label: 'Dinner', time: '19:00' },
+];
 
 /** Dates sort as text. Undecided ones go last. */
 export const byDate = (a: string, b: string) => (a || '9999').localeCompare(b || '9999');
@@ -33,11 +45,21 @@ export function stayOn({ bookings }: Trip, date: string): Booking | undefined {
   return bookings.find((booking) => booking.kind === 'stay' && booking.date && booking.date <= date && date < booking.endDate);
 }
 
-/** Day plans, flights and tours for a date, in time order. */
-export function eventsOn({ bookings, dayPlans }: Trip, date: string): DayEvent[] {
-  const booked = bookings
+/** Everything on a date, in time order. Days with a stop always include the meal slots. */
+export function eventsOn(trip: Trip, date: string): DayEvent[] {
+  const booked: DayEvent[] = trip.bookings
     .filter((booking) => booking.kind !== 'stay' && booking.date === date)
-    .map((booking) => ({ id: booking.id, time: booking.time, title: bookingName(booking), booked: true }));
-  const planned = dayPlans.filter((plan) => plan.date === date).map(({ id, time, title }) => ({ id, time, title, booked: false }));
-  return [...booked, ...planned].sort((a, b) => byDate(a.time, b.time));
+    .map((booking) => ({ id: booking.id, kind: 'booking', time: booking.time, title: bookingName(booking) }));
+  const planned: DayEvent[] = trip.dayPlans
+    .filter((plan) => plan.date === date)
+    .map(({ id, time, title }) => ({ id, kind: 'plan', time, title }));
+  const meals: DayEvent[] = mealSlots.map(({ slot, label, time }) => {
+    const meal = trip.meals.find((item) => item.date === date && item.slot === slot);
+    return { id: mealId(date, slot), kind: 'meal', time, label, slot, meal, title: meal?.title ?? 'Not chosen yet' };
+  });
+  const shown = stopOn(trip, date) ? meals : meals.filter((event) => event.meal);
+  return [...booked, ...planned, ...shown].sort((a, b) => byDate(a.time, b.time));
 }
+
+/** One id per slot, so two people choosing at once fill the same slot. */
+export const mealId = (date: string, slot: MealSlot) => `${date}:${slot}`;
