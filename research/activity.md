@@ -2,6 +2,9 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Checking places to eat in Tanga, Pangani and Lushoto. They still have no scores
+- Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Updated gluten notes for Dar, added Kind Earth Eatery and confirmed the fish market is one place
+- Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Still checking: Moyo Kitchen & Bar. TripAdvisor 4.8 from 152 and on its gluten-free list, but no address or open status checked
 - Wed 30 Dec, 5:28 PM · **Zanzibar's beaches** · Finished the last round and closed all areas
 - Wed 30 Dec, 5:28 PM · **Zanzibar's beaches** · Left out: Corina pastry shop. No score checked, and a pastry kitchen carries a flour risk
 - Wed 30 Dec, 5:28 PM · **Zanzibar's beaches** · Left out: Jahazi Restaurant. Too low: 2.8 from 31 on Google, with complaints about high prices

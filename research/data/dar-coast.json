@@ -3,7 +3,7 @@
  "title": "Dar es Salaam and the coast near it",
  "covers": "Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains",
  "state": "working",
- "now": "Checking gluten-free options in Dar es Salaam",
+ "now": "Checking places to eat in Tanga, Pangani and Lushoto",
  "areas": [
   {
    "name": "Dar es Salaam",
@@ -706,17 +706,20 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "note": ""
+    "level": "food",
+    "note": "TripAdvisor shows gluten-free options. Two reviewers in early 2022 said the injera was made with rice, not teff. Neither mentioned wheat. Ask what flour is in it on the day.",
+    "source": "https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html"
    },
    "sure": [
     "Listed as not closed on a list updated July 2026",
     "Also named by an independent guide"
    ],
    "unsure": [
-    "Injera is sometimes mixed with wheat or barley, so ask what theirs is made of",
     "Map pin is a rough placement, not taken from a source",
-    "Gluten-free options and kitchen handling: nothing found"
+    "How the kitchen handles gluten: nothing found",
+    "Whether the injera is pure teff, rice or mixed with wheat today",
+    "Sources give the street number as 17 or 35 Ursino Street",
+    "TripAdvisor shows it closed on Tuesdays"
    ],
    "sources": [
     {
@@ -727,6 +730,15 @@
     {
      "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
      "shows": "recommended restaurants"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
+    },
+    {
+     "url": "https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html",
+     "shows": "injera comments, gluten-free options, recent reviews",
+     "date": "2025-10"
     }
    ],
    "checked": "2026-12-30"
@@ -755,8 +767,9 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "note": ""
+    "level": "food",
+    "note": "TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "sure": [
     "Listed as not closed on a list updated July 2026",
@@ -765,7 +778,7 @@
    "unsure": [
     "Prices",
     "Map pin is a rough placement, not taken from a source",
-    "Gluten-free options and kitchen handling: nothing found"
+    "How the kitchen handles gluten: nothing found"
    ],
    "sources": [
     {
@@ -776,6 +789,10 @@
     {
      "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
      "shows": "recommended restaurants"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
     }
    ],
    "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
@@ -933,8 +950,8 @@
    },
    "gluten": {
     "level": "unsafe",
-    "note": "It is a bakery, so flour is used on the premises. No gluten-free option was found.",
-    "source": "https://wanderlog.com/list/geoCategory/205431/"
+    "note": "TripAdvisor shows it under gluten-free options, but it is a bakery, so flour is used on the premises.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "caution": "Canada advises a high degree of caution in Masaki. Take a taxi door to door.",
    "sure": [
@@ -942,13 +959,18 @@
    ],
    "unsure": [
     "Prices and hours",
-    "Map pin is a rough placement, not taken from a source"
+    "Map pin is a rough placement, not taken from a source",
+    "How the kitchen handles gluten: nothing found"
    ],
    "sources": [
     {
      "url": "https://wanderlog.com/list/geoCategory/205431/",
      "shows": "scores, bakery, not marked closed",
      "date": "2026-07"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
     }
    ],
    "checked": "2026-12-30"
@@ -977,22 +999,27 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "note": ""
+    "level": "food",
+    "note": "TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "sure": [
     "Listed as not closed on a list updated July 2026"
    ],
    "unsure": [
     "Prices and hours",
-    "Gluten-free options and kitchen handling: nothing found",
-    "Map pin is a rough placement, not taken from a source"
+    "Map pin is a rough placement, not taken from a source",
+    "How the kitchen handles gluten: nothing found"
    ],
    "sources": [
     {
      "url": "https://wanderlog.com/list/geoCategory/205431/",
      "shows": "scores, address, not marked closed",
      "date": "2026-07"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
     }
    ],
    "checked": "2026-12-30"
@@ -1107,22 +1134,27 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "note": ""
+    "level": "food",
+    "note": "TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "sure": [
     "Listed as not closed on a list updated July 2026"
    ],
    "unsure": [
     "Prices and hours",
-    "Gluten-free options and kitchen handling: nothing found",
-    "Map pin is a rough placement, not taken from a source"
+    "Map pin is a rough placement, not taken from a source",
+    "How the kitchen handles gluten: nothing found"
    ],
    "sources": [
     {
      "url": "https://wanderlog.com/list/geoCategory/205431/",
      "shows": "scores, address, not marked closed",
      "date": "2026-07"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
     }
    ],
    "checked": "2026-12-30"
@@ -1150,19 +1182,20 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "note": ""
+    "level": "food",
+    "note": "TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay. Take a taxi door to door.",
    "sure": [
     "Listed as not closed on a list updated July 2026",
-    "Also named by an independent guide"
+    "Also named by an independent guide",
+    "One list names it as Dar Fish Market (Cape Town Fish Market), so they are one place"
    ],
    "unsure": [
     "Prices and hours",
-    "That the list's Dar Fish Market (CTFM) entry and the guide's Cape Town Fish Market are the same place",
-    "Gluten-free options and kitchen handling: nothing found",
-    "Map pin is a rough placement, not taken from a source"
+    "Map pin is a rough placement, not taken from a source",
+    "How the kitchen handles gluten: nothing found"
    ],
    "sources": [
     {
@@ -1173,6 +1206,10 @@
     {
      "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
      "shows": "independent guide naming it"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
     }
    ],
    "checked": "2026-12-30"
@@ -1200,8 +1237,9 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "note": ""
+    "level": "food",
+    "note": "TripAdvisor shows it under its gluten-free options filter. Nothing seen on fryers, flour or how the kitchen handles gluten, so ask.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
    },
    "sure": [
     "Listed as not closed on a list updated July 2026"
@@ -1209,14 +1247,18 @@
    "unsure": [
     "Prices and hours",
     "Whether it is right on the water",
-    "Gluten-free options and kitchen handling: nothing found",
-    "Map pin is a rough placement, not taken from a source"
+    "Map pin is a rough placement, not taken from a source",
+    "How the kitchen handles gluten: nothing found"
    ],
    "sources": [
     {
      "url": "https://wanderlog.com/list/geoCategory/205431/",
      "shows": "scores, address, not marked closed",
      "date": "2026-07"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
     }
    ],
    "checked": "2026-12-30"
@@ -1486,6 +1528,11 @@
    "name": "Capricorn Beach Cottages",
    "area": "Saadani and Pangani",
    "why": "Pizza under baobabs near Pangani; one guide only, and unclear if non-guests can eat. Pizza means flour"
+  },
+  {
+   "name": "Moyo Kitchen & Bar",
+   "area": "Dar es Salaam",
+   "why": "TripAdvisor 4.8 from 152 and on its gluten-free list, but no address or open status checked"
   }
  ]
 }

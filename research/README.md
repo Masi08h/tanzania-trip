@@ -11,17 +11,19 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | **Working** | Looking for a coffee farm tour and a Marangu day out | 23 | 11 | 10 | 3 | 0 of 4 |
 | [Northern parks](northern-parks.md) | Finished | Finished here | 3 | 10 | 0 | 12 | 6 of 6 |
 | [Stone Town](stone-town.md) | **Working** | Checking the Forodhani night market, boat trips and islands | 14 | 9 | 7 | 4 | 0 of 3 |
-| [Zanzibar's beaches](zanzibar-beaches.md) | **Working** | Finished the last round and closed all areas | 29 | 12 | 0 | 13 | 6 of 6 |
-| [Dar es Salaam and the coast near it](dar-coast.md) | **Working** | Checking gluten-free options in Dar es Salaam | 11 | 18 | 14 | 4 | 0 of 5 |
+| [Zanzibar's beaches](zanzibar-beaches.md) | Waiting | Finished the last round and closed all areas | 29 | 12 | 0 | 13 | 6 of 6 |
+| [Dar es Salaam and the coast near it](dar-coast.md) | **Working** | Checking places to eat in Tanga, Pangani and Lushoto | 11 | 18 | 15 | 4 | 0 of 5 |
 | [Southern parks](southern-parks.md) | Finished | Finished here | 5 | 6 | 4 | 2 | 6 of 6 |
 | [Mafia, Pemba and Kilwa](islands-south.md) | Finished | Finished here | 1 | 2 | 2 | 7 | 4 of 4 |
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Finished here | 2 | 3 | 3 | 3 | 3 of 6 |
-| **All of Tanzania** | | | **88** | **71** | **40** | **48** | |
+| **All of Tanzania** | | | **88** | **71** | **41** | **48** | |
 
 **Coordinator:** Sent Arusha, the beaches and Dar es Salaam out again. Each came back with a short list of gaps worth filling: coffee farms and live music, May closures, and gluten in Dar
 
 ## Latest activity
 
+- Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Checking places to eat in Tanga, Pangani and Lushoto. They still have no scores
+- Wed 30 Dec, 5:28 PM · **Dar es Salaam and the coast near it** · Updated gluten notes for Dar, added Kind Earth Eatery and confirmed the fish market is one place
 - Wed 30 Dec, 5:28 PM · **Zanzibar's beaches** · Finished the last round and closed all areas
 - Wed 30 Dec, 5:27 PM · **Zanzibar's beaches** · Saved the Mwani seaweed centre
 - Wed 30 Dec, 5:27 PM · **Northern parks** · Finished here. The parks, crater walks and the best places to stop in Karatu are covered. The last round added detail but no new places
@@ -60,8 +62,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:22 PM · **Zanzibar's beaches** · Starting round 3: saving strong places, then gluten-free options. Gluten is the biggest gap for places to eat
 - Wed 30 Dec, 5:22 PM · **Coordinator** · Put gluten first for the next round in Arusha and on Zanzibar's beaches. Very few of the places to eat have any gluten information yet, and it decides where some people can eat
 - Wed 30 Dec, 5:22 PM · **Southern parks** · Looking for visitor accounts of Sanje waterfall and Kondoa rock art. Both are likely worth a detour but lack a score
-- Wed 30 Dec, 5:22 PM · **Southern parks** · Added Maua Cafe in Mbeya
-- Wed 30 Dec, 5:22 PM · **Stone Town** · Added Jozani, a spice farm, the sandbank and history stops; out of web calls
 
 Everything since the start is in the [full activity log](activity.md).
 
