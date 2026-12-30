@@ -2,8 +2,8 @@
  "id": "southern-parks",
  "title": "Southern parks",
  "covers": "Nyerere, Mikumi, Udzungwa, Ruaha, and the towns and highlands around them",
- "state": "waiting",
- "now": "Not started yet",
+ "state": "working",
+ "now": "Four web calls left: checking Isimila, Kondoa rock art and Iringa food",
  "areas": [
   {
    "name": "Nyerere",

@@ -2,8 +2,8 @@
  "id": "zanzibar-beaches",
  "title": "Zanzibar's beaches",
  "covers": "The north, east and south coasts of Zanzibar",
- "state": "waiting",
- "now": "Not started yet",
+ "state": "working",
+ "now": "Got tides and seasons by coast. Now checking Paje, Jambiani, Kuza Cave and The Rock",
  "areas": [
   {
    "name": "Nungwi and Kendwa",

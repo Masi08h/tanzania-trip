@@ -3,14 +3,14 @@
  "title": "Arusha and Kilimanjaro",
  "covers": "Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro",
  "state": "working",
- "now": "Starting",
+ "now": "Rechecked The Blue Heron in Arusha and kept it",
  "areas": [
   {
    "name": "Arusha",
    "words": [
     "arusha"
    ],
-   "state": "todo"
+   "state": "working"
   },
   {
    "name": "Arusha National Park",

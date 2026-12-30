@@ -4,7 +4,7 @@ Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro. Back to
 
 ## Arusha
 
-*Not started yet*
+*Still going*
 
 ## Arusha National Park
 

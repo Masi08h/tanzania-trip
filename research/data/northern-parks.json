@@ -2,8 +2,8 @@
  "id": "northern-parks",
  "title": "Northern parks",
  "covers": "Serengeti, Ngorongoro, Tarangire, Lake Manyara, Lake Natron and Lake Eyasi",
- "state": "waiting",
- "now": "Not started yet",
+ "state": "working",
+ "now": "Now looking at Karatu, Ngorongoro, Tarangire and Lake Manyara",
  "areas": [
   {
    "name": "Serengeti",
@@ -14,7 +14,22 @@
     "kogatende",
     "ndutu"
    ],
-   "state": "todo"
+   "state": "working",
+   "about": "Tanzania's best known park, reached mostly for game drives and the wildebeest migration.",
+   "tips": [
+    "In May the herds are usually in the centre and moving northwest; by June many are in the Western Corridor, with first Grumeti River crossings possible.",
+    "Early May can still be rainy, with muddy black soil tracks and some seasonal camps closed or moving, mainly in the south. Tsetse flies occur in wooded western areas; avoid dark blue and black clothes."
+   ],
+   "sources": [
+    {
+     "url": "https://footslopestours.com/when-to-go/serengeti-in-may",
+     "shows": "herds, rain, muddy tracks, camps and tsetse in May"
+    },
+    {
+     "url": "https://travel.africageographic.com/destinations/tanzania/northern-circuit/serengeti-national-park/serengeti-month-by-month-guide",
+     "shows": "herds and rain in May and June"
+    }
+   ]
   },
   {
    "name": "Ngorongoro",
@@ -57,11 +72,61 @@
    "state": "todo"
   }
  ],
- "places": [],
+ "places": [
+  {
+   "name": "Hot air balloon safari",
+   "area": "Serengeti",
+   "kind": "todo",
+   "icon": "balloon",
+   "what": "A one hour sunrise balloon flight over the plains followed by a bush breakfast.",
+   "why": "Both main operators are rated 4.9 and 5.0 from thousands of Tripadvisor reviews, with reviews from late 2026. The obvious splurge of the park.",
+   "mayJune": "June flights are listed in the Western Corridor, following the migration. We found nothing specific about May, so confirm dates and launch site. Weather can affect flights.",
+   "price": "About US$599 per person in 2026; one guide says US$660 from January 2027",
+   "splurge": true,
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -2.333,
+    34.833
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.9,
+    "count": 3740,
+    "where": "Tripadvisor (one operator listing)"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found about the bush breakfast. Ask the operator ahead.",
+    "source": "https://www.dumaexplorer.com/blog/serengeti-balloon-safari-cost"
+   },
+   "caution": "Minimum age is 7. Flights are at dawn and need a transfer in the dark.",
+   "sure": [
+    "Operating: reviews dated November and December 2026",
+    "Two operators: Serengeti Balloon Safaris and Miracle Experience"
+   ],
+   "unsure": [
+    "Whether flights run all through May",
+    "Exact launch site, which varies with the season; the map point is only the central Serengeti"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.ca/Attractions-g293751-Activities-c61-t213-Serengeti_National_Park.html",
+     "shows": "ratings and recent review dates",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/serengeti-balloon-safari-cost",
+     "shows": "2026 price, operators, inclusions, age limit"
+    }
+   ],
+   "checked": "2026-12-30"
+  }
+ ],
  "leftOut": [],
  "recheck": [
   "Western Corridor game drive",
-  "Hot air balloon safari",
   "Retina Hippo Pool",
   "Seronera Visitor Centre",
   "Naabi Hill viewpoint"

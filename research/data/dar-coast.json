@@ -2,8 +2,8 @@
  "id": "dar-coast",
  "title": "Dar es Salaam and the coast near it",
  "covers": "Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains",
- "state": "waiting",
- "now": "Not started yet",
+ "state": "working",
+ "now": "Kept three Lushoto finds: a guiding outfit, Irente viewpoint and Irente Farm lunch",
  "areas": [
   {
    "name": "Dar es Salaam",
@@ -37,7 +37,24 @@
     "amani",
     "mambo"
    ],
-   "state": "todo"
+   "state": "working",
+   "about": "Cool, green highlands above the coast, best known for walking between villages, forests and cliff-edge viewpoints.",
+   "tips": [
+    "The long rains run from March into May and bring heavy downpours and mud, so ask locally about trails before a May hike.",
+    "Hire a guide for forest walks, since paths branch and mist comes in fast, and agree the price first."
+   ],
+   "sources": [
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-lushoto/",
+     "shows": "hikes, seasons and safety in Lushoto",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://safarani.co.tz/guides/usambara",
+     "shows": "hike lengths and seasons",
+     "date": "2026-12-30"
+    }
+   ]
   },
   {
    "name": "Tanga",
@@ -49,7 +66,28 @@
   }
  ],
  "places": [],
- "leftOut": [],
+ "leftOut": [
+  {
+   "name": "Soni Falls",
+   "area": "Usambara Mountains",
+   "why": "Only one source found, with no recent visitor reviews"
+  },
+  {
+   "name": "Lushoto market",
+   "area": "Usambara Mountains",
+   "why": "Only one source describes it. Worth a look if already in town; the same source warns of petty theft there"
+  },
+  {
+   "name": "Magamba Forest Reserve",
+   "area": "Usambara Mountains",
+   "why": "Guides describe it, but no recent visitor reviews were checked"
+  },
+  {
+   "name": "Lushoto to Mtae trek",
+   "area": "Usambara Mountains",
+   "why": "Takes three to four days"
+  }
+ ],
  "recheck": [],
  "next": []
 }
