@@ -1,4 +1,4 @@
-import { count } from '../../lib/dates';
+import { clock, count } from '../../lib/dates';
 import { hasPlan, needsMe, optionsOf, type Entry } from '../../lib/slots';
 import { useTrip } from '../../state/TripContext';
 import { useMe } from '../people/MeProvider';
@@ -21,7 +21,7 @@ export function EntryRow({ entry, onOpen }: { entry: Entry; onOpen: () => void }
 
   return (
     <button className={`entry ${phase}`} onClick={onOpen}>
-      <span className="time">{entry.time || 'Any time'}</span>
+      <span className="time">{clock(entry.time) || 'Any time'}</span>
       <span className="entry-text">
         <span className="entry-title">{title}</span>
         {status && <span className="sub">{status}</span>}

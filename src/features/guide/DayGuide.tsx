@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import { Icon } from '../../components/Icon';
-import { localNow, onDay } from '../../lib/dates';
+import { clock, localNow, onDay } from '../../lib/dates';
 import { isStay, suggestDay, type Gap, type GuideDay } from '../../lib/guide';
 import { startOf, type Entry } from '../../lib/slots';
 import { useTrip } from '../../state/TripContext';
@@ -48,7 +48,7 @@ export function DayGuide({ day, picture, onOpen }: DayGuideProps) {
             return (
               <li key={entry.id}>
                 <button className="entry" onClick={() => onOpen(entry)}>
-                  <span className="time">{startOf(entry.slot, place) || 'Any time'}</span>
+                  <span className="time">{clock(startOf(entry.slot, place)) || 'Any time'}</span>
                   <span className="entry-text">
                     <span className="entry-title">{place.name}</span>
                     {(place.note || place.price) && <span className="sub">{[place.note, place.price].filter(Boolean).join(' ')}</span>}

@@ -1,6 +1,6 @@
-import { useLayoutEffect, useRef, type CSSProperties, type MouseEvent, type TouchEvent } from 'react';
+import { useRef, type CSSProperties, type MouseEvent, type TouchEvent } from 'react';
 import { inLanes } from '../../lib/calendarGrid';
-import { dayName, minutesOf, onDay, timeOf, weekdayName } from '../../lib/dates';
+import { clock, clockHour, dayName, minutesOf, onDay, timeOf, weekdayName } from '../../lib/dates';
 import { stopOn } from '../../lib/itinerary';
 import { endOf, entriesOn, isBlank, moveEntry, resize, usualLength, type Entry } from '../../lib/slots';
 import { useToast } from '../../state/ToastContext';
@@ -11,8 +11,6 @@ import type { Calendar } from './useCalendar';
 import { useGridDrag, type Dragged } from './useGridDrag';
 
 const HOURS = Array.from({ length: 24 }, (_, hour) => hour);
-/** The first hour in view when the calendar opens, unless something starts earlier. */
-const MORNING = 7;
 /** Tapping a blank spot starts on the half hour. */
 const TAP_STEP = 30;
 /** How far a finger has to move sideways to change days, in pixels. */
@@ -44,21 +42,13 @@ export function TimeGrid({ days, now, calendar, onSwipe }: TimeGridProps) {
 
   const { dragged, start, isBusy } = useGridDrag({ columns, days, onDrop: drop });
 
-  // Opens on the morning, or on now. After that it stays wherever people scroll, whichever days they look at.
-  useLayoutEffect(() => {
-    const box = columns.current!;
-    const scroller = box.closest('.scroll');
-    const hour = days.includes(now.date) ? minutesOf(now.time) / 60 - 1 : Math.min(MORNING, ...timed.flat().map(({ time }) => minutesOf(time) / 60));
-    if (scroller) scroller.scrollTop = (Math.max(0, hour) / HOURS.length) * box.offsetHeight;
-  }, []);
-
   function drop(entry: Entry, target: Dragged) {
     asMe((person) => {
-      if (target.mode === 'resize') return toast(`${entry.title} ends at ${endOf(target)}`, store.change(resize(entry.slot, target.length)));
+      if (target.mode === 'resize') return toast(`${entry.title} ends at ${clock(endOf(target))}`, store.change(resize(entry.slot, target.length)));
       const moved = moveEntry(trip, entry, target, person.id);
       if (!moved) return toast('Others have a say in this one. Open it to move it to another day.');
-      const when = target.date === entry.date ? target.time : `${onDay(target.date, now.date)}, ${target.time}`;
-      toast(moved.isVote ? `${target.time} suggested. Everyone votes on it.` : `Moved to ${when}`, store.change(moved.changes));
+      const when = target.date === entry.date ? clock(target.time) : `${onDay(target.date, now.date)}, ${clock(target.time)}`;
+      toast(moved.isVote ? `${clock(target.time)} suggested. Everyone votes on it.` : `Moved to ${when}`, store.change(moved.changes));
     });
   }
 
@@ -100,7 +90,7 @@ export function TimeGrid({ days, now, calendar, onSwipe }: TimeGridProps) {
         })}
       </div>
       <div className="grid-body">
-        <div className="grid-hours" aria-hidden="true">{HOURS.map((hour) => <span key={hour} className="time">{timeOf(hour * 60)}</span>)}</div>
+        <div className="grid-hours" aria-hidden="true">{HOURS.map((hour) => <span key={hour} className="time">{clockHour(hour)}</span>)}</div>
         <div ref={columns} className="grid-columns" data-hours={HOURS.length}>
           {days.map((date, index) => (
             <div key={date} className="grid-column" data-testid={date} onClick={(event) => tapBlank(event, date)}>
@@ -118,7 +108,7 @@ export function TimeGrid({ days, now, calendar, onSwipe }: TimeGridProps) {
                 );
               })}
               {adding?.date === date && adding.time && <span className="block new" style={position(adding.time, usualLength('activity'))} />}
-              {dragged?.mode === 'move' && dragged.date === date && <span className="block landing" style={position(dragged.time, dragged.length)}><b>{dragged.time}</b></span>}
+              {dragged?.mode === 'move' && dragged.date === date && <span className="block landing" style={position(dragged.time, dragged.length)}><b>{clock(dragged.time)}</b></span>}
               {date === now.date && <span className="now-line" style={position(now.time, 0)} />}
             </div>
           ))}

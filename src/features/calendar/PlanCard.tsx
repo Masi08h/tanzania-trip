@@ -1,8 +1,8 @@
-import { useState, type FormEvent } from 'react';
+import { useId, useRef, useState, type FormEvent } from 'react';
 import { Dialog } from '../../components/Dialog';
 import { Icon } from '../../components/Icon';
 import type { Idea, Slot } from '../../data/types';
-import { localNow, mediumDate, minutesOf, onDay, timeOf } from '../../lib/dates';
+import { clock, localNow, mediumDate, minutesOf, onDay, timeOf } from '../../lib/dates';
 import { asIdea, placesFor, type Place } from '../../lib/guide';
 import { dailySlots, groupDays, stopOn } from '../../lib/itinerary';
 import { newId } from '../../lib/newId';
@@ -56,7 +56,10 @@ export function PlanCard({ entry, date: tappedDate = '', time = '', isRival = fa
   const [isDecided, setIsDecided] = useState(false);
   const [showsIdeas, setShowsIdeas] = useState(isRival);
   const [viewing, setViewing] = useState<Place>();
-  const [error, setError] = useState('');
+  const [error, setError] = useState<{ in: 'name' | 'time'; text: string }>();
+  const nameBox = useRef<HTMLInputElement>(null);
+  const nameId = useId();
+  const errorId = useId();
 
   const stop = stopOn(trip, date);
   const days = groupDays(trip).flatMap((group) => group.days);
@@ -82,11 +85,13 @@ export function PlanCard({ entry, date: tappedDate = '', time = '', isRival = fa
     setDate(value);
   }
   function changeStart(value: string) {
+    setError(undefined);
     // Keeps how long it lasts, as calendars do.
     if (value) setEnd(endAfter(value, length));
     setStart(value);
   }
   function changeEnd(value: string) {
+    setError(undefined);
     if (value && start && minutesOf(value) > minutesOf(start)) setLength(minutesOf(value) - minutesOf(start));
     setEnd(value);
   }
@@ -95,7 +100,7 @@ export function PlanCard({ entry, date: tappedDate = '', time = '', isRival = fa
     setName(place.name);
     setShowsIdeas(false);
     setViewing(undefined);
-    setError('');
+    setError(undefined);
   }
 
   function ideaBy(personId: string): Idea {
@@ -106,8 +111,11 @@ export function PlanCard({ entry, date: tappedDate = '', time = '', isRival = fa
 
   function save(event: FormEvent) {
     event.preventDefault();
-    if (!typed && (!changing || nameNow || isRival)) return setError('Type a name, or choose a suggestion.');
-    if (start && end && !lasts) return setError('It has to end after it starts.');
+    if (!typed && (!changing || nameNow || isRival)) {
+      nameBox.current?.focus();
+      return setError({ in: 'name', text: 'Type a name, or choose a suggestion.' });
+    }
+    if (start && end && !lasts) return setError({ in: 'time', text: 'It has to end after it starts.' });
     // A fixed thing nobody votes on, such as a flight, isn't a place anyone could suggest again.
     if (!changing && isDecided && !chosen) {
       suggest([{ collection: 'slots', id: slot.id, item: { ...slot, title: typed, choice: { ideaId: '' } } }], 'Added to the calendar');
@@ -117,7 +125,7 @@ export function PlanCard({ entry, date: tappedDate = '', time = '', isRival = fa
       if (changing) {
         const idea = isNew && !(isNaming && !chosen) ? ideaBy(me.id) : undefined;
         const { changes, vote } = changeEntry(trip, changing, { date, time: start, length: lasts, idea, isRival, title: isNaming && isNew ? typed : undefined }, me.id);
-        suggest(changes, vote === 'time' ? `${start} suggested. Everyone votes on it.` : vote === 'place' ? `${idea!.name} suggested. Everyone votes on it.` : 'Saved', stop, 'Saved');
+        suggest(changes, vote === 'time' ? `${clock(start)} suggested. Everyone votes on it.` : vote === 'place' ? `${idea!.name} suggested. Everyone votes on it.` : 'Saved', stop, 'Saved');
       } else {
         const idea = ideaBy(me.id);
         suggest((isDecided ? decidePlace : suggestPlace)(trip, slot, idea, me.id), isDecided ? 'Added to the calendar' : `${idea.name} suggested. Everyone votes on it.`, stop);
@@ -128,20 +136,29 @@ export function PlanCard({ entry, date: tappedDate = '', time = '', isRival = fa
 
   if (viewing) return <PlaceDetails place={viewing} stop={stop} suggestLabel="Choose it" onSuggest={() => choose(viewing)} onClose={() => setViewing(undefined)} />;
 
-  const title = changing ? (isRival ? `Something else for ${changing.label.toLowerCase()}` : `Change ${changing.title}`) : entry ? `${entry.label}, ${onDay(entry.date, localNow().date)}` : 'New plan';
+  if (showsIdeas) {
+    const leave = () => setShowsIdeas(false);
+    return <Dialog title={stop ? `Suggestions for ${stop.name}` : 'Suggestions'} startAtTitle onBack={leave} onClose={leave}><Suggestions entry={entryOf(trip, { ...slot, date })} onChoose={choose} onOpen={setViewing} /></Dialog>;
+  }
+
+  const problemWith = (box: 'name' | 'time') => error?.in === box && <span id={errorId} role="alert" className="error">{error.text}</span>;
+  const marks = (box: 'name' | 'time') => (error?.in === box ? { 'aria-invalid': true, 'aria-describedby': errorId } : {});
+
+  const title = changing ? (isRival ? `Something else for ${changing.label === changing.slot.title ? changing.label : changing.label.toLowerCase()}` : `Change ${changing.title}`) : entry ? `${entry.label}, ${onDay(entry.date, localNow().date)}` : 'New plan';
   return (
     <Dialog title={title} startAtTitle onClose={onClose}>
       <form className="form" onSubmit={save} noValidate>
-        <label className="form-label">
-          What
-          <input className="field" name="plan" autoComplete="off" value={name} onChange={(event) => { setName(event.target.value); setChosen(undefined); setError(''); }} />
-        </label>
-        <button type="button" className={`btn ${showsIdeas ? 'on' : ''}`} aria-expanded={showsIdeas} onClick={() => setShowsIdeas(!showsIdeas)}><Icon name="idea" />Suggestions</button>
-        {showsIdeas && <Suggestions entry={entryOf(trip, { ...slot, date })} onChoose={choose} onOpen={setViewing} />}
+        <div className="form-label">
+          <label htmlFor={nameId}>What</label>
+          <input id={nameId} ref={nameBox} className="field" name="plan" autoComplete="off" value={name} {...marks('name')} onChange={(event) => { setName(event.target.value); setChosen(undefined); setError(undefined); }} />
+          {problemWith('name')}
+        </div>
+        <button type="button" className="btn" onClick={() => setShowsIdeas(true)}><Icon name="idea" />Suggestions</button>
         <div className="fields times">
           <label>Day<select className="field" value={date} onChange={(event) => changeDate(event.target.value)}>{days.map((day) => <option key={day} value={day}>{mediumDate(day)}</option>)}</select></label>
-          <label className="half">Starts<input className="field" type="time" value={start} onChange={(event) => changeStart(event.target.value)} /></label>
-          <label className="half">Ends<input className="field" type="time" value={end} onChange={(event) => changeEnd(event.target.value)} /></label>
+          <label className="half">Starts<input className="field" type="time" value={start} {...marks('time')} onChange={(event) => changeStart(event.target.value)} /></label>
+          <label className="half">Ends<input className="field" type="time" value={end} {...marks('time')} onChange={(event) => changeEnd(event.target.value)} /></label>
+          {problemWith('time')}
         </div>
         {!changing && (
           <label className="tick-row filter">
@@ -149,7 +166,6 @@ export function PlanCard({ entry, date: tappedDate = '', time = '', isRival = fa
             <span>Already decided, such as a flight</span>
           </label>
         )}
-        {error && <p role="alert" className="error">{error}</p>}
         <button className="btn primary">{changing && !isRival ? 'Save' : isDecided || isAlone(trip) ? 'Add' : 'Suggest'}</button>
       </form>
       {removed.map((item) => {

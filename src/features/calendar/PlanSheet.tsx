@@ -4,7 +4,7 @@ import { More } from '../../components/More';
 import { pictureFor } from '../../data/photos';
 import { itemFor } from '../../lib/calendarFile';
 import { absenceId, whoComes } from '../../lib/coming';
-import { dayName, localNow } from '../../lib/dates';
+import { clock, dayName, localNow } from '../../lib/dates';
 import { directionsLink, mapsLink } from '../../lib/googleMaps';
 import { stopOn } from '../../lib/itinerary';
 import { placeOf, reopen, type Entry } from '../../lib/slots';
@@ -47,7 +47,7 @@ export function PlanSheet({ entry, onOpenEntry, onOpenIdea, onChange, onClose }:
 
   return (
     <Dialog title={title} className="plan-sheet" picture={<img className="picture" src={pictureFor(title, stop?.name).large} alt="" />} onClose={onClose}>
-      <p className="sub">{[[day, time].filter(Boolean).join(', '), label !== title && label].filter(Boolean).join(' · ')}</p>
+      <p className="sub">{[[day, clock(time)].filter(Boolean).join(', '), label !== title && label].filter(Boolean).join(' · ')}</p>
       {trip.people.length > 0 && (
         <div className="going">
           <Going slotId={slot.id} />

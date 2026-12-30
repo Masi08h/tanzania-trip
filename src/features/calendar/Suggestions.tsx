@@ -55,7 +55,7 @@ export function Suggestions({ entry, onChoose, onOpen }: SuggestionsProps) {
         if (!places.length && !others.length) return null;
         return (
           <section key={kind}>
-            <h3>{headings[kind]}{stop && places.length > 0 && ` in ${stop.name}`}</h3>
+            <h3>{headings[kind]}</h3>
             {kind === 'todo' && !places.length && <p className="sub">{stop ? `Nothing is researched for ${stop.name} yet. These work anywhere.` : 'These work anywhere.'}</p>}
             {kind === 'food' ? <FilteredFood places={places}>{renderList}</FilteredFood> : renderList(places)}
             {others.length > 0 && renderList(others)}

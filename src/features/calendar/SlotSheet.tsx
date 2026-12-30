@@ -1,5 +1,5 @@
 import { Dialog } from '../../components/Dialog';
-import { localNow, onDay } from '../../lib/dates';
+import { clock, localNow, onDay } from '../../lib/dates';
 import { checkedPlace } from '../../lib/gluten';
 import { choiceOf, choose, voteSummary } from '../../lib/ideas';
 import { keepAnswers, needsMe, optionsOf, pickTime, timesOf, turnout, type Entry } from '../../lib/slots';
@@ -43,7 +43,7 @@ export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onChange, onRival, o
               const isMine = voters.some(({ id }) => id === me?.id);
               return (
                 <button key={time} className={`btn wide ${isMine ? 'on' : ''}`} aria-pressed={isMine} onClick={() => asMe((person) => store.change(pickTime(slot, person.id, time)))}>
-                  <span className="time">{time}</span>
+                  <span className="time">{clock(time)}</span>
                   <Faces people={voters} label={`Picked by ${voters.map(({ name }) => name).join(', ')}`} />
                 </button>
               );
@@ -53,7 +53,7 @@ export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onChange, onRival, o
         </>
       ) : (
         <>
-          <p className="sub">{entry.time ? `At ${entry.time}` : 'Any time'}</p>
+          <p className="sub">{entry.time ? `At ${clock(entry.time)}` : 'Any time'}</p>
           {phase === 'voting' && answered === of && <p>Nobody wants these. Suggest something else.</p>}
           <ol className="options">
             {options.map((idea, index) => (

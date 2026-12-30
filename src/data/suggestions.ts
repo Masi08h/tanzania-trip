@@ -86,6 +86,6 @@ export const suggestions: { words: string[]; about: string; tips: string[]; item
 export const generalIdeas: Pick<Suggestion, 'name' | 'note'>[] = [
   { name: 'Walk around the area', note: 'Ask where we are staying which way is good.' },
   { name: 'Visit the local market', note: 'Good for fruit, fabric and gifts.' },
-  { name: 'Watch the sunset', note: 'Usually between 18:00 and 19:00.' },
+  { name: 'Watch the sunset', note: 'Usually between 6 and 7 pm.' },
   { name: 'Rest and swim', note: 'If where we are staying has a pool or a beach.' },
 ];

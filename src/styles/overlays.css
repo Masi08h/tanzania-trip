@@ -12,6 +12,9 @@
 .fields .half { flex: 1 1 9.5rem; min-width: 0; }
 .fields.times .half { flex-basis: 7.5rem; }
 .dialog h2:focus { outline: none; }
+.dialog-back { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; gap: 4px; margin: -20px -20px 0; padding: 8px 20px 8px 8px; border-bottom: 1px solid var(--line); background: var(--solid); }
+.field[aria-invalid='true'] { border-color: #a01212; }
+.form-label .error { font-size: .875rem; }
 .form-end { display: flex; justify-content: center; gap: 8px; }
 .error { color: #a01212; font-weight: 600; }
 

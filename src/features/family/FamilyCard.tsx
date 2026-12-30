@@ -4,6 +4,7 @@ import type { CSSProperties } from 'react';
 import { ago, colourOf, initial, type Whereabouts } from '../../lib/family';
 import { directionsLink } from '../../lib/googleMaps';
 import { useTrip } from '../../state/TripContext';
+import { clock } from '../../lib/dates';
 import { useMe } from '../people/MeProvider';
 
 interface FamilyCardProps {
@@ -28,7 +29,7 @@ export function FamilyCard({ everyone, now, onGoing, onFind }: FamilyCardProps) 
             <span className="pin" style={{ '--colour': colourOf(people, person.id) } as CSSProperties} aria-hidden="true">{initial(person.name)}</span>
             <div className="family-text">
               <div className="idea-name">{person.name}{person.id === me?.id && ' (you)'}</div>
-              {outing && <div>Going to {outing.place}{outing.backBy && `, back by ${outing.backBy}`}</div>}
+              {outing && <div>Going to {outing.place}{outing.backBy && `, back by ${clock(outing.backBy)}`}</div>}
               <div className="sub">{share ? `${share.live ? 'Location' : 'Spot picked'} ${ago(share.updatedAt, now)}` : 'Not sharing location'}</div>
               {share && (
                 <div className="row">

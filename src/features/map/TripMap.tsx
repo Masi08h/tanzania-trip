@@ -64,16 +64,18 @@ interface TripMapProps {
   expected?: [lat: number, lng: number];
   /** Marks where someone just tapped. */
   spot?: [lat: number, lng: number] | null;
+  /** When someone moves the map themselves, away from where the app put it. */
+  onWander: () => void;
   /** One place, several that are too close together to tell apart, or none to close what's open. */
   onOpen: (keys: string[]) => void;
 }
 
 /** The route and everyone's pins. Without signal it falls back to a plain map kept in the app (Natural Earth, public domain). */
-export function TripMap({ stops, places, selected, everyone, people, focus, onTap, picking, spot, expected, onOpen }: TripMapProps) {
+export function TripMap({ stops, places, selected, everyone, people, focus, onTap, picking, spot, expected, onWander, onOpen }: TripMapProps) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map>(null);
   const hasStreets = useRef(false);
-  /** True while there's no internet and these streets were never saved. */
+  /** True while none of the streets in view could be loaded. */
   const [isPlain, setIsPlain] = useState(false);
   const townLayer = useRef<L.LayerGroup>(null);
   const routeLayer = useRef<L.LayerGroup>(null);
@@ -87,7 +89,8 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
   const whenShown = useRef<(() => void) | null>(null);
   const latestTap = useRef(onTap);
   const latestOpen = useRef(onOpen);
-  useEffect(() => { latestTap.current = onTap; latestOpen.current = onOpen; });
+  const latestWander = useRef(onWander);
+  useEffect(() => { latestTap.current = onTap; latestOpen.current = onOpen; latestWander.current = onWander; });
 
   /** On a phone the map may be scrolled out of sight. */
   const showMap = () => box.current?.scrollIntoView?.({ block: 'center', behavior: 'smooth' });
@@ -132,9 +135,10 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
       if (hasNone && isOurs.current && view.getZoom() > OUTLINE_CLOSE_UP) view.setZoom(OUTLINE_CLOSE_UP);
     });
     streets.addTo(view);
-    const stopWheelZoom = wheelZoom(view);
     const takeOver = () => { isOurs.current = false; };
     for (const kind of ['wheel', 'pointerdown', 'keydown', 'gesturestart']) box.current!.addEventListener(kind, takeOver, { passive: true });
+    view.on('dragstart zoomstart', () => { if (!isOurs.current) latestWander.current(); });
+    const stopWheelZoom = wheelZoom(view);
     townLayer.current = L.layerGroup().addTo(view);
     routeLayer.current = L.layerGroup().addTo(view);
     ideaLayer.current = L.layerGroup().addTo(view);
@@ -283,7 +287,7 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
   return (
     <div className={`map ${picking ? 'picking' : ''}`} role="region" aria-label="Map of our route and family">
       <div ref={box} />
-      {isPlain && <p className="map-note" role="status">No internet, so streets are missing.</p>}
+      {isPlain && <p className="map-note" role="status">Streets couldn't load.</p>}
     </div>
   );
 }

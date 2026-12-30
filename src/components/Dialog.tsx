@@ -1,4 +1,5 @@
 import { useLayoutEffect, useId, useRef, type ReactNode } from 'react';
+import { Icon } from './Icon';
 
 interface DialogProps {
   title: string;
@@ -8,11 +9,13 @@ interface DialogProps {
   picture?: ReactNode;
   /** Starts on the title, when the first field would open a picker or keyboard nobody asked for. */
   startAtTitle?: boolean;
+  /** For a list opened from another card: an arrow back to it, which stays in sight. */
+  onBack?: () => void;
   children: ReactNode;
 }
 
 /** Uses the browser's own dialog, which keeps focus inside, closes with Escape and returns focus. */
-export function Dialog({ title, onClose, className = '', picture, startAtTitle, children }: DialogProps) {
+export function Dialog({ title, onClose, className = '', picture, startAtTitle, onBack, children }: DialogProps) {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
 
@@ -34,7 +37,10 @@ export function Dialog({ title, onClose, className = '', picture, startAtTitle, 
     >
       {picture}
       <div className="dialog-body">
-        <h2 id={titleId} tabIndex={startAtTitle ? -1 : undefined}>{title}</h2>
+        <div className={onBack ? 'dialog-back' : undefined}>
+          {onBack && <button className="btn quiet icon" aria-label="Back" onClick={onBack}><Icon name="left" /></button>}
+          <h2 id={titleId} tabIndex={startAtTitle ? -1 : undefined}>{title}</h2>
+        </div>
         {children}
       </div>
     </dialog>
