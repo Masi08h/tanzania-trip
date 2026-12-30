@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:35 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:36 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -40,10 +40,12 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **77** | **27** | **58** | |
 
-**Coordinator:** Gave sights a slightly easier bar than restaurants. There is only one Prison Island or Naabi Hill, but always another restaurant
+**Coordinator:** Kept George's Tavern marked not safe for gluten. An earlier check found a report of flour beside its gluten-free pizza, and nothing since then clears it
 
 ## Latest activity
 
+- Wed 30 Dec, 5:36 PM · **Coordinator** · Kept George's Tavern marked not safe for gluten. An earlier check found a report of flour beside its gluten-free pizza, and nothing since then clears it
+- Wed 30 Dec, 5:35 PM · **Near misses** · Rechecking seven places that nearly made the list. The bar for things to do is now 4.0 from 50 reviews
 - Wed 30 Dec, 5:35 PM · **Map positions** · Finished: three pins made exact, 120 still approximate. Most listings give only a street, so those stay approximate
 - Wed 30 Dec, 5:35 PM · **Map positions** · Fixed one map pin in Paje. Its listing gives a map code
 - Wed 30 Dec, 5:35 PM · **Map positions** · Fixed two map pins in Stone Town. Directions can now go to the exact spot
@@ -82,8 +84,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:32 PM · **Arusha and Kilimanjaro** · Added Via Via for live music and closed off the open items
 - Wed 30 Dec, 5:32 PM · **Places** · Wrote orders for two short checks: Stone Town and Mto wa Mbu. Prison Island and the village walk are the gaps visitors would notice
 - Wed 30 Dec, 5:32 PM · **The west and Lake Victoria** · Closed the west
-- Wed 30 Dec, 5:32 PM · **Southern parks** · Moved the Iringa hotel restaurant back to still checking
-- Wed 30 Dec, 5:32 PM · **Stone Town** · Made one reason more specific
 
 Everything since the start is in the [full activity log](activity.md).
 

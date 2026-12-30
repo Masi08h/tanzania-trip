@@ -2,6 +2,8 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:36 PM · **Coordinator** · Kept George's Tavern marked not safe for gluten. An earlier check found a report of flour beside its gluten-free pizza, and nothing since then clears it
+- Wed 30 Dec, 5:35 PM · **Near misses** · Rechecking seven places that nearly made the list. The bar for things to do is now 4.0 from 50 reviews
 - Wed 30 Dec, 5:35 PM · **Map positions** · Finished: three pins made exact, 120 still approximate. Most listings give only a street, so those stay approximate
 - Wed 30 Dec, 5:35 PM · **Map positions** · Fixed one map pin in Paje. Its listing gives a map code
 - Wed 30 Dec, 5:35 PM · **Map positions** · Fixed two map pins in Stone Town. Directions can now go to the exact spot

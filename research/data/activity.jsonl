@@ -542,3 +542,5 @@
 {"at": "2026-12-30T17:35:24-06:00", "who": "pin-checker", "text": "Fixed two map pins in Stone Town", "why": "Directions can now go to the exact spot"}
 {"at": "2026-12-30T17:35:24-06:00", "who": "pin-checker", "text": "Fixed one map pin in Paje", "why": "Its listing gives a map code"}
 {"at": "2026-12-30T17:35:24-06:00", "who": "pin-checker", "text": "Finished: three pins made exact, 120 still approximate", "why": "Most listings give only a street, so those stay approximate"}
+{"at": "2026-12-30T17:35:52-06:00", "who": "near-misses", "text": "Rechecking seven places that nearly made the list", "why": "The bar for things to do is now 4.0 from 50 reviews"}
+{"at": "2026-12-30T17:36:01-06:00", "who": "coordinator", "text": "Kept George's Tavern marked not safe for gluten", "why": "An earlier check found a report of flour beside its gluten-free pizza, and nothing since then clears it"}
