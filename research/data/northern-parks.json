@@ -2,8 +2,8 @@
  "id": "northern-parks",
  "title": "Northern parks",
  "covers": "Serengeti, Ngorongoro, Tarangire, Lake Manyara, Lake Natron and Lake Eyasi",
- "state": "waiting",
- "now": "Last round done: added May and June at Lake Natron and closed the open items",
+ "state": "finished",
+ "now": "Finished here",
  "areas": [
   {
    "name": "Serengeti",

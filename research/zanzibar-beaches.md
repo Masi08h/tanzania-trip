@@ -349,7 +349,7 @@ Paje is a lively kitesurfing village with a shallow lagoon; the Michamvi peninsu
 
 Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tides, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (wind and seaweed, 2026)
 
-*Still going*
+*Done. Enough choices. May opening dates are still unconfirmed for most places.*
 
 ### Places to eat
 
@@ -486,6 +486,21 @@ Beach on the Michamvi peninsula known for sunsets.
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (rating and visitor points, 2026), [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tide, 2026)
 - **Checked:** 2026-12-30
 
+#### Mwani Zanzibar Seaweed Centre
+
+Seaweed farm and skincare workshop on Paje's tidal flats, with tours about the women farmers' work.
+
+- **Why it made the list:** Rated 4.7 from 281 Google reviews, and shows village life and the sea farms up close.
+- **May and June:** Tours follow the tides, so the time changes daily. May running dates not confirmed: book ahead.
+- **Hours:** Daily, 9 am to 5 pm
+- **Price:** About US$15 a visit
+- **Reviews:** 4.7 from 281 on Google
+- **Sure of:** Rated 4.7 from 281 on Google, not marked closed; Tours run with the tides and cover the farmers' work and the skincare products
+- **Not sure of:** The listing copy is from October 2026; Price is from the listing; check when booking
+- **Website:** https://www.mwanizanzibar.com/
+- **Sources:** [wanderlog.com](https://wanderlog.com/place/details/1725252/mwani-zanzibar-previous-name-seaweed-center) (rating, hours, price and position, 2026-10), [zanzibar.com](https://www.zanzibar.com/?p=189) (what the tour covers)
+- **Checked:** 2026-12-30
+
 ## Jambiani and Makunduchi
 
 A long village shore with seaweed farming; at low tide the sea leaves sandbars, seagrass and seaweed plots.
@@ -495,7 +510,7 @@ A long village shore with seaweed farming; at low tide the sea leaves sandbars, 
 
 Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tides, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (seaweed, 2026)
 
-*Still going. Only a bookable village walk is left to find.*
+*Done. No independently bookable village walk with a named host was found.*
 
 ### Places to eat
 
@@ -638,7 +653,7 @@ The south coast, base for dolphin trips and near the Menai Bay sandbank and dhow
 
 Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (dolphin chasing and Menai Bay trips, 2026-05)
 
-*Still going. One restaurant checked and it missed the bar. Safari Blue May dates not confirmed.*
+*Done. No restaurant met the bar and no village walk was found. Safari Blue May dates not confirmed.*
 
 ### Things to do
 
@@ -671,17 +686,12 @@ Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunc
 | Simba Beach Lodge restaurant | Kiwengwa and Pongwe | Listed as permanently closed |
 | Moby Dick Lodge restaurant | Kiwengwa and Pongwe | Listed as permanently closed |
 | Aya Beach Restaurant | Kizimkazi and Menai Bay | Scores too low: 3.8 from 57 on Google, 4.0 from 45 on Tripadvisor |
-
-## Still checking
-
-| Place | Area | What is missing |
-|---|---|---|
-| Jambiani village tour | Jambiani and Makunduchi | NGO-run walk to seaweed farms with lunch; only seen sold inside one operator's holidays. |
-| Mwani Zanzibar seaweed centre | Paje and Michamvi | 4.7 from 281 on Google was noted, but the listing link was not recorded. Fetch it or zanzibar.com/?p=189 and save. |
-| Corina pastry shop | Paje and Michamvi | Listing says it has gluten-free items, but no score checked; a pastry kitchen means flour risk. |
+| Jambiani village tour | Jambiani and Makunduchi | Only sold inside one operator's holidays, and no host is named |
+| Jahazi Restaurant | Kizimkazi and Menai Bay | Too low: 2.8 from 31 on Google, with complaints about high prices |
+| Corina pastry shop | Paje and Michamvi | No score checked, and a pastry kitchen carries a flour risk |
 
 ## Still to do
 
-- Save Mwani seaweed centre with its listing page; it covers the village or seaweed tour
-- Check which restaurants and Safari Blue or Mnemba boats stop in April and May (not checked yet)
-- Look for first-hand coeliac reports on kitchens; Find Me Gluten Free did not open
+- Before booking, ask restaurants, dive shops and Safari Blue or Mnemba boats whether they run in May; no closure dates were found
+- Ask each kitchen about shared fryers and flour; no coeliac report covering these was found
+- Find somewhere to eat and a village walk near Kizimkazi

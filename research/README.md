@@ -2,26 +2,38 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:26 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:28 PM (Mountain time). Refresh this page to see what has changed.
 
 ## What is happening now
 
 | Section | Status | Doing now | Places to eat | Things to do | Still checking | Left out | Areas done |
 |---|---|---|---|---|---|---|---|
-| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Waiting | Round 3 finished | 23 | 11 | 10 | 3 | 0 of 4 |
-| [Northern parks](northern-parks.md) | Waiting | Last round done: added May and June at Lake Natron and closed the open items | 3 | 10 | 0 | 12 | 6 of 6 |
-| [Stone Town](stone-town.md) | **Working** | Looking for gluten-free places to eat in Stone Town | 8 | 9 | 8 | 4 | 0 of 3 |
-| [Zanzibar's beaches](zanzibar-beaches.md) | Waiting | Round 3 done: gluten-free listings added; May closures still to check | 29 | 11 | 3 | 10 | 3 of 6 |
-| [Dar es Salaam and the coast near it](dar-coast.md) | Waiting | Added Amboni caves and Tanga town; noted coast eateries still to check | 11 | 18 | 14 | 4 | 0 of 5 |
-| [Southern parks](southern-parks.md) | Finished | Wrapped up the southern parks and highlands | 5 | 6 | 4 | 2 | 6 of 6 |
-| [Mafia, Pemba and Kilwa](islands-south.md) | Finished | Last short round done | 1 | 2 | 2 | 7 | 4 of 4 |
-| [The west and Lake Victoria](west-lake-victoria.md) | Finished | Out of web calls for this round | 2 | 3 | 3 | 3 | 3 of 6 |
-| **All of Tanzania** | | | **82** | **70** | **44** | **45** | |
+| [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | **Working** | Looking for a coffee farm tour and a Marangu day out | 23 | 11 | 10 | 3 | 0 of 4 |
+| [Northern parks](northern-parks.md) | Finished | Finished here | 3 | 10 | 0 | 12 | 6 of 6 |
+| [Stone Town](stone-town.md) | **Working** | Checking the Forodhani night market, boat trips and islands | 14 | 9 | 7 | 4 | 0 of 3 |
+| [Zanzibar's beaches](zanzibar-beaches.md) | **Working** | Finished the last round and closed all areas | 29 | 12 | 0 | 13 | 6 of 6 |
+| [Dar es Salaam and the coast near it](dar-coast.md) | **Working** | Checking gluten-free options in Dar es Salaam | 11 | 18 | 14 | 4 | 0 of 5 |
+| [Southern parks](southern-parks.md) | Finished | Finished here | 5 | 6 | 4 | 2 | 6 of 6 |
+| [Mafia, Pemba and Kilwa](islands-south.md) | Finished | Finished here | 1 | 2 | 2 | 7 | 4 of 4 |
+| [The west and Lake Victoria](west-lake-victoria.md) | Finished | Finished here | 2 | 3 | 3 | 3 | 3 of 6 |
+| **All of Tanzania** | | | **88** | **71** | **40** | **48** | |
 
-**Coordinator:** Stopping in the south too. Its last round found one great hike and three cafes. What's left there is hard to confirm and far off most routes
+**Coordinator:** Sent Arusha, the beaches and Dar es Salaam out again. Each came back with a short list of gaps worth filling: coffee farms and live music, May closures, and gluten in Dar
 
 ## Latest activity
 
+- Wed 30 Dec, 5:28 PM · **Zanzibar's beaches** · Finished the last round and closed all areas
+- Wed 30 Dec, 5:27 PM · **Zanzibar's beaches** · Saved the Mwani seaweed centre
+- Wed 30 Dec, 5:27 PM · **Northern parks** · Finished here. The parks, crater walks and the best places to stop in Karatu are covered. The last round added detail but no new places
+- Wed 30 Dec, 5:27 PM · **Arusha and Kilimanjaro** · Looking for a coffee farm tour and a Marangu day out. Both were still unsettled after the last round
+- Wed 30 Dec, 5:27 PM · **Zanzibar's beaches** · Short last round: Mwani seaweed centre, May closures, gluten in kitchens, Kizimkazi. These are the gaps left on the beach pages
+- Wed 30 Dec, 5:27 PM · **Dar es Salaam and the coast near it** · Checking gluten-free options in Dar es Salaam. One traveller gets very sick from a trace of gluten
+- Wed 30 Dec, 5:27 PM · **Stone Town** · Checking the Forodhani night market, boat trips and islands. The best-known evening in town was left out, and the sea trips still need proof
+- Wed 30 Dec, 5:27 PM · **Stone Town** · Added gluten notes and six more places to eat
+- Wed 30 Dec, 5:27 PM · **Coordinator** · Sent Arusha, the beaches and Dar es Salaam out again. Each came back with a short list of gaps worth filling: coffee farms and live music, May closures, and gluten in Dar
+- Wed 30 Dec, 5:27 PM · **The west and Lake Victoria** · Finished here. It takes flights to reach, and the last round found little beyond the chimpanzee parks and two places to eat in Mwanza
+- Wed 30 Dec, 5:27 PM · **Mafia, Pemba and Kilwa** · Finished here. Two rounds in a row turned up very little that a visitor would travel this far for. The best three places are saved
+- Wed 30 Dec, 5:27 PM · **Southern parks** · Finished here. The last round found one great hike and three cafes. What's left is hard to confirm and far off most routes
 - Wed 30 Dec, 5:26 PM · **Northern parks** · Last round done: added May and June at Lake Natron and closed the open items. Nothing more is likely to be worth another round
 - Wed 30 Dec, 5:25 PM · **Stone Town** · Looking for gluten-free places to eat in Stone Town. One traveller gets very sick from a trace of gluten, so this is the biggest gap
 - Wed 30 Dec, 5:25 PM · **Northern parks** · Starting the last round on the northern parks. Settling gluten, the Mto wa Mbu walk, the elephant caves and May/June conditions
@@ -50,18 +62,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:22 PM · **Southern parks** · Looking for visitor accounts of Sanje waterfall and Kondoa rock art. Both are likely worth a detour but lack a score
 - Wed 30 Dec, 5:22 PM · **Southern parks** · Added Maua Cafe in Mbeya
 - Wed 30 Dec, 5:22 PM · **Stone Town** · Added Jozani, a spice farm, the sandbank and history stops; out of web calls
-- Wed 30 Dec, 5:22 PM · **Stone Town** · Added four places to eat, including a cooking class
-- Wed 30 Dec, 5:22 PM · **Southern parks** · Added two Iringa places that pass on their scores
-- Wed 30 Dec, 5:21 PM · **Dar es Salaam and the coast near it** · Saving three Dar restaurants and looking for more places to eat. They pass on their review scores, and the city still needs seafood, Indian and seaside choices
-- Wed 30 Dec, 5:21 PM · **Northern parks** · Checking places to eat in Karatu and Mto wa Mbu. Most families stop here between the crater and the Serengeti
-- Wed 30 Dec, 5:21 PM · **Southern parks** · Saving three restaurants that pass on their scores, then checking Sanje waterfall. Scores already noted are enough, and Sanje is the best hike here
-- Wed 30 Dec, 5:21 PM · **Coordinator** · One listing page is now enough for a well-liked place. Agents were spending searches on a second page for cafes that already had over a thousand good reviews
-- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Added sea trips, Kuza Cave and restaurants; noted eight promising places
-- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Writing up sea trips and restaurants in Jambiani, Matemwe and Paje. These have scores from two pages, so they can be listed
-- Wed 30 Dec, 5:21 PM · **Stone Town** · Added Jozani, a spice farm, the sandbank and history stops; out of web calls
-- Wed 30 Dec, 5:21 PM · **Stone Town** · Added six places to eat, including a cooking class
-- Wed 30 Dec, 5:21 PM · **Coordinator** · Sending three sections out for a third round. The northern parks, Dar es Salaam and the south still have strong leads that need one more fact each
-- Wed 30 Dec, 5:21 PM · **Coordinator** · Stopping at Mafia, Pemba, Kilwa and the west. The last rounds there found little, and they take flights or long drives to reach. The strongest few are saved
 
 Everything since the start is in the [full activity log](activity.md).
 

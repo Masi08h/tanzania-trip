@@ -3,7 +3,7 @@
  "title": "Stone Town",
  "covers": "Stone Town, the islands off it, and the middle of Zanzibar",
  "state": "working",
- "now": "Looking for gluten-free places to eat in Stone Town",
+ "now": "Checking the Forodhani night market, boat trips and islands",
  "areas": [
   {
    "name": "Stone Town",
@@ -177,7 +177,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "A March 2026 gluten-free guide says options are clearly labelled and staff are trained. This is one source, so ask about fryers and flour before ordering.",
+    "note": "A March 2026 guide says gluten-free choices are labelled and staff are trained for allergies and cross-contamination. Tripadvisor also lists it under gluten-free options. Neither mentions flour or fryers.",
     "source": "https://globallysauced.com/gluten-free-zanzibar/"
    },
    "sure": [
@@ -229,8 +229,9 @@
     "where": "Google, shown on Wanderlog"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found."
+    "level": "food",
+    "note": "Listed by Tripadvisor under gluten-free options. Nothing found on flour, fryers or cross-contamination.",
+    "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
     "Plot 60, Shangani waterfront",
@@ -281,8 +282,9 @@
     "where": "Tripadvisor, shown on Wanderlog"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found."
+    "level": "food",
+    "note": "Listed by Tripadvisor under gluten-free options. Nothing found on flour, fryers or cross-contamination.",
+    "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
     "Rated 4.5 on Tripadvisor (811) and 4.2 on Google (201), seen October 2026",
@@ -426,8 +428,9 @@
     "where": "Tripadvisor, shown on Wanderlog"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found."
+    "level": "food",
+    "note": "Listed by Tripadvisor under gluten-free options. A 2026 guide advises naming dietary needs when booking. Nothing found on flour, fryers or cross-contamination.",
+    "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
     "236 Hurumzi",
@@ -476,7 +479,7 @@
    },
    "gluten": {
     "level": "food",
-    "note": "One guide from March 2026 says staff make changes on request and deal with cross-contact. Confirm directly about fryers and flour.",
+    "note": "A March 2026 guide says the menu is labelled, staff are trained for cross-contamination and dishes are changed when told. It does not mention flour or fryers.",
     "source": "https://globallysauced.com/gluten-free-zanzibar/"
    },
    "sure": [
@@ -852,6 +855,261 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Lazuli Cafe",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Cafe on Shangani Street in the old town.",
+   "why": "Well liked on two review sites: 4.6 on Google from 286 and 4.4 on Tripadvisor from 424.",
+   "mayJune": "No May or June closure found.",
+   "price": "Not found",
+   "at": [
+    -6.163062,
+    39.187938
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.6,
+    "count": 286,
+    "where": "Google, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "Listed by Tripadvisor under gluten-free options. Nothing found on flour, fryers or cross-contamination.",
+    "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
+   },
+   "sure": [
+    "Google 4.6 (286), Tripadvisor 4.4 (424)",
+    "Not marked closed in a list updated June 2026"
+   ],
+   "unsure": [
+    "Hours, menu and prices"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/34692/",
+     "shows": "scores and map code",
+     "date": "2026-06"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Masa Japanese Restaurant",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "food",
+   "what": "Japanese restaurant on the first floor of the Shangani Post Office building.",
+   "why": "A change from Swahili food, scoring 4.6 on Google from 578 reviews.",
+   "mayJune": "No May or June closure found.",
+   "price": "Not found",
+   "at": [
+    -6.163,
+    39.187
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 578,
+    "where": "Google, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "Listed by Tripadvisor under gluten-free options. Nothing found on soy sauce, fryers or cross-contamination.",
+    "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
+   },
+   "caution": "Japanese sauces often contain wheat: ask about soy sauce.",
+   "sure": [
+    "Google 4.6 (578), Tripadvisor 4.5 (170)",
+    "Not marked closed in a list updated June 2026"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "Map point marks the Shangani area only"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/34692/",
+     "shows": "scores and address",
+     "date": "2026-06"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Harbour Indian Kitchen",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "food",
+   "what": "Indian restaurant by Chili and Lime on Soko Muhogo Street.",
+   "why": "Scores 4.6 on Google from 587 reviews.",
+   "mayJune": "No May or June closure found.",
+   "price": "Not found",
+   "at": [
+    -6.164,
+    39.188
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 587,
+    "where": "Google, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "Listed by Tripadvisor under gluten-free options. Nothing found on flour, fryers or cross-contamination.",
+    "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
+   },
+   "sure": [
+    "Google 4.6 (587), Tripadvisor 4.5 (47)",
+    "Not marked closed in a list updated June 2026"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "Map point is approximate and not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/34692/",
+     "shows": "scores and address",
+     "date": "2026-06"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Abyssinian Maritim",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "food",
+   "what": "Ethiopian restaurant at the Vuga roundabout, next to the High Court.",
+   "why": "Scores 4.4 on Google from 420 reviews, with five-star reviews as recent as July 2026.",
+   "mayJune": "No May or June closure found.",
+   "price": "Not found",
+   "hours": "12 to 3 pm and 6 to 10 pm, closed Tuesdays",
+   "at": [
+    -6.167,
+    39.192
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 420,
+    "where": "Google, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "Listed by Tripadvisor under gluten-free options. No review says whether the injera is pure teff or mixed with wheat.",
+    "source": "https://www.tripadvisor.com/Restaurant_Review-g488129-d3264221-Reviews-or15-Abyssinian_Maritim_Ethiopian_Traditional_Restaurant-Stone_Town_Zanzibar_City.html"
+   },
+   "caution": "Injera can be mixed with wheat flour: do not eat it without confirming it is pure teff.",
+   "sure": [
+    "Tripadvisor 4.2 (357), reviews up to July 2026",
+    "Google 4.4 (420)"
+   ],
+   "unsure": [
+    "What flour the injera uses",
+    "Prices",
+    "Map point is approximate and not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/34692/",
+     "shows": "scores",
+     "date": "2026-06"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g488129-d3264221-Reviews-or15-Abyssinian_Maritim_Ethiopian_Traditional_Restaurant-Stone_Town_Zanzibar_City.html",
+     "shows": "address, hours, recent reviews",
+     "date": "2026-07"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Archipelago",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "food",
+   "what": "Waterfront cafe-restaurant on Shangani Street.",
+   "why": "By the water, scoring 4.4 on Google from 692 reviews.",
+   "mayJune": "No May or June closure found.",
+   "price": "Not found",
+   "at": [
+    -6.1625,
+    39.187
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 692,
+    "where": "Google, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "Listed by Tripadvisor under gluten-free options. Nothing found on flour, fryers or cross-contamination.",
+    "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
+   },
+   "sure": [
+    "Google 4.4 (692), Tripadvisor 4.0 (431)",
+    "Not marked closed in a list updated June 2026"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "Map point marks the Shangani area only"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/34692/",
+     "shows": "scores and address",
+     "date": "2026-06"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Da Luigi Ristorante - Pizzeria",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "food",
+   "what": "Italian restaurant and pizzeria on Benjamin Mkapa Road.",
+   "why": "Scores 4.4 on Google from 972 reviews and is listed as having gluten-free options.",
+   "mayJune": "No May or June closure found.",
+   "price": "Not found",
+   "at": [
+    -6.17,
+    39.195
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 972,
+    "where": "Google, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "Wanderlog says it offers gluten-free options. Nothing found on a separate oven, flour or cross-contamination.",
+    "source": "https://wanderlog.com/list/geoCategory/34692/"
+   },
+   "caution": "A pizzeria: ask about flour in the kitchen and oven before ordering.",
+   "sure": [
+    "Google 4.4 (972), Tripadvisor 4.5 (320)",
+    "Not marked closed in a list updated June 2026"
+   ],
+   "unsure": [
+    "How gluten-free food is prepared",
+    "Map point is approximate and not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/34692/",
+     "shows": "scores, address, gluten-free options",
+     "date": "2026-06"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -920,14 +1178,9 @@
    "why": "Nothing found yet"
   },
   {
-   "name": "Lazuli Cafe",
+   "name": "Firefly",
    "area": "Stone Town",
-   "why": "Scores 4.6 (286) on Google, but only one listing page read; needs a second source"
-  },
-  {
-   "name": "Da Luigi Ristorante - Pizzeria",
-   "area": "Stone Town",
-   "why": "Scores 4.4 (972) and lists gluten-free options, but it is a pizzeria and only one page was read"
+   "why": "A guide reports a buffet whose staff understand gluten-free needs (Kajificheni Street hotel), but only 2 reviews on Find Me Gluten Free and no overall score found"
   }
  ]
 }

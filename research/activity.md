@@ -2,6 +2,29 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:28 PM · **Zanzibar's beaches** · Finished the last round and closed all areas
+- Wed 30 Dec, 5:28 PM · **Zanzibar's beaches** · Left out: Corina pastry shop. No score checked, and a pastry kitchen carries a flour risk
+- Wed 30 Dec, 5:28 PM · **Zanzibar's beaches** · Left out: Jahazi Restaurant. Too low: 2.8 from 31 on Google, with complaints about high prices
+- Wed 30 Dec, 5:28 PM · **Zanzibar's beaches** · Left out: Jambiani village tour. Only sold inside one operator's holidays, and no host is named
+- Wed 30 Dec, 5:27 PM · **Zanzibar's beaches** · Saved the Mwani seaweed centre
+- Wed 30 Dec, 5:27 PM · **Zanzibar's beaches** · Kept: Mwani Zanzibar Seaweed Centre. Rated 4.7 from 281 Google reviews, and shows village life and the sea farms up close.
+- Wed 30 Dec, 5:27 PM · **Northern parks** · Finished here. The parks, crater walks and the best places to stop in Karatu are covered. The last round added detail but no new places
+- Wed 30 Dec, 5:27 PM · **Arusha and Kilimanjaro** · Looking for a coffee farm tour and a Marangu day out. Both were still unsettled after the last round
+- Wed 30 Dec, 5:27 PM · **Zanzibar's beaches** · Short last round: Mwani seaweed centre, May closures, gluten in kitchens, Kizimkazi. These are the gaps left on the beach pages
+- Wed 30 Dec, 5:27 PM · **Dar es Salaam and the coast near it** · Checking gluten-free options in Dar es Salaam. One traveller gets very sick from a trace of gluten
+- Wed 30 Dec, 5:27 PM · **Stone Town** · Checking the Forodhani night market, boat trips and islands. The best-known evening in town was left out, and the sea trips still need proof
+- Wed 30 Dec, 5:27 PM · **Stone Town** · Added gluten notes and six more places to eat
+- Wed 30 Dec, 5:27 PM · **Stone Town** · Kept: Da Luigi Ristorante - Pizzeria. Scores 4.4 on Google from 972 reviews and is listed as having gluten-free options.
+- Wed 30 Dec, 5:27 PM · **Stone Town** · Kept: Archipelago. By the water, scoring 4.4 on Google from 692 reviews.
+- Wed 30 Dec, 5:27 PM · **Stone Town** · Kept: Abyssinian Maritim. Scores 4.4 on Google from 420 reviews, with five-star reviews as recent as July 2026.
+- Wed 30 Dec, 5:27 PM · **Stone Town** · Kept: Harbour Indian Kitchen. Scores 4.6 on Google from 587 reviews.
+- Wed 30 Dec, 5:27 PM · **Stone Town** · Kept: Masa Japanese Restaurant. A change from Swahili food, scoring 4.6 on Google from 578 reviews.
+- Wed 30 Dec, 5:27 PM · **Stone Town** · Kept: Lazuli Cafe. Well liked on two review sites: 4.6 on Google from 286 and 4.4 on Tripadvisor from 424.
+- Wed 30 Dec, 5:27 PM · **Stone Town** · Still checking: Firefly. A guide reports a buffet whose staff understand gluten-free needs (Kajificheni Street hotel), but only 2 reviews on Find Me Gluten Free and no overall score found
+- Wed 30 Dec, 5:27 PM · **Coordinator** · Sent Arusha, the beaches and Dar es Salaam out again. Each came back with a short list of gaps worth filling: coffee farms and live music, May closures, and gluten in Dar
+- Wed 30 Dec, 5:27 PM · **The west and Lake Victoria** · Finished here. It takes flights to reach, and the last round found little beyond the chimpanzee parks and two places to eat in Mwanza
+- Wed 30 Dec, 5:27 PM · **Mafia, Pemba and Kilwa** · Finished here. Two rounds in a row turned up very little that a visitor would travel this far for. The best three places are saved
+- Wed 30 Dec, 5:27 PM · **Southern parks** · Finished here. The last round found one great hike and three cafes. What's left is hard to confirm and far off most routes
 - Wed 30 Dec, 5:26 PM · **Northern parks** · Last round done: added May and June at Lake Natron and closed the open items. Nothing more is likely to be worth another round
 - Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Ngorongoro Farm House restaurant. No score, and unclear whether non-guests can eat
 - Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Mto wa Mbu village and market walk. Promising (90% from 10 Expert Africa travellers to October 2026), but no independent second source; worth asking the operator

@@ -2,8 +2,8 @@
  "id": "zanzibar-beaches",
  "title": "Zanzibar's beaches",
  "covers": "The north, east and south coasts of Zanzibar",
- "state": "waiting",
- "now": "Round 3 done: gluten-free listings added; May closures still to check",
+ "state": "working",
+ "now": "Finished the last round and closed all areas",
  "areas": [
   {
    "name": "Nungwi and Kendwa",
@@ -91,7 +91,7 @@
     "michamvi",
     "dongwe"
    ],
-   "state": "working",
+   "state": "done",
    "about": "Paje is a lively kitesurfing village with a shallow lagoon; the Michamvi peninsula to the north is quieter.",
    "tips": [
     "The tide goes out hundreds of metres at Paje, so swim near high tide. Trade winds from about June make the sea choppier.",
@@ -108,7 +108,8 @@
      "shows": "wind and seaweed",
      "date": "2026"
     }
-   ]
+   ],
+   "note": "Enough choices. May opening dates are still unconfirmed for most places."
   },
   {
    "name": "Jambiani and Makunduchi",
@@ -116,7 +117,7 @@
     "jambiani",
     "makunduchi"
    ],
-   "state": "working",
+   "state": "done",
    "about": "A long village shore with seaweed farming; at low tide the sea leaves sandbars, seagrass and seaweed plots.",
    "tips": [
     "Swim near high tide. Heaviest drift seaweed is usually December to March, and June to October is said to be cleanest.",
@@ -134,7 +135,7 @@
      "date": "2026"
     }
    ],
-   "note": "Only a bookable village walk is left to find."
+   "note": "No independently bookable village walk with a named host was found."
   },
   {
    "name": "Kizimkazi and Menai Bay",
@@ -143,7 +144,7 @@
     "menai",
     "fumba"
    ],
-   "state": "working",
+   "state": "done",
    "about": "The south coast, base for dolphin trips and near the Menai Bay sandbank and dhow days.",
    "tips": [
     "Some dolphin boats at Kizimkazi chase the animals hard; skip any trip that does."
@@ -155,7 +156,7 @@
      "date": "2026-05"
     }
    ],
-   "note": "One restaurant checked and it missed the bar. Safari Blue May dates not confirmed."
+   "note": "No restaurant met the bar and no village walk was found. Safari Blue May dates not confirmed."
   }
  ],
  "places": [
@@ -1995,6 +1996,52 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Mwani Zanzibar Seaweed Centre",
+   "area": "Paje and Michamvi",
+   "kind": "todo",
+   "icon": "leaf",
+   "what": "Seaweed farm and skincare workshop on Paje's tidal flats, with tours about the women farmers' work.",
+   "why": "Rated 4.7 from 281 Google reviews, and shows village life and the sea farms up close.",
+   "mayJune": "Tours follow the tides, so the time changes daily. May running dates not confirmed: book ahead.",
+   "price": "About US$15 a visit",
+   "hours": "Daily, 9 am to 5 pm",
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "at": [
+    -6.259464,
+    39.533955
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.7,
+    "count": 281,
+    "where": "Google"
+   },
+   "website": "https://www.mwanizanzibar.com/",
+   "sure": [
+    "Rated 4.7 from 281 on Google, not marked closed",
+    "Tours run with the tides and cover the farmers' work and the skincare products"
+   ],
+   "unsure": [
+    "The listing copy is from October 2026",
+    "Price is from the listing; check when booking"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/place/details/1725252/mwani-zanzibar-previous-name-seaweed-center",
+     "shows": "rating, hours, price and position",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://www.zanzibar.com/?p=189",
+     "shows": "what the tour covers"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -2047,29 +2094,28 @@
    "name": "Aya Beach Restaurant",
    "area": "Kizimkazi and Menai Bay",
    "why": "Scores too low: 3.8 from 57 on Google, 4.0 from 45 on Tripadvisor"
-  }
- ],
- "recheck": [],
- "next": [
-  "Save Mwani seaweed centre with its listing page; it covers the village or seaweed tour",
-  "Check which restaurants and Safari Blue or Mnemba boats stop in April and May (not checked yet)",
-  "Look for first-hand coeliac reports on kitchens; Find Me Gluten Free did not open"
- ],
- "maybe": [
+  },
   {
    "name": "Jambiani village tour",
    "area": "Jambiani and Makunduchi",
-   "why": "NGO-run walk to seaweed farms with lunch; only seen sold inside one operator's holidays."
+   "why": "Only sold inside one operator's holidays, and no host is named"
   },
   {
-   "name": "Mwani Zanzibar seaweed centre",
-   "area": "Paje and Michamvi",
-   "why": "4.7 from 281 on Google was noted, but the listing link was not recorded. Fetch it or zanzibar.com/?p=189 and save."
+   "name": "Jahazi Restaurant",
+   "area": "Kizimkazi and Menai Bay",
+   "why": "Too low: 2.8 from 31 on Google, with complaints about high prices"
   },
   {
    "name": "Corina pastry shop",
    "area": "Paje and Michamvi",
-   "why": "Listing says it has gluten-free items, but no score checked; a pastry kitchen means flour risk."
+   "why": "No score checked, and a pastry kitchen carries a flour risk"
   }
- ]
+ ],
+ "recheck": [],
+ "next": [
+  "Before booking, ask restaurants, dive shops and Safari Blue or Mnemba boats whether they run in May; no closure dates were found",
+  "Ask each kitchen about shared fryers and flour; no coeliac report covering these was found",
+  "Find somewhere to eat and a village walk near Kizimkazi"
+ ],
+ "maybe": []
 }
