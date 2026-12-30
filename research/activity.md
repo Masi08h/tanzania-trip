@@ -2,6 +2,53 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Added Jozani, a spice farm, the sandbank and history stops; out of web calls
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Kept: Mtoni Palace Ruins. A quieter history stop, scoring 4.5 from 96 Tripadvisor reviews.
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Kept: Princess Salme Museum. A personal story of old Zanzibar, scoring 4.7 from 63 Google reviews.
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Kept: Stone Town walking tour. A guide makes sense of the maze of lanes; this tour scores 4.3 from 771 Tripadvisor reviews.
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Kept: Nakupenda sandbank. Very highly scored: 4.7 on Tripadvisor from 1,464 reviews.
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Kept: Spice farm tour. Zanzibar's classic half day inland; this operator scores 4.4 on Google from 107 reviews.
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Kept: Jozani Chwaka Bay National Park. The island's main wildlife walk, flat and short, with a monkey you cannot see elsewhere.
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Still checking: Da Luigi Ristorante - Pizzeria. Scores 4.4 (972) and lists gluten-free options, but it is a pizzeria and only one page was read
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Still checking: Lazuli Cafe. Scores 4.6 (286) on Google, but only one listing page read; needs a second source
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Still checking: Mangapwani. Nothing found yet
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Still checking: Kidichi Persian Baths. Lonely Planet says poorly kept, usually seen on a spice tour; no score found
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Still checking: Zanzibar International Film Festival. Ran 25 to 29 June in 2025; 2027 dates and visitor opinion not found
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Still checking: Chumbe Island. Google 4.4 (91). Expert Africa says closed mid-April to mid-June; a 2024 official notice said open from early June. Need 2027 date and day price.
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Still checking: Sunset dhow cruise. No well-rated Stone Town operator found yet
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Still checking: Prison Island (Changuu). Giant tortoises a short boat ride out, but only 4.0 (207) on Google. Needs recent trip reports and a check on tortoise handling.
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Left out: Forodhani night market. A night food market listing scores 3.0 (240), and a gluten guide warns of shared frying oil and wheat batter
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Added four places to eat, including a cooking class
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Kept: Zanzibar Spice Tour & Cooking Class. A cooking class rated 4.82 from 315 reviews, pairing spices with a meal you make.
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Kept: Zanzibar Coffee House. Among the best scored places in town: 4.6 on Google from 1,435 reviews.
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Kept: The Secret Garden at Emerson Spice. Well scored from 667 Google reviews, and a gluten-free guide says staff adapt dishes and handle cross-contact.
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Kept: Emerson on Hurumzi Tea House. Rooftop views and live local music over dinner, scoring 4.6 on Tripadvisor from 648 reviews.
+- Wed 30 Dec, 5:22 PM · **Southern parks** · Added two Iringa places that pass on their scores
+- Wed 30 Dec, 5:22 PM · **Southern parks** · Kept: Iringa Sunset Hotel restaurant. The hotel scores 4.4 from 1,185 Google reviews and has views with an on-site restaurant
+- Wed 30 Dec, 5:22 PM · **Southern parks** · Kept: Clock Tower Cafe. 4.2 from 285 Google reviews, and a handy central stop with long daily hours
+- Wed 30 Dec, 5:21 PM · **Dar es Salaam and the coast near it** · Saving three Dar restaurants and looking for more places to eat. They pass on their review scores, and the city still needs seafood, Indian and seaside choices
+- Wed 30 Dec, 5:21 PM · **Northern parks** · Checking places to eat in Karatu and Mto wa Mbu. Most families stop here between the crater and the Serengeti
+- Wed 30 Dec, 5:21 PM · **Southern parks** · Saving three restaurants that pass on their scores, then checking Sanje waterfall. Scores already noted are enough, and Sanje is the best hike here
+- Wed 30 Dec, 5:21 PM · **Coordinator** · One listing page is now enough for a well-liked place. Agents were spending searches on a second page for cafes that already had over a thousand good reviews
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Added sea trips, Kuza Cave and restaurants; noted eight promising places
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Kept: Ocean Restaurant. 4.5 on Tripadvisor from 561 reviews, plus a chance of Friday music.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Kept: Furaha Local Restaurant. 4.8 on Tripadvisor from 144 reviews at local prices.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Kept: Makuti Beach Restaurant. 4.6 on Google from over 150 ratings and 4.9 on Tripadvisor.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Kept: Garden Bob Swahili Restaurant. 4.7 on Google from about 300 ratings, with good choice for non-fish eaters.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Kept: Bin Jabir Restaurant. 4.8 on Tripadvisor from 343 reviews, the most reviewed local table found in Matemwe.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Kept: Lustania. 4.6 on Tripadvisor from 269 reviews for local food.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Kept: Lost Soles Bar and Lodge. 4.8 on Tripadvisor from 380 reviews, right on the sand.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Kept: Fadhil Restaurant. 4.7 on both Google and Tripadvisor, from about 500 and 290 reviews.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Kept: Mnemba atoll snorkelling. The best-known reef off this coast, rated 4.6 from over 800 Google ratings.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Kept: Safari Blue. The classic sandbank and dhow day, rated 4.4 from about 1,200 Google ratings.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Kept: Kuza Cave. A swim that does not depend on the tide, with some music, rated 4.3 from nearly 1,300 Google ratings.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Still checking: Nur Beach Restaurant. Listed with gluten-free options, but only 9 Google and 45 Tripadvisor reviews (4.4 and 4.0).
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Still checking: Zanzibar Sunrise. 4.6 from 465, live music Tuesdays and Fridays per reviews; needs a second page.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Still checking: Zanzi Barbar. 4.6 from 163, live band Saturdays; needs a second page.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Still checking: Poa Poa. 4.7 from 52 on Google, live music Mondays and Thursdays per one review; needs a second page.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Still checking: La Capannina. 4.9 from 314 on Google, 5.0 from 205 on Tripadvisor; needs a second page.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Still checking: Jambiani village tour. NGO-run walk to seaweed farms with lunch; only seen sold inside one operator's holidays.
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Writing up sea trips and restaurants in Jambiani, Matemwe and Paje. These have scores from two pages, so they can be listed
 - Wed 30 Dec, 5:21 PM · **Stone Town** · Added Jozani, a spice farm, the sandbank and history stops; out of web calls
 - Wed 30 Dec, 5:21 PM · **Stone Town** · Still checking: Arusha Coffee Lodge. Coffee tour in one guide; no score seen
 - Wed 30 Dec, 5:21 PM · **Stone Town** · Still checking: Coffee farm tour. Rough Guides suggests Burka estate; no score for it yet

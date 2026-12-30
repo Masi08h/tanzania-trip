@@ -97,6 +97,64 @@ Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tid
 
 *Still going*
 
+### Places to eat
+
+#### Bin Jabir Restaurant
+
+Beach-side African and seafood cooking with large portions.
+
+- **Why it made the list:** 4.8 on Tripadvisor from 343 reviews, the most reviewed local table found in Matemwe.
+- **May and June:** No May closure found, but not confirmed open through the rains.
+- **Price:** Not found
+- **Reviews:** 4.8 from 343 on TripAdvisor
+- **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/list/geoCategory/205636/restaurants)
+- **Sure of:** Google 4.7 from 228 ratings
+- **Not sure of:** Pin is only for Matemwe; Prices and hours not checked
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings and open status, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (ratings and food, 2026-10)
+- **Checked:** 2026-12-30
+
+#### Garden Bob Swahili Restaurant
+
+Swahili dishes, octopus, grilled fish and vegetarian choices.
+
+- **Why it made the list:** 4.7 on Google from about 300 ratings, with good choice for non-fish eaters.
+- **May and June:** No May closure found, but not confirmed open through the rains.
+- **Price:** Not found
+- **Reviews:** 4.7 from 306 on Google
+- **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/list/geoCategory/205636/restaurants)
+- **Sure of:** Tripadvisor 4.7 from 90 reviews
+- **Not sure of:** Prices and hours not checked
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings, map code, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (food, 2026-10)
+- **Checked:** 2026-12-30
+
+#### Makuti Beach Restaurant
+
+Fresh seafood and curries with sea views.
+
+- **Why it made the list:** 4.6 on Google from over 150 ratings and 4.9 on Tripadvisor.
+- **May and June:** No May closure found, but not confirmed open through the rains.
+- **Price:** Not found
+- **Reviews:** 4.6 from 158 on Google
+- **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/list/geoCategory/205636/restaurants)
+- **Sure of:** Tripadvisor 4.9 from 57 reviews
+- **Not sure of:** Prices and hours not checked
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings, map code, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (food, 2026-10)
+- **Checked:** 2026-12-30
+
+#### Furaha Local Restaurant
+
+Low-cost local food at Kinazini; no alcohol served.
+
+- **Why it made the list:** 4.8 on Tripadvisor from 144 reviews at local prices.
+- **May and June:** No May closure found, but not confirmed open through the rains.
+- **Price:** Low-cost
+- **Reviews:** 4.8 from 144 on TripAdvisor
+- **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe)
+- **Sure of:** Google 4.6 from 178 ratings
+- **Not sure of:** Pin is only for Matemwe; Hours not checked
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings and open status, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (food and price level, 2026-10)
+- **Checked:** 2026-12-30
+
 ### Things to do
 
 #### Matemwe Beach
@@ -111,6 +169,20 @@ Quiet north-east beach facing Mnemba, with a wide reef flat at low tide.
 - **Sure of:** Low tide uncovers coral flats
 - **Not sure of:** One guide says you can walk it even at the highest tides; swimming is best near high tide
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (rating and visitor points, 2026), [safaribookings.com](https://www.safaribookings.com/zanzibar/beaches) (what it suits, 2026)
+- **Checked:** 2026-12-30
+
+#### Mnemba atoll snorkelling
+
+Boat trip from the north-east coast to snorkel the reef around Mnemba island.
+
+- **Why it made the list:** The best-known reef off this coast, rated 4.6 from over 800 Google ratings.
+- **May and June:** Choose June: May is reported rough with poor visibility, June calm and clear.
+- **Careful:** Often very crowded. Some boats go to a dead reef instead. Do not join boats that chase or crowd dolphins. Go on a weekday morning.
+- **Price:** About US$45 half day, US$60 full day
+- **Reviews:** 4.6 from 836 on Google
+- **Sure of:** Tripadvisor 4.3 from 484 reviews; The island itself is private
+- **Not sure of:** Pin is the Matemwe shore, not the reef
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (price, crowding, season, 2026-05)
 - **Checked:** 2026-12-30
 
 ## Kiwengwa and Pongwe
@@ -227,6 +299,20 @@ Restaurant on a lone rock off Pingwe beach; you wade out at low tide or take a b
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, 2026-10), [joinpearl.co](https://joinpearl.co/restaurants/pingwe-michamvi/the-rock-restaurant-zanzibar) (price, hours, access, position, 2026-12)
 - **Checked:** 2026-12-30
 
+#### Ocean Restaurant
+
+Paje restaurant with live music on some Fridays.
+
+- **Why it made the list:** 4.5 on Tripadvisor from 561 reviews, plus a chance of Friday music.
+- **May and June:** No May closure found. Friday music in May and June not confirmed.
+- **Price:** Not found
+- **Reviews:** 4.5 from 561 on TripAdvisor
+- **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/list/geoCategory/205522/restaurants)
+- **Sure of:** Google 4.4 from about 400 ratings
+- **Not sure of:** Music comes from a single review; Pin is only for Paje
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (ratings and Friday music, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/208511/restaurants) (ratings, open status, music, 2026-11)
+- **Checked:** 2026-12-30
+
 ### Things to do
 
 #### Paje Beach
@@ -284,6 +370,48 @@ Open-air beach restaurant at Kibigija with local and international dishes and, s
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings, open status, music, 2026-11)
 - **Checked:** 2026-12-30
 
+#### Fadhil Restaurant
+
+Local seafood spot with grilled fish, curries and chapati, a little back from the beach.
+
+- **Why it made the list:** 4.7 on both Google and Tripadvisor, from about 500 and 290 reviews.
+- **May and June:** No May closure found, but not confirmed open through the rains.
+- **Price:** Not found
+- **Reviews:** 4.7 from 498 on Google
+- **Gluten:** Nothing found. Nothing found. It serves chapati and mandazi, so wheat flour is in the kitchen. [Source](https://wanderlog.com/explore/79503/jambiani)
+- **Sure of:** Tripadvisor 4.7 from 290 reviews
+- **Not sure of:** Pin is only for Jambiani; Prices and hours not checked
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings and open status, 2026-11), [wanderlog.com](https://wanderlog.com/explore/79503/jambiani) (food and ratings, 2026)
+- **Checked:** 2026-12-30
+
+#### Lost Soles Bar and Lodge
+
+Beachfront bar and restaurant with sea views, seafood and barbecue.
+
+- **Why it made the list:** 4.8 on Tripadvisor from 380 reviews, right on the sand.
+- **May and June:** No May closure found, but not confirmed open through the rains.
+- **Price:** Not found
+- **Reviews:** 4.8 from 380 on TripAdvisor
+- **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/explore/79503/jambiani)
+- **Sure of:** Google 4.7 from about 800 ratings
+- **Not sure of:** Pin is only for Jambiani; Prices and hours not checked
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings and open status, 2026-11), [wanderlog.com](https://wanderlog.com/explore/79503/jambiani) (food and setting, 2026)
+- **Checked:** 2026-12-30
+
+#### Lustania
+
+Swahili cooking near the beach at Kikadini, with a buffet option.
+
+- **Why it made the list:** 4.6 on Tripadvisor from 269 reviews for local food.
+- **May and June:** No May closure found, but not confirmed open through the rains.
+- **Price:** Not found
+- **Reviews:** 4.6 from 269 on TripAdvisor
+- **Gluten:** Nothing found. Nothing found. A buffet brings a cross-contact risk. [Source](https://wanderlog.com/explore/79503/jambiani)
+- **Sure of:** Google 4.2 from 83 ratings
+- **Not sure of:** Prices, hours and buffet days not checked
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings, map code, 2026-11), [wanderlog.com](https://wanderlog.com/explore/79503/jambiani) (food, 2026)
+- **Checked:** 2026-12-30
+
 ### Things to do
 
 #### Jambiani Beach
@@ -300,6 +428,22 @@ Long, wide and quieter village beach with seaweed farms.
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [safaribookings.com](https://www.safaribookings.com/zanzibar/beaches) (tide and what it suits, 2026)
 - **Checked:** 2026-12-30
 
+#### Kuza Cave
+
+Coral cave with a freshwater pool to swim in, plus drumming and music sessions.
+
+- **Why it made the list:** A swim that does not depend on the tide, with some music, rated 4.3 from nearly 1,300 Google ratings.
+- **May and June:** Listed as open daily. Rocks can be slippery, more so when wet.
+- **Careful:** Fresh water in Tanzania can carry schistosomiasis. Rocks are slippery. Some visitors find the fee high for a small cave.
+- **Hours:** Daily, 8:30 am to 6:30 pm
+- **Price:** About US$10 an adult
+- **Reviews:** 4.3 from 1286 on Google
+- **Sure of:** Tripadvisor 4.3 from 235 reviews; Not marked closed
+- **Not sure of:** Days and times of music sessions not found
+- **Website:** https://www.kuzacave.com/
+- **Sources:** [wanderlog.com](https://wanderlog.com/place/details/238662/kuza-cave) (ratings, hours, price, position, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/1491671/) (ratings and music sessions, 2026)
+- **Checked:** 2026-12-30
+
 ## Kizimkazi and Menai Bay
 
 The south coast, base for dolphin trips and near the Menai Bay sandbank and dhow days.
@@ -308,7 +452,24 @@ The south coast, base for dolphin trips and near the Menai Bay sandbank and dhow
 
 Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (dolphin chasing and Menai Bay trips, 2026-05)
 
-*Still going*
+*Still going. No Kizimkazi restaurant with usable scores found yet.*
+
+### Things to do
+
+#### Safari Blue · splurge
+
+Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunch.
+
+- **Why it made the list:** The classic sandbank and dhow day, rated 4.4 from about 1,200 Google ratings.
+- **May and June:** Go in June if you can: a guide advises against April and May for rough, murky seas. May running dates not confirmed.
+- **Careful:** Sandbanks can have 25 or more boats on busy days, and there are copycat operators. Ask how the trip behaves around dolphins.
+- **Hours:** About 9 am to 4:30 pm
+- **Price:** About US$70 to 100 a person, transport usually extra
+- **Reviews:** 4.4 from 1170 on Google
+- **Sure of:** Departs from Fumba; Not marked closed
+- **Not sure of:** Pin is approximate for Fumba; Lunch may include shared grills; gluten not checked
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1491671/) (rating and departure point, 2026), [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (price, times, crowding, season, 2026-05)
+- **Checked:** 2026-12-30
 
 ## Left out
 
@@ -324,16 +485,18 @@ Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkelin
 
 | Place | Area | What is missing |
 |---|---|---|
-| Mnemba atoll snorkelling | Matemwe and Mnemba | Only one source read, which reports heavy crowding and poor May conditions. Needs a check for June. |
-| Safari Blue | Kizimkazi and Menai Bay | Only one source read, reporting 25 or more boats at the sandbanks on busy days. |
-| Kuza Cave | Jambiani and Makunduchi | Promising: 4.2 from 1,249 Google ratings, about US$10, freshwater swim. Only one page read so far. |
-| Mwani Zanzibar seaweed centre | Paje and Michamvi | Promising: 4.7 from 281 Google ratings, about US$15. Only one page read so far. |
-| Matlai Restaurant | Paje and Michamvi | Promising: 4.8 on Google at Michamvi Pingwe. Only one page read so far. |
+| Mwani Zanzibar seaweed centre | Paje and Michamvi | Passes on score (4.7 from 281 on Google); needs a second page. |
+| Matlai Restaurant | Paje and Michamvi | Passes on score (4.8 from 188 on Google); needs a second page. |
+| Jambiani village tour | Jambiani and Makunduchi | NGO-run walk to seaweed farms with lunch; only seen sold inside one operator's holidays. |
+| La Capannina | Kiwengwa and Pongwe | 4.9 from 314 on Google, 5.0 from 205 on Tripadvisor; needs a second page. |
+| Poa Poa | Kiwengwa and Pongwe | 4.7 from 52 on Google, live music Mondays and Thursdays per one review; needs a second page. |
+| Zanzi Barbar | Jambiani and Makunduchi | 4.6 from 163, live band Saturdays; needs a second page. |
+| Zanzibar Sunrise | Matemwe and Mnemba | 4.6 from 465, live music Tuesdays and Fridays per reviews; needs a second page. |
+| Nur Beach Restaurant | Jambiani and Makunduchi | Listed with gluten-free options, but only 9 Google and 45 Tripadvisor reviews (4.4 and 4.0). |
 
 ## Still to do
 
-- Find one more source each for Kuza Cave, Mwani seaweed centre, Matlai and Sharazad; the first read is in the left-out notes
-- Find a second source for Mnemba snorkelling and Safari Blue, with May and June running dates
-- Get recent visitor reviews for Nungwi, Kendwa, Matemwe, Paje and Jambiani beaches so they can be listed as places
-- Find restaurants in Matemwe, Kiwengwa, Pongwe and Kizimkazi, plus village tours and live music evenings
-- Check May closures, prices and gluten handling for the seven saved restaurants
+- Find a second page for La Capannina, Poa Poa, Matlai, Mwani, Zanzi Barbar and Zanzibar Sunrise
+- Check Nur Beach gluten-free options and other first-hand coeliac reports
+- Find Kizimkazi restaurants and more Michamvi ones
+- Check May running dates for Safari Blue and Mnemba boats, and a bookable village walk

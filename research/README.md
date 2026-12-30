@@ -2,26 +2,35 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:21 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:22 PM (Mountain time). Refresh this page to see what has changed.
 
 ## What is happening now
 
 | Section | Status | Doing now | Places to eat | Things to do | Still checking | Left out | Areas done |
 |---|---|---|---|---|---|---|---|
 | [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Waiting | Round 2 finished | 12 | 11 | 4 | 3 | 0 of 4 |
-| [Northern parks](northern-parks.md) | Waiting | Round 2 finished | 1 | 8 | 13 | 1 | 0 of 6 |
-| [Stone Town](stone-town.md) | Waiting | Round 2 finished | 4 | 3 | 4 | 6 | 0 of 3 |
-| [Zanzibar's beaches](zanzibar-beaches.md) | **Working** | Put exact pins on three beaches | 8 | 8 | 5 | 5 | 0 of 6 |
-| [Dar es Salaam and the coast near it](dar-coast.md) | Waiting | Round 2 finished | 4 | 14 | 11 | 4 | 0 of 5 |
-| [Southern parks](southern-parks.md) | Waiting | Round 2 done | 2 | 5 | 7 | 2 | 0 of 6 |
+| [Northern parks](northern-parks.md) | **Working** | Checking places to eat in Karatu and Mto wa Mbu | 1 | 8 | 13 | 1 | 0 of 6 |
+| [Stone Town](stone-town.md) | Waiting | Round 2 finished | 8 | 9 | 12 | 7 | 0 of 3 |
+| [Zanzibar's beaches](zanzibar-beaches.md) | Waiting | Round 2 done: 27 places listed, 8 still to check | 16 | 11 | 8 | 5 | 0 of 6 |
+| [Dar es Salaam and the coast near it](dar-coast.md) | **Working** | Saving three Dar restaurants and looking for more places to eat | 4 | 14 | 11 | 4 | 0 of 5 |
+| [Southern parks](southern-parks.md) | Waiting | Added two Iringa places that pass on their scores | 4 | 5 | 5 | 2 | 0 of 6 |
 | [Mafia, Pemba and Kilwa](islands-south.md) | Finished | Last short round done | 1 | 2 | 2 | 7 | 4 of 4 |
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Out of web calls for this round | 2 | 3 | 3 | 3 | 3 of 6 |
-| **All of Tanzania** | | | **34** | **54** | **49** | **31** | |
+| **All of Tanzania** | | | **48** | **63** | **58** | **32** | |
 
-**Coordinator:** Sending three sections out for a third round. The northern parks, Dar es Salaam and the south still have strong leads that need one more fact each
+**Coordinator:** One listing page is now enough for a well-liked place. Agents were spending searches on a second page for cafes that already had over a thousand good reviews
 
 ## Latest activity
 
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Added Jozani, a spice farm, the sandbank and history stops; out of web calls
+- Wed 30 Dec, 5:22 PM · **Stone Town** · Added four places to eat, including a cooking class
+- Wed 30 Dec, 5:22 PM · **Southern parks** · Added two Iringa places that pass on their scores
+- Wed 30 Dec, 5:21 PM · **Dar es Salaam and the coast near it** · Saving three Dar restaurants and looking for more places to eat. They pass on their review scores, and the city still needs seafood, Indian and seaside choices
+- Wed 30 Dec, 5:21 PM · **Northern parks** · Checking places to eat in Karatu and Mto wa Mbu. Most families stop here between the crater and the Serengeti
+- Wed 30 Dec, 5:21 PM · **Southern parks** · Saving three restaurants that pass on their scores, then checking Sanje waterfall. Scores already noted are enough, and Sanje is the best hike here
+- Wed 30 Dec, 5:21 PM · **Coordinator** · One listing page is now enough for a well-liked place. Agents were spending searches on a second page for cafes that already had over a thousand good reviews
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Added sea trips, Kuza Cave and restaurants; noted eight promising places
+- Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Writing up sea trips and restaurants in Jambiani, Matemwe and Paje. These have scores from two pages, so they can be listed
 - Wed 30 Dec, 5:21 PM · **Stone Town** · Added Jozani, a spice farm, the sandbank and history stops; out of web calls
 - Wed 30 Dec, 5:21 PM · **Stone Town** · Added six places to eat, including a cooking class
 - Wed 30 Dec, 5:21 PM · **Coordinator** · Sending three sections out for a third round. The northern parks, Dar es Salaam and the south still have strong leads that need one more fact each
@@ -53,15 +62,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:18 PM · **Arusha and Kilimanjaro** · Settling the places still being checked, starting with town lists for Arusha and Moshi. One list page shows scores for many places at once
 - Wed 30 Dec, 5:18 PM · **Zanzibar's beaches** · Looking for review scores for each beach. Beaches are the main reason to come to these coasts and none is listed yet
 - Wed 30 Dec, 5:18 PM · **Zanzibar's beaches** · Added four places that now pass on their scores
-- Wed 30 Dec, 5:18 PM · **Mafia, Pemba and Kilwa** · Looking for restaurant lists for Pemba, Kilwa Masoko and Mafia. The easier bar lets a strong score count, and food is the biggest gap here
-- Wed 30 Dec, 5:18 PM · **Southern parks** · Settling the places still being checked, starting with Nyerere, Udzungwa and Iringa. They were one source short, so they are the quickest wins
-- Wed 30 Dec, 5:18 PM · **Northern parks** · Added Lilac Cafe in Karatu
-- Wed 30 Dec, 5:18 PM · **Northern parks** · Looking for places to eat in Karatu and Mto wa Mbu. Lilac Cafe passes on its score, and most visitors stop in these two towns
-- Wed 30 Dec, 5:18 PM · **Stone Town** · Reading big listing pages for scores and map codes. The easier bar means one good score page can settle several places
-- Wed 30 Dec, 5:18 PM · **Dar es Salaam and the coast near it** · Settling the places still being checked. The bar is now easier, so Mbudya, Bagamoyo and others may pass
-- Wed 30 Dec, 5:18 PM · **Coordinator** · Sent all eight agents back out. Most sections still have good leads. Mafia and the west get a shorter last round, because they turned up little and are the hardest to reach
-- Wed 30 Dec, 5:17 PM · **Coordinator** · Added a way to turn Google's map codes into exact pins. Several restaurants only had a pin for the whole village
-- Wed 30 Dec, 5:17 PM · **Coordinator** · Split "left out" in two. Most of those places were promising and only missing one fact. They now show as still checking, and only real misses count as left out
 
 Everything since the start is in the [full activity log](activity.md).
 

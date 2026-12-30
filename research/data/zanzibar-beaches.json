@@ -2,8 +2,8 @@
  "id": "zanzibar-beaches",
  "title": "Zanzibar's beaches",
  "covers": "The north, east and south coasts of Zanzibar",
- "state": "working",
- "now": "Put exact pins on three beaches",
+ "state": "waiting",
+ "now": "Round 2 done: 27 places listed, 8 still to check",
  "areas": [
   {
    "name": "Nungwi and Kendwa",
@@ -150,7 +150,8 @@
      "shows": "dolphin chasing and Menai Bay trips",
      "date": "2026-05"
     }
-   ]
+   ],
+   "note": "No Kizimkazi restaurant with usable scores found yet."
   }
  ],
  "places": [
@@ -909,6 +910,527 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Kuza Cave",
+   "area": "Jambiani and Makunduchi",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Coral cave with a freshwater pool to swim in, plus drumming and music sessions.",
+   "why": "A swim that does not depend on the tide, with some music, rated 4.3 from nearly 1,300 Google ratings.",
+   "mayJune": "Listed as open daily. Rocks can be slippery, more so when wet.",
+   "price": "About US$10 an adult",
+   "hours": "Daily, 8:30 am to 6:30 pm",
+   "at": [
+    -6.3034,
+    39.534
+   ],
+   "rough": false,
+   "best": [
+    "afternoon"
+   ],
+   "rating": {
+    "score": 4.3,
+    "count": 1286,
+    "where": "Google"
+   },
+   "caution": "Fresh water in Tanzania can carry schistosomiasis. Rocks are slippery. Some visitors find the fee high for a small cave.",
+   "website": "https://www.kuzacave.com/",
+   "sure": [
+    "Tripadvisor 4.3 from 235 reviews",
+    "Not marked closed"
+   ],
+   "unsure": [
+    "Days and times of music sessions not found"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/place/details/238662/kuza-cave",
+     "shows": "ratings, hours, price, position",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1491671/",
+     "shows": "ratings and music sessions",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Safari Blue",
+   "area": "Kizimkazi and Menai Bay",
+   "kind": "todo",
+   "icon": "boat",
+   "splurge": true,
+   "what": "Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunch.",
+   "why": "The classic sandbank and dhow day, rated 4.4 from about 1,200 Google ratings.",
+   "mayJune": "Go in June if you can: a guide advises against April and May for rough, murky seas. May running dates not confirmed.",
+   "price": "About US$70 to 100 a person, transport usually extra",
+   "hours": "About 9 am to 4:30 pm",
+   "at": [
+    -6.32,
+    39.29
+   ],
+   "rough": true,
+   "best": [
+    "morning"
+   ],
+   "rating": {
+    "score": 4.4,
+    "count": 1170,
+    "where": "Google"
+   },
+   "caution": "Sandbanks can have 25 or more boats on busy days, and there are copycat operators. Ask how the trip behaves around dolphins.",
+   "sure": [
+    "Departs from Fumba",
+    "Not marked closed"
+   ],
+   "unsure": [
+    "Pin is approximate for Fumba",
+    "Lunch may include shared grills; gluten not checked"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1491671/",
+     "shows": "rating and departure point",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide",
+     "shows": "price, times, crowding, season",
+     "date": "2026-05"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Mnemba atoll snorkelling",
+   "area": "Matemwe and Mnemba",
+   "kind": "todo",
+   "icon": "boat",
+   "what": "Boat trip from the north-east coast to snorkel the reef around Mnemba island.",
+   "why": "The best-known reef off this coast, rated 4.6 from over 800 Google ratings.",
+   "mayJune": "Choose June: May is reported rough with poor visibility, June calm and clear.",
+   "price": "About US$45 half day, US$60 full day",
+   "at": [
+    -5.8569,
+    39.3501
+   ],
+   "rough": true,
+   "best": [
+    "morning"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 836,
+    "where": "Google"
+   },
+   "caution": "Often very crowded. Some boats go to a dead reef instead. Do not join boats that chase or crowd dolphins. Go on a weekday morning.",
+   "sure": [
+    "Tripadvisor 4.3 from 484 reviews",
+    "The island itself is private"
+   ],
+   "unsure": [
+    "Pin is the Matemwe shore, not the reef"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1504968",
+     "shows": "ratings and visitor points",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide",
+     "shows": "price, crowding, season",
+     "date": "2026-05"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Fadhil Restaurant",
+   "area": "Jambiani and Makunduchi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Local seafood spot with grilled fish, curries and chapati, a little back from the beach.",
+   "why": "4.7 on both Google and Tripadvisor, from about 500 and 290 reviews.",
+   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "price": "Not found",
+   "at": [
+    -6.317563,
+    39.546938
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.7,
+    "count": 498,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. It serves chapati and mandazi, so wheat flour is in the kitchen.",
+    "source": "https://wanderlog.com/explore/79503/jambiani"
+   },
+   "sure": [
+    "Tripadvisor 4.7 from 290 reviews"
+   ],
+   "unsure": [
+    "Pin is only for Jambiani",
+    "Prices and hours not checked"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205546/restaurants",
+     "shows": "ratings and open status",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://wanderlog.com/explore/79503/jambiani",
+     "shows": "food and ratings",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Lost Soles Bar and Lodge",
+   "area": "Jambiani and Makunduchi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Beachfront bar and restaurant with sea views, seafood and barbecue.",
+   "why": "4.8 on Tripadvisor from 380 reviews, right on the sand.",
+   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "price": "Not found",
+   "at": [
+    -6.317563,
+    39.546938
+   ],
+   "rough": true,
+   "best": [
+    "afternoon",
+    "evening"
+   ],
+   "rating": {
+    "score": 4.8,
+    "count": 380,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found.",
+    "source": "https://wanderlog.com/explore/79503/jambiani"
+   },
+   "sure": [
+    "Google 4.7 from about 800 ratings"
+   ],
+   "unsure": [
+    "Pin is only for Jambiani",
+    "Prices and hours not checked"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205546/restaurants",
+     "shows": "ratings and open status",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://wanderlog.com/explore/79503/jambiani",
+     "shows": "food and setting",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Lustania",
+   "area": "Jambiani and Makunduchi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Swahili cooking near the beach at Kikadini, with a buffet option.",
+   "why": "4.6 on Tripadvisor from 269 reviews for local food.",
+   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "price": "Not found",
+   "at": [
+    -6.331187,
+    39.551688
+   ],
+   "rough": false,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 269,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. A buffet brings a cross-contact risk.",
+    "source": "https://wanderlog.com/explore/79503/jambiani"
+   },
+   "sure": [
+    "Google 4.2 from 83 ratings"
+   ],
+   "unsure": [
+    "Prices, hours and buffet days not checked"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205546/restaurants",
+     "shows": "ratings, map code",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://wanderlog.com/explore/79503/jambiani",
+     "shows": "food",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Bin Jabir Restaurant",
+   "area": "Matemwe and Mnemba",
+   "kind": "food",
+   "icon": "food",
+   "what": "Beach-side African and seafood cooking with large portions.",
+   "why": "4.8 on Tripadvisor from 343 reviews, the most reviewed local table found in Matemwe.",
+   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "price": "Not found",
+   "at": [
+    -5.8569,
+    39.3501
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.8,
+    "count": 343,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found.",
+    "source": "https://wanderlog.com/list/geoCategory/205636/restaurants"
+   },
+   "sure": [
+    "Google 4.7 from 228 ratings"
+   ],
+   "unsure": [
+    "Pin is only for Matemwe",
+    "Prices and hours not checked"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205636/restaurants",
+     "shows": "ratings and open status",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe",
+     "shows": "ratings and food",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Garden Bob Swahili Restaurant",
+   "area": "Matemwe and Mnemba",
+   "kind": "food",
+   "icon": "food",
+   "what": "Swahili dishes, octopus, grilled fish and vegetarian choices.",
+   "why": "4.7 on Google from about 300 ratings, with good choice for non-fish eaters.",
+   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "price": "Not found",
+   "at": [
+    -5.874188,
+    39.351313
+   ],
+   "rough": false,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.7,
+    "count": 306,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found.",
+    "source": "https://wanderlog.com/list/geoCategory/205636/restaurants"
+   },
+   "sure": [
+    "Tripadvisor 4.7 from 90 reviews"
+   ],
+   "unsure": [
+    "Prices and hours not checked"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205636/restaurants",
+     "shows": "ratings, map code",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe",
+     "shows": "food",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Makuti Beach Restaurant",
+   "area": "Matemwe and Mnemba",
+   "kind": "food",
+   "icon": "food",
+   "what": "Fresh seafood and curries with sea views.",
+   "why": "4.6 on Google from over 150 ratings and 4.9 on Tripadvisor.",
+   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "price": "Not found",
+   "at": [
+    -5.866313,
+    39.354188
+   ],
+   "rough": false,
+   "best": [
+    "afternoon",
+    "evening"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 158,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found.",
+    "source": "https://wanderlog.com/list/geoCategory/205636/restaurants"
+   },
+   "sure": [
+    "Tripadvisor 4.9 from 57 reviews"
+   ],
+   "unsure": [
+    "Prices and hours not checked"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205636/restaurants",
+     "shows": "ratings, map code",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe",
+     "shows": "food",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Furaha Local Restaurant",
+   "area": "Matemwe and Mnemba",
+   "kind": "food",
+   "icon": "food",
+   "what": "Low-cost local food at Kinazini; no alcohol served.",
+   "why": "4.8 on Tripadvisor from 144 reviews at local prices.",
+   "mayJune": "No May closure found, but not confirmed open through the rains.",
+   "price": "Low-cost",
+   "at": [
+    -5.8569,
+    39.3501
+   ],
+   "rough": true,
+   "best": [
+    "afternoon",
+    "evening"
+   ],
+   "rating": {
+    "score": 4.8,
+    "count": 144,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found.",
+    "source": "https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe"
+   },
+   "sure": [
+    "Google 4.6 from 178 ratings"
+   ],
+   "unsure": [
+    "Pin is only for Matemwe",
+    "Hours not checked"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205636/restaurants",
+     "shows": "ratings and open status",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe",
+     "shows": "food and price level",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Ocean Restaurant",
+   "area": "Paje and Michamvi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Paje restaurant with live music on some Fridays.",
+   "why": "4.5 on Tripadvisor from 561 reviews, plus a chance of Friday music.",
+   "mayJune": "No May closure found. Friday music in May and June not confirmed.",
+   "price": "Not found",
+   "at": [
+    -6.2659,
+    39.5364
+   ],
+   "rough": true,
+   "best": [
+    "evening"
+   ],
+   "rating": {
+    "score": 4.5,
+    "count": 561,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found.",
+    "source": "https://wanderlog.com/list/geoCategory/205522/restaurants"
+   },
+   "sure": [
+    "Google 4.4 from about 400 ratings"
+   ],
+   "unsure": [
+    "Music comes from a single review",
+    "Pin is only for Paje"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205522/restaurants",
+     "shows": "ratings and Friday music",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/208511/restaurants",
+     "shows": "ratings, open status, music",
+     "date": "2026-11"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -940,37 +1462,51 @@
  ],
  "recheck": [],
  "next": [
-  "Find one more source each for Kuza Cave, Mwani seaweed centre, Matlai and Sharazad; the first read is in the left-out notes",
-  "Find a second source for Mnemba snorkelling and Safari Blue, with May and June running dates",
-  "Get recent visitor reviews for Nungwi, Kendwa, Matemwe, Paje and Jambiani beaches so they can be listed as places",
-  "Find restaurants in Matemwe, Kiwengwa, Pongwe and Kizimkazi, plus village tours and live music evenings",
-  "Check May closures, prices and gluten handling for the seven saved restaurants"
+  "Find a second page for La Capannina, Poa Poa, Matlai, Mwani, Zanzi Barbar and Zanzibar Sunrise",
+  "Check Nur Beach gluten-free options and other first-hand coeliac reports",
+  "Find Kizimkazi restaurants and more Michamvi ones",
+  "Check May running dates for Safari Blue and Mnemba boats, and a bookable village walk"
  ],
  "maybe": [
   {
-   "name": "Mnemba atoll snorkelling",
-   "area": "Matemwe and Mnemba",
-   "why": "Only one source read, which reports heavy crowding and poor May conditions. Needs a check for June."
-  },
-  {
-   "name": "Safari Blue",
-   "area": "Kizimkazi and Menai Bay",
-   "why": "Only one source read, reporting 25 or more boats at the sandbanks on busy days."
-  },
-  {
-   "name": "Kuza Cave",
-   "area": "Jambiani and Makunduchi",
-   "why": "Promising: 4.2 from 1,249 Google ratings, about US$10, freshwater swim. Only one page read so far."
-  },
-  {
    "name": "Mwani Zanzibar seaweed centre",
    "area": "Paje and Michamvi",
-   "why": "Promising: 4.7 from 281 Google ratings, about US$15. Only one page read so far."
+   "why": "Passes on score (4.7 from 281 on Google); needs a second page."
   },
   {
    "name": "Matlai Restaurant",
    "area": "Paje and Michamvi",
-   "why": "Promising: 4.8 on Google at Michamvi Pingwe. Only one page read so far."
+   "why": "Passes on score (4.8 from 188 on Google); needs a second page."
+  },
+  {
+   "name": "Jambiani village tour",
+   "area": "Jambiani and Makunduchi",
+   "why": "NGO-run walk to seaweed farms with lunch; only seen sold inside one operator's holidays."
+  },
+  {
+   "name": "La Capannina",
+   "area": "Kiwengwa and Pongwe",
+   "why": "4.9 from 314 on Google, 5.0 from 205 on Tripadvisor; needs a second page."
+  },
+  {
+   "name": "Poa Poa",
+   "area": "Kiwengwa and Pongwe",
+   "why": "4.7 from 52 on Google, live music Mondays and Thursdays per one review; needs a second page."
+  },
+  {
+   "name": "Zanzi Barbar",
+   "area": "Jambiani and Makunduchi",
+   "why": "4.6 from 163, live band Saturdays; needs a second page."
+  },
+  {
+   "name": "Zanzibar Sunrise",
+   "area": "Matemwe and Mnemba",
+   "why": "4.6 from 465, live music Tuesdays and Fridays per reviews; needs a second page."
+  },
+  {
+   "name": "Nur Beach Restaurant",
+   "area": "Jambiani and Makunduchi",
+   "why": "Listed with gluten-free options, but only 9 Google and 45 Tripadvisor reviews (4.4 and 4.0)."
   }
  ]
 }

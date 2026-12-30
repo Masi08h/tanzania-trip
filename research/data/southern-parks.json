@@ -3,7 +3,7 @@
  "title": "Southern parks",
  "covers": "Nyerere, Mikumi, Udzungwa, Ruaha, and the towns and highlands around them",
  "state": "waiting",
- "now": "Round 2 done",
+ "now": "Added two Iringa places that pass on their scores",
  "areas": [
   {
    "name": "Nyerere",
@@ -420,6 +420,86 @@
     }
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Clock Tower Cafe",
+   "area": "Ruaha and Iringa",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Small cafe near the clock tower in central Iringa for coffee and light meals.",
+   "why": "4.2 from 285 Google reviews, and a handy central stop with long daily hours",
+   "mayJune": "No seasonal closure found.",
+   "hours": "Daily, 8 am to 9 pm",
+   "price": "Not found",
+   "at": [
+    -7.77,
+    35.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.2,
+    "count": 285,
+    "where": "Google (shown on Wanderlog)"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as open on Wanderlog in October 2026"
+   ],
+   "unsure": [
+    "Map point is only central Iringa",
+    "Menu and prices"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/208576/restaurants",
+     "shows": "Google score, hours, not marked closed",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Iringa Sunset Hotel restaurant",
+   "area": "Ruaha and Iringa",
+   "kind": "food",
+   "icon": "food",
+   "what": "Hotel restaurant and bar in Iringa with garden and countryside views.",
+   "why": "The hotel scores 4.4 from 1,185 Google reviews and has views with an on-site restaurant",
+   "mayJune": "No seasonal closure found.",
+   "price": "Not found",
+   "at": [
+    -7.77,
+    35.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 1185,
+    "where": "Google, whole hotel (shown on Wanderlog)"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as open on Wanderlog in October 2026"
+   ],
+   "unsure": [
+    "The score is for the whole hotel, not the food",
+    "Whether non-guests can eat there",
+    "Map point is only central Iringa"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/208576/restaurants",
+     "shows": "Google score, restaurant on site, not marked closed",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -445,16 +525,6 @@
    "name": "Sanje Waterfall hike, Udzungwa",
    "area": "Mikumi and Udzungwa",
    "why": "A December 2026 guide supports it, but no visitor score or second account could be read"
-  },
-  {
-   "name": "Clock Tower Cafe",
-   "area": "Ruaha and Iringa",
-   "why": "4.2 from 285 Google reviews, but only one source"
-  },
-  {
-   "name": "Iringa Sunset Hotel restaurant",
-   "area": "Ruaha and Iringa",
-   "why": "4.4 from 1,185 Google reviews, but only one source and the food is unchecked"
   },
   {
    "name": "Maua Cafe",

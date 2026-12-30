@@ -98,6 +98,35 @@ Daytime cafe at the Neema Crafts centre in Iringa, serving European and Swahili 
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208576/restaurants) (Google score, not marked closed, 2026-10), [neemacrafts.com](https://neemacrafts.com/cafe) (hours and food, undated), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants) (what the cafe serves, undated)
 - **Checked:** 2026-12-30
 
+#### Clock Tower Cafe
+
+Small cafe near the clock tower in central Iringa for coffee and light meals.
+
+- **Why it made the list:** 4.2 from 285 Google reviews, and a handy central stop with long daily hours
+- **May and June:** No seasonal closure found.
+- **Hours:** Daily, 8 am to 9 pm
+- **Price:** Not found
+- **Reviews:** 4.2 from 285 on Google (shown on Wanderlog)
+- **Gluten:** Nothing found
+- **Sure of:** Listed as open on Wanderlog in October 2026
+- **Not sure of:** Map point is only central Iringa; Menu and prices
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208576/restaurants) (Google score, hours, not marked closed, 2026-10)
+- **Checked:** 2026-12-30
+
+#### Iringa Sunset Hotel restaurant
+
+Hotel restaurant and bar in Iringa with garden and countryside views.
+
+- **Why it made the list:** The hotel scores 4.4 from 1,185 Google reviews and has views with an on-site restaurant
+- **May and June:** No seasonal closure found.
+- **Price:** Not found
+- **Reviews:** 4.4 from 1185 on Google, whole hotel (shown on Wanderlog)
+- **Gluten:** Nothing found
+- **Sure of:** Listed as open on Wanderlog in October 2026
+- **Not sure of:** The score is for the whole hotel, not the food; Whether non-guests can eat there; Map point is only central Iringa
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208576/restaurants) (Google score, restaurant on site, not marked closed, 2026-10)
+- **Checked:** 2026-12-30
+
 ### Things to do
 
 #### Ruaha National Park · splurge
@@ -166,8 +195,6 @@ Forested crater lake in the Poroto Mountains near Tukuyu, in Mbeya Region.
 | Place | Area | What is missing |
 |---|---|---|
 | Sanje Waterfall hike, Udzungwa | Mikumi and Udzungwa | A December 2026 guide supports it, but no visitor score or second account could be read |
-| Clock Tower Cafe | Ruaha and Iringa | 4.2 from 285 Google reviews, but only one source |
-| Iringa Sunset Hotel restaurant | Ruaha and Iringa | 4.4 from 1,185 Google reviews, but only one source and the food is unchecked |
 | Maua Cafe | Southern highlands | Mbeya, 4.7 from 32 TripAdvisor reviews, but only one source and no sign of its date |
 | Matema Beach | Southern highlands | One independent guide praises the quiet lakeshore; needs a second source, and crocodiles and schistosomiasis are unchecked |
 | Choma Waterfall hike, Uluguru Mountains | Morogoro | Komoot gives the hikes 4.6, but from only 11 reviews |

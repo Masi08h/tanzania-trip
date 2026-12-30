@@ -18,7 +18,7 @@ Find places to eat and things to do that a family of adults would be glad they w
    - For remote parks and islands, trip reports from the last two years.
 3. **A family of adults could realistically go there in May or June.**
 
-A page that shows both a Google score and a TripAdvisor score counts as two sources of opinion. Beaches, viewpoints, hikes and parks don't close the way restaurants do, so an independent guide plus a good score is enough.
+One listing page is enough for a place that passes on its score, as long as it isn't marked closed. Don't spend a web call on a second source for it. Beaches, viewpoints, hikes and parks don't close the way restaurants do, so an independent guide plus a good score is enough.
 
 Everything else you looked at goes in one of two lists, with a short reason:
 
@@ -49,7 +49,7 @@ A round is at most **20 web calls**, counting searches and pages together. Then 
 ## Rules for facts
 
 - **Every fact needs a source.** Put what a source confirms in `sure` and everything else in `unsure`. Never fill a gap with something that sounds right.
-- Use at least two sources, and at least one that isn't the place itself or a company selling it.
+- Use at least two sources, unless the place passes on its score. At least one can't be the place itself or a company selling it.
 - Say what May and June are like there. The long rains often last into May, and some places close for them.
 - **Position:** use coordinates a source gives, such as a Wikipedia article for a sight. If a listing's address has a Google map code, such as `R5QW+2F`, run `python3 research/save.py spot "R5QW+2F" -6.16,39.19` with a rough position within 50 km, and it gives the exact spot. If you only know the village or area, give that and set `rough` to true.
 - **Gluten:** only what a source says. `food` means they have gluten-free food. `unsafe` means a source describes shared fryers, flour in the same space, or someone getting sick. `none` means you found nothing. Never write that a kitchen is safe.

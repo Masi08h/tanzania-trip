@@ -70,6 +70,13 @@ def is_link(value):
     return isinstance(value, str) and re.match(r'https?://[^\s]+\.[^\s]+', value) is not None
 
 
+def well_liked(place):
+    """A strong score from plenty of people."""
+    rating = place.get('rating') or {}
+    score, count = rating.get('score') or 0, rating.get('count') or 0
+    return (score >= 4.2 and count >= 100) or (score >= 4.5 and count >= 30)
+
+
 def problems(place, areas):
     """Everything wrong with a place, in words that say how to fix it."""
     found = []
@@ -95,8 +102,9 @@ def problems(place, areas):
     if not isinstance(place.get('unsure'), list):
         found.append('unsure must be a list, empty only if nothing is a guess')
     sources = place.get('sources')
-    if not (isinstance(sources, list) and len(sources) >= 2 and all(isinstance(s, dict) and is_link(s.get('url')) and s.get('shows') for s in sources)):
-        found.append('sources needs at least two, each with a url and what it "shows"')
+    least = 1 if well_liked(place) else 2
+    if not (isinstance(sources, list) and len(sources) >= least and all(isinstance(s, dict) and is_link(s.get('url')) and s.get('shows') for s in sources)):
+        found.append('sources needs at least two, each with a url and what it "shows". One is enough with a rating of 4.2 or more from 100 reviews, or 4.5 or more from 30')
     elif is_link(place.get('website')) and all(site(s['url']) == site(place['website']) for s in sources):
         found.append("at least one source has to be someone other than the place itself")
     if place.get('kind') == 'food':

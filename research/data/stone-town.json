@@ -112,10 +112,10 @@
    "splurge": false,
    "hours": "8 am to 10 pm, per a tour company's guide",
    "at": [
-    -6.1705,
-    39.1951
+    -6.170438,
+    39.195188
    ],
-   "rough": true,
+   "rough": false,
    "rating": {
     "score": 4.2,
     "count": 5753,
@@ -133,8 +133,7 @@
    ],
    "unsure": [
     "Hours come from one source",
-    "No prices found",
-    "Map point is worked out from a Plus Code on the listing; check it on a map"
+    "No prices found"
    ],
    "sources": [
     {
@@ -275,7 +274,7 @@
    "best": [
     "evening"
    ],
-   "rough": true,
+   "rough": false,
    "rating": {
     "score": 4.5,
     "count": 811,
@@ -291,8 +290,7 @@
    ],
    "unsure": [
     "Which nights and times there is music",
-    "Prices not found",
-    "Map point is worked out from a Plus Code on the listing; check it on a map"
+    "Prices not found"
    ],
    "sources": [
     {
@@ -307,8 +305,8 @@
     }
    ],
    "at": [
-    -6.1628,
-    39.1869
+    -6.162688,
+    39.186937
    ],
    "checked": "2026-12-30"
   },
@@ -325,18 +323,17 @@
    "rough": true,
    "rating": {
     "score": 4.3,
-    "count": 771,
-    "where": "Tripadvisor (guided tour listing), shown on Wanderlog"
+    "count": 341,
+    "where": "Google (Christ Church Cathedral), shown on Wanderlog"
    },
    "caution": "Dress modestly. The subject is heavy.",
    "sure": [
     "Mkunazini Street",
-    "Guided tour listing rated 4.3 on Tripadvisor (771) and 4.4 on Google (532), seen October 2026",
-    "The chambers are visited with the cathedral, per a 2026 guide"
+    "Cathedral: Google 4.3 (341), Tripadvisor 4.2 (219)",
+    "Slave trade exhibition: Google 4.4 (1,533)"
    ],
    "unsure": [
     "Entry price and opening hours",
-    "Ratings are for a guided tour of about 3 hours that also walks the town",
     "Map point marks the neighbourhood only and did not come from a source"
    ],
    "sources": [
@@ -403,6 +400,458 @@
     39.193
    ],
    "checked": "2026-12-30"
+  },
+  {
+   "name": "Emerson on Hurumzi Tea House",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "food",
+   "what": "Rooftop dinner in an old merchant house, with Persian, Omani and East African dishes and live Zanzibari music.",
+   "why": "Rooftop views and live local music over dinner, scoring 4.6 on Tripadvisor from 648 reviews.",
+   "mayJune": "No closure found. It is a rooftop, so ask what happens in rain.",
+   "price": "Set three-course dinner; price not found",
+   "splurge": true,
+   "hours": "Lunch 12 to 4 pm; dinner seating from 6 pm, meal at 7 pm",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.161013,
+    39.191056
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.6,
+    "count": 648,
+    "where": "Tripadvisor, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found."
+   },
+   "sure": [
+    "236 Hurumzi",
+    "Google 4.5 (764) and Tripadvisor 4.6 (648)",
+    "Google reviews dated up to September 2026"
+   ],
+   "unsure": [
+    "Price",
+    "Recent views on food and service are mixed",
+    "One review mentions refurbishment work"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/place/details/238668",
+     "shows": "scores, position, music, recent reviews",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://altezzatravel.com/articles/restaurants-in-zanzibar",
+     "shows": "hours and set dinner",
+     "date": "2026-05"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "The Secret Garden at Emerson Spice",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "food",
+   "what": "Garden restaurant belonging to the Emerson Spice hotel.",
+   "why": "Well scored from 667 Google reviews, and a gluten-free guide says staff adapt dishes and handle cross-contact.",
+   "mayJune": "No closure found. Ask about cover if it rains.",
+   "price": "Not found",
+   "splurge": false,
+   "hours": "Daily, noon to 10 pm",
+   "at": [
+    -6.16116,
+    39.192074
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.4,
+    "count": 667,
+    "where": "Google, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "One guide from March 2026 says staff make changes on request and deal with cross-contact. Confirm directly about fryers and flour.",
+    "source": "https://globallysauced.com/gluten-free-zanzibar/"
+   },
+   "sure": [
+    "Tharia Street",
+    "Google 4.4 (667), not marked closed"
+   ],
+   "unsure": [
+    "Dates of recent reviews",
+    "Gluten handling rests on one guide",
+    "Price"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/place/details/1296470/the-secret-garden-at-emerson-spice",
+     "shows": "score, hours, position",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://globallysauced.com/gluten-free-zanzibar/",
+     "shows": "gluten handling",
+     "date": "2026-03"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Zanzibar Coffee House",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Coffee house on Mkunazini Street.",
+   "why": "Among the best scored places in town: 4.6 on Google from 1,435 reviews.",
+   "mayJune": "No closure found.",
+   "price": "Not found",
+   "at": [
+    -6.163,
+    39.19
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 1435,
+    "where": "Google, shown on Wanderlog"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found."
+   },
+   "sure": [
+    "64 Mkunazini Street",
+    "Google 4.6 (1,435), Tripadvisor 4.5 (1,115)"
+   ],
+   "unsure": [
+    "Menu, hours and price",
+    "Map point marks the street area only and did not come from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/106173/",
+     "shows": "scores and address",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/105772",
+     "shows": "scores",
+     "date": "2026-11"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Zanzibar Spice Tour & Cooking Class",
+   "area": "Stone Town",
+   "kind": "food",
+   "icon": "food",
+   "what": "Small-group spice tour and hands-on cooking class booked through Airbnb, up to 10 people.",
+   "why": "A cooking class rated 4.82 from 315 reviews, pairing spices with a meal you make.",
+   "mayJune": "No season limit found. Ask whether the spice walk runs in heavy rain.",
+   "price": "Not found",
+   "at": [
+    -6.163,
+    39.19
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.82,
+    "count": 315,
+    "where": "Airbnb"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask the host before booking."
+   },
+   "sure": [
+    "Rated 4.82 from 315 reviews on Airbnb",
+    "Hosted in English; free cancellation up to 3 days before"
+   ],
+   "unsure": [
+    "Price, length and exact meeting place",
+    "Review dates",
+    "Map point is a Stone Town placeholder, not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.airbnb.com/experiences/1048613",
+     "shows": "rating and format"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-zanzibar/",
+     "shows": "what Zanzibar cooking classes involve",
+     "date": "2025-05"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Jozani Chwaka Bay National Park",
+   "area": "Central Zanzibar",
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "Guided forest and mangrove boardwalk walks to see the Zanzibar red colobus monkey, found only on Zanzibar.",
+   "why": "The island's main wildlife walk, flat and short, with a monkey you cannot see elsewhere.",
+   "mayJune": "Dry season starts in June. In May, check the forecast and avoid walking while it rains.",
+   "price": "About US$10 a person with guide",
+   "hours": "Daily, 7:30 am to 5 pm, last entry 4:30",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -6.265,
+    39.42
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.2,
+    "count": 3578,
+    "where": "Google, shown on Wanderlog"
+   },
+   "caution": "Stay at least 3 m from the monkeys. Bring repellent, long sleeves and water.",
+   "sure": [
+    "About 35 km southeast of Stone Town",
+    "Google 4.2 (3,578), Tripadvisor 4.0 (1,032)",
+    "Crowds build from about 9 am"
+   ],
+   "unsure": [
+    "Current fee",
+    "Map point is approximate and did not come from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/105772",
+     "shows": "scores",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://altezzatravel.com/articles/jozani-forest-zanzibar",
+     "shows": "hours, fee, trails, cautions",
+     "date": "2026-05"
+    },
+    {
+     "url": "https://www.safaribookings.com/zanzibar/things-to-do/jozani-forest",
+     "shows": "rain advice and timing",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Spice farm tour",
+   "area": "Central Zanzibar",
+   "kind": "todo",
+   "icon": "leaf",
+   "what": "Walk a small farm smelling and tasting spices, often with a Swahili lunch. Spice & Stone Town Tour, based at Tunguu, is one rated operator.",
+   "why": "Zanzibar's classic half day inland; this operator scores 4.4 on Google from 107 reviews.",
+   "mayJune": "Farm paths are likely muddy in the rains.",
+   "price": "Not found",
+   "at": [
+    -6.09,
+    39.24
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 107,
+    "where": "Google (Spice & Stone Town Tour), shown on Wanderlog"
+   },
+   "caution": "If lunch is included, ask ahead about gluten; nothing was found on how it is handled.",
+   "sure": [
+    "Most farms are small, near Kizimbani or Kidichi",
+    "Spice & Stone Town Tour: Google 4.4 (107)"
+   ],
+   "unsure": [
+    "Price and which farm the operator uses",
+    "Map point marks the general farm district, not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/105772",
+     "shows": "operator score",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-zanzibar/",
+     "shows": "what farm visits involve",
+     "date": "2025-05"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Nakupenda sandbank",
+   "area": "Islands off Stone Town",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "A white sandbank off Stone Town reached by boat.",
+   "why": "Very highly scored: 4.7 on Tripadvisor from 1,464 reviews.",
+   "mayJune": "Boat trips depend on weather; agree on cancellation terms, especially in May.",
+   "price": "Not found",
+   "at": [
+    -6.197,
+    39.15
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.7,
+    "count": 1464,
+    "where": "Tripadvisor, shown on Wanderlog"
+   },
+   "caution": "Use an operator with life jackets. Expect strong sun.",
+   "sure": [
+    "Tripadvisor 4.7 (1,464), Google 4.6 (473)"
+   ],
+   "unsure": [
+    "Price, operator and tide timing",
+    "May boat cancellations",
+    "Map point is approximate, not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/106173/",
+     "shows": "scores",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/105772",
+     "shows": "scores",
+     "date": "2026-11"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Stone Town walking tour",
+   "area": "Stone Town",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Guided walk of about three hours through the lanes and the former slave market. The rated listing is called Gos tour.",
+   "why": "A guide makes sense of the maze of lanes; this tour scores 4.3 from 771 Tripadvisor reviews.",
+   "mayJune": "Go early; lanes can flood briefly in heavy rain.",
+   "price": "Not found",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -6.163,
+    39.192
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.3,
+    "count": 771,
+    "where": "Tripadvisor, shown on Wanderlog"
+   },
+   "caution": "Dress modestly and watch bags.",
+   "sure": [
+    "Listed on Mkunazini Street",
+    "Google 4.4 (540), Tripadvisor 4.3 (771)"
+   ],
+   "unsure": [
+    "Price and booking method",
+    "Map point marks the area only, not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/106173/",
+     "shows": "scores and tour",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do",
+     "shows": "guided walk advice",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Princess Salme Museum",
+   "area": "Stone Town",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Small museum about a sultan's daughter who eloped with a German merchant, shown with a guided talk.",
+   "why": "A personal story of old Zanzibar, scoring 4.7 from 63 Google reviews.",
+   "mayJune": "Indoors, so a good rainy-hour stop.",
+   "price": "Not found",
+   "at": [
+    -6.161013,
+    39.191056
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.7,
+    "count": 63,
+    "where": "Google, shown on Wanderlog"
+   },
+   "sure": [
+    "236 Hurumzi, the same address as Emerson on Hurumzi",
+    "Google 4.7 (63)"
+   ],
+   "unsure": [
+    "Hours, price and whether the curator is there"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/106173/",
+     "shows": "score and address",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://www.lonelyplanet.com/tanzania/zanzibar-archipelago/attractions",
+     "shows": "what it covers"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Mtoni Palace Ruins",
+   "area": "Central Zanzibar",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Ruins of a sultan's palace of the 1830s just north of town, seen with a guide.",
+   "why": "A quieter history stop, scoring 4.5 from 96 Tripadvisor reviews.",
+   "mayJune": "Outdoor ruins; pick a dry spell.",
+   "price": "About 12,000 shillings in older reviews",
+   "at": [
+    -6.125,
+    39.212
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 96,
+    "where": "Tripadvisor, shown on Wanderlog"
+   },
+   "sure": [
+    "Malawi Road",
+    "Tripadvisor 4.5 (96), Google 4.2 (66)"
+   ],
+   "unsure": [
+    "Current price and hours",
+    "Map point is approximate, not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/106173/",
+     "shows": "scores, history, guided visit",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/105772",
+     "shows": "scores",
+     "date": "2026-11"
+    }
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "leftOut": [
@@ -435,24 +884,24 @@
    "name": "El Rancho",
    "area": "Moshi",
    "why": "Listed as temporarily closed"
+  },
+  {
+   "name": "Forodhani night market",
+   "area": "Stone Town",
+   "why": "A night food market listing scores 3.0 (240), and a gluten guide warns of shared frying oil and wheat batter"
   }
  ],
  "recheck": [
-  "Emerson on Hurumzi Tea House",
-  "Forodhani night market",
-  "Jozani Chwaka Bay National Park",
   "Prison Island (Changuu)",
-  "Spice farm tour",
-  "Nakupenda sandbank",
-  "Stone Town walking tour",
   "Sunset dhow cruise"
  ],
  "next": [
-  "Get map codes for exact pins: The Blue Heron, George's Tavern and the other restaurants with rough pins",
-  "Settle live music (Via Via, Pillars) and a coffee farm tour",
-  "Look for gluten findings on each kept restaurant's own review page; none checked beyond lists",
-  "Find the original report of flour near the gluten-free pizza at George's Tavern",
-  "Moshi market (Mbuyuni) and any Moshi museum or history stop, such as the Chagga caves at Marangu"
+  "Remove stray Arusha/Moshi entries saved here by mistake: Via Via, Pillars, coffee farm tour, Arusha Coffee Lodge, SJ's Jikoni, Mimosa, El Rancho",
+  "Chumbe: confirm June 2027 opening and day price",
+  "Sunset dhow cruise: find a rated Stone Town operator",
+  "Prison Island: recent trip reports and tortoise handling",
+  "Mangapwani, Kidichi and ZIFF 2027 dates",
+  "Map points still rough: Beach House, 6 Degrees South, cathedral, Darajani, Jozani, Nakupenda, spice farm, Mtoni, Coffee House, Da Luigi"
  ],
  "maybe": [
   {
@@ -474,6 +923,46 @@
    "name": "Arusha Coffee Lodge",
    "area": "Arusha",
    "why": "Coffee tour in one guide; no score seen"
+  },
+  {
+   "name": "Prison Island (Changuu)",
+   "area": "Islands off Stone Town",
+   "why": "Giant tortoises a short boat ride out, but only 4.0 (207) on Google. Needs recent trip reports and a check on tortoise handling."
+  },
+  {
+   "name": "Sunset dhow cruise",
+   "area": "Stone Town",
+   "why": "No well-rated Stone Town operator found yet"
+  },
+  {
+   "name": "Chumbe Island",
+   "area": "Islands off Stone Town",
+   "why": "Google 4.4 (91). Expert Africa says closed mid-April to mid-June; a 2024 official notice said open from early June. Need 2027 date and day price."
+  },
+  {
+   "name": "Zanzibar International Film Festival",
+   "area": "Stone Town",
+   "why": "Ran 25 to 29 June in 2025; 2027 dates and visitor opinion not found"
+  },
+  {
+   "name": "Kidichi Persian Baths",
+   "area": "Central Zanzibar",
+   "why": "Lonely Planet says poorly kept, usually seen on a spice tour; no score found"
+  },
+  {
+   "name": "Mangapwani",
+   "area": "Central Zanzibar",
+   "why": "Nothing found yet"
+  },
+  {
+   "name": "Lazuli Cafe",
+   "area": "Stone Town",
+   "why": "Scores 4.6 (286) on Google, but only one listing page read; needs a second source"
+  },
+  {
+   "name": "Da Luigi Ristorante - Pizzeria",
+   "area": "Stone Town",
+   "why": "Scores 4.4 (972) and lists gluten-free options, but it is a pizzeria and only one page was read"
   }
  ]
 }
