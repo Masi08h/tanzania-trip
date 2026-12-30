@@ -455,3 +455,22 @@ test('the map has every researched place, and tapping one offers the way there a
   // It's one of ours now, and its card is still open.
   expect(card().getByText('On the calendar, 29 May')).toBeTruthy();
 });
+
+test('a second activity on a day can be extra, or go up against the first', async () => {
+  const { user, store } = open('ideas');
+  await anaAndBen(store);
+  await user.click(row(/^Lake Duluti canoeing/));
+  await user.click(button('Suggest it for a day'));
+  // Only the open slot so far, so there's nothing to ask.
+  expect(screen.queryByLabelText('That day already has an activity')).toBeNull();
+  await user.click(button('Suggest it'));
+  await user.click(button('Ana'));
+  await user.click(row(/^Shanga workshop/));
+  await user.click(button('Suggest it for a day'));
+  await userEvent.selectOptions(screen.getByLabelText('Day'), '2027-05-29');
+  const choice = screen.getByLabelText('That day already has an activity');
+  expect([...choice.querySelectorAll('option')].map(({ textContent }) => textContent)).toEqual(['Do this as well', 'Vote on it against Lake Duluti canoeing']);
+  await userEvent.selectOptions(choice, 'Vote on it against Lake Duluti canoeing');
+  await user.click(button('Suggest it'));
+  expect(store.get().options.map(({ slotId }) => slotId)).toEqual(['2027-05-29:activity', '2027-05-29:activity']);
+});

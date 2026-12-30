@@ -6,12 +6,15 @@ import { asIdea, isSaved, suits, type Place } from '../../lib/guide';
 import { localNow, mediumDate, shortDate } from '../../lib/dates';
 import { daysAt } from '../../lib/itinerary';
 import { newId } from '../../lib/newId';
-import { entriesOn, suggestPlace } from '../../lib/slots';
+import { entriesOn, suggestPlace, type Entry } from '../../lib/slots';
 import { useTrip } from '../../state/TripContext';
 import { useSuggest } from '../guide/useSuggest';
 import { useMe } from '../people/MeProvider';
 
-const kinds: { value: SlotKind; label: string }[] = [{ value: 'lunch', label: 'Lunch' }, { value: 'dinner', label: 'Dinner' }, { value: 'activity', label: 'Other' }];
+const kinds: { value: SlotKind; label: string }[] = [{ value: 'lunch', label: 'Lunch' }, { value: 'dinner', label: 'Dinner' }, { value: 'activity', label: 'Activity' }];
+
+/** What suggesting a place for an activity that's already on the day would do. */
+const choiceFor = (entry: Entry) => (entry.phase === 'empty' ? `Fill the open slot${entry.slot.title && `: ${entry.slot.title}`}` : `Vote on it against ${entry.idea?.name ?? entry.label}`);
 
 /** Suggests a place for a day: for lunch, for dinner, or for something else that day. The family still votes on it. */
 export function AddToDayForm({ place, stop, onClose }: { place: Place; stop?: Stop; onClose: () => void }) {
@@ -37,6 +40,8 @@ export function AddToDayForm({ place, stop, onClose }: { place: Place; stop?: St
   const activities = entries.filter((entry) => entry.kind === 'activity' && !(entry.slot.choice && !entry.idea));
   // Until someone picks, an open slot is the obvious place for it, unless it's at the wrong time of day.
   const chosenId = slotId ?? activities.find(({ phase, slot }) => phase === 'empty' && suits(place, slot.time))?.id ?? '';
+  // With nothing but an open slot, there's nothing to choose between.
+  const mustChoose = activities.some(({ phase, slot }) => phase !== 'empty' || slot.title);
   const existing = kind === 'activity' ? activities.find(({ id }) => id === chosenId) : entries.find((entry) => entry.kind === kind);
 
   function submit(event: FormEvent) {
@@ -57,12 +62,12 @@ export function AddToDayForm({ place, stop, onClose }: { place: Place; stop?: St
             </select>
           </div>
           <Choices label="When" value={kind} options={kinds} onChange={setKind} />
-          {kind === 'activity' && activities.length > 0 && (
+          {kind === 'activity' && mustChoose && (
             <div className="form-label">
-              <label htmlFor={slotFieldId}>For</label>
+              <label htmlFor={slotFieldId}>That day already has an activity</label>
               <select id={slotFieldId} className="field" value={chosenId} onChange={(event) => setSlotId(event.target.value)}>
-                <option value="">Something new</option>
-                {activities.map((entry) => <option key={entry.id} value={entry.id}>{entry.label}</option>)}
+                <option value="">Do this as well</option>
+                {activities.map((entry) => <option key={entry.id} value={entry.id}>{choiceFor(entry)}</option>)}
               </select>
             </div>
           )}
