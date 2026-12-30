@@ -1,6 +1,7 @@
 import { Screen } from '../../components/Screen';
 import { photoForPlace, photos, pictureFor } from '../../data/photos';
 import { addDays, count, localNow } from '../../lib/dates';
+import { dayToPlan } from '../../lib/guide';
 import { startDay } from '../../lib/here';
 import { stopOn, tripDates } from '../../lib/itinerary';
 import { entriesOn, hasPlan, stillToCome, type Entry } from '../../lib/slots';
@@ -39,25 +40,29 @@ export function HomePage() {
 
   const start = stop && startDay(trip, stop, now.date);
   const [next, ...later] = start ? nextPlans(trip, start, now) : [];
-  const day = useGuide().find((item) => start && item.date >= start && item.gaps.some(({ picks }) => picks.length));
+  const days = useGuide();
+  const day = start ? dayToPlan(days, start) : undefined;
+  // Planning where we are comes before a plan further along the route.
+  const isElsewhere = next && stopOn(trip, next.date)?.id !== stop?.id;
+  const guideFirst = day && (!next || (isElsewhere && day.date <= next.date));
   const picture = <img src={pictureFor('', stop?.name).large} alt="" />;
 
   return (
     <>
       <Screen title={stop?.name ?? 'Tanzania'} titleHref={stop && '#where'} photo={photoForPlace(stop?.name) ?? photos.sunrise} layout="split">
-        {!next && day ? <DayGuide key={day.date} day={day} picture={picture} onOpen={calendar.openEntry} /> : <NextPlan entry={next} now={now} stop={next ? stopOn(trip, next.date) : stop} hasDates={Boolean(start)} onOpen={() => next && calendar.openEntry(next)} />}
+        {guideFirst ? <DayGuide key={day.date} day={day} picture={picture} onOpen={calendar.openEntry} /> : <NextPlan entry={next} now={now} stop={next ? stopOn(trip, next.date) : stop} hasDates={Boolean(start)} onOpen={() => next && calendar.openEntry(next)} />}
         <div className="panels">
           {waiting.length > 0 && (
             <button className="btn primary" onClick={() => asMe(() => calendar.openEntry(waiting[0]))}>{count(waiting.length, 'thing')} {waiting.length === 1 ? 'needs' : 'need'} your vote</button>
           )}
-          {later.length > 0 && (
+          {!guideFirst && later.length > 0 && (
             <section className="glass card">
               <h2>Later that day</h2>
               {later.map((entry) => <EntryRow key={entry.id} entry={entry} onOpen={() => calendar.openEntry(entry)} />)}
             </section>
           )}
-          {!next && <AboutPlace stop={stop} />}
-          {next && day && <DayGuide key={day.date} day={day} onOpen={calendar.openEntry} />}
+          {(guideFirst || !next) && <AboutPlace stop={stop} />}
+          {!guideFirst && day && <DayGuide key={day.date} day={day} onOpen={calendar.openEntry} />}
         </div>
       </Screen>
       {calendar.dialogs}

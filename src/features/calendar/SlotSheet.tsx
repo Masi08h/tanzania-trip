@@ -72,7 +72,7 @@ export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: S
         </>
       ) : (
         <>
-          <p className="sub">{slot.time ? `At ${slot.time}` : 'Any time'}</p>
+          <p className="sub">{entry.time ? `At ${entry.time}` : 'Any time'}</p>
           {phase === 'voting' && answered === of && <p>Nobody wants these. Try suggesting something else.</p>}
           <ol className="options">
             {options.map((idea, index) => (

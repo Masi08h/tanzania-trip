@@ -78,6 +78,7 @@ ol, ul { list-style: none; }
 
   .panels { display: grid; gap: 16px; align-items: start; }
   .panels.narrow { max-width: 560px; }
+  .panels .next-plan > img, .panels .day-guide > img { height: clamp(200px, 30vh, 360px); }
   .panels.split { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
   .panels > .full { grid-column: 1 / -1; }
   .card:not(.map-card) { padding: 24px; }

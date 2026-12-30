@@ -17,7 +17,7 @@ export function TimeForm({ entry, onClose }: { entry: Entry; onClose: () => void
       initial={{ time: '' }}
       saveLabel="Suggest this time"
       check={({ time }) => (time === entry.time ? "That's the time we have now." : undefined)}
-      onSave={({ time }) => asMe((me) => toast(`${time} suggested`, store.change(suggestTime(trip, entry.slot, me.id, time))))}
+      onSave={({ time }) => asMe((me) => toast(`${time} suggested`, store.change(suggestTime(trip, { ...entry.slot, time: entry.time }, me.id, time))))}
       onClose={onClose}
     >
       <p className="sub">Everyone votes on the time, then on the place.</p>

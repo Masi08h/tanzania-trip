@@ -45,10 +45,14 @@ export function NextPlan({ entry, now, stop, hasDates, onOpen }: NextPlanProps) 
           <span className="when">{when}</span>
           <Going slotId={id} />
         </div>
-        <h2 className="name"><button className="cover" onClick={onOpen}>{title}</button></h2>
-        {(label !== title || phase === 'leading') && <p className="sub">{[label !== title && label, phase === 'leading' && 'still being voted on'].filter(Boolean).join(', ')}</p>}
-        <FoodWarning entry={entry} />
-        <a className="btn primary" href={directionsLink(placeOf(entry, stop), stop)} target="_blank" rel="noreferrer" aria-label={`Directions to ${title}, in Google Maps`}>Directions</a>
+        <div className="section">
+          <div>
+            <h2 className="name"><button className="cover" onClick={onOpen}>{title}</button></h2>
+            {(label !== title || phase === 'leading') && <p className="sub">{[label !== title && label, phase === 'leading' && 'still being voted on'].filter(Boolean).join(', ')}</p>}
+            <FoodWarning entry={entry} />
+          </div>
+          <a className="btn" href={directionsLink(placeOf(entry, stop), stop)} target="_blank" rel="noreferrer" aria-label={`Directions to ${title}, in Google Maps`}>Directions</a>
+        </div>
       </div>
     </article>
   );

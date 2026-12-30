@@ -27,7 +27,7 @@ export const pages: Page[] = [
   { id: 'calendar', tab: 'Calendar', Page: CalendarPage },
   { id: 'map', tab: 'Map', Page: MapPage },
   { id: 'trip', under: 'calendar', Page: RoutePage },
-  { id: 'ideas', under: 'home', Page: IdeasPage },
+  { id: 'ideas', under: 'calendar', Page: IdeasPage },
   { id: 'where', Page: WherePage },
 ];
 export const tabs = pages.filter((page) => page.tab);

@@ -46,7 +46,7 @@ export function SlotForm({ current, date, time, onSaved, onClose }: SlotFormProp
     <FormDialog
       title={current ? 'Change this' : 'Add to the calendar'}
       fields={fields}
-      initial={{ title: current?.title ?? '', date: current?.date ?? date, time: current?.time ?? time }}
+      initial={{ title: current?.title ?? '', date: current?.date ?? date, time: current?.time || time }}
       saveLabel={current ? 'Save' : 'Add'}
       onSave={save}
       onClose={onClose}

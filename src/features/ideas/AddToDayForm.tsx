@@ -2,7 +2,7 @@ import { useId, useState, type FormEvent } from 'react';
 import { Choices } from '../../components/Choices';
 import { Dialog } from '../../components/Dialog';
 import type { Slot, SlotKind, Stop } from '../../data/types';
-import { asIdea, bestTimes, type Place } from '../../lib/guide';
+import { asIdea, isSaved, suits, type Place } from '../../lib/guide';
 import { localNow, mediumDate, shortDate } from '../../lib/dates';
 import { daysAt } from '../../lib/itinerary';
 import { newId } from '../../lib/newId';
@@ -25,20 +25,18 @@ export function AddToDayForm({ place, stop, onClose }: { place: Place; stop?: St
   const upcoming = all.filter((date) => date >= localNow().date);
   const days = upcoming.length ? upcoming : all;
   // Starts on the first open slot that suits the place, if there is one.
-  const best = bestTimes(place);
-  const isEvening = best?.join() === 'evening';
   const usual: SlotKind = place.kind === 'food' ? 'dinner' : 'activity';
   const isOpenOn = (day: string) => entriesOn(trip, day).some((entry) => entry.kind === usual && entry.phase === 'empty');
   const [date, setDate] = useState(days.find(isOpenOn) ?? days[0] ?? '');
   const [kind, setKind] = useState<SlotKind>(usual);
   const [slotId, setSlotId] = useState<string>();
-  const [time, setTime] = useState(isEvening ? '17:00' : '');
+  const [time, setTime] = useState(isSaved(place) ? '' : place.start ?? '');
 
   const entries = date ? entriesOn(trip, date) : [];
   // Something already fixed, such as a flight, has nothing to vote on.
   const activities = entries.filter((entry) => entry.kind === 'activity' && !(entry.slot.choice && !entry.idea));
   // Until someone picks, an open slot is the obvious place for it, unless it's at the wrong time of day.
-  const chosenId = slotId ?? (isEvening ? '' : activities.find(({ phase }) => phase === 'empty')?.id ?? '');
+  const chosenId = slotId ?? activities.find(({ phase, slot }) => phase === 'empty' && suits(place, slot.time))?.id ?? '';
   const existing = kind === 'activity' ? activities.find(({ id }) => id === chosenId) : entries.find((entry) => entry.kind === kind);
 
   function submit(event: FormEvent) {

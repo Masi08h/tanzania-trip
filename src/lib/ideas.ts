@@ -11,7 +11,7 @@ export interface RankedIdea extends Idea {
   lovers: Person[];
   /** People who'd be happy to go. */
   happy: Person[];
-  /** 2 for each 'Love it' and 1 for each 'Happy to'. */
+  /** 2 for each 'Love it' and 1 for each 'Happy to go'. */
   score: number;
 }
 

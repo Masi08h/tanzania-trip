@@ -3,6 +3,7 @@ import type { Change } from '../state/tripStore';
 import { addDays, localNow, minutesOf } from './dates';
 import { choiceOf, withVotes, type RankedIdea } from './ideas';
 import { dailySlots, isFullDay, stopOn } from './itinerary';
+import { researchOn } from './suggestions';
 
 /**
  * The rules of the shared calendar. A slot goes through these in order:
@@ -18,6 +19,7 @@ export type Phase = 'time' | 'empty' | 'voting' | 'leading' | 'settled';
 export interface Entry {
   id: string;
   date: string;
+  /** Its own time, or when the place in front usually starts. */
   time: string;
   kind: SlotKind;
   /** 'Dinner', or whatever the slot was called. */
@@ -87,18 +89,22 @@ export function turnout(trip: Trip, slot: Slot) {
 }
 const isAllIn = (trip: Trip, slot: Slot) => { const { answered, of } = turnout(trip, slot); return of > 0 && answered === of; };
 
+/** When something to do starts, if nobody has set a time and the place doesn't say. */
+const MID_MORNING = '10:00';
+export const startOf = (slot: Slot, place?: { name: string }) => slot.time || (place && researchOn(place.name)?.start) || (slot.kind === 'activity' && !slot.title ? MID_MORNING : '');
+
 export function entryOf(trip: Trip, slot: Slot): Entry {
   const label = (!isMeal(slot.kind) && slot.title) || dailySlots.find(({ kind }) => kind === slot.kind)!.label;
-  const base = { id: slot.id, date: slot.date, time: slot.time, kind: slot.kind, label, slot };
+  const base = { id: slot.id, date: slot.date, time: startOf(slot), kind: slot.kind, label, slot };
   if (timesOf(trip, slot.id).length) return { ...base, title: label, phase: 'time' };
   if (slot.choice) {
     const idea = trip.ideas.find(({ id }) => id === slot.choice!.ideaId);
     // A place that was deleted since leaves the slot open again.
-    if (idea || !slot.choice.ideaId) return { ...base, title: idea?.name ?? (slot.title || label), phase: 'settled', idea };
+    if (idea || !slot.choice.ideaId) return { ...base, title: idea?.name ?? (slot.title || label), phase: 'settled', idea, time: startOf(slot, idea) };
   }
   const [first] = optionsOf(trip, slot.id);
   if (!first) return { ...base, title: label, phase: 'empty' };
-  return first.score ? { ...base, title: first.name, phase: 'leading', idea: first } : { ...base, title: label, phase: 'voting' };
+  return first.score ? { ...base, title: first.name, phase: 'leading', idea: first, time: startOf(slot, first) } : { ...base, title: label, phase: 'voting' };
 }
 
 /** Everything on a date, in time order. Anything without a time goes last. */

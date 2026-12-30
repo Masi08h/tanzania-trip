@@ -29,7 +29,8 @@ export const kindFor = ({ kind }: Pick<Slot, 'kind'>): IdeaKind => (kind === 'ac
 
 /** The parts of the day a place suits, or undefined for any time. */
 export const bestTimes = (place: Place) => (isSaved(place) ? researchOn(place.name)?.best : place.best);
-const suits = (place: Place, time: string) => !time || (bestTimes(place)?.includes(partOf(time)) ?? true);
+/** Whether it's a good time for a place. A slot without its own time takes the place's. */
+export const suits = (place: Place, time: string) => !time || (bestTimes(place)?.includes(partOf(time)) ?? true);
 
 /** Safest kitchens first. This only orders what the guide offers. It never touches a vote. */
 const caution = { kitchen: 0, food: 1, none: 2, unsafe: 3 };
@@ -72,7 +73,7 @@ export function guide(trip: Trip, now: { date: string; time: string }): GuideDay
   return routeOf(trip.stops).flatMap((stop) => daysAt(trip, stop).filter((date) => date >= now.date).flatMap((date): GuideDay[] => {
     const entries = entriesOn(trip, date).filter(({ phase }) => phase === 'empty');
     const gaps = (date === now.date ? stillToCome(entries, now.time) : entries).map((entry): Gap => {
-      const fresh = placesFor(trip, stop, entry).filter((place) => suits(place, entry.time) && levelOf(place) !== 'unsafe' && !used.has(keyOf(place)));
+      const fresh = placesFor(trip, stop, entry.slot).filter((place) => suits(place, entry.slot.time) && levelOf(place) !== 'unsafe' && !used.has(keyOf(place)));
       if (fresh[0]) used.add(keyOf(fresh[0]));
       return { entry, picks: entry.kind === 'activity' ? fresh : [...fresh, stayIdea(trip, stop)] };
     });
@@ -80,8 +81,16 @@ export function guide(trip: Trip, now: { date: string; time: string }): GuideDay
   }));
 }
 
-/** 'Try Lukmaan Restaurant?' */
-export const tipFor = (place: Place) => (isSaved(place) && place.atStay ? `${place.name}?` : `Try ${place.name}?`);
+export const isStay = (place?: Place) => place !== undefined && isSaved(place) && place.atStay === true;
+
+/** 'Try Lukmaan Restaurant?', with the price if we know it. */
+export const tipFor = (place: Place) => (isStay(place) ? `${place.name}?` : [`Try ${place.name}?`, place.price].filter(Boolean).join(' '));
+
+/** The first day worth planning from a date on. Meals where we're staying don't need a plan, so they're left out. */
+export function dayToPlan(days: GuideDay[], from: string): GuideDay | undefined {
+  const worthwhile = days.map((day) => ({ ...day, gaps: day.gaps.filter(({ picks }) => picks[0] && !isStay(picks[0])) }));
+  return worthwhile.find(({ date, gaps }) => date >= from && gaps.length > 0);
+}
 
 /** The place as one of ours, added by whoever is suggesting it. */
 export const asIdea = (place: Place, stopId: string, by: string): Idea => (isSaved(place) ? { ...place, addedBy: place.addedBy || by } : ideaFrom(place, stopId, by));

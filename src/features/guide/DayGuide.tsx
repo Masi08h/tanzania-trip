@@ -1,12 +1,12 @@
 import { useState, type ReactNode } from 'react';
 import { Icon } from '../../components/Icon';
 import { localNow, onDay } from '../../lib/dates';
-import { isSaved, suggestDay, type Gap, type GuideDay } from '../../lib/guide';
-import type { Entry } from '../../lib/slots';
+import { isStay, suggestDay, type Gap, type GuideDay } from '../../lib/guide';
+import { startOf, type Entry } from '../../lib/slots';
 import { useTrip } from '../../state/TripContext';
 import { GlutenLabel } from '../gluten/GlutenLabel';
 import { useMe } from '../people/MeProvider';
-import { useSuggest } from './useSuggest';
+import { isAlone, useSuggest } from './useSuggest';
 
 interface DayGuideProps {
   day: GuideDay;
@@ -23,10 +23,10 @@ export function DayGuide({ day, picture, onOpen }: DayGuideProps) {
   /** How many times each slot has been swapped. */
   const [swaps, setSwaps] = useState<Record<string, number>>({});
 
-  const { date, stop } = day;
+  const { date, stop, gaps } = day;
+  const what = gaps.length > 1 ? 'this day' : 'it';
   const when = onDay(date, localNow().date);
   const pickFor = ({ entry, picks }: Gap) => picks[(swaps[entry.id] ?? 0) % picks.length];
-  const gaps = day.gaps.filter(({ picks }) => picks.length > 0);
 
   const suggestAll = () => asMe((me) => {
     const plan = gaps.map((gap) => ({ slot: gap.entry.slot, place: pickFor(gap) }));
@@ -37,7 +37,10 @@ export function DayGuide({ day, picture, onOpen }: DayGuideProps) {
     <section className={`glass day-guide ${picture ? 'first' : ''}`}>
       {picture}
       <div className="next-text">
-        <h2 className="name">An idea for {when}</h2>
+        <div className="section">
+          <h2 className="name">An idea for {when}</h2>
+          <a className="link" href="#ideas" aria-label={`All ideas for ${stop.name}`}>All ideas<Icon name="right" /></a>
+        </div>
         <ul className="guide-rows">
           {gaps.map((gap) => {
             const { entry, picks } = gap;
@@ -45,20 +48,19 @@ export function DayGuide({ day, picture, onOpen }: DayGuideProps) {
             return (
               <li key={entry.id}>
                 <button className="entry" onClick={() => onOpen(entry)}>
-                  <span className="time">{entry.time || 'Any time'}</span>
+                  <span className="time">{startOf(entry.slot, place) || 'Any time'}</span>
                   <span className="entry-text">
                     <span className="entry-title">{place.name}</span>
-                    {place.note && <span className="sub">{place.note}</span>}
-                    {place.kind === 'food' && !(isSaved(place) && place.atStay) && <GlutenLabel place={place} />}
+                    {(place.note || place.price) && <span className="sub">{[place.note, place.price].filter(Boolean).join(' ')}</span>}
+                    {place.kind === 'food' && !isStay(place) && <GlutenLabel place={place} />}
                   </span>
                 </button>
-                {picks.length > 1 && <button className="btn icon" aria-label={`Swap ${place.name}`} onClick={() => setSwaps({ ...swaps, [entry.id]: (swaps[entry.id] ?? 0) + 1 })}><Icon name="swap" /></button>}
+                {picks.length > 1 && <button className="btn swap" aria-label={`Swap ${place.name}`} onClick={() => setSwaps({ ...swaps, [entry.id]: (swaps[entry.id] ?? 0) + 1 })}><Icon name="swap" />Swap</button>}
               </li>
             );
           })}
         </ul>
-        <button className={`btn ${picture ? 'primary' : ''}`} onClick={suggestAll}>Put {gaps.length > 1 ? 'this day' : 'it'} to the vote</button>
-        <a className="menu-row" href="#ideas">All ideas for {stop.name}<Icon name="right" /></a>
+        <button className={`btn ${picture ? 'primary' : ''}`} onClick={suggestAll}>{isAlone(trip) ? `Add ${what} to the calendar` : `Put ${what} to the vote`}</button>
       </div>
     </section>
   );

@@ -3,7 +3,7 @@ import { sampleTrip } from '../data/sampleTrip';
 import { suggestions } from '../data/suggestions';
 import type { Idea, Trip } from '../data/types';
 import { applyChanges } from '../state/tripStore';
-import { guide, placesFor, suggestDay, tipFor } from './guide';
+import { dayToPlan, guide, placesFor, suggestDay, tipFor } from './guide';
 import { entriesOn } from './slots';
 
 const NOW = { date: '2027-01-10', time: '12:00' };
@@ -17,7 +17,6 @@ test('every place is put forward once, at a time of day that suits it', () => {
   const names = places.map(({ pick }) => pick.name);
   expect(new Set(names).size).toBe(names.length);
   for (const { entry, pick } of places) if (['Forodhani night market', "Khan's Barbeque", 'Emerson on Hurumzi Tea House'].includes(pick.name)) expect(entry.kind).toBe('dinner');
-  expect(names).not.toContain('Sunset dhow cruise'); // The open slots for things to do are in the morning.
 });
 
 test('nowhere with a known gluten problem is put forward, but it can still be found', () => {
@@ -30,6 +29,24 @@ test('with no restaurants left, or none at all, it says to eat where we stay', (
   const serengeti = guide(trip, NOW).filter(({ stop }) => stop.name === 'Serengeti').flatMap(({ gaps }) => gaps).filter(({ entry }) => entry.kind === 'dinner');
   expect(serengeti.length).toBeGreaterThan(0);
   expect(serengeti.map(({ picks }) => tipFor(picks[0]))).toEqual(serengeti.map(() => "Eat where we're staying?"));
+});
+
+test('the day to plan skips meals where we stay', () => {
+  const day = dayToPlan(guide(trip, NOW), '2027-05-30')!;
+  expect(day.date).toBe('2027-05-31');
+  expect(day.gaps.map(({ picks }) => picks[0].name)).toEqual(['Western Corridor game drive']);
+});
+
+test('something to do starts when it usually does, and a price comes with it', () => {
+  const plan = (name: string) => {
+    const serengeti = trip.stops.find((stop) => stop.name === 'Serengeti')!;
+    const slot = entriesOn(trip, '2027-06-01').find(({ kind }) => kind === 'activity')!.slot;
+    const place = placesFor(trip, serengeti, slot).find((item) => item.name === name)!;
+    return { place, entry: entriesOn(applyChanges(trip, suggestDay(trip, serengeti, [{ slot, place }], 'a')), '2027-06-01')[0] };
+  };
+  expect(plan('Hot air balloon safari').entry).toMatchObject({ time: '05:00', phase: 'leading' });
+  expect(plan('Naabi Hill viewpoint').entry.time).toBe('10:00');
+  expect(tipFor(plan('Hot air balloon safari').place)).toBe('Try Hot air balloon safari? About US$660 each, plus transfer.');
 });
 
 test('a place we voted for comes before the research', () => {

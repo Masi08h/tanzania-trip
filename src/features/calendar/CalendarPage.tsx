@@ -14,6 +14,7 @@ import { useTrip } from '../../state/TripContext';
 import { useMe } from '../people/MeProvider';
 import { useHere } from '../where/HereProvider';
 import { AddToCalendar } from './AddToCalendar';
+import { CalendarTabs } from './CalendarTabs';
 import { DayHours } from './DayHours';
 import { TripGrid } from './TripGrid';
 import { useCalendar } from './useCalendar';
@@ -43,10 +44,7 @@ export function CalendarPage({ param }: PageProps) {
       >
         {start ? (
           <>
-            <nav className="day-tabs" aria-label="View">
-              <a className={`btn ${isMonth ? '' : 'on'}`} href="#calendar" aria-current={isMonth ? undefined : 'true'}>Week</a>
-              <a className={`btn ${isMonth ? 'on' : ''}`} href="#calendar/month" aria-current={isMonth ? 'true' : undefined} onClick={() => setOpenDay('')}>Month</a>
-            </nav>
+            <CalendarTabs view={isMonth ? 'month' : 'week'} onReset={() => setOpenDay('')} />
             <Card>
               {!isMonth ? <WeekList start={start} today={today} calendar={calendar} />
                 : openDay ? <DayHours date={openDay} calendar={calendar} onChangeDay={setOpenDay} onBack={() => setOpenDay('')} />
@@ -56,7 +54,6 @@ export function CalendarPage({ param }: PageProps) {
         ) : <Card title="No dates yet"><p>Add the places you'll stay and when, and their days show up here.</p></Card>}
         <Card>
           <ul className="menu">
-            {stop && <li><a className="menu-row" href="#ideas">Ideas for {stop.name}<Icon name="right" /></a></li>}
             <li><a className="menu-row" href="#trip">Places and dates<Icon name="right" /></a></li>
           </ul>
           {start && <More label="Copy to my own calendar"><AddToCalendar items={wholeTrip(trip)} name="Tanzania trip" /></More>}

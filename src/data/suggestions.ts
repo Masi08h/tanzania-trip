@@ -12,6 +12,8 @@ export interface Suggestion {
   at?: [lat: number, lng: number];
   /** The only parts of the day it suits. Missing means any time. */
   best?: PartOfDay[];
+  /** For something to do: when it usually starts, if it isn't mid-morning. */
+  start?: string;
   /** Only from a source, and never 'kitchen': that takes one of us asking. */
   gluten?: GlutenCheck & { level: 'food' | 'unsafe' };
 }
@@ -47,8 +49,8 @@ export const suggestions: { words: string[]; about: string; tips: string[]; item
     about: 'Open plains with wildlife all year. In late May and June the big herds are often moving through the west.',
     tips: ['Animals are most active early and late in the day, and mornings are cold in an open car.'],
     items: [
-      { kind: 'todo', name: 'Hot air balloon safari', note: 'About an hour over the plains. Ages 7 and up.', best: ['morning'], price: 'About US$660 each, plus transfer.', link: 'https://www.fourseasons.com/serengeti/services-and-amenities/safari-adventures/serengeti-balloon-safari/' },
-      { kind: 'todo', name: 'Western Corridor game drive', note: 'Where the migrating herds often are in late May and early June.', price: '', link: 'https://yellowzebrasafaris.com/us/great-migration/the-serengeti-great-migration-part-2-rutting-season-and-the-push-north/' },
+      { kind: 'todo', name: 'Western Corridor game drive', note: 'Where the migrating herds often are in late May and early June.', start: '06:30', price: '', link: 'https://yellowzebrasafaris.com/us/great-migration/the-serengeti-great-migration-part-2-rutting-season-and-the-push-north/' },
+      { kind: 'todo', name: 'Hot air balloon safari', note: 'About an hour over the plains at sunrise, with a pickup around 5 am. Ages 7 and up.', best: ['morning'], start: '05:00', price: 'About US$660 each, plus transfer.', link: 'https://www.fourseasons.com/serengeti/services-and-amenities/safari-adventures/serengeti-balloon-safari/' },
       { kind: 'todo', name: 'Retina Hippo Pool', note: 'A crowded hippo pool near Seronera. Bring binoculars.', price: '', link: 'https://www.myglobalviewpoint.com/things-to-do-in-serengeti-national-park/' },
       { kind: 'todo', name: 'Seronera Visitor Centre', note: 'A short stop to learn about the wildlife, with rock hyraxes on the boulders.', price: '', link: 'https://www.myglobalviewpoint.com/things-to-do-in-serengeti-national-park/' },
       { kind: 'todo', name: 'Naabi Hill viewpoint', note: 'Walk up the rocks by the main gate for a view over the plains.', price: '', link: 'https://www.nationalgeographic.com/travel/article/serengeti-national-park-tanzania' },
@@ -70,7 +72,7 @@ export const suggestions: { words: string[]; about: string; tips: string[]; item
       { kind: 'todo', name: 'Spice farm tour', note: "Walk a farm to see and taste the island's spices.", price: '', link: 'https://visitzanzibarisland.com/spice-farm-jozani-forest-tour/' },
       { kind: 'todo', name: 'Nakupenda sandbank', note: 'Half a day on a strip of sand that only shows at low tide, 20 to 30 minutes by boat.', price: 'About US$85 each with one company.', link: 'https://www.jaynevytours.com/nakupenda-sandbank-tour-zanzibar.html' },
       { kind: 'todo', name: 'Stone Town walking tour', note: 'Old Fort, Darajani Market, carved doors and the former slave market.', price: '', link: 'https://www.weroad.com/blog/things-to-do-in-zanzibar' },
-      { kind: 'todo', name: 'Sunset dhow cruise', note: 'Sail past Stone Town on a traditional wooden boat.', best: ['evening'], price: '', link: 'https://www.travelocity.ca/things-to-do/zanzibar-stone-town-tour-sunset-night-food-market.a51913374.activity-details' },
+      { kind: 'todo', name: 'Sunset dhow cruise', note: 'Sail past Stone Town on a traditional wooden boat.', best: ['evening'], start: '17:00', price: '', link: 'https://www.travelocity.ca/things-to-do/zanzibar-stone-town-tour-sunset-night-food-market.a51913374.activity-details' },
     ],
   },
 ];

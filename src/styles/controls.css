@@ -14,7 +14,7 @@
 .btn.primary { flex: none; min-height: 52px; border-color: var(--accent); background: var(--accent); box-shadow: none; color: #fff; font-size: .9375rem; }
 .btn.quiet { border-color: transparent; background: transparent; box-shadow: none; color: var(--muted); }
 /* Picked, as opposed to a button that does the main thing, which is solid. */
-.btn.on, .btn.on:hover, .nav [aria-current='page'], .nav [aria-current='page']:hover { border-color: var(--accent); background: var(--picked); box-shadow: none; color: var(--on-picked); }
+.btn.on, .btn.on:hover, .nav [aria-current], .nav [aria-current]:hover { border-color: var(--accent); background: var(--picked); box-shadow: none; color: var(--on-picked); }
 .btn.icon { flex: none; width: 44px; padding: 0; }
 .btn.wide { justify-content: space-between; width: 100%; text-align: left; overflow-wrap: anywhere; }
 

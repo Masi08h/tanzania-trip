@@ -50,7 +50,7 @@ test('asks where you are first, then opens on that place', async () => {
   await user.click(button('Serengeti'));
   await goTo('home');
   expect(title()).toContain('Serengeti');
-  expect(screen.getByRole('heading', { name: 'An idea for Sun 30 May' })).toBeTruthy();
+  expect(screen.getByRole('heading', { name: 'An idea for Mon 31 May' })).toBeTruthy();
   await goTo('calendar');
   expect(title()).toBe('Calendar');
   expect(screen.getByRole('heading', { name: '30 May to 5 June' })).toBeTruthy();
@@ -199,13 +199,47 @@ test('Home plans a day, and one tap puts it all to the vote', async () => {
 test('Ideas says what a place is like, and suggests from there', async () => {
   const { user, store } = open('ideas');
   expect(screen.getByText(/below Mount Meru/)).toBeTruthy();
-  await user.click(button('Suggest Lake Duluti canoeing for a day'));
+  expect(screen.getByRole('link', { name: 'Ideas' }).getAttribute('aria-current')).toBe('true');
+  await user.click(row(/^Lake Duluti canoeing/));
+  expect(screen.getByRole('link', { name: 'More info' })).toBeTruthy();
+  await user.click(button('Suggest it for a day'));
   // Saturday is the only full day in Arusha, so that's where there's room.
   expect((screen.getByLabelText('Day') as HTMLSelectElement).value).toBe('2027-05-29');
   await user.click(button('Suggest it'));
   await sayWho(user, 'Ana');
-  expect(store.get().slots).toMatchObject([{ id: '2027-05-29:activity', time: '10:00' }]);
+  expect(store.get().slots).toMatchObject([{ id: '2027-05-29:activity' }]);
   expect(screen.getByText('On the calendar, 29 May')).toBeTruthy();
+});
+
+test('Home plans where we are before showing a plan further along', async () => {
+  const { store } = open('home', 's2');
+  await act(async () => { store.put('ideas', { ...idea, stopId: 's3' }); store.put('slots', settled({ date: '2027-06-04' })); });
+  expect(screen.getByRole('heading', { name: 'An idea for Mon 31 May' })).toBeTruthy();
+  expect(screen.queryByText('Spice cafe')).toBeNull();
+  await act(async () => void store.put('slots', settled({ id: 'd2', date: '2027-05-31' })));
+  expect(screen.getByRole('button', { name: 'Spice cafe' })).toBeTruthy();
+});
+
+test('on your own, a day goes straight on the calendar, and says so', async () => {
+  const { user, store } = open('home');
+  await user.click(button('Add this day to the calendar'));
+  await sayWho(user, 'Ana');
+  expect(screen.getByText('Added to the calendar')).toBeTruthy();
+  expect(store.get().slots.every(({ choice }) => choice)).toBe(true);
+});
+
+test('meals where we are staying take one line a day, until someone wants to change them', async () => {
+  const { user } = open('calendar', 's2');
+  const dinners = () => screen.queryAllByRole('button', { name: /Dinner.*Eat where we're staying/ }).length;
+  const before = dinners();
+  await user.click(screen.getAllByRole('button', { name: "Meals where we're staying?" })[0]);
+  expect(dinners()).toBe(before + 1);
+});
+
+test('Ideas has a way on before there are any places', async () => {
+  const { store } = open('ideas');
+  await act(async () => { for (const { id } of store.get().stops) store.remove('stops', id); });
+  expect(screen.getByRole('link', { name: 'Add places and dates' }).getAttribute('href')).toBe('#trip');
 });
 
 test('what is next has a photo, who is going and the way there', async () => {

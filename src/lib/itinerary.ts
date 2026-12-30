@@ -7,8 +7,8 @@ export const meals: { kind: 'lunch' | 'dinner'; label: string; time: string }[] 
   { kind: 'dinner', label: 'Dinner', time: '19:00' },
 ];
 
-/** A full day somewhere gets something to do as well. */
-export const dailySlots: { kind: SlotKind; label: string; time: string }[] = [{ kind: 'activity', label: 'Something to do', time: '10:00' }, ...meals];
+/** A full day somewhere gets something to do as well. Its time is left open, because it depends what we do. */
+export const dailySlots: { kind: SlotKind; label: string; time: string }[] = [{ kind: 'activity', label: 'Something to do', time: '' }, ...meals];
 
 /** Dates sort as text. Undecided ones go last. */
 export const byDate = (a: string, b: string) => (a || '9999').localeCompare(b || '9999');
