@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:40 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:41 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -18,7 +18,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
     - **The west** (finished)
     - **Near misses** (finished)
     - **Area introductions** (working)
-  - **Checks** (waiting)
+  - **Checks** (finished)
     - **Gluten sources** (finished)
     - **Map positions** (finished)
     - **Fact checking** (finished)
@@ -43,12 +43,20 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Reading through all the kept places myself. A last look for anything odd before they go into the app
+**Coordinator:** Asked for fewer, better photos. The free photo library lets us ask about twice a minute, so the most visited places come first
 
 ## Latest activity
 
+- Wed 30 Dec, 5:41 PM · **Checks** · Finished the last review of the saved places. May closures now lead their line, and notes about who is travelling are gone
+- Wed 30 Dec, 5:41 PM · **Checks** · Reworded one gluten caution. Keep cautions about the kitchen, not about anyone
+- Wed 30 Dec, 5:41 PM · **Checks** · Made one price line clearer. It mixed a missing entry fee with a tour price
+- Wed 30 Dec, 5:41 PM · **Checks** · Put May closures at the start of the May and June line. People read that line when choosing dates
+- Wed 30 Dec, 5:41 PM · **Checks** · Corrected the Western Corridor night fee. The US$50 is the fee for staying at a lodge or camp inside the park
+- Wed 30 Dec, 5:40 PM · **Coordinator** · Asked for fewer, better photos. The free photo library lets us ask about twice a minute, so the most visited places come first
+- Wed 30 Dec, 5:40 PM · **Checks** · Doing a last review of the saved places. May closures, private details and contradictions
+- Wed 30 Dec, 5:40 PM · **Area introductions** · Writing area introductions. Visitors need a short guide on arrival
 - Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Flagged May closures; updated Kuza Cave. Two places to eat are likely shut in part of May
-- Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Checked May hours, fees and Eid in Stone Town. Families need May facts before picking days
+- Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Checked May hours, fees and Eid in Stone Town. May facts matter before picking days
 - Wed 30 Dec, 5:38 PM · **Places** · Lists closed; last job is area introductions. Nine areas still need a short welcome and tips
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Finished checking mainland facts. Web call limit reached; 2027 fees are still not published in what I found
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Added a hot springs entry price. Price was missing; one undated guide
@@ -79,14 +87,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:35 PM · **Near misses** · Rechecking seven places that nearly made the list. The bar for things to do is now 4.0 from 50 reviews
 - Wed 30 Dec, 5:35 PM · **Map positions** · Finished: three pins made exact, 120 still approximate. Most listings give only a street, so those stay approximate
 - Wed 30 Dec, 5:35 PM · **Map positions** · Fixed one map pin in Paje. Its listing gives a map code
-- Wed 30 Dec, 5:35 PM · **Map positions** · Fixed two map pins in Stone Town. Directions can now go to the exact spot
-- Wed 30 Dec, 5:35 PM · **Gluten sources** · Checked beach gluten tags. The listed places do appear on the filtered pages
-- Wed 30 Dec, 5:35 PM · **Gluten sources** · Matched Stone Town gluten notes to the guide. Some notes said more than the guide does
-- Wed 30 Dec, 5:35 PM · **Gluten sources** · Checked Arusha gluten tags and George's Tavern. Each note should match the page it links to
-- Wed 30 Dec, 5:35 PM · **Fact checking** · Finished: 8 popular places checked, several corrected. The web call limit is used up, so the rest of the list is unchecked
-- Wed 30 Dec, 5:35 PM · **Places** · Wrote orders to bring back seven near misses. Sights visitors come for now pass the new, fairer bar
-- Wed 30 Dec, 5:35 PM · **Places** · Checked the village walk entry and tidied its notes. The trip report gives no year for the visit
-- Wed 30 Dec, 5:34 PM · **Website finder** · Added restaurant websites. Shown on the listing pages in sources
 
 Everything since the start is in the [full activity log](activity.md).
 
@@ -94,7 +94,7 @@ Everything since the start is in the [full activity log](activity.md).
 
 - Nothing suggests it has closed.
 - Visitors like it: a strong score from plenty of people, or recent praise in two sources.
-- A family of adults could realistically go there in May or June.
+- Visitors could realistically go there in May or June.
 
 An agent moves on once five places in a row in one area miss that bar. Those are listed under "Left out". Promising places with one fact missing are under "Still checking".
 

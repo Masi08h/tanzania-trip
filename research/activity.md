@@ -2,8 +2,16 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:41 PM · **Checks** · Finished the last review of the saved places. May closures now lead their line, and notes about who is travelling are gone
+- Wed 30 Dec, 5:41 PM · **Checks** · Reworded one gluten caution. Keep cautions about the kitchen, not about anyone
+- Wed 30 Dec, 5:41 PM · **Checks** · Made one price line clearer. It mixed a missing entry fee with a tour price
+- Wed 30 Dec, 5:41 PM · **Checks** · Put May closures at the start of the May and June line. People read that line when choosing dates
+- Wed 30 Dec, 5:41 PM · **Checks** · Corrected the Western Corridor night fee. The US$50 is the fee for staying at a lodge or camp inside the park
+- Wed 30 Dec, 5:40 PM · **Coordinator** · Asked for fewer, better photos. The free photo library lets us ask about twice a minute, so the most visited places come first
+- Wed 30 Dec, 5:40 PM · **Checks** · Doing a last review of the saved places. May closures, private details and contradictions
+- Wed 30 Dec, 5:40 PM · **Area introductions** · Writing area introductions. Visitors need a short guide on arrival
 - Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Flagged May closures; updated Kuza Cave. Two places to eat are likely shut in part of May
-- Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Checked May hours, fees and Eid in Stone Town. Families need May facts before picking days
+- Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Checked May hours, fees and Eid in Stone Town. May facts matter before picking days
 - Wed 30 Dec, 5:38 PM · **Places** · Lists closed; last job is area introductions. Nine areas still need a short welcome and tips
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Finished checking mainland facts. Web call limit reached; 2027 fees are still not published in what I found
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Added a hot springs entry price. Price was missing; one undated guide
@@ -50,7 +58,7 @@ Newest first, in Mountain time. Back to [live progress](README.md).
 - Wed 30 Dec, 5:34 PM · **Fact checking** · Added park fees and checked balloon seasons. Fees were missing, and the balloon operator says where it flies in May
 - Wed 30 Dec, 5:34 PM · **Fact checking** · Corrected The Rock reviews and added sea trip fees. The Rock has thousands of reviews, and Mnemba charges an area fee
 - Wed 30 Dec, 5:34 PM · **Fact checking** · Checked when Chumbe Island reopens. Its own site gives early June and warns that June is windy
-- Wed 30 Dec, 5:34 PM · **Fact checking** · Comparing prices and May-June claims with new sources. Sea trips and park fees matter most for the family's budget and dates
+- Wed 30 Dec, 5:34 PM · **Fact checking** · Comparing prices and May-June claims with new sources. Sea trips and park fees matter most for budget and dates
 - Wed 30 Dec, 5:34 PM · **Stone Town** · Added a crowding warning for Prison Island. Recent reviews mention crowds near the tortoises
 - Wed 30 Dec, 5:34 PM · **Coordinator** · Gave sights a slightly easier bar than restaurants. There is only one Prison Island or Naabi Hill, but always another restaurant
 - Wed 30 Dec, 5:34 PM · **Stone Town** · Finished the islands off Stone Town. Prison Island is settled; one Chumbe date is left for next time
@@ -68,7 +76,7 @@ Newest first, in Mountain time. Back to [live progress](README.md).
 - Wed 30 Dec, 5:33 PM · **Map positions** · Overpass refused; using Wanderlog map codes and Wikipedia. The map data site does not allow automated reading
 - Wed 30 Dec, 5:33 PM · **Gluten sources** · Opening the gluten guide for Stone Town. Every gluten note should match its source
 - Wed 30 Dec, 5:33 PM · **Stone Town** · Checking Prison Island off Stone Town. Visitors expect it; need its score, fee, tortoise rules and boat safety
-- Wed 30 Dec, 5:33 PM · **Fact checking** · Picking the most visited places to check. A second source catches mistakes before the family plans around them
+- Wed 30 Dec, 5:33 PM · **Fact checking** · Picking the most visited places to check. A second source catches mistakes before anyone plans around them
 - Wed 30 Dec, 5:33 PM · **Photo finder** · Reading the photo list. Start of the photo job
 - Wed 30 Dec, 5:33 PM · **Map positions** · Listing places with rough pins. To start with Stone Town
 - Wed 30 Dec, 5:33 PM · **Northern parks** · Looking for a second source on the Mto wa Mbu walk. Travellers rate it, but one source is not enough
@@ -128,7 +136,7 @@ Newest first, in Mountain time. Back to [live progress](README.md).
 - Wed 30 Dec, 5:27 PM · **Northern parks** · Finished here. The parks, crater walks and the best places to stop in Karatu are covered. The last round added detail but no new places
 - Wed 30 Dec, 5:27 PM · **Arusha and Kilimanjaro** · Looking for a coffee farm tour and a Marangu day out. Both were still unsettled after the last round
 - Wed 30 Dec, 5:27 PM · **Zanzibar's beaches** · Short last round: Mwani seaweed centre, May closures, gluten in kitchens, Kizimkazi. These are the gaps left on the beach pages
-- Wed 30 Dec, 5:27 PM · **Dar es Salaam and the coast near it** · Checking gluten-free options in Dar es Salaam. One traveller gets very sick from a trace of gluten
+- Wed 30 Dec, 5:27 PM · **Dar es Salaam and the coast near it** · Checking gluten-free options in Dar es Salaam. Traces of gluten matter for people who cannot eat it
 - Wed 30 Dec, 5:27 PM · **Stone Town** · Checking the Forodhani night market, boat trips and islands. The best-known evening in town was left out, and the sea trips still need proof
 - Wed 30 Dec, 5:27 PM · **Stone Town** · Added gluten notes and six more places to eat
 - Wed 30 Dec, 5:27 PM · **Stone Town** · Kept: Da Luigi Ristorante - Pizzeria. Scores 4.4 on Google from 972 reviews and is listed as having gluten-free options.
@@ -153,7 +161,7 @@ Newest first, in Mountain time. Back to [live progress](README.md).
 - Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Lake Manyara game drive. About 4.0 from 323 SafariBookings reviews, under the bar
 - Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Naabi Hill viewpoint. 4.1 from 199 Tripadvisor reviews, under the bar; most drives pass it anyway
 - Wed 30 Dec, 5:26 PM · **Northern parks** · Left out: Seronera Visitor Centre. Only one guide found, and no visitor score for the centre
-- Wed 30 Dec, 5:25 PM · **Stone Town** · Looking for gluten-free places to eat in Stone Town. One traveller gets very sick from a trace of gluten, so this is the biggest gap
+- Wed 30 Dec, 5:25 PM · **Stone Town** · Looking for gluten-free places to eat in Stone Town. A listing tag is not enough for gluten, so this is the biggest gap
 - Wed 30 Dec, 5:25 PM · **Northern parks** · Starting the last round on the northern parks. Settling gluten, the Mto wa Mbu walk, the elephant caves and May/June conditions
 - Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Round 3 done: gluten-free listings added; May closures still to check
 - Wed 30 Dec, 5:25 PM · **Zanzibar's beaches** · Kept: Bahari Pizza Restaurant. Well liked, with over 500 reviews, and on the gluten-free list.
@@ -221,7 +229,7 @@ Newest first, in Mountain time. Back to [live progress](README.md).
 - Wed 30 Dec, 5:23 PM · **Dar es Salaam and the coast near it** · Still checking: Kitambaa Cheupe Sinza. Local bar with live performances, 4.3 on Google from about 1,100, but the night and type of music are not known
 - Wed 30 Dec, 5:23 PM · **Southern parks** · Wrapped up the southern parks and highlands
 - Wed 30 Dec, 5:23 PM · **Southern parks** · Still checking: Kiwira God's Bridge. 4.5 on Wanderlog's Mbeya page, but review count and visit details not seen
-- Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Looking for live music in Dar es Salaam. The family likes live music and only one non-club option is saved
+- Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Looking for live music in Dar es Salaam. Live music is on the wish list and only one non-club option is saved
 - Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Added seven Dar restaurants: Indian, seafood, cafe and local
 - Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Kept: Mediterraneo Hotel and Restaurant. A coastal dinner spot scoring 4.4 on Google from about 2,600 reviews and 4.0 on TripAdvisor.
 - Wed 30 Dec, 5:22 PM · **Dar es Salaam and the coast near it** · Kept: Cape Town Fish Market. Scores 4.4 on Google from about 6,800 reviews and 4.1 on TripAdvisor, and an independent guide names it.
@@ -270,7 +278,7 @@ Newest first, in Mountain time. Back to [live progress](README.md).
 - Wed 30 Dec, 5:22 PM · **Southern parks** · Kept: Iringa Sunset Hotel restaurant. The hotel scores 4.4 from 1,185 Google reviews and has views with an on-site restaurant
 - Wed 30 Dec, 5:22 PM · **Southern parks** · Kept: Clock Tower Cafe. 4.2 from 285 Google reviews, and a handy central stop with long daily hours
 - Wed 30 Dec, 5:21 PM · **Dar es Salaam and the coast near it** · Saving three Dar restaurants and looking for more places to eat. They pass on their review scores, and the city still needs seafood, Indian and seaside choices
-- Wed 30 Dec, 5:21 PM · **Northern parks** · Checking places to eat in Karatu and Mto wa Mbu. Most families stop here between the crater and the Serengeti
+- Wed 30 Dec, 5:21 PM · **Northern parks** · Checking places to eat in Karatu and Mto wa Mbu. Many trips stop here between the crater and the Serengeti
 - Wed 30 Dec, 5:21 PM · **Southern parks** · Saving three restaurants that pass on their scores, then checking Sanje waterfall. Scores already noted are enough, and Sanje is the best hike here
 - Wed 30 Dec, 5:21 PM · **Coordinator** · One listing page is now enough for a well-liked place. Agents were spending searches on a second page for cafes that already had over a thousand good reviews
 - Wed 30 Dec, 5:21 PM · **Zanzibar's beaches** · Added sea trips, Kuza Cave and restaurants; noted eight promising places

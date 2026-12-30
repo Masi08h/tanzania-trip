@@ -264,7 +264,7 @@ Old coastal forest about 20 km from the city, with walks, birds, monkeys and a c
 
 - **Why it made the list:** A guide recommends it, it scores 4.4 on Google and 4.8 on TripAdvisor, and it is a real hike near Dar.
 - **May and June:** Trails are likely muddy in May. June should be easier.
-- **Price:** Not found; a guided day tour is listed from US$99 per adult
+- **Price:** Entry fee not found; a guided day tour is listed from US$99 per adult
 - **Reviews:** 4.4 from 59 on Google
 - **Sure of:** TripAdvisor reviews describe a hike ending in lunch
 - **Not sure of:** Entry fee; Trail conditions; No dated recent review seen

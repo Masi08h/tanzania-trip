@@ -61,7 +61,7 @@ Sources: [asiliaafrica.com](https://asiliaafrica.com/camps-lodges/rubondo-island
 Guided chimpanzee tracking and forest walks on a forested island in Lake Victoria, with boat safaris.
 
 - **Why it made the list:** Guidebook writers rate the island 4, 4 and 3 out of 5, and an April 2025 visitor gave 5, though the chimps can be wary.
-- **May and June:** June works. The main camp is closed April and May.
+- **May and June:** Closed in May: the main camp shuts in April and May. June works.
 - **Careful:** Tracking can mean pushing through dense undergrowth. The lake is fresh water, so swimming carries a schistosomiasis risk.
 - **Price:** Camp about US$690 to 940 a person a night; permit, park fees, flights extra
 - **Sure of:** Camp open June to March; Chimp trekking is for ages 12 and up, with at least two nights at the camp; Visitor review from April 2025
@@ -98,7 +98,7 @@ Sources: [expertafrica.com](https://expertafrica.com/tanzania/mahale-mountains-n
 Guided forest treks to see wild chimpanzees in a remote mountain park on Lake Tanganyika, with boat outings on the lake.
 
 - **Why it made the list:** Visitors in April, September and November 2025 rated it highly, with time near the chimpanzees the main draw.
-- **May and June:** Plan for June: the lodge checked is closed March to May and opens 1 June.
+- **May and June:** Closed in May at the lodge checked: shut March to May, opens 1 June. Plan for June.
 - **Careful:** Canada advises caution around Lake Tanganyika near the Congo border because of a kidnapping risk. Treks can be long, hot and steep. The lake is fresh water, so swimming carries a schistosomiasis risk.
 - **Price:** Not found
 - **Reviews:** 4.3 from 13 on SafariBookings

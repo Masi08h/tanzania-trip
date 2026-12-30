@@ -37,9 +37,9 @@ Game drives along the Grumeti River in the west of the park.
 - **Why it made the list:** This is where the migration usually is in June, and the Serengeti is rated 4.9 from 596 visitor reviews.
 - **May and June:** Herds arrive in May and most gather here in June, with first river crossings possible. Black soil tracks can be muddy in May.
 - **Careful:** Tsetse flies occur in wooded western areas; avoid dark blue and black clothes.
-- **Price:** Adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h; night fee extra
+- **Price:** Adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h; lodging fee extra
 - **Reviews:** 4.9 from 596 on SafariBookings (whole Serengeti)
-- **Sure of:** Grumeti crossings usually fall in June to early July; Official park fee before VAT: US$60 to 15 May, US$70 from 16 May (age 16 up); US$20 age 5 to 15; A night inside the park adds US$50 an adult plus VAT in May and June
+- **Sure of:** Grumeti crossings usually fall in June to early July; Official park fee before VAT: US$60 to 15 May, US$70 from 16 May (age 16 up); US$20 age 5 to 15; A hotel concession fee of US$50 an adult plus VAT a night applies in May and June when staying inside the park
 - **Not sure of:** Herd timing shifts with the rains; The rating covers the whole park; Exact position; Map point is approximate and not taken from a source for this spot; The park fee list found is for July 2023 to June 2024; no 2027 list seen
 - **Sources:** [safaribookings.com](https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc) (park rating, reviews from late 2026, 2026-12), [footslopestours.com](https://footslopestours.com/when-to-go/serengeti-in-may) (May herds, roads, tsetse), [travel.africageographic.com](https://travel.africageographic.com/destinations/tanzania/serengeti-national-park/serengeti-month-by-month-guide) (June herds and crossings), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (same fees with 18% VAT; Ngorongoro entry and crater fee, 2026-03)
 - **Checked:** 2026-12-30

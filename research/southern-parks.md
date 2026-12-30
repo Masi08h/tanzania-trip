@@ -19,7 +19,7 @@ Sources: [asiliaafrica.com](https://www.asiliaafrica.com/destinations/nyerere/wh
 Wildlife viewing by boat on the Rufiji River and nearby lakes, inside Nyerere National Park.
 
 - **Why it made the list:** Hippos, crocodiles and birds seen from the water; the park scores 4.6 from 105 SafariBookings reviews and June suits boating
-- **May and June:** Go in June. Many camps close from about mid-March to mid-May or through May, and reopen around June.
+- **May and June:** Many camps are closed in May: they shut from about mid-March and reopen between mid-May and June. Go in June.
 - **Careful:** Crocodiles and hippos live in the water. Do not swim, and keep to the boat guide's rules. Book the national park side, not the hunting reserve.
 - **Price:** Not found
 - **Reviews:** 4.6 from 105 on SafariBookings (whole park)
@@ -136,7 +136,7 @@ Small cafe near the clock tower in central Iringa for coffee and light meals.
 Large park along the Great Ruaha River, visited on game drives and, from some camps, on foot.
 
 - **Why it made the list:** Guests rate camps inside the park very highly, and in June animals gather toward the river with fairly few visitors
-- **May and June:** Go in June. May is poor: most camps are closed, the river floods and some roads can be impassable. Exact 2027 reopening dates were not found.
+- **May and June:** Mostly closed in May: most camps shut, the river floods and some roads can be impassable. Go in June. Exact 2027 reopening dates were not found.
 - **Price:** Park fee about US$35 per adult per day with tax; vehicle and camp extra
 - **Sure of:** A guest who stayed in June 2026 rated a camp there excellent; Two sources say June is the start of the good season and May is very limited; Iringa to Msembe gate is about 3 to 4 hours by road
 - **Not sure of:** Which camps will be open on a given date in June 2027; Cost and length of a trip from Iringa

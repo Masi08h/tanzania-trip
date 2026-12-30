@@ -4,7 +4,7 @@ For anyone, person or agent, adding to these pages. [README.md](README.md) shows
 
 ## The job
 
-Find places to eat and things to do that a family of adults would be glad they went to in **May or June**. Quality matters, not the number of places.
+Find places to eat and things to do that visitors would be glad they went to in **May or June**. Quality matters, not the number of places.
 
 **Look for:** hikes that take a day or less, beaches, nature and wildlife, history, live music, local markets, and good food at mid-range prices.
 **Leave out:** hunting, nightclubs, shopping malls, climbs that take several days, and places to stay. A lodge's restaurant counts if people who aren't staying can eat there.
@@ -17,7 +17,7 @@ Find places to eat and things to do that a family of adults would be glad they w
    - **To do:** 4.0 or more from at least 50 reviews. There is only one of each sight, so it gets a little more room.
    - Recent praise in two separate sources, such as a review site and an independent guide.
    - For remote parks and islands, trip reports from the last two years.
-3. **A family of adults could realistically go there in May or June.**
+3. **Visitors could realistically go there in May or June.**
 
 One listing page is enough for a place that passes on its score, as long as it isn't marked closed. Don't spend a web call on a second source for it. Beaches, viewpoints, hikes and parks don't close the way restaurants do, so an independent guide plus a good score is enough.
 
@@ -35,7 +35,7 @@ A round is at most **20 web calls**, counting searches and pages together. Then 
 1. Run `python3 research/save.py show <section>` to see what's saved and what's left.
 2. Settle what's under "Still checking" and "To recheck" first, then the areas that aren't done, most useful first.
 3. Log each new step with its reason, at least every few web calls:
-   `python3 research/save.py log <section> "Checking restaurants in Karatu" "Most families stop here between the crater and the Serengeti"`
+   `python3 research/save.py log <section> "Checking restaurants in Karatu" "Many trips stop here between the crater and the Serengeti"`
    People follow these lines live, so write them in plain words: up to 80 characters for the step and 130 for the reason.
 4. Save after every two to four places. Write a JSON file named after your section, such as `/tmp/<section>-1.json`, because other agents write to `/tmp` too. Then run `python3 research/save.py add <section> /tmp/<section>-1.json "Checked six cafes, kept three"`. Fix anything it refuses and add it again. Each place's `why` goes in the live log, so make it a clear, specific reason.
 5. Finish by saving `next`: what the next person should do first.

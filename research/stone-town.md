@@ -357,7 +357,7 @@ A white sandbank off Stone Town reached by boat.
 Protected coral island with a guided day trip of snorkelling, walks and lunch.
 
 - **Why it made the list:** Scores 4.8 from 79 Tripadvisor reviews, with a day visitor praising it in February 2026.
-- **May and June:** Closed from April for upkeep. Its own site says it usually reopens in early June; plan no May visit. June is windy, so snorkelling can suffer.
+- **May and June:** Closed in May: shut from April for upkeep, and usually reopens in early June, per its own site. June is windy, so snorkelling can suffer.
 - **Careful:** Day places are limited, so ask early. Ask about gluten for the lunch.
 - **Price:** US$90 listed; a January 2026 visitor paid US$110 plus US$25 tax, plus taxi
 - **Reviews:** 4.8 from 79 on Tripadvisor

@@ -151,7 +151,7 @@ Coffee and pastry shop in Arusha.
 
 - **Why it made the list:** Scores 4.9 from 155 TripAdvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
-- **Careful:** A pastry shop. Ask about flour before anyone who reacts to traces eats here.
+- **Careful:** A pastry shop. Ask about flour before eating here on a gluten-free diet.
 - **Price:** Not found
 - **Reviews:** 4.9 from 155 on TripAdvisor
 - **Gluten:** **Not safe**. TripAdvisor tags it for gluten-free options, but that is only a tag. It is a pastry shop, so expect wheat flour in the kitchen. Nothing found on how food is kept apart. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)

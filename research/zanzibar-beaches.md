@@ -34,8 +34,8 @@ Beach restaurant on Aluna Road serving seafood and cocktails with sunset views.
 Beachfront seafood and sushi restaurant mixing African and European cooking.
 
 - **Why it made the list:** Seafood and sushi on the beach: 4.8 on Tripadvisor from 1,740 reviews, though Google is lower at 4.2 from 400.
-- **May and June:** Plan on June. Its hotel shut its restaurants 1 April to 31 May 2026; 2027 dates not posted.
-- **Hours:** Daily, 12 to 3 pm and 6:30 to 10:30 pm
+- **May and June:** Expect it closed in May: its hotel shut its restaurants 1 April to 31 May 2026. 2027 dates not posted. Plan on June.
+- **Hours:** Daily, 12 to 3 pm and 6:30 to 10:30 pm, when not closed for the rains
 - **Price:** Not found
 - **Reviews:** 4.8 from 1740 on TripAdvisor
 - **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Sushi sauces often contain wheat. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
@@ -438,7 +438,7 @@ Paje restaurant with live music on some Fridays.
 Ocean-view restaurant at Michamvi Pingwe with seafood and bonfire evenings.
 
 - **Why it made the list:** A highly rated Michamvi meal with sea views; the prawns are recommended.
-- **May and June:** Boutique Hotel Matlai is shut mid-April to mid-May 2027, per a guide. Expect this closed too.
+- **May and June:** Expect it closed until mid-May: a guide says its hotel shuts mid-April to mid-May 2027. Ask whether the restaurant shuts too.
 - **Price:** Not found
 - **Reviews:** 4.8 from 188 on Google
 - **Gluten:** Nothing found

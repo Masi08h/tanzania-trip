@@ -33,6 +33,8 @@ ZONE = ZoneInfo('America/Edmonton')
 COORDINATOR = 'coordinator'
 # Short enough to read at a glance on the live page.
 LONGEST = {'what': 80, 'why': 130}
+# This folder is public, so nothing in it may be about the people going.
+PRIVATE = re.compile(r"\b(our|the) family\b|\bfamily's\b|\bfamily member", re.I)
 ORDER = ['arusha-kilimanjaro', 'northern-parks', 'stone-town', 'zanzibar-beaches', 'dar-coast', 'southern-parks', 'islands-south', 'west-lake-victoria']
 STATES = {'waiting': 'Waiting', 'working': '**Working**', 'checking': 'Being checked', 'finished': 'Finished', 'stopped': 'Stopped'}
 KINDS = {'food': 'Places to eat', 'todo': 'Things to do'}
@@ -140,6 +142,8 @@ def problems(place, areas):
             found.append(f'{name} must be a full link')
     if place.get('picture') and re.search(r'tripadvisor|google|facebook|fbcdn|instagram|booking\.com|cdninstagram', place['picture']):
         found.append("picture has to come from the place's own website")
+    if PRIVATE.search(json.dumps(place, ensure_ascii=False)):
+        found.append('leave out who is travelling: this folder is public')
     for name in ('what', 'why', 'mayJune', 'caution'):
         for quote in re.findall(r'["“]([^"”]+)["”]', place.get(name) or ''):
             if len(quote.split()) > 8:
@@ -295,7 +299,7 @@ def write_pages():
         '## How a place makes the list', '',
         '- Nothing suggests it has closed.',
         '- Visitors like it: a strong score from plenty of people, or recent praise in two sources.',
-        '- A family of adults could realistically go there in May or June.', '',
+        '- Visitors could realistically go there in May or June.', '',
         'An agent moves on once five places in a row in one area miss that bar. Those are listed under "Left out". Promising places with one fact missing are under "Still checking".', '',
         '## What the labels mean', '',
         '- **Sure of** has a source behind it. **Not sure of** is a guess, or only one weak source.',
@@ -426,6 +430,8 @@ def main():
     command, *args = sys.argv[1:] or ['help']
     if command == 'show':
         return show(args[0])
+    if command in ('log', 'add') and PRIVATE.search(' '.join(args)):
+        sys.exit('NOT saved: leave out who is travelling. This folder is public.')
     if command == 'spot':
         return print(spot(*args), 'Use this as "at", with "rough": false.')
     with LOCK.open('w') as lock:

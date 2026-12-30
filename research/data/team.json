@@ -7,7 +7,7 @@
  "checks-manager": {
   "title": "Checks",
   "boss": "coordinator",
-  "state": "waiting"
+  "state": "finished"
  },
  "photos-manager": {
   "title": "Photos",
