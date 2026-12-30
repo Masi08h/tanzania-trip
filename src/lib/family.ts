@@ -23,7 +23,7 @@ export function ago(then: number, now: number) {
   return minutes < 60 ? `${count(minutes, 'minute')} ago` : `${count(Math.floor(minutes / 60), 'hour')} ago`;
 }
 
-export const directionsLink = ({ lat, lng }: Share) => `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`;
+export const directionsLink = ({ lat, lng }: Pick<Share, 'lat' | 'lng'>) => `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`;
 
 /** The letter shown on someone's pin. */
 export const initial = (name: string) => name.trim().charAt(0).toUpperCase();

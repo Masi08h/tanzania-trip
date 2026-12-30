@@ -10,13 +10,16 @@ export const voteId = (ideaId: string, personId: string) => `${ideaId}:${personI
 
 export const nameOf = ({ people }: Trip, personId: string) => people.find((person) => person.id === personId)?.name ?? '';
 
-/** A stop's ideas of one kind, most votes first. Ties stay in the order they were added. */
+/** A stop's ideas of one kind that we haven't been to, most votes first. Ties stay in the order they were added. */
 export function rankedIdeas(trip: Trip, stopId: string, kind: IdeaKind): RankedIdea[] {
   return trip.ideas
-    .filter((idea) => idea.stopId === stopId && idea.kind === kind)
+    .filter((idea) => idea.stopId === stopId && idea.kind === kind && !idea.done)
     .map((idea) => ({ ...idea, voters: trip.people.filter((person) => trip.votes.some((vote) => vote.id === voteId(idea.id, person.id))) }))
     .sort((a, b) => b.voters.length - a.voters.length);
 }
+
+/** A stop's ideas of one kind that we've been to. */
+export const beenTo = ({ ideas }: Trip, stopId: string, kind: IdeaKind) => ideas.filter((idea) => idea.stopId === stopId && idea.kind === kind && idea.done);
 
 /** When we're doing an idea, such as ['Dinner, 4 June']. */
 export function plannedFor({ dayPlans, meals }: Trip, ideaId: string): string[] {
@@ -27,6 +30,7 @@ export function plannedFor({ dayPlans, meals }: Trip, ideaId: string): string[] 
   return uses.sort((a, b) => byDate(a.date, b.date)).map((use) => use.text);
 }
 
+/** Finds an idea in Google Maps by name, which also shows its opening hours and reviews. */
 export const mapsLink = (idea: Idea, stop?: Stop) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([idea.name, stop?.name, 'Tanzania'].filter(Boolean).join(', '))}`;
 

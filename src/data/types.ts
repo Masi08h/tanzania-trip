@@ -5,6 +5,9 @@ export interface Stop {
   arrive: string;
   leave: string;
   note: string;
+  /** Where it is on the map, when it isn't one of the places in places.ts. */
+  lat?: number;
+  lng?: number;
 }
 
 export interface Person {
@@ -26,6 +29,8 @@ export interface Idea {
   /** Where it is on the map, once known. */
   lat?: number;
   lng?: number;
+  /** True once we've been. */
+  done?: boolean;
   /** Person id. */
   addedBy: string;
 }

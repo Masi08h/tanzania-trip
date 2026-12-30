@@ -2,7 +2,7 @@ import { useState, type FormEvent } from 'react';
 import { Dialog } from '../../components/Dialog';
 import type { Person } from '../../data/types';
 import { useTripStore } from '../../state/TripContext';
-import { newId } from '../../state/useEditor';
+import { newId } from '../../lib/newId';
 
 interface WhoDialogProps {
   people: Person[];

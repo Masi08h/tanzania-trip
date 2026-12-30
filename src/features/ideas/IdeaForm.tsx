@@ -4,7 +4,7 @@ import { FormDialog, type Field } from '../../components/FormDialog';
 import type { Suggestion } from '../../data/suggestions';
 import type { IdeaKind, Stop } from '../../data/types';
 import { webLink } from '../../lib/ideas';
-import { putOnMap } from '../../lib/locate';
+import { putIdeaOnMap } from '../../lib/locate';
 import { suggestionsFor } from '../../lib/suggestions';
 import { useTrip, useTripStore } from '../../state/TripContext';
 import type { Editor } from '../../state/useEditor';
@@ -20,7 +20,7 @@ const fields: Field<IdeaField>[] = [
   { name: 'link', label: 'Link (optional)' },
 ];
 
-/** `editor.preset` must hold the stop and the person adding the idea. */
+/** `editor.preset` must hold the stop and the person adding the idea, and the spot if it was picked on the map. */
 export function IdeaForm({ editor, stops }: { editor: Editor<'ideas'>; stops: Stop[] }) {
   const trip = useTrip();
   const store = useTripStore();
@@ -31,11 +31,13 @@ export function IdeaForm({ editor, stops }: { editor: Editor<'ideas'>; stops: St
   const addedBy = start?.addedBy ?? '';
 
   const stop = stops.find((item) => item.id === stopId);
-  const suggestions = stop && !editor.current ? suggestionsFor(trip, stop, kind) : [];
+  // Suggestions have places of their own, so they don't fit a spot picked on the map.
+  const isNewPlace = !editor.current && start?.lat === undefined;
+  const suggestions = stop && isNewPlace ? suggestionsFor(trip, stop, kind) : [];
 
   function save(values: Record<IdeaField, string> & { lat?: number; lng?: number }) {
     const idea = editor.save({ ...values, kind, stopId, addedBy });
-    if (!editor.current) void putOnMap(store, idea, stop);
+    if (!editor.current) void putIdeaOnMap(store, idea, stop);
   }
 
   function addSuggestion({ name, note, price, link, at }: Suggestion) {

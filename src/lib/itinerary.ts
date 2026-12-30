@@ -12,6 +12,8 @@ export interface DayEvent {
   /** Set for meal slots. `meal` is missing until someone chooses. */
   slot?: MealSlot;
   meal?: Meal;
+  /** The idea it came from, if any. */
+  ideaId?: string;
 }
 
 /** Every day of the trip gets these. The times only place them among the day's other plans. */
@@ -41,14 +43,22 @@ export function stopOn({ stops }: Trip, date: string): Stop | undefined {
   return stops.filter((stop) => stop.arrive && stop.arrive <= date && date <= stop.leave).sort((a, b) => byDate(b.arrive, a.arrive))[0];
 }
 
+/** The days we spend at a stop. A travel day belongs to the place we arrive in. */
+export function daysAt(trip: Trip, stop: Stop): string[] {
+  if (!stop.arrive) return [];
+  const days = [];
+  for (let date = stop.arrive; date <= stop.leave; date = addDays(date, 1)) if (stopOn(trip, date)?.id === stop.id) days.push(date);
+  return days;
+}
+
 /** Everything on a date, in time order. Days with a stop always include the meal slots. */
 export function eventsOn(trip: Trip, date: string): DayEvent[] {
   const planned: DayEvent[] = trip.dayPlans
     .filter((plan) => plan.date === date)
-    .map(({ id, time, title }) => ({ id, kind: 'plan', time, title }));
+    .map(({ id, time, title, ideaId }) => ({ id, kind: 'plan', time, title, ideaId }));
   const meals: DayEvent[] = mealSlots.map(({ slot, label, time }) => {
     const meal = trip.meals.find((item) => item.date === date && item.slot === slot);
-    return { id: mealId(date, slot), kind: 'meal', time, label, slot, meal, title: meal?.title ?? 'Not chosen yet' };
+    return { id: mealId(date, slot), kind: 'meal', time, label, slot, meal, title: meal?.title ?? 'Not chosen yet', ideaId: meal?.ideaId };
   });
   const shown = stopOn(trip, date) ? meals : meals.filter((event) => event.meal);
   return [...planned, ...shown].sort((a, b) => byDate(a.time, b.time));
@@ -62,17 +72,17 @@ export interface DayGroup {
   days: string[];
 }
 
-/** Every day of the trip, grouped by where we are. Stops without dates come last, with no days. */
+/** Every day of the trip, grouped by where we are, plus any other day with something planned. Stops without dates come last, with no days. */
 export function groupDays(trip: Trip): DayGroup[] {
   const groups: DayGroup[] = [];
+  const days = new Set([...trip.dayPlans, ...trip.meals].map(({ date }) => date));
   const dates = tripDates(trip);
-  if (dates) {
-    for (let date = dates.start; date <= dates.end; date = addDays(date, 1)) {
-      const stop = stopOn(trip, date);
-      const last = groups.at(-1);
-      if (last && last.stop?.id === stop?.id) last.days.push(date);
-      else groups.push({ stop, days: [date] });
-    }
+  if (dates) for (let date = dates.start; date <= dates.end; date = addDays(date, 1)) days.add(date);
+  for (const date of [...days].sort()) {
+    const stop = stopOn(trip, date);
+    const last = groups.at(-1);
+    if (last && last.stop?.id === stop?.id) last.days.push(date);
+    else groups.push({ stop, days: [date] });
   }
   const undated = trip.stops.filter((stop) => !groups.some((group) => group.stop?.id === stop.id));
   return [...groups, ...undated.map((stop) => ({ stop, days: [] }))];

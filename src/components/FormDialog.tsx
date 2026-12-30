@@ -25,10 +25,12 @@ interface FormDialogProps<Name extends string> {
   onClose: () => void;
   /** Shown above the fields. */
   children?: ReactNode;
+  /** Shown below the fields, and can depend on what's typed so far. */
+  extra?: (values: Values<Name>) => ReactNode;
 }
 
 /** Every "Add" and "Edit" form in the app. Describe the fields and it does the rest. */
-export function FormDialog<Name extends string>({ title, fields, initial, saveLabel, check, onSave, onDelete, onClose, children }: FormDialogProps<Name>) {
+export function FormDialog<Name extends string>({ title, fields, initial, saveLabel, check, onSave, onDelete, onClose, children, extra }: FormDialogProps<Name>) {
   const [values, setValues] = useState(initial);
   const [error, setError] = useState('');
   const errorId = useId();
@@ -76,6 +78,7 @@ export function FormDialog<Name extends string>({ title, fields, initial, saveLa
             </Fragment>
           ))}
         </div>
+        {extra?.(values)}
         {error && <p id={errorId} role="alert" className="error">{error}</p>}
         <button className="btn primary">{saveLabel}</button>
         <div className="form-end">

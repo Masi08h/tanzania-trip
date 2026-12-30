@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest';
 import { sampleTrip } from '../data/sampleTrip';
 import type { Idea, Trip } from '../data/types';
-import { mapsLink, plannedFor, rankedIdeas, webLink } from './ideas';
+import { beenTo, mapsLink, plannedFor, rankedIdeas, webLink } from './ideas';
 
 const idea = (id: string, stopId = 's3'): Idea => ({ id, stopId, kind: 'food', name: id, note: '', price: '', link: '', addedBy: 'a' });
 const vote = (ideaId: string, personId: string) => ({ id: `${ideaId}:${personId}`, ideaId, personId });
@@ -32,4 +32,10 @@ test('web links are tidied, and unsafe ones refused', () => {
 
 test('maps link searches near the stop', () => {
   expect(mapsLink(idea('Café & Bar'), sampleTrip.stops[2])).toContain('Caf%C3%A9%20%26%20Bar%2C%20Zanzibar%2C%20Tanzania');
+});
+
+test('places we have been leave the list to vote on', () => {
+  const after = { ...trip, ideas: trip.ideas.map((item) => item.id === 'Grill' ? { ...item, done: true } : item) };
+  expect(rankedIdeas(after, 's3', 'food').map((item) => item.name)).toEqual(['Cafe', 'Market']);
+  expect(beenTo(after, 's3', 'food').map((item) => item.name)).toEqual(['Grill']);
 });

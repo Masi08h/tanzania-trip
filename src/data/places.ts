@@ -1,4 +1,5 @@
 import { matchPlace } from '../lib/matchPlace';
+import type { Stop } from './types';
 
 /** Rough map positions for places we might stay, found by words in a stop's name. More specific names go first. */
 const places: { words: string[]; at: [lat: number, lng: number] }[] = [
@@ -21,6 +22,19 @@ const places: { words: string[]; at: [lat: number, lng: number] }[] = [
   { words: ['ruaha'], at: [-7.7, 34.9] },
 ];
 
-export function positionOf(name: string): [number, number] | undefined {
+type Position = [lat: number, lng: number];
+
+/** A stop's own position if it has one, or a rough one from its name. */
+export function positionOf({ name, lat, lng }: Stop): Position | undefined {
+  if (lat !== undefined && lng !== undefined) return [lat, lng];
   return places.find(({ words }) => matchPlace(name, words))?.at;
+}
+
+/** The stop closest to a spot, for guessing which list a place belongs in. */
+export function nearestStop(stops: Stop[], [lat, lng]: Position): Stop | undefined {
+  const distance = (stop: Stop) => {
+    const at = positionOf(stop);
+    return at ? Math.hypot(at[0] - lat, at[1] - lng) : Infinity;
+  };
+  return [...stops].sort((a, b) => distance(a) - distance(b))[0];
 }

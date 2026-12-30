@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { Collection, ItemOf } from '../data/types';
+import { newId } from '../lib/newId';
 import { useToast } from './ToastContext';
 import { useTripStore } from './TripContext';
 
@@ -28,7 +29,5 @@ export function useEditor<C extends Collection>(collection: C, noun: string) {
     remove: current && (() => toast(`${noun} deleted`, store.remove(collection, current.id))),
   };
 }
-
-export const newId = () => `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
 
 export type Editor<C extends Collection> = ReturnType<typeof useEditor<C>>;

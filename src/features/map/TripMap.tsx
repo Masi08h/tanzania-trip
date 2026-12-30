@@ -36,13 +36,16 @@ interface TripMapProps {
   ideas: Idea[];
   /** Set to move the map. A new object moves it again. */
   focus: MapFocus | null;
-  /** Set while the person is choosing a spot. */
-  onPick?: (lat: number, lng: number) => void;
+  onTap: (lat: number, lng: number) => void;
+  /** True while the next tap chooses a spot for something. */
+  picking: boolean;
+  /** Marks where someone just tapped. */
+  spot: [lat: number, lng: number] | null;
   onOpenIdea: (ideaId: string) => void;
 }
 
 /** The route and everyone's pins. Without signal it falls back to a plain map kept in the app (Natural Earth, public domain). */
-export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: TripMapProps) {
+export function TripMap({ stops, ideas, everyone, focus, onTap, picking, spot, onOpenIdea }: TripMapProps) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map>(null);
   const hasStreets = useRef(false);
@@ -50,6 +53,8 @@ export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: T
   const routeLayer = useRef<L.LayerGroup>(null);
   const peopleLayer = useRef<L.LayerGroup>(null);
   const ideaLayer = useRef<L.LayerGroup>(null);
+  const latestTap = useRef(onTap);
+  useEffect(() => { latestTap.current = onTap; });
 
   /** On a phone the map may be scrolled out of sight. */
   const showMap = () => box.current?.scrollIntoView?.({ block: 'center', behavior: 'smooth' });
@@ -95,6 +100,7 @@ export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: T
       box.current?.classList.toggle('hide-idea-names', view.getZoom() < NAMES_FROM);
     };
     view.on('zoomend', showIdeas);
+    view.on('click', ({ latlng }) => latestTap.current(latlng.lat, latlng.wrap().lng));
     showIdeas();
     map.current = view;
     return () => {
@@ -107,7 +113,7 @@ export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: T
 
   useEffect(() => {
     const layer = routeLayer.current!.clearLayers();
-    const placed = stops.flatMap((stop) => { const at = positionOf(stop.name); return at ? [{ stop, at }] : []; });
+    const placed = stops.flatMap((stop) => { const at = positionOf(stop); return at ? [{ stop, at }] : []; });
     const line = placed.map(({ at }) => at);
     L.polyline(line, { className: 'route-line', interactive: false }).addTo(layer);
     placed.forEach(({ stop, at }) => L.marker(at, { icon: icon('stop-dot', '', stop.name), interactive: false, keyboard: false }).addTo(layer));
@@ -118,7 +124,7 @@ export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: T
   // Town names on the plain map, except where a stop's own name already shows.
   useEffect(() => {
     const layer = townLayer.current!.clearLayers();
-    const taken = stops.flatMap((stop) => positionOf(stop.name) ? [positionOf(stop.name)!] : []);
+    const taken = stops.map(positionOf).filter((at) => at !== undefined);
     towns.forEach(({ name, at: [lat, lng], rank }) => {
       if (taken.some(([stopLat, stopLng]) => Math.hypot(lat - stopLat, lng - stopLng) < SAME_PLACE)) return;
       const label = document.createElement('span');
@@ -133,11 +139,11 @@ export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: T
     const onRoute = new Set(stops.map((stop) => stop.id));
     ideas.forEach((idea) => {
       if (idea.lat === undefined || idea.lng === undefined || !onRoute.has(idea.stopId)) return;
-      L.marker([idea.lat, idea.lng], { icon: icon(`idea-pin ${idea.kind}`, '', idea.name), title: idea.name, interactive: !onPick })
+      L.marker([idea.lat, idea.lng], { icon: icon(`idea-pin ${idea.kind} ${idea.done ? 'done' : ''}`, '', idea.name), title: idea.name, interactive: !picking })
         .on('click', () => onOpenIdea(idea.id))
         .addTo(layer);
     });
-  }, [ideas, stops, onPick]);
+  }, [ideas, stops, picking]);
 
   useEffect(() => {
     const layer = peopleLayer.current!.clearLayers();
@@ -152,18 +158,17 @@ export function TripMap({ stops, ideas, everyone, focus, onPick, onOpenIdea }: T
     map.current!.flyTo(focus.at, focus.how === 'area' ? AREA : hasStreets.current ? CLOSE_UP : OUTLINE_CLOSE_UP, { duration: 0.8 });
   }, [focus]);
 
+  useEffect(() => { if (picking) showMap(); }, [picking]);
+
   useEffect(() => {
-    if (!onPick) return;
-    showMap();
-    const view = map.current!;
-    const pick = ({ latlng }: L.LeafletMouseEvent) => onPick(latlng.lat, latlng.wrap().lng);
-    view.on('click', pick);
-    return () => void view.off('click', pick);
-  }, [onPick]);
+    if (!spot) return;
+    const marker = L.marker(spot, { icon: icon('idea-pin new', '', ''), interactive: false, keyboard: false }).addTo(map.current!);
+    return () => void marker.remove();
+  }, [spot]);
 
   // Leaflet adds its own classes to the inner element, so ours that change stay on the outer one.
   return (
-    <div className={`map ${onPick ? 'picking' : ''}`} role="region" aria-label="Map of our route and family">
+    <div className={`map ${picking ? 'picking' : ''}`} role="region" aria-label="Map of our route and family">
       <div ref={box} />
     </div>
   );

@@ -9,6 +9,7 @@ import { groupDays, stopOn, tripDates, type DayEvent } from '../../lib/itinerary
 import { useNow } from '../../lib/useNow';
 import { useTrip } from '../../state/TripContext';
 import { useEditor } from '../../state/useEditor';
+import { IdeaSheet } from '../ideas/IdeaSheet';
 import { DayPlanForm } from './DayPlanForm';
 import { DayRow } from './DayRow';
 import { MealDialog } from './MealDialog';
@@ -23,6 +24,7 @@ export function DaysPage() {
   const stops = useEditor('stops', 'Stop');
   const plans = useEditor('dayPlans', 'Plan');
   const [meal, setMeal] = useState<{ date: string; slot: MealSlot } | null>(null);
+  const [ideaId, setIdeaId] = useState('');
   /** undefined until someone opens or closes a day. */
   const [picked, setPicked] = useState<string>();
 
@@ -68,6 +70,7 @@ export function DaysPage() {
                     open={date === openDay}
                     onToggle={() => setPicked(date === openDay ? '' : date)}
                     onOpenEvent={(event) => openEvent(date, event)}
+                    onOpenIdea={setIdeaId}
                     onAddIdea={(idea) => plans.add({ title: idea.name, ideaId: idea.id, date })}
                   />
                 ))}
@@ -78,6 +81,7 @@ export function DaysPage() {
       </Screen>
       {meal && <MealDialog date={meal.date} slot={meal.slot} onClose={() => setMeal(null)} />}
       {plans.isOpen && <DayPlanForm editor={plans} day={photoDay} />}
+      {ideaId && <IdeaSheet ideaId={ideaId} onClose={() => setIdeaId('')} />}
       {stops.isOpen && <StopForm editor={stops} />}
     </>
   );

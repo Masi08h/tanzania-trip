@@ -8,10 +8,12 @@ interface DayTimelineProps {
   events: DayEvent[];
   /** The time now, or null when the day shown isn't today. */
   nowTime: string | null;
+  /** Edits or chooses it. */
   onOpen: (event: DayEvent) => void;
+  onOpenIdea: (ideaId: string) => void;
 }
 
-export function DayTimeline({ date, events, nowTime, onOpen }: DayTimelineProps) {
+export function DayTimeline({ date, events, nowTime, onOpen, onOpenIdea }: DayTimelineProps) {
   if (!events.length) return <p className="sub">Nothing planned yet.</p>;
   const next = nowTime === null ? undefined : events.find((event) => event.time >= nowTime);
 
@@ -25,10 +27,10 @@ export function DayTimeline({ date, events, nowTime, onOpen }: DayTimelineProps)
             <div className="row">
               <span className={isNext ? `big ${event.kind}` : 'time'}>{event.label ?? (event.time || 'Any time')}</span>
               {isNext && <span className="pill">Next</span>}
-              {!isNext && <EventTitle event={event} />}
+              {!isNext && <EventTitle event={event} onOpenIdea={onOpenIdea} />}
               <EventAction event={event} date={date} onOpen={() => onOpen(event)} />
             </div>
-            {isNext && <div className="lead"><EventTitle event={event} /></div>}
+            {isNext && <div className="lead"><EventTitle event={event} onOpenIdea={onOpenIdea} /></div>}
           </li>
         );
       })}
@@ -36,12 +38,16 @@ export function DayTimeline({ date, events, nowTime, onOpen }: DayTimelineProps)
   );
 }
 
-function EventTitle({ event }: { event: DayEvent }) {
+/** If it came from one of our ideas, tapping it shows the details. */
+function EventTitle({ event, onOpenIdea }: { event: DayEvent; onOpenIdea: (ideaId: string) => void }) {
   const trip = useTrip();
   const chosenBy = event.meal && nameOf(trip, event.meal.chosenBy);
+  const idea = trip.ideas.find((item) => item.id === event.ideaId);
   return (
     <span className="event-title">
-      {event.kind === 'meal' && !event.meal ? <span className="sub">{event.title}</span> : event.title}
+      {event.kind === 'meal' && !event.meal ? <span className="sub">{event.title}</span>
+        : idea ? <button className="text-link" onClick={() => onOpenIdea(idea.id)}>{event.title}</button>
+        : event.title}
       {chosenBy && <span className="sub by">Chosen by {chosenBy}</span>}
     </span>
   );

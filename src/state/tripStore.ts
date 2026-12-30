@@ -64,6 +64,8 @@ export function createTripStore({ storage, start = sampleTrip, onChange }: Store
     },
     /** Adds the item, or replaces the one with the same id. */
     put: <C extends Collection>(collection: C, item: ItemOf<C>) => make([{ collection, id: item.id, item }]),
+    /** Makes several changes at once, with one Undo for all of them. */
+    change: make,
     remove: (collection: Collection, id: string) => make([{ collection, id, item: null }]),
     /** Removes the sample items nobody has changed, and keeps everything else. */
     removeSample() {

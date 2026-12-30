@@ -163,3 +163,57 @@ test('says where I\'m going, using one of our ideas', async () => {
   await user.click(button('Tell the family'));
   expect(screen.getByText('Going to Spice cafe, back by 18:00')).toBeTruthy();
 });
+
+test('chooses a food idea for dinner from Explore', async () => {
+  const { user, store } = open();
+  await act(async () => void store.put('ideas', idea));
+  await user.click(screen.getByRole('button', { name: /^Spice cafe/ }));
+  await user.click(button('Choose for a meal'));
+  await userEvent.selectOptions(screen.getByLabelText('Day'), '2027-05-29');
+  await user.click(button('Choose for dinner'));
+  await sayWho(user, 'Ana');
+  expect(store.get().meals).toMatchObject([{ id: '2027-05-29:dinner', ideaId: 'i1', chosenBy: store.get().people[0].id }]);
+  expect(screen.getByText('Dinner, 29 May')).toBeTruthy();
+});
+
+test('opens the details of a chosen meal from Days', async () => {
+  const { user, store } = open('days');
+  await act(async () => {
+    store.put('ideas', { ...idea, note: 'Book ahead.', lat: -3.37, lng: 36.69 });
+    store.put('meals', { id: '2027-05-28:dinner', date: '2027-05-28', slot: 'dinner', title: 'Spice cafe', ideaId: 'i1', chosenBy: '' });
+  });
+  await user.click(button('Spice cafe'));
+  expect(screen.getByText('Book ahead.')).toBeTruthy();
+  expect(screen.getByRole('link', { name: 'Directions' }).getAttribute('href')).toContain('destination=-3.37,36.69');
+});
+
+test('marks a place as been there, and puts it back', async () => {
+  const { user, store } = open();
+  await act(async () => void store.put('ideas', idea));
+  await user.click(screen.getByRole('button', { name: /^Spice cafe/ }));
+  await user.click(button("We've been here"));
+  expect(store.get().ideas[0].done).toBe(true);
+  expect(screen.getByText('Been there (1)')).toBeTruthy();
+  await user.click(button('Undo'));
+  expect(button('Vote for Spice cafe, 0 votes')).toBeTruthy();
+});
+
+test('a longer stop moves the ones after it, unless we say not to', async () => {
+  const { user, store } = open('days');
+  const arrivals = () => store.get().stops.map((stop) => stop.arrive);
+  await user.click(button('Edit Arusha'));
+  await userEvent.clear(screen.getByLabelText('Leave'));
+  await type('Leave', '2027-06-01');
+  expect(screen.getByRole('checkbox', { name: /^Move Serengeti and Zanzibar 2 days later/ })).toBeTruthy();
+  await user.click(button('Save stop'));
+  expect(arrivals()).toEqual(['2027-05-28', '2027-06-01', '2027-06-05']);
+  await user.click(button('Undo'));
+  expect(arrivals()).toEqual(['2027-05-28', '2027-05-30', '2027-06-03']);
+
+  await user.click(button('Edit Arusha'));
+  await userEvent.clear(screen.getByLabelText('Leave'));
+  await type('Leave', '2027-06-01');
+  await user.click(screen.getByRole('checkbox'));
+  await user.click(button('Save stop'));
+  expect(arrivals()).toEqual(['2027-05-28', '2027-05-30', '2027-06-03']);
+});

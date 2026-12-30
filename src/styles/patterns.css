@@ -39,6 +39,8 @@
 .idea { display: flex; align-items: center; gap: 12px; }
 .idea-text { flex: 1; min-width: 0; min-height: 44px; display: flex; flex-direction: column; justify-content: center; padding: 0; border: 0; border-radius: var(--r-control); background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .idea-name { font-weight: 600; overflow-wrap: anywhere; }
+.been summary { min-height: 44px; align-content: center; color: var(--muted); font-size: .875rem; cursor: pointer; }
+.been .idea-text { width: 100%; }
 .suggestion-list { margin-top: 8px; }
 .suggestion-text { flex: 1; min-width: 0; display: flex; flex-direction: column; overflow-wrap: anywhere; }
 .suggestion-text a { align-self: flex-start; padding: 4px 0; color: var(--accent); font-size: .875rem; }
@@ -56,6 +58,7 @@
 .event .row { min-height: 44px; }
 .event-title { flex: 1; min-width: 40%; overflow-wrap: anywhere; }
 .event-title .by { display: block; }
+.text-link { min-height: 44px; padding: 0; border: 0; border-radius: var(--r-control); background: none; color: inherit; font: inherit; text-align: left; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; cursor: pointer; }
 .event-edit { margin-left: auto; }
 .event.past { color: var(--muted); }
 .event.past::before, .event.next::before { background: var(--accent); }
@@ -82,6 +85,9 @@
 .marker:has(.pin) { flex-direction: column-reverse; transform: translate(-50%, calc(18px - 100%)); }
 .marker .idea-pin { box-sizing: border-box; width: 20px; height: 20px; border: 3px solid #fff; border-radius: 50%; background: #a8430a; box-shadow: 0 0 0 1px rgba(0, 0, 0, .35); }
 .marker .idea-pin.todo { background: #2b6a3d; }
+.marker .idea-pin.done { background: #77777c; }
+.marker .idea-pin.new { background: #000; }
+.marker:has(.idea-pin.new) .marker-name { display: none; }
 .marker:has(.idea-pin) { padding: 12px; transform: translate(-50%, -22px); cursor: pointer; }
 .map .hide-ideas .leaflet-marker-icon:has(.idea-pin), .map .hide-idea-names .idea-pin + .marker-name { display: none; }
 .marker-name { padding: 0 6px; border-radius: 6px; background: rgba(255, 255, 255, .9); color: var(--text); font: 600 .75rem/1.5 var(--ui); white-space: nowrap; }

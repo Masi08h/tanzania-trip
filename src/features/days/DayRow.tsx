@@ -15,11 +15,12 @@ interface DayRowProps {
   open: boolean;
   onToggle: () => void;
   onOpenEvent: (event: DayEvent) => void;
+  onOpenIdea: (ideaId: string) => void;
   onAddIdea: (idea: Idea) => void;
 }
 
 /** One line per day, showing what's planned and what's missing. Opens to the full day. */
-export function DayRow({ date, stop, nowTime, open, onToggle, onOpenEvent, onAddIdea }: DayRowProps) {
+export function DayRow({ date, stop, nowTime, open, onToggle, onOpenEvent, onOpenIdea, onAddIdea }: DayRowProps) {
   const events = eventsOn(useTrip(), date);
   const { planned, missing } = daySummary(events);
   const isToday = nowTime !== null;
@@ -43,7 +44,7 @@ export function DayRow({ date, stop, nowTime, open, onToggle, onOpenEvent, onAdd
       <div id={detailId} className={`fold ${open ? 'open' : ''}`} inert={!open}>
         <div>
           <div className="day-detail">
-            <DayTimeline date={date} events={events} nowTime={nowTime} onOpen={onOpenEvent} />
+            <DayTimeline date={date} events={events} nowTime={nowTime} onOpen={onOpenEvent} onOpenIdea={onOpenIdea} />
             {stop && <IdeasForDay stop={stop} onAdd={onAddIdea} />}
           </div>
         </div>

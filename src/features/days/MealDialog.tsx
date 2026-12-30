@@ -5,11 +5,11 @@ import type { MealSlot } from '../../data/types';
 import { count, longDate } from '../../lib/dates';
 import { rankedIdeas } from '../../lib/ideas';
 import { suggestionsFor } from '../../lib/suggestions';
-import { putOnMap } from '../../lib/locate';
+import { putIdeaOnMap } from '../../lib/locate';
 import { mealId, mealSlots, stopOn } from '../../lib/itinerary';
 import { useToast } from '../../state/ToastContext';
 import { useTrip, useTripStore } from '../../state/TripContext';
-import { newId } from '../../state/useEditor';
+import { newId } from '../../lib/newId';
 import { SuggestionList } from '../ideas/SuggestionList';
 import { useMe } from '../people/MeProvider';
 
@@ -46,7 +46,7 @@ export function MealDialog({ date, slot, onClose }: MealDialogProps) {
       const undoIdea = store.put('ideas', idea);
       const undoMeal = store.put('meals', { id, date, slot, title: name, ideaId: idea.id, chosenBy: me.id });
       toast(`${label} chosen`, () => { undoMeal(); undoIdea(); });
-      void putOnMap(store, idea, stop);
+      void putIdeaOnMap(store, idea, stop);
     });
     onClose();
   }

@@ -1,6 +1,6 @@
 import { SlidingList } from '../../components/SlidingList';
 import type { Idea, IdeaKind, Stop } from '../../data/types';
-import { plannedFor, rankedIdeas } from '../../lib/ideas';
+import { beenTo, plannedFor, rankedIdeas } from '../../lib/ideas';
 import { useTrip } from '../../state/TripContext';
 import { ideaKinds } from './ideaKinds';
 import { VoteButton } from './VoteButton';
@@ -16,6 +16,7 @@ export function IdeaList({ stop, kind, onAdd, onOpen }: IdeaListProps) {
   const trip = useTrip();
   const { label, empty } = ideaKinds.find((item) => item.value === kind)!;
   const ideas = rankedIdeas(trip, stop.id, kind);
+  const been = beenTo(trip, stop.id, kind);
 
   return (
     <section aria-label={`${label} in ${stop.name}`}>
@@ -23,7 +24,7 @@ export function IdeaList({ stop, kind, onAdd, onOpen }: IdeaListProps) {
         <h3>{label}</h3>
         <button className="btn quiet" aria-label={`Add to ${label} in ${stop.name}`} onClick={onAdd}>Add</button>
       </div>
-      {!ideas.length && <p className="sub">{empty}</p>}
+      {!ideas.length && !been.length && <p className="sub">{empty}</p>}
       <SlidingList items={ideas}>
         {(idea) => {
           const planned = plannedFor(trip, idea.id);
@@ -39,6 +40,12 @@ export function IdeaList({ stop, kind, onAdd, onOpen }: IdeaListProps) {
           );
         }}
       </SlidingList>
+      {been.length > 0 && (
+        <details className="been">
+          <summary>Been there ({been.length})</summary>
+          {been.map((idea) => <button key={idea.id} className="idea-text" onClick={() => onOpen(idea)}>{idea.name}</button>)}
+        </details>
+      )}
     </section>
   );
 }

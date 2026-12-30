@@ -3,7 +3,7 @@ import { Icon, type IconName } from './Icon';
 interface ChoicesProps<Value extends string> {
   label: string;
   value: Value;
-  options: { value: Value; label: string; icon: IconName }[];
+  options: { value: Value; label: string; icon?: IconName }[];
   onChange: (value: Value) => void;
 }
 
@@ -13,7 +13,7 @@ export function Choices<Value extends string>({ label, value, options, onChange 
     <div className="choices" role="group" aria-label={label}>
       {options.map((option) => (
         <button key={option.value} type="button" className={`btn ${option.value === value ? 'on' : ''}`} aria-pressed={option.value === value} onClick={() => onChange(option.value)}>
-          <Icon name={option.icon} />{option.label}
+          {option.icon && <Icon name={option.icon} />}{option.label}
         </button>
       ))}
     </div>
