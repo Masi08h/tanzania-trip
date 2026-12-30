@@ -9,7 +9,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | Section | Status | Doing now | Places to eat | Things to do | Still checking | Left out | Areas done |
 |---|---|---|---|---|---|---|---|
 | [Arusha and Kilimanjaro](arusha-kilimanjaro.md) | Waiting | Round 3 finished | 23 | 11 | 10 | 3 | 0 of 4 |
-| [Northern parks](northern-parks.md) | **Working** | Last round done: added May and June at Lake Natron and closed the open items | 3 | 10 | 0 | 12 | 6 of 6 |
+| [Northern parks](northern-parks.md) | Waiting | Last round done: added May and June at Lake Natron and closed the open items | 3 | 10 | 0 | 12 | 6 of 6 |
 | [Stone Town](stone-town.md) | **Working** | Looking for gluten-free places to eat in Stone Town | 8 | 9 | 8 | 4 | 0 of 3 |
 | [Zanzibar's beaches](zanzibar-beaches.md) | Waiting | Round 3 done: gluten-free listings added; May closures still to check | 29 | 11 | 3 | 10 | 3 of 6 |
 | [Dar es Salaam and the coast near it](dar-coast.md) | Waiting | Added Amboni caves and Tanga town; noted coast eateries still to check | 11 | 18 | 14 | 4 | 0 of 5 |
