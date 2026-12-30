@@ -183,11 +183,11 @@ Uninhabited island off Dar with sandy beaches, snorkelling and grilled seafood, 
 - **Why it made the list:** Scores 4.5 on Google and 4.3 from about 500 TripAdvisor reviews: the best-reviewed easy beach day from the city.
 - **May and June:** Boats may be rough or cancelled on rainy May days. June is a better bet.
 - **Careful:** At low tide you may wade barefoot to the boat. Ask for life jackets. Canada warns of strong currents along the coast.
-- **Price:** Boat and reserve fees vary
+- **Price:** Reserve entry about US$17 (one undated guide); boat extra
 - **Reviews:** 4.5 from 242 on Google
 - **Sure of:** Recommended by a guide and listed with both scores
-- **Not sure of:** Current boat and reserve fees; No dated recent review seen; Map pin is a rough placement, not taken from a source
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide)
+- **Not sure of:** No dated recent review seen; Map pin is a rough placement, not taken from a source; The US$17 entry fee is from one undated travel site, not the reserve; Boat fare and May boat running
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide), [safarifind.com](https://safarifind.com/destinations/mbudya-island) (entry fee only; page is undated, 2026-12)
 - **Checked:** 2026-12-30
 
 #### Bongoyo Island
@@ -223,11 +223,12 @@ Central museum covering human origins, colonial and independence history, and Ta
 
 - **Why it made the list:** Scores 4.3 from about 2,000 Google reviews and was recommended in a December 2026 review. TripAdvisor is cooler at 3.3.
 - **May and June:** Mostly a good rainy-day choice.
-- **Price:** A review cites about 15,300 shillings (about US$6) for foreign adults
+- **Hours:** Daily, 9:30 am to 6 pm (one guide)
+- **Price:** Foreigners about US$6 or 16,000 shillings, cash only
 - **Reviews:** 4.3 from 2078 on Google
-- **Sure of:** Recommended in a December 2026 TripAdvisor review
-- **Not sure of:** Opening hours; Current fee; Map pin is a rough placement, not taken from a source
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026)
+- **Sure of:** Recommended in a December 2026 TripAdvisor review; A guide updated October 2025 gives US$6 or 16,000 shillings, cash
+- **Not sure of:** Map pin is a rough placement, not taken from a source; Fee and hours come from one guide, not the museum
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [cestee.com](https://www.cestee.com/destination/tanzania/dar-es-salaam/national-museum) (fee, cash only, hours, 2025-10)
 - **Checked:** 2026-12-30
 
 #### Nafasi Art Space

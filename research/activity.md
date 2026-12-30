@@ -2,6 +2,12 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 5:38 PM · **Mainland facts** · Added museum and Mbudya entry prices. Both were unclear; each rests on one guide
+- Wed 30 Dec, 5:38 PM · **Mainland facts** · Checking boats, museums and day trips. Dar, Moshi and Karatu prices are thin
+- Wed 30 Dec, 5:38 PM · **Mainland facts** · Added official fees for Arusha park and Mandara walk. Official 2023/24 park list and 2026 guides; early May is cheaper than June
+- Wed 30 Dec, 5:38 PM · **Mainland facts** · Checked crater, Serengeti and Tarangire fees. Official 2023/24 park list and 2026 guides; early May is cheaper than June
+- Wed 30 Dec, 5:38 PM · **Zanzibar facts** · Sexy Fish shut April and May in 2026, per its hotel. Now checking island and forest fees
+- Wed 30 Dec, 5:38 PM · **Coordinator** · Reading through all the kept places myself. A last look for anything odd before they go into the app
 - Wed 30 Dec, 5:37 PM · **Near misses** · Soni Falls and Lushoto market still need proof. The web call limit was reached
 - Wed 30 Dec, 5:37 PM · **Near misses** · Moved Chole walk back to still checking. Recent praise for the village, none for the walk itself
 - Wed 30 Dec, 5:37 PM · **Near misses** · Still checking: Chole island ruins and village walk. 2025 lodge reviews praise the village and mention the ruins, but none describes the walk and no score was found. Go with a guide

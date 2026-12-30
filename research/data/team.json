@@ -2,7 +2,7 @@
  "places-manager": {
   "title": "Places",
   "boss": "coordinator",
-  "state": "waiting"
+  "state": "finished"
  },
  "checks-manager": {
   "title": "Checks",

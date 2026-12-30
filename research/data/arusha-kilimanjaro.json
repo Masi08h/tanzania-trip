@@ -911,7 +911,7 @@
    "what": "Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or so from Arusha.",
    "why": "One of the few parks where you can walk and paddle among wildlife; Momella Lakes score 4.8 on TripAdvisor.",
    "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
-   "price": "Tours about US$215 to 340 a person",
+   "price": "Tours US$215 to 340; park fee US$53.10 to 15 May, US$59 from 16 May",
    "at": [
     -3.23,
     36.88
@@ -932,16 +932,24 @@
      "url": "https://kilimania.co.tz/arusha-national-park-day-trip-guide/",
      "shows": "canoeing, armed ranger and tour price",
      "date": "2026"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees 2023/24, before VAT; low season 15 Mar to 15 May",
+     "date": "2023-07"
     }
    ],
    "sure": [
     "Walks are led by a ranger",
-    "Giraffe, zebra and buffalo can be seen"
+    "Giraffe, zebra and buffalo can be seen",
+    "Official adult park fee with 18% VAT added: US$53.10 to 15 May, US$59 from 16 May",
+    "With VAT, a 1 to 4 hour walk is US$23.60 and 2 hours of canoeing US$23.60 an adult"
    ],
    "unsure": [
-    "Park fees",
     "Whether canoeing runs in May",
-    "The pin is approximate"
+    "The pin is approximate",
+    "The park fee list found is for July 2023 to June 2024; no 2027 list seen",
+    "Whether tour prices include the park fees"
    ],
    "rating": {
     "score": 4.8,
@@ -1138,7 +1146,7 @@
    "what": "Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi Crater.",
    "why": "A real taste of Kilimanjaro in one day; day-hike tours score 5.0 from about 90 reviews.",
    "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier. Take a rain jacket.",
-   "price": "Tours about US$100 to 275 a person, joining or private",
+   "price": "Tours about US$100 to 275; park fee US$82.60 an adult (check if included)",
    "at": [
     -3.23,
     37.52
@@ -1154,15 +1162,22 @@
      "url": "https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/",
      "shows": "distance and time",
      "date": "2026-10"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees 2023/24, before VAT; low season 15 Mar to 15 May",
+     "date": "2023-07"
     }
    ],
    "sure": [
-    "About 8 km each way, 5 to 7 hours"
+    "About 8 km each way, 5 to 7 hours",
+    "Official Kilimanjaro fee is US$70 an adult plus 18% VAT (US$82.60); US$23.60 age 5 to 15"
    ],
    "unsure": [
-    "Park fee",
     "The score is for one company's tour",
-    "The pin is approximate"
+    "The pin is approximate",
+    "The park fee list found is for July 2023 to June 2024; no 2027 list seen",
+    "Whether a US$20 plus VAT rescue fee also applies to a day walk"
    ],
    "rating": {
     "score": 5.0,

@@ -340,11 +340,11 @@ Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or 
 - **Why it made the list:** One of the few parks where you can walk and paddle among wildlife; Momella Lakes score 4.8 on TripAdvisor.
 - **May and June:** May can still be in the long rains: paths are slippery. June is usually drier.
 - **Careful:** Hippos live in the lakes: canoe only with a guide.
-- **Price:** Tours about US$215 to 340 a person
+- **Price:** Tours US$215 to 340; park fee US$53.10 to 15 May, US$59 from 16 May
 - **Reviews:** 4.8 from 19 on TripAdvisor
-- **Sure of:** Walks are led by a ranger; Giraffe, zebra and buffalo can be seen
-- **Not sure of:** Park fees; Whether canoeing runs in May; The pin is approximate
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html) (Momella Lakes score, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (walking with a ranger and wildlife, 2025-06), [kilimania.co.tz](https://kilimania.co.tz/arusha-national-park-day-trip-guide/) (canoeing, armed ranger and tour price, 2026)
+- **Sure of:** Walks are led by a ranger; Giraffe, zebra and buffalo can be seen; Official adult park fee with 18% VAT added: US$53.10 to 15 May, US$59 from 16 May; With VAT, a 1 to 4 hour walk is US$23.60 and 2 hours of canoeing US$23.60 an adult
+- **Not sure of:** Whether canoeing runs in May; The pin is approximate; The park fee list found is for July 2023 to June 2024; no 2027 list seen; Whether tour prices include the park fees
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html) (Momella Lakes score, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (walking with a ranger and wildlife, 2025-06), [kilimania.co.tz](https://kilimania.co.tz/arusha-national-park-day-trip-guide/) (canoeing, armed ranger and tour price, 2026), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07)
 - **Checked:** 2026-12-30
 
 ## Moshi
@@ -539,11 +539,11 @@ Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi C
 - **Why it made the list:** A real taste of Kilimanjaro in one day; day-hike tours score 5.0 from about 90 reviews.
 - **May and June:** May can still be in the long rains: paths are slippery. June is usually drier. Take a rain jacket.
 - **Careful:** Tell the guide at once if you feel unwell at height.
-- **Price:** Tours about US$100 to 275 a person, joining or private
+- **Price:** Tours about US$100 to 275; park fee US$82.60 an adult (check if included)
 - **Reviews:** 5.0 from 90 on TripAdvisor
-- **Sure of:** About 8 km each way, 5 to 7 hours
-- **Not sure of:** Park fee; The score is for one company's tour; The pin is approximate
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/AttractionProductReview-g317084-d26723541-6_Hours_Kilimanjaro_Day_Hike_to_Mandara_Hut_and_Maundi_Crater-Moshi_Kilimanjaro_Re.html) (tour scores and prices, 2026), [kilimania.co.tz](https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/) (distance and time, 2026-10)
+- **Sure of:** About 8 km each way, 5 to 7 hours; Official Kilimanjaro fee is US$70 an adult plus 18% VAT (US$82.60); US$23.60 age 5 to 15
+- **Not sure of:** The score is for one company's tour; The pin is approximate; The park fee list found is for July 2023 to June 2024; no 2027 list seen; Whether a US$20 plus VAT rescue fee also applies to a day walk
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/AttractionProductReview-g317084-d26723541-6_Hours_Kilimanjaro_Day_Hike_to_Mandara_Hut_and_Maundi_Crater-Moshi_Kilimanjaro_Re.html) (tour scores and prices, 2026), [kilimania.co.tz](https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/) (distance and time, 2026-10), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07)
 - **Checked:** 2026-12-30
 
 #### Ndoro waterfall

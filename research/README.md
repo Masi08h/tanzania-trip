@@ -2,12 +2,12 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 5:37 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 5:38 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
 - **Claude** (in charge)
-  - **Places** (waiting)
+  - **Places** (finished)
     - **Arusha and Kilimanjaro** (finished)
     - **Northern parks** (finished)
     - **Stone Town** (finished)
@@ -42,10 +42,16 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Removed Lukmaan's web address. Nobody could confirm the site really belongs to the restaurant
+**Coordinator:** Reading through all the kept places myself. A last look for anything odd before they go into the app
 
 ## Latest activity
 
+- Wed 30 Dec, 5:38 PM · **Mainland facts** · Added museum and Mbudya entry prices. Both were unclear; each rests on one guide
+- Wed 30 Dec, 5:38 PM · **Mainland facts** · Checking boats, museums and day trips. Dar, Moshi and Karatu prices are thin
+- Wed 30 Dec, 5:38 PM · **Mainland facts** · Added official fees for Arusha park and Mandara walk. Official 2023/24 park list and 2026 guides; early May is cheaper than June
+- Wed 30 Dec, 5:38 PM · **Mainland facts** · Checked crater, Serengeti and Tarangire fees. Official 2023/24 park list and 2026 guides; early May is cheaper than June
+- Wed 30 Dec, 5:38 PM · **Zanzibar facts** · Sexy Fish shut April and May in 2026, per its hotel. Now checking island and forest fees
+- Wed 30 Dec, 5:38 PM · **Coordinator** · Reading through all the kept places myself. A last look for anything odd before they go into the app
 - Wed 30 Dec, 5:37 PM · **Near misses** · Soni Falls and Lushoto market still need proof. The web call limit was reached
 - Wed 30 Dec, 5:37 PM · **Near misses** · Moved Chole walk back to still checking. Recent praise for the village, none for the walk itself
 - Wed 30 Dec, 5:37 PM · **Near misses** · Added Naabi Hill and the Manyara drive. Naabi passes on score; Manyara has recent praise
@@ -80,12 +86,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:34 PM · **Fact checking** · Checked when Chumbe Island reopens. Its own site gives early June and warns that June is windy
 - Wed 30 Dec, 5:34 PM · **Fact checking** · Comparing prices and May-June claims with new sources. Sea trips and park fees matter most for the family's budget and dates
 - Wed 30 Dec, 5:34 PM · **Stone Town** · Added a crowding warning for Prison Island. Recent reviews mention crowds near the tortoises
-- Wed 30 Dec, 5:34 PM · **Coordinator** · Gave sights a slightly easier bar than restaurants. There is only one Prison Island or Naabi Hill, but always another restaurant
-- Wed 30 Dec, 5:34 PM · **Stone Town** · Finished the islands off Stone Town. Prison Island is settled; one Chumbe date is left for next time
-- Wed 30 Dec, 5:34 PM · **Stone Town** · Checking when Chumbe Island reopens for 2027. It shuts in the rains, which decides whether a May or June visit works
-- Wed 30 Dec, 5:34 PM · **Stone Town** · Rechecked the Old Fort and palace museum; both stay off the list. No late 2026 proof that either has reopened
-- Wed 30 Dec, 5:34 PM · **Places** · Rechecked near misses and closed Arusha. None could move yet: each lacks a second source link or the link was never recorded
-- Wed 30 Dec, 5:34 PM · **Stone Town** · Checking whether the Old Fort and palace museum reopened. Both were listed as temporarily closed in autumn 2026
 
 Everything since the start is in the [full activity log](activity.md).
 

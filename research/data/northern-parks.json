@@ -211,7 +211,7 @@
    "what": "A full day game drive on the crater floor, reached by steep winding roads, taking in Lake Magadi and Lerai Forest.",
    "why": "The area is rated 4.8 out of 5 by visitors and the crater is the main reason people come.",
    "mayJune": "May can still be rainy; June is in the dry season, with shorter grass.",
-   "price": "2026: US$70.80 an adult per 24 hours, plus US$295 a vehicle per descent",
+   "price": "US$70.80 an adult, US$23.60 age 5 to 15, per 24h; US$295 a vehicle per descent",
    "splurge": false,
    "best": [
     "morning"
@@ -234,13 +234,14 @@
    "sure": [
     "Open: visitor review dated December 2026",
     "Picnic spot at a hippo pool on the floor",
-    "2026 fees with VAT, as listed by a safari company"
+    "Two 2026 guides give US$70.80 adult entry and US$295 a vehicle; one says VAT is included",
+    "The crater floor allowance is 6 hours; guides say it is loosely enforced"
    ],
    "unsure": [
     "Map point is approximate and not taken from a source",
     "The visitor rating covers the whole area, and the second source is a tour company's guide rather than visitor reviews",
-    "Gate times, time limit on the floor and 2027 fees",
-    "Fee comes from one safari company, not an official list"
+    "The official Ngorongoro tariff page was empty (new site due January 2027); 2027 fees not seen",
+    "Exact gate hours come from one company's guide"
    ],
    "sources": [
     {
@@ -254,12 +255,23 @@
      "date": "2026-11"
     },
     {
-     "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
-     "shows": "a safari company: 2026 park fees",
+     "url": "https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania",
+     "shows": "same fees with 18% VAT; Ngorongoro entry and crater fee",
+     "date": "2026-03"
+    },
+    {
+     "url": "https://www.safaribookings.com/blog/guide-to-visiting-ngorongoro-crater-all-you-need-to-know",
+     "shows": "fees, sunrise opening, 6-hour crater limit",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/ngorongoro-crater-safari-planning-guide",
+     "shows": "descent gate hours and 6-hour limit",
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "hours": "Descent from 6 am, last entry 4 pm, out by 6 pm (one guide)"
   },
   {
    "name": "Lilac Cafe",
@@ -495,7 +507,7 @@
    "what": "Game drives along the Grumeti River in the west of the park.",
    "why": "This is where the migration usually is in June, and the Serengeti is rated 4.9 from 596 visitor reviews.",
    "mayJune": "Herds arrive in May and most gather here in June, with first river crossings possible. Black soil tracks can be muddy in May.",
-   "price": "Park fee US$82.60 an adult per 24 hours (2026), plus nightly fee if staying in",
+   "price": "Adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h; night fee extra",
    "splurge": false,
    "rating": {
     "score": 4.9,
@@ -504,15 +516,16 @@
    },
    "caution": "Tsetse flies occur in wooded western areas; avoid dark blue and black clothes.",
    "sure": [
-    "Grumeti crossings usually fall in June to early July"
+    "Grumeti crossings usually fall in June to early July",
+    "Official park fee before VAT: US$60 to 15 May, US$70 from 16 May (age 16 up); US$20 age 5 to 15",
+    "A night inside the park adds US$50 an adult plus VAT in May and June"
    ],
    "unsure": [
     "Herd timing shifts with the rains",
     "The rating covers the whole park",
     "Exact position",
     "Map point is approximate and not taken from a source for this spot",
-    "2027 fees",
-    "Fee comes from one safari company, not an official list"
+    "The park fee list found is for July 2023 to June 2024; no 2027 list seen"
    ],
    "sources": [
     {
@@ -529,9 +542,14 @@
      "shows": "June herds and crossings"
     },
     {
-     "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
-     "shows": "a safari company: 2026 park fees",
-     "date": "2026"
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees 2023/24, before VAT; low season 15 Mar to 15 May",
+     "date": "2023-07"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania",
+     "shows": "same fees with 18% VAT; Ngorongoro entry and crater fee",
+     "date": "2026-03"
     }
    ],
    "at": [
@@ -549,7 +567,7 @@
    "what": "Game drives among baobab trees, known for large numbers of elephants.",
    "why": "Rated 4.6 from 415 visitor reviews, with many praising the elephants and baobabs.",
    "mayJune": "June starts the dry season, when animals gather toward the river. May is at the end of the rains, so wildlife may be more spread out.",
-   "price": "Park fee about US$59 an adult per 24 hours (2026), tour extra",
+   "price": "Adult park fee US$53.10 to 15 May, US$59 from 16 May, per 24h; tour extra",
    "splurge": false,
    "best": [
     "morning"
@@ -565,13 +583,13 @@
     "where": "SafariBookings"
    },
    "sure": [
-    "Reviews from visits in late 2026"
+    "Reviews from visits in late 2026",
+    "Official fee before VAT: US$45 to 15 May, US$50 from 16 May (age 16 up); US$15 age 5 to 15"
    ],
    "unsure": [
     "What May is like on the ground",
     "No May or June reviews were seen",
-    "2027 fees",
-    "Fee comes from one safari company, not an official list"
+    "The park fee list found is for July 2023 to June 2024; no 2027 list seen"
    ],
    "sources": [
     {
@@ -584,9 +602,14 @@
      "shows": "position and dry season wildlife"
     },
     {
-     "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
-     "shows": "a safari company: 2026 park fees",
-     "date": "2026"
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees 2023/24, before VAT; low season 15 Mar to 15 May",
+     "date": "2023-07"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania",
+     "shows": "same fees with 18% VAT; Ngorongoro entry and crater fee",
+     "date": "2026-03"
     }
    ],
    "checked": "2026-12-30"

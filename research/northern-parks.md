@@ -37,11 +37,11 @@ Game drives along the Grumeti River in the west of the park.
 - **Why it made the list:** This is where the migration usually is in June, and the Serengeti is rated 4.9 from 596 visitor reviews.
 - **May and June:** Herds arrive in May and most gather here in June, with first river crossings possible. Black soil tracks can be muddy in May.
 - **Careful:** Tsetse flies occur in wooded western areas; avoid dark blue and black clothes.
-- **Price:** Park fee US$82.60 an adult per 24 hours (2026), plus nightly fee if staying in
+- **Price:** Adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h; night fee extra
 - **Reviews:** 4.9 from 596 on SafariBookings (whole Serengeti)
-- **Sure of:** Grumeti crossings usually fall in June to early July
-- **Not sure of:** Herd timing shifts with the rains; The rating covers the whole park; Exact position; Map point is approximate and not taken from a source for this spot; 2027 fees; Fee comes from one safari company, not an official list
-- **Sources:** [safaribookings.com](https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc) (park rating, reviews from late 2026, 2026-12), [footslopestours.com](https://footslopestours.com/when-to-go/serengeti-in-may) (May herds, roads, tsetse), [travel.africageographic.com](https://travel.africageographic.com/destinations/tanzania/serengeti-national-park/serengeti-month-by-month-guide) (June herds and crossings), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (a safari company: 2026 park fees, 2026)
+- **Sure of:** Grumeti crossings usually fall in June to early July; Official park fee before VAT: US$60 to 15 May, US$70 from 16 May (age 16 up); US$20 age 5 to 15; A night inside the park adds US$50 an adult plus VAT in May and June
+- **Not sure of:** Herd timing shifts with the rains; The rating covers the whole park; Exact position; Map point is approximate and not taken from a source for this spot; The park fee list found is for July 2023 to June 2024; no 2027 list seen
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc) (park rating, reviews from late 2026, 2026-12), [footslopestours.com](https://footslopestours.com/when-to-go/serengeti-in-may) (May herds, roads, tsetse), [travel.africageographic.com](https://travel.africageographic.com/destinations/tanzania/serengeti-national-park/serengeti-month-by-month-guide) (June herds and crossings), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (same fees with 18% VAT; Ngorongoro entry and crater fee, 2026-03)
 - **Checked:** 2026-12-30
 
 #### Retina Hippo Pool
@@ -91,12 +91,13 @@ A full day game drive on the crater floor, reached by steep winding roads, takin
 - **Why it made the list:** The area is rated 4.8 out of 5 by visitors and the crater is the main reason people come.
 - **May and June:** May can still be rainy; June is in the dry season, with shorter grass.
 - **Careful:** Stay with your vehicle except at permitted stops. Birds at the picnic spot snatch food.
-- **Price:** 2026: US$70.80 an adult per 24 hours, plus US$295 a vehicle per descent
+- **Hours:** Descent from 6 am, last entry 4 pm, out by 6 pm (one guide)
+- **Price:** US$70.80 an adult, US$23.60 age 5 to 15, per 24h; US$295 a vehicle per descent
 - **Reviews:** 4.8 from 649 on SafariBookings (whole Ngorongoro area)
 - **Gluten:** Nothing found
-- **Sure of:** Open: visitor review dated December 2026; Picnic spot at a hippo pool on the floor; 2026 fees with VAT, as listed by a safari company
-- **Not sure of:** Map point is approximate and not taken from a source; The visitor rating covers the whole area, and the second source is a tour company's guide rather than visitor reviews; Gate times, time limit on the floor and 2027 fees; Fee comes from one safari company, not an official list
-- **Sources:** [safaribookings.com](https://safaribookings.com/ngorongoro) (visitor rating and December 2026 review, 2026-12), [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the drive involves, 2026-11), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (a safari company: 2026 park fees, 2026)
+- **Sure of:** Open: visitor review dated December 2026; Picnic spot at a hippo pool on the floor; Two 2026 guides give US$70.80 adult entry and US$295 a vehicle; one says VAT is included; The crater floor allowance is 6 hours; guides say it is loosely enforced
+- **Not sure of:** Map point is approximate and not taken from a source; The visitor rating covers the whole area, and the second source is a tour company's guide rather than visitor reviews; The official Ngorongoro tariff page was empty (new site due January 2027); 2027 fees not seen; Exact gate hours come from one company's guide
+- **Sources:** [safaribookings.com](https://safaribookings.com/ngorongoro) (visitor rating and December 2026 review, 2026-12), [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the drive involves, 2026-11), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (same fees with 18% VAT; Ngorongoro entry and crater fee, 2026-03), [safaribookings.com](https://www.safaribookings.com/blog/guide-to-visiting-ngorongoro-crater-all-you-need-to-know) (fees, sunrise opening, 6-hour crater limit, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/ngorongoro-crater-safari-planning-guide) (descent gate hours and 6-hour limit, 2026)
 - **Checked:** 2026-12-30
 
 #### Olduvai Gorge museum
@@ -154,11 +155,11 @@ Game drives among baobab trees, known for large numbers of elephants.
 
 - **Why it made the list:** Rated 4.6 from 415 visitor reviews, with many praising the elephants and baobabs.
 - **May and June:** June starts the dry season, when animals gather toward the river. May is at the end of the rains, so wildlife may be more spread out.
-- **Price:** Park fee about US$59 an adult per 24 hours (2026), tour extra
+- **Price:** Adult park fee US$53.10 to 15 May, US$59 from 16 May, per 24h; tour extra
 - **Reviews:** 4.6 from 415 on SafariBookings
-- **Sure of:** Reviews from visits in late 2026
-- **Not sure of:** What May is like on the ground; No May or June reviews were seen; 2027 fees; Fee comes from one safari company, not an official list
-- **Sources:** [safaribookings.com](https://www.safaribookings.com/tarangire/user-reviews) (visitor rating and late 2026 reviews, 2026-11), [en.wikipedia.org](https://en.wikipedia.org/wiki/Tarangire_National_Park) (position and dry season wildlife), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (a safari company: 2026 park fees, 2026)
+- **Sure of:** Reviews from visits in late 2026; Official fee before VAT: US$45 to 15 May, US$50 from 16 May (age 16 up); US$15 age 5 to 15
+- **Not sure of:** What May is like on the ground; No May or June reviews were seen; The park fee list found is for July 2023 to June 2024; no 2027 list seen
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/tarangire/user-reviews) (visitor rating and late 2026 reviews, 2026-11), [en.wikipedia.org](https://en.wikipedia.org/wiki/Tarangire_National_Park) (position and dry season wildlife), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (same fees with 18% VAT; Ngorongoro entry and crater fee, 2026-03)
 - **Checked:** 2026-12-30
 
 ## Karatu and Lake Manyara
