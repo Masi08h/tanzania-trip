@@ -9,6 +9,7 @@ import type { Person, Stop } from '../../data/types';
 import { groupNearby } from '../../lib/clusters';
 import { colourOf, initial, type Whereabouts } from '../../lib/family';
 import type { MapPlace } from './mapPlaces';
+import { wheelZoom } from './wheelZoom';
 
 const TANZANIA: L.LatLngBoundsExpression = [[-11.8, 29.3], [-0.9, 40.5]];
 /** How many map-widths to draw past each edge, so dragging never uncovers an empty area. */
@@ -78,6 +79,8 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
   const routeLayer = useRef<L.LayerGroup>(null);
   const peopleLayer = useRef<L.LayerGroup>(null);
   const ideaLayer = useRef<L.LayerGroup>(null);
+  /** True from when the app moves the map until someone moves it themselves. Only then may it step back. */
+  const isOurs = useRef(true);
   /** True until the map has settled on the first thing to look at. */
   const isOpening = useRef(true);
   /** What to look at when a hidden map is first shown. */
@@ -93,8 +96,6 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
     const outlineRenderer = L.svg({ padding: DRAW_AHEAD, pane: 'outlines' });
     const view = L.map(box.current!, {
       zoomSnap: 0, // zoom smoothly instead of in steps
-      wheelDebounceTime: 16,
-      wheelPxPerZoomLevel: 120,
       minZoom: 3,
       worldCopyJump: true,
       zoomControl: false,
@@ -128,9 +129,12 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
       const hasNone = failed > 0 && loaded === 0;
       setIsPlain(hasNone);
       // Up close the plain map has nothing on it, so step back to where its towns and roads show.
-      if (hasNone && !hasStreets.current && view.getZoom() > OUTLINE_CLOSE_UP) view.setZoom(OUTLINE_CLOSE_UP);
+      if (hasNone && isOurs.current && view.getZoom() > OUTLINE_CLOSE_UP) view.setZoom(OUTLINE_CLOSE_UP);
     });
     streets.addTo(view);
+    const stopWheelZoom = wheelZoom(view);
+    const takeOver = () => { isOurs.current = false; };
+    for (const kind of ['wheel', 'pointerdown', 'keydown', 'gesturestart']) box.current!.addEventListener(kind, takeOver, { passive: true });
     townLayer.current = L.layerGroup().addTo(view);
     routeLayer.current = L.layerGroup().addTo(view);
     ideaLayer.current = L.layerGroup().addTo(view);
@@ -159,6 +163,7 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
     sizes?.observe(box.current!);
     return () => {
       sizes?.disconnect();
+      stopWheelZoom();
       // Leaflet finishes a zoom on a timer, and fails if the map is gone by then. This tells it the zoom is over.
       (view as unknown as { _animatingZoom: boolean })._animatingZoom = false;
       view.remove();
@@ -245,6 +250,7 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
   useEffect(() => {
     if (!focus) return;
     const view = map.current!;
+    isOurs.current = true;
     const zoom = focus.how === 'area' ? AREA : hasStreets.current ? CLOSE_UP : OUTLINE_CLOSE_UP;
     const area = focus.how === 'area' && focus.fit?.length ? L.latLngBounds([focus.at, ...focus.fit]) : undefined;
     const jump = () => { if (area) view.fitBounds(area, { ...FIT_ROOM, maxZoom: FIT_CLOSEST, animate: false }); else view.setView(focus.at, zoom, { animate: false }); };
