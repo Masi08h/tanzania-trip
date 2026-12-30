@@ -15,6 +15,7 @@ const paths = {
   mountain: 'M2 19l7-12 4 7 2-3 7 8z',
   down: 'M6 9l6 6 6-6',
   add: 'M12 5v14M5 12h14',
+  swap: 'M4 9a8 8 0 0 1 14-3l2 2M20 4v4h-4M20 15a8 8 0 0 1-14 3l-2-2M4 20v-4h4',
   out: 'M8 16L18 6M10 6h8v8',
 };
 export type IconName = keyof typeof paths;

@@ -2,7 +2,7 @@ import type { Idea, Person, Slot, SlotKind, Stop, Trip } from '../data/types';
 import type { Change } from '../state/tripStore';
 import { addDays, localNow, minutesOf } from './dates';
 import { choiceOf, withVotes, type RankedIdea } from './ideas';
-import { meals, stopOn } from './itinerary';
+import { dailySlots, isFullDay, stopOn } from './itinerary';
 
 /**
  * The rules of the shared calendar. A slot goes through these in order:
@@ -38,11 +38,11 @@ export const slotPersonId = (slotId: string, personId: string) => `${slotId}:${p
 const isMeal = (kind: SlotKind) => kind !== 'activity';
 const newest = (items: { at: number }[]) => Math.max(0, ...items.map(({ at }) => at));
 
-/** Every slot on a date, with a lunch and dinner for each day we're somewhere. */
+/** Every slot on a date. Each day has a lunch and dinner to fill, and a full day has something to do. */
 function slotsOn(trip: Trip, date: string): Slot[] {
   const saved = trip.slots.filter((slot) => slot.date === date);
   if (!stopOn(trip, date)) return saved.filter((slot) => !slot.off);
-  const missing = meals.filter(({ kind }) => !saved.some((slot) => slot.kind === kind));
+  const missing = dailySlots.filter(({ kind }) => (isMeal(kind) || isFullDay(trip, date)) && !saved.some((slot) => slot.kind === kind));
   return [...saved.filter((slot) => !slot.off), ...missing.map(({ kind, time }) => ({ id: freeId(trip, date, kind), date, time, kind, title: '' }))];
 }
 
@@ -88,7 +88,7 @@ export function turnout(trip: Trip, slot: Slot) {
 const isAllIn = (trip: Trip, slot: Slot) => { const { answered, of } = turnout(trip, slot); return of > 0 && answered === of; };
 
 export function entryOf(trip: Trip, slot: Slot): Entry {
-  const label = meals.find(({ kind }) => kind === slot.kind)?.label ?? (slot.title || 'Something to do');
+  const label = (!isMeal(slot.kind) && slot.title) || dailySlots.find(({ kind }) => kind === slot.kind)!.label;
   const base = { id: slot.id, date: slot.date, time: slot.time, kind: slot.kind, label, slot };
   if (timesOf(trip, slot.id).length) return { ...base, title: label, phase: 'time' };
   if (slot.choice) {
@@ -137,15 +137,16 @@ const ballot = (slotId: string, personId: string, at: number): Change => {
   return { collection: 'ballots', id, item: { id, slotId, personId, at } };
 };
 
-/** Suggests a place. Whoever suggests it is taken to love it, unless they've said otherwise. */
-export function suggestPlace(trip: Trip, slot: Slot, idea: Idea, personId: string, at = Date.now()): Change[] {
+/** Suggests a place, saving it first if it's new. Whoever suggests it is taken to love it, unless they've said otherwise. */
+export function suggestPlace(trip: Trip, slot: Slot, idea: Idea, personId: string, at = Date.now(), choice: 'love' | 'ok' = 'love'): Change[] {
   const id = `${slot.id}:${idea.id}`;
   const voteId = `${idea.id}:${personId}`;
   return [
-    // Saves a lunch or dinner that was only there by default. A new suggestion also opens the vote again.
+    ...(trip.ideas.some((saved) => saved.id === idea.id) ? [] : [{ collection: 'ideas', id: idea.id, item: idea } satisfies Change]),
+    // Saves a slot that was only there by default. A new suggestion also opens the vote again.
     put({ ...slot, choice: undefined }),
     { collection: 'options', id, item: { id, slotId: slot.id, ideaId: idea.id, addedBy: personId, at } },
-    ...(choiceOf(trip, idea.id, personId) ? [] : [{ collection: 'votes', id: voteId, item: { id: voteId, ideaId: idea.id, personId, choice: 'love' } } satisfies Change]),
+    ...(choiceOf(trip, idea.id, personId) ? [] : [{ collection: 'votes', id: voteId, item: { id: voteId, ideaId: idea.id, personId, choice } } satisfies Change]),
   ];
 }
 
@@ -174,8 +175,8 @@ export const keepAnswers = (slot: Slot, personId: string, at = Date.now()): Chan
 export function removeSlot(trip: Trip, slot: Slot): Change[] {
   const gone = (collection: 'options' | 'times') => trip[collection].filter(({ slotId }) => slotId === slot.id).map(({ id }): Change => ({ collection, id, item: null }));
   const { id, date, time, kind } = slot;
-  // Without a note of it, a lunch or dinner would come straight back.
-  const self: Change = isMeal(kind) ? put({ id, date, time, kind, title: '', off: true }) : { collection: 'slots', id, item: null };
+  // Without a note of it, one that's there by default would come straight back.
+  const self: Change = isMeal(kind) || id.startsWith(`${date}:`) ? put({ id, date, time, kind, title: '', off: true }) : { collection: 'slots', id, item: null };
   return [self, ...gone('options'), ...gone('times')];
 }
 

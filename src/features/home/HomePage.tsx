@@ -1,5 +1,5 @@
 import { Screen } from '../../components/Screen';
-import { photoForPlace, photos } from '../../data/photos';
+import { photoForPlace, photos, pictureFor } from '../../data/photos';
 import { addDays, count, localNow } from '../../lib/dates';
 import { startDay } from '../../lib/here';
 import { stopOn, tripDates } from '../../lib/itinerary';
@@ -8,6 +8,9 @@ import { useNow } from '../../lib/useNow';
 import { useTrip } from '../../state/TripContext';
 import type { Trip } from '../../data/types';
 import { EntryRow } from '../calendar/EntryRow';
+import { AboutPlace } from '../guide/AboutPlace';
+import { DayGuide } from '../guide/DayGuide';
+import { useGuide } from '../guide/useGuide';
 import { useCalendar } from '../calendar/useCalendar';
 import { useVotesWaiting } from '../calendar/useVotesWaiting';
 import { useMe } from '../people/MeProvider';
@@ -36,11 +39,13 @@ export function HomePage() {
 
   const start = stop && startDay(trip, stop, now.date);
   const [next, ...later] = start ? nextPlans(trip, start, now) : [];
+  const day = useGuide().find((item) => start && item.date >= start && item.gaps.some(({ picks }) => picks.length));
+  const picture = <img src={pictureFor('', stop?.name).large} alt="" />;
 
   return (
     <>
       <Screen title={stop?.name ?? 'Tanzania'} titleHref={stop && '#where'} photo={photoForPlace(stop?.name) ?? photos.sunrise} layout="split">
-        <NextPlan entry={next} now={now} stop={next ? stopOn(trip, next.date) : stop} hasDates={Boolean(start)} onOpen={() => next && calendar.openEntry(next)} />
+        {!next && day ? <DayGuide key={day.date} day={day} picture={picture} onOpen={calendar.openEntry} /> : <NextPlan entry={next} now={now} stop={next ? stopOn(trip, next.date) : stop} hasDates={Boolean(start)} onOpen={() => next && calendar.openEntry(next)} />}
         <div className="panels">
           {waiting.length > 0 && (
             <button className="btn primary" onClick={() => asMe(() => calendar.openEntry(waiting[0]))}>{count(waiting.length, 'thing')} {waiting.length === 1 ? 'needs' : 'need'} your vote</button>
@@ -51,6 +56,8 @@ export function HomePage() {
               {later.map((entry) => <EntryRow key={entry.id} entry={entry} onOpen={() => calendar.openEntry(entry)} />)}
             </section>
           )}
+          {!next && <AboutPlace stop={stop} />}
+          {next && day && <DayGuide key={day.date} day={day} onOpen={calendar.openEntry} />}
         </div>
       </Screen>
       {calendar.dialogs}

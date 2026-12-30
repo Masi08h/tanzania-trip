@@ -6,14 +6,14 @@ import { FoodWarning } from './FoodWarning';
 import { Going } from './Going';
 
 /** One slot on the calendar: when, what, and how far along it is. */
-export function EntryRow({ entry, onOpen }: { entry: Entry; onOpen: () => void }) {
+export function EntryRow({ entry, tip, onOpen }: { entry: Entry; /** What the guide would do with it, while it's empty. */ tip?: string; onOpen: () => void }) {
   const trip = useTrip();
   const { me } = useMe();
   const { phase, label, title, time, id } = entry;
   const isMyTurn = needsMe(trip, entry, me?.id);
   const status = {
     time: 'Pick a time first',
-    empty: 'Suggest a place',
+    empty: tip ?? 'Suggest a place',
     voting: `${count(optionsOf(trip, id).length, 'suggestion')} so far`,
     leading: `${label}, leading`,
     settled: label === title ? '' : label,

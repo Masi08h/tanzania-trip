@@ -34,7 +34,7 @@ export function IdeaSheet({ ideaId, onClose, onShow, onPlace }: IdeaSheetProps) 
   const stop = trip.stops.find((item) => item.id === idea.stopId);
 
   if (ideas.isOpen) return <IdeaForm editor={{ ...ideas, close: onClose }} stops={routeOf(trip.stops)} />;
-  if (planning) return <AddToDayForm idea={idea} stop={stop} onClose={onClose} />;
+  if (planning) return <AddToDayForm place={idea} stop={stop} onClose={onClose} />;
 
   if (checking) return <GlutenForm name={idea.name} current={idea.gluten} onClose={() => setChecking(false)} onSave={(gluten) => store.put('ideas', { ...idea, gluten })} />;
 

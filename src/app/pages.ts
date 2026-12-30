@@ -2,6 +2,7 @@ import type { ComponentType } from 'react';
 import { HomePage } from '../features/home/HomePage';
 import { MapPage } from '../features/map/MapPage';
 import { CalendarPage } from '../features/calendar/CalendarPage';
+import { IdeasPage } from '../features/guide/IdeasPage';
 import { RoutePage } from '../features/route/RoutePage';
 import { WherePage } from '../features/where/WherePage';
 
@@ -26,6 +27,7 @@ export const pages: Page[] = [
   { id: 'calendar', tab: 'Calendar', Page: CalendarPage },
   { id: 'map', tab: 'Map', Page: MapPage },
   { id: 'trip', under: 'calendar', Page: RoutePage },
+  { id: 'ideas', under: 'home', Page: IdeasPage },
   { id: 'where', Page: WherePage },
 ];
 export const tabs = pages.filter((page) => page.tab);

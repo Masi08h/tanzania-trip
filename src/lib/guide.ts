@@ -1,0 +1,91 @@
+import type { PartOfDay, Suggestion } from '../data/suggestions';
+import type { Idea, IdeaKind, Slot, Stop, Trip } from '../data/types';
+import type { Change } from '../state/tripStore';
+import { minutesOf, shortDate } from './dates';
+import { levelOf } from './gluten';
+import { ideaFrom, rankedIdeas } from './ideas';
+import { byDate, daysAt, routeOf } from './itinerary';
+import { entriesOn, stillToCome, suggestPlace, type Entry } from './slots';
+import { newSuggestions, researchOn } from './suggestions';
+
+/** Somewhere to suggest: a place we've saved, or a researched one nobody has added yet. */
+export type Place = Idea | Suggestion;
+export const isSaved = (place: Place): place is Idea => 'id' in place;
+
+/** A slot nobody has suggested anything for, and what the guide would do with it, best first. */
+export interface Gap {
+  entry: Entry;
+  picks: Place[];
+}
+export interface GuideDay {
+  date: string;
+  stop: Stop;
+  gaps: Gap[];
+}
+
+const keyOf = ({ name }: Place) => name.toLowerCase();
+const partOf = (time: string): PartOfDay => (minutesOf(time) < 11 * 60 ? 'morning' : minutesOf(time) < 16 * 60 ? 'afternoon' : 'evening');
+export const kindFor = ({ kind }: Pick<Slot, 'kind'>): IdeaKind => (kind === 'activity' ? 'todo' : 'food');
+
+/** The parts of the day a place suits, or undefined for any time. */
+export const bestTimes = (place: Place) => (isSaved(place) ? researchOn(place.name)?.best : place.best);
+const suits = (place: Place, time: string) => !time || (bestTimes(place)?.includes(partOf(time)) ?? true);
+
+/** Safest kitchens first. This only orders what the guide offers. It never touches a vote. */
+const caution = { kitchen: 0, food: 1, none: 2, unsafe: 3 };
+
+/** Everywhere we could go for a slot: what suits the time, then what we like, then what's safest. */
+export function placesFor(trip: Trip, stop: Stop, { kind, time }: Pick<Slot, 'kind' | 'time'>): Place[] {
+  const wanted = kindFor({ kind });
+  const ours = rankedIdeas(trip, stop.id, wanted).filter((idea) => !idea.atStay);
+  const score = (place: Place) => ('score' in place ? Number(place.score) : 0);
+  const risk = (place: Place) => (wanted === 'food' ? caution[levelOf(place)] : 0);
+  return [...ours, ...newSuggestions(trip, stop, wanted)]
+    .sort((a, b) => Number(suits(b, time)) - Number(suits(a, time)) || score(b) - score(a) || risk(a) - risk(b));
+}
+
+/** Eating where we're staying, which is always an option. */
+export const stayIdea = ({ ideas }: Trip, { id }: Stop): Idea =>
+  ideas.find((idea) => idea.id === `${id}:stay`) ?? { id: `${id}:stay`, stopId: id, kind: 'food', name: "Eat where we're staying", note: '', price: '', link: '', addedBy: '', atStay: true };
+
+/** Where each of our places is on the calendar, such as 'On the calendar, 4 June' or 'Being voted on, 4 June'. */
+export function addedIdeas({ options, slots }: Trip): Map<string, string> {
+  const live = slots.filter(({ off }) => !off).sort((a, b) => byDate(b.date, a.date));
+  const voting = live.filter(({ choice }) => !choice).flatMap((slot) => options.filter(({ slotId }) => slotId === slot.id).map(({ ideaId }) => [ideaId, `Being voted on, ${shortDate(slot.date)}`] as const));
+  const settled = live.flatMap(({ choice, date }) => (choice?.ideaId ? [[choice.ideaId, `On the calendar, ${shortDate(date)}`] as const] : []));
+  return new Map([...voting, ...settled]);
+}
+
+/** Names of everything already on the calendar, or being voted on. */
+function onCalendar({ ideas, options, slots }: Trip) {
+  const ids = new Set([...options.map(({ ideaId }) => ideaId), ...slots.flatMap(({ choice }) => choice?.ideaId ?? [])]);
+  return new Set(ideas.filter(({ id }) => ids.has(id)).map(keyOf));
+}
+
+/**
+ * What a guide would suggest for every open slot from now on. Each slot gets a different place that suits
+ * its time. Nowhere with a known gluten problem is put forward, and when the restaurants run out, or
+ * there are none, it's a meal where we're staying.
+ */
+export function guide(trip: Trip, now: { date: string; time: string }): GuideDay[] {
+  const used = onCalendar(trip);
+  return routeOf(trip.stops).flatMap((stop) => daysAt(trip, stop).filter((date) => date >= now.date).flatMap((date): GuideDay[] => {
+    const entries = entriesOn(trip, date).filter(({ phase }) => phase === 'empty');
+    const gaps = (date === now.date ? stillToCome(entries, now.time) : entries).map((entry): Gap => {
+      const fresh = placesFor(trip, stop, entry).filter((place) => suits(place, entry.time) && levelOf(place) !== 'unsafe' && !used.has(keyOf(place)));
+      if (fresh[0]) used.add(keyOf(fresh[0]));
+      return { entry, picks: entry.kind === 'activity' ? fresh : [...fresh, stayIdea(trip, stop)] };
+    });
+    return gaps.length ? [{ date, stop, gaps }] : [];
+  }));
+}
+
+/** 'Try Lukmaan Restaurant?' */
+export const tipFor = (place: Place) => (isSaved(place) && place.atStay ? `${place.name}?` : `Try ${place.name}?`);
+
+/** The place as one of ours, added by whoever is suggesting it. */
+export const asIdea = (place: Place, stopId: string, by: string): Idea => (isSaved(place) ? { ...place, addedBy: place.addedBy || by } : ideaFrom(place, stopId, by));
+
+/** Puts a whole day up for the vote. Whoever does it is taken to be happy with it, not to love it all. */
+export const suggestDay = (trip: Trip, stop: Stop, plan: { slot: Slot; place: Place }[], personId: string, at = Date.now()): Change[] =>
+  plan.flatMap(({ slot, place }) => suggestPlace(trip, slot, asIdea(place, stop.id, personId), personId, at, 'ok'));

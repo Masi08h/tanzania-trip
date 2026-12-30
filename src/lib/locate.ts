@@ -11,9 +11,16 @@ const NEARBY = 1;
  *
  * Uses OpenStreetMap's free search, which allows one lookup a second for the whole app, no bulk use
  * and no search-as-you-type: https://operations.osmfoundation.org/policies/nominatim/
- * So look up once, when someone adds something, and keep the answer.
+ * So look up once, when someone adds something, and keep the answer. Several at once wait their turn.
  */
-async function lookUp(name: string, near?: [lat: number, lng: number]) {
+let queue: Promise<unknown> = Promise.resolve();
+function lookUp(name: string, near?: [lat: number, lng: number]) {
+  const found = queue.then(() => search(name, near));
+  queue = found.then(() => new Promise((resolve) => setTimeout(resolve, 1000)));
+  return found;
+}
+
+async function search(name: string, near?: [lat: number, lng: number]) {
   const query = new URLSearchParams({ q: name, format: 'jsonv2', limit: '1', countrycodes: 'tz' });
   if (near) {
     const [lat, lng] = near;

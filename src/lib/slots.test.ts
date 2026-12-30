@@ -34,9 +34,12 @@ function family(trip = start, today = LONG_BEFORE) {
   return self;
 }
 
-test('every day of the trip starts with a lunch and a dinner to fill', () => {
-  expect(entriesOn(start, DAY).map(({ time, title, phase }) => [time, title, phase])).toEqual([['12:30', 'Lunch', 'empty'], ['19:00', 'Dinner', 'empty']]);
-  expect(entriesOn(start, '2027-07-01')).toEqual([]);
+test('every day starts with a lunch and a dinner to fill, and a full day with something to do', () => {
+  const usual = (date: string) => entriesOn(start, date).map(({ time, title, phase }) => [time, title, phase]);
+  expect(usual(DAY)).toEqual([['10:00', 'Something to do', 'empty'], ['12:30', 'Lunch', 'empty'], ['19:00', 'Dinner', 'empty']]);
+  // We arrive in Zanzibar on the 3rd.
+  expect(usual('2027-06-03').map(([, title]) => title)).toEqual(['Lunch', 'Dinner']);
+  expect(usual('2027-07-01')).toEqual([]);
 });
 
 test('the place in front leads, and settles once everyone has answered', () => {
@@ -120,12 +123,12 @@ test('an answer for a place counts wherever it is suggested', () => {
   expect(lunch().phase).toBe('settled');
 });
 
-test('a lunch or dinner taken off stays off, and one that moved leaves room for another', () => {
+test('one of the usual slots taken off stays off, and one that moved leaves room for another', () => {
   const us = family().suggest('a', 'Grill');
   const moved = { ...us.dinner().slot, date: '2027-06-05' };
   us.do([{ collection: 'slots', id: moved.id, item: moved }]);
   expect(us.dinner()).toMatchObject({ id: `${DAY}:dinner+`, phase: 'empty' });
   expect(entriesOn(us.trip, '2027-06-05').filter(({ kind }) => kind === 'dinner')).toHaveLength(1);
-  us.do(removeSlot(us.trip, us.dinner().slot));
+  us.do(removeSlot(us.trip, us.dinner().slot)).do(removeSlot(us.trip, entriesOn(us.trip, DAY)[0].slot));
   expect(entriesOn(us.trip, DAY).map(({ label }) => label)).toEqual(['Lunch']);
 });

@@ -55,7 +55,10 @@ export function CalendarPage({ param }: PageProps) {
           </>
         ) : <Card title="No dates yet"><p>Add the places you'll stay and when, and their days show up here.</p></Card>}
         <Card>
-          <ul className="menu"><li><a className="menu-row" href="#trip">Places and dates<Icon name="right" /></a></li></ul>
+          <ul className="menu">
+            {stop && <li><a className="menu-row" href="#ideas">Ideas for {stop.name}<Icon name="right" /></a></li>}
+            <li><a className="menu-row" href="#trip">Places and dates<Icon name="right" /></a></li>
+          </ul>
           {start && <More label="Copy to my own calendar"><AddToCalendar items={wholeTrip(trip)} name="Tanzania trip" /></More>}
         </Card>
       </Screen>

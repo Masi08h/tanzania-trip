@@ -82,8 +82,8 @@ export type SlotKind = 'lunch' | 'dinner' | 'activity';
 
 /**
  * A time on the shared calendar to fill, such as Friday's dinner. The family votes on its time if
- * anyone suggests another, then on what fills it. Every day has a lunch and a dinner without one of
- * these being saved, until someone does something with it.
+ * anyone suggests another, then on what fills it. Every day has its usual slots, such as dinner, without
+ * one of these being saved, until someone does something with it.
  */
 export interface Slot {
   id: string;
@@ -96,7 +96,7 @@ export interface Slot {
   choice?: { ideaId: string };
   /** When someone asked to vote again. Answers from before that need confirming. */
   reopenedAt?: number;
-  /** True for a lunch or dinner that someone took off the calendar. */
+  /** True for one of the day's usual slots that someone took off the calendar. */
   off?: boolean;
 }
 

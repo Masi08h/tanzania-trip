@@ -1,11 +1,14 @@
 import { addDays } from './dates';
-import type { Stop, Trip } from '../data/types';
+import type { SlotKind, Stop, Trip } from '../data/types';
 
 /** Every day of the trip gets these. */
 export const meals: { kind: 'lunch' | 'dinner'; label: string; time: string }[] = [
   { kind: 'lunch', label: 'Lunch', time: '12:30' },
   { kind: 'dinner', label: 'Dinner', time: '19:00' },
 ];
+
+/** A full day somewhere gets something to do as well. */
+export const dailySlots: { kind: SlotKind; label: string; time: string }[] = [{ kind: 'activity', label: 'Something to do', time: '10:00' }, ...meals];
 
 /** Dates sort as text. Undecided ones go last. */
 export const byDate = (a: string, b: string) => (a || '9999').localeCompare(b || '9999');
@@ -33,6 +36,9 @@ export function isTripTime(trip: Trip, today: string) {
 export function stopOn({ stops }: Trip, date: string): Stop | undefined {
   return stops.filter((stop) => stop.arrive && stop.arrive <= date && date <= stop.leave).sort((a, b) => byDate(b.arrive, a.arrive))[0];
 }
+
+/** True for a day without any travel: not the day we arrive somewhere, or the day we go home. */
+export const isFullDay = (trip: Trip, date: string) => { const stop = stopOn(trip, date); return stop !== undefined && stop.arrive < date && date < stop.leave; };
 
 /** The days we spend at a stop. A travel day belongs to the place we arrive in. */
 export function daysAt(trip: Trip, stop: Stop): string[] {

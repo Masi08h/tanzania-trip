@@ -4,7 +4,7 @@ import { More } from '../../components/More';
 import { localNow, onDay } from '../../lib/dates';
 import { checkedPlace } from '../../lib/gluten';
 import { choiceOf, choose, voteSummary } from '../../lib/ideas';
-import { keepAnswers, needsMe, optionsOf, pickTime, removeSlot, suggestPlace, timesOf, turnout, type Entry } from '../../lib/slots';
+import { keepAnswers, needsMe, optionsOf, pickTime, removeSlot, timesOf, turnout, type Entry } from '../../lib/slots';
 import { useToast } from '../../state/ToastContext';
 import { useTrip, useTripStore } from '../../state/TripContext';
 import { GlutenLabel } from '../gluten/GlutenLabel';
@@ -39,18 +39,18 @@ export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: S
   const hasAnsweredAll = options.length > 0 && options.every((idea) => choiceOf(trip, idea.id, me?.id));
 
   if (adding === 'time') return <TimeForm entry={entry} onClose={() => setAdding(null)} />;
-  if (adding === 'place') {
-    return (
-      <SuggestPlace
-        entry={entry}
-        onSuggest={(idea, by, isNew) => {
-          const changes = suggestPlace(trip, slot, idea, by.id);
-          toast(`${idea.name} suggested`, store.change(isNew ? [{ collection: 'ideas', id: idea.id, item: idea }, ...changes] : changes));
-        }}
-        onClose={() => setAdding(null)}
-      />
-    );
-  }
+  const more = (
+    <More label="More">
+      <div className="choices roomy">
+        <button className="btn" onClick={() => setAdding('time')}>Suggest another time</button>
+        <button className="btn" onClick={onEdit}>Move to another day</button>
+        <button className="btn" onClick={() => { toast(`${label} taken off`, store.change(removeSlot(trip, slot))); onClose(); }}>Take off the calendar</button>
+      </div>
+    </More>
+  );
+  // With nothing suggested yet, go straight to the ideas.
+  if (phase === 'empty') return <SuggestPlace entry={entry} closeLabel="Close" onClose={onClose} onDone={() => {}}>{more}</SuggestPlace>;
+  if (adding === 'place') return <SuggestPlace entry={entry} closeLabel="Back" onClose={() => setAdding(null)} onDone={() => setAdding(null)} />;
 
   return (
     <Dialog title={`${label}, ${onDay(slot.date, localNow().date)}`} onClose={onClose}>
@@ -73,7 +73,6 @@ export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: S
       ) : (
         <>
           <p className="sub">{slot.time ? `At ${slot.time}` : 'Any time'}</p>
-          {!options.length && <p>Nobody has suggested anything yet.</p>}
           {phase === 'voting' && answered === of && <p>Nobody wants these. Try suggesting something else.</p>}
           <ol className="options">
             {options.map((idea, index) => (
@@ -92,18 +91,12 @@ export function SlotSheet({ entry, onOpenEntry, onOpenIdea, onEdit, onClose }: S
           {isMyTurn && hasAnsweredAll && (
             <button className="btn primary" onClick={() => asMe((person) => store.change(keepAnswers(slot, person.id)))}>These are my answers</button>
           )}
-          <button className={`btn ${options.length ? '' : 'primary'}`} onClick={() => setAdding('place')}>Suggest {options.length ? 'another' : 'a'} place</button>
+          <button className="btn" onClick={() => setAdding('place')}>Suggest another place</button>
         </>
       )}
-      {phase !== 'empty' && of > 0 && <p className="sub" role="status">{answered} of {of} {of === 1 ? 'has' : 'have'} {phase === 'time' ? 'picked' : 'answered'}.</p>}
+      {of > 0 && <p className="sub" role="status">{answered} of {of} {of === 1 ? 'has' : 'have'} {phase === 'time' ? 'picked' : 'answered'}.</p>}
       <NextVote slotId={slot.id} onOpen={onOpenEntry} />
-      <More label="More">
-        <div className="choices roomy">
-          <button className="btn" onClick={() => setAdding('time')}>Suggest another time</button>
-          <button className="btn" onClick={onEdit}>Move to another day</button>
-          <button className="btn" onClick={() => { toast(`${label} taken off`, store.change(removeSlot(trip, slot))); onClose(); }}>Take off the calendar</button>
-        </div>
-      </More>
+      {more}
       <button className="btn quiet" onClick={onClose}>Close</button>
     </Dialog>
   );

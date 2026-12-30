@@ -24,7 +24,8 @@ export function TripGrid({ today, onOpenDay }: { today: string; onOpenDay: (date
         <div key={week[0]} className="week">
           {week.map((date, index) => {
             const stop = stopOn(trip, date);
-            const entries = entriesOn(trip, date);
+            // A day's usual "something to do" isn't worth a mark until there's something in it.
+            const entries = entriesOn(trip, date).filter(({ kind, phase, slot }) => kind !== 'activity' || phase !== 'empty' || slot.title);
             const planned = entries.filter(hasPlan).map((entry) => entry.title).join(', ');
             const open = entries.filter((entry) => !hasPlan(entry)).map((entry) => entry.label).join(' and ');
             const isStart = index === 0 || stopOn(trip, week[index - 1])?.id !== stop?.id;

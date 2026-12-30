@@ -2,13 +2,13 @@ import { suggestions, type Suggestion } from '../data/suggestions';
 import type { IdeaKind, Stop, Trip } from '../data/types';
 import { matchPlace } from './matchPlace';
 
-/** Researched places for a destination. */
-export const suggestionsFor = (stop: Stop, kind: IdeaKind): Suggestion[] =>
-  suggestions.filter(({ words }) => matchPlace(stop.name, words)).flatMap(({ items }) => items).filter((item) => item.kind === kind);
+/** What we know about a destination, or undefined if it hasn't been researched. */
+export const aboutPlace = (stop: Stop) => suggestions.find(({ words }) => matchPlace(stop.name, words));
 
-/** The idea a suggestion became, if someone has added it. */
-export const addedAs = ({ ideas }: Trip, stop: Stop, { name }: Suggestion) =>
-  ideas.find((idea) => idea.stopId === stop.id && idea.name.toLowerCase() === name.toLowerCase());
+/** The research on a place, by its name. */
+export const researchOn = (name: string): Suggestion | undefined =>
+  suggestions.flatMap(({ items }) => items).find((item) => item.name.toLowerCase() === name.toLowerCase());
 
-/** The ones nobody has added yet. */
-export const newSuggestions = (trip: Trip, stop: Stop, kind: IdeaKind) => suggestionsFor(stop, kind).filter((item) => !addedAs(trip, stop, item));
+/** Researched places nobody has added yet. */
+export const newSuggestions = ({ ideas }: Trip, stop: Stop, kind: IdeaKind): Suggestion[] =>
+  (aboutPlace(stop)?.items ?? []).filter((item) => item.kind === kind && !ideas.some((idea) => idea.stopId === stop.id && idea.name.toLowerCase() === item.name.toLowerCase()));

@@ -3,7 +3,7 @@ import { Choices } from '../../components/Choices';
 import { FormDialog, type Field } from '../../components/FormDialog';
 import type { Slot } from '../../data/types';
 import { shortDate } from '../../lib/dates';
-import { meals } from '../../lib/itinerary';
+import { dailySlots } from '../../lib/itinerary';
 import { newId } from '../../lib/newId';
 import { useToast } from '../../state/ToastContext';
 import { useTrip, useTripStore } from '../../state/TripContext';
@@ -53,7 +53,7 @@ export function SlotForm({ current, date, time, onSaved, onClose }: SlotFormProp
     >
       {!current && <Choices label="How it's decided" value={mode} options={modes} onChange={setMode} />}
       {removed.map((slot) => {
-        const label = meals.find(({ kind }) => kind === slot.kind)!.label;
+        const label = dailySlots.find(({ kind }) => kind === slot.kind)!.label;
         return <button key={slot.id} type="button" className="btn" onClick={() => { toast(`${label} is back`, store.remove('slots', slot.id)); onClose(); }}>Put {label.toLowerCase()} back</button>;
       })}
     </FormDialog>

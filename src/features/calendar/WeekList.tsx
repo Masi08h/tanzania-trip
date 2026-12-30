@@ -3,7 +3,9 @@ import { addDays, dateRange, dayName, onDay, shortDate } from '../../lib/dates';
 import { daysFrom } from '../../lib/here';
 import { stopOn, tripDates } from '../../lib/itinerary';
 import { entriesOn } from '../../lib/slots';
+import { tipFor } from '../../lib/guide';
 import { useTrip } from '../../state/TripContext';
+import { useGuide } from '../guide/useGuide';
 import { EntryRow } from './EntryRow';
 import type { Calendar } from './useCalendar';
 
@@ -12,6 +14,7 @@ const WEEK = 7;
 /** Seven days, with every slot and how far along it is. */
 export function WeekList({ start, today, calendar }: { start: string; today: string; calendar: Calendar }) {
   const trip = useTrip();
+  const tips = new Map(useGuide().flatMap(({ gaps }) => gaps).flatMap(({ entry, picks }) => (picks[0] ? [[entry.id, tipFor(picks[0])] as const] : [])));
   const dates = tripDates(trip);
   const days = daysFrom(trip, start, WEEK);
   const last = days.at(-1)!;
@@ -34,7 +37,7 @@ export function WeekList({ start, today, calendar }: { start: string; today: str
                 <h3>{dayName(date, today)}{isNewPlace && <span className="sub"> {there.name}</span>}</h3>
                 <button className="btn quiet icon" aria-label={`Add to ${onDay(date, today)}`} onClick={() => calendar.addOn(date)}><Icon name="add" /></button>
               </div>
-              {entriesOn(trip, date).map((entry) => <EntryRow key={entry.id} entry={entry} onOpen={() => calendar.openEntry(entry)} />)}
+              {entriesOn(trip, date).map((entry) => <EntryRow key={entry.id} entry={entry} tip={tips.get(entry.id)} onOpen={() => calendar.openEntry(entry)} />)}
             </li>
           );
         })}

@@ -50,7 +50,7 @@ test('asks where you are first, then opens on that place', async () => {
   await user.click(button('Serengeti'));
   await goTo('home');
   expect(title()).toContain('Serengeti');
-  expect(screen.getByRole('heading', { name: 'Nothing decided yet' })).toBeTruthy();
+  expect(screen.getByRole('heading', { name: 'An idea for Sun 30 May' })).toBeTruthy();
   await goTo('calendar');
   expect(title()).toBe('Calendar');
   expect(screen.getByRole('heading', { name: '30 May to 5 June' })).toBeTruthy();
@@ -73,9 +73,8 @@ test('finds the place from the phone, and says so when it is far from all of the
 test('a family fills in a dinner together: suggest, vote, settled', async () => {
   const { user, store } = open('calendar');
   await anaAndBen(store);
-  await user.click(screen.getAllByRole('button', { name: /Dinner.*Suggest a place/ })[0]);
-  expect(screen.getByText('Nobody has suggested anything yet.')).toBeTruthy();
-  await user.click(button('Suggest a place'));
+  await user.click(screen.getAllByRole('button', { name: /Dinner.*Try / })[0]);
+  await user.click(button('Show 2 more'));
   await user.click(button("Suggest Khan's Barbeque"));
   await user.click(button('Ana'));
   // Ana suggested it, so she's taken to love it. Ben still has to answer.
@@ -133,11 +132,10 @@ test('Home and the tab count the votes waiting, and open them one after another'
 
 test('typing your own idea suggests it, and Undo takes it back', async () => {
   const { user, store } = open('calendar');
-  await user.click(screen.getAllByRole('button', { name: /Lunch.*Suggest a place/ })[0]);
-  await user.click(button('Suggest a place'));
+  await user.click(screen.getAllByRole('button', { name: /Lunch.*Try / })[0]);
   await user.click(button('Suggest'));
   expect(screen.getByRole('alert').textContent).toBe('Type a place first.');
-  await type('Your own idea', 'Picnic');
+  await type('Or your own idea', 'Picnic');
   await user.click(button('Suggest'));
   await sayWho(user, 'Ana');
   expect(store.get().ideas).toMatchObject([{ name: 'Picnic', kind: 'food', stopId: 's1' }]);
@@ -154,9 +152,7 @@ test('adds something to vote on, or something already decided', async () => {
   await type('What to call it, such as Friday afternoon', 'Saturday morning');
   await user.click(button('Add'));
   expect(screen.getByRole('heading', { name: 'Saturday morning, Sat 29 May' })).toBeTruthy();
-  await user.click(button('Suggest a place'));
   expect(button('Suggest Shanga workshop')).toBeTruthy();
-  await user.click(button('Back'));
   await user.click(button('Close'));
 
   await user.click(button('Add to Sat 29 May'));
@@ -180,6 +176,36 @@ test('takes a dinner off the calendar, and puts it back', async () => {
   await user.click(button('Put dinner back'));
   expect(dinners()).toBe(before);
   expect(store.get().slots).toEqual([]);
+});
+
+test('Home plans a day, and one tap puts it all to the vote', async () => {
+  const { user, store } = open('home');
+  await anaAndBen(store);
+  expect(screen.getByRole('heading', { name: 'An idea for Fri 28 May' })).toBeTruthy();
+  const dinner = () => screen.getByRole('button', { name: /^19:00/ }).textContent;
+  const first = dinner();
+  await user.click(screen.getAllByRole('button', { name: /^Swap/ }).at(-1)!);
+  expect(dinner()).not.toBe(first);
+  await user.click(button('Put this day to the vote'));
+  await user.click(button('Ana'));
+  expect(store.get().slots.map(({ id }) => id)).toEqual(['2027-05-28:lunch', '2027-05-28:dinner']);
+  expect(store.get().votes.map(({ choice }) => choice)).toEqual(['ok', 'ok']);
+  // The next day is up now.
+  expect(screen.getByRole('heading', { name: 'An idea for Sat 29 May' })).toBeTruthy();
+  await user.click(button('Undo'));
+  expect([store.get().slots, store.get().ideas]).toEqual([[], []]);
+});
+
+test('Ideas says what a place is like, and suggests from there', async () => {
+  const { user, store } = open('ideas');
+  expect(screen.getByText(/below Mount Meru/)).toBeTruthy();
+  await user.click(button('Suggest Lake Duluti canoeing for a day'));
+  // Saturday is the only full day in Arusha, so that's where there's room.
+  expect((screen.getByLabelText('Day') as HTMLSelectElement).value).toBe('2027-05-29');
+  await user.click(button('Suggest it'));
+  await sayWho(user, 'Ana');
+  expect(store.get().slots).toMatchObject([{ id: '2027-05-29:activity', time: '10:00' }]);
+  expect(screen.getByText('On the calendar, 29 May')).toBeTruthy();
 });
 
 test('what is next has a photo, who is going and the way there', async () => {
@@ -259,8 +285,10 @@ test('a kitchen only counts as confirmed once both things are ticked', async () 
 
 test('gluten shows while voting but never decides who wins', async () => {
   const { user, store } = open('calendar');
-  await user.click(screen.getAllByRole('button', { name: /Dinner.*Suggest a place/ })[0]);
-  await user.click(button('Suggest a place'));
+  await user.click(screen.getAllByRole('button', { name: /Dinner.*Try / })[0]);
+  // Somewhere unsafe is never what the guide puts forward. It's there if you look for it.
+  expect(screen.queryByText('Not safe: shared fryer or prep')).toBeNull();
+  await user.click(button('Show 2 more'));
   expect(screen.getByText('Not safe: shared fryer or prep')).toBeTruthy();
   await user.click(screen.getByRole('checkbox', { name: 'Gluten-free only' }));
   expect(screen.queryByText("George's Tavern")).toBeNull();
