@@ -1,0 +1,22 @@
+/* Colours, fonts and sizes used everywhere. --accent is set per page in app/tabs.ts. */
+.app {
+  --ui: 'Source Serif 4', Georgia, serif;
+  --mono: 'Geist Mono', ui-monospace, monospace;
+  --title: 'Cormorant Garamond', Garamond, serif;
+
+  --text: #0b0b0c;
+  --muted: rgba(11, 11, 12, .74);
+  --solid: #f4f4f5;
+  --sheet: rgba(255, 255, 255, .42);
+  --panel: rgba(255, 255, 255, .55);
+  --edge: rgba(255, 255, 255, .7);
+  --high: inset 0 1px 0 rgba(255, 255, 255, .8);
+  --line: rgba(0, 0, 0, .12);
+  --btn: rgba(0, 0, 0, .05);
+  --btn-line: rgba(0, 0, 0, .16);
+
+  --hero: clamp(120px, 21vh, 220px);           /* height of the clear photo strip */
+  --gutter: max(16px, calc(50% - 284px));      /* side margin, keeps content 568px wide at most */
+  --settle: cubic-bezier(.2, .8, .2, 1);
+}
+.app.readable { --ui: 'Atkinson Hyperlegible', Verdana, sans-serif; }

@@ -1,0 +1,30 @@
+/** Helpers for 'YYYY-MM-DD' dates. They work in UTC so a day never shifts with the time zone. */
+const DAY = 24 * 60 * 60 * 1000;
+const toUtc = (date: string) => Date.parse(`${date}T00:00:00Z`);
+const format = (date: string, options: Intl.DateTimeFormatOptions) =>
+  new Intl.DateTimeFormat('en-GB', { ...options, timeZone: 'UTC' }).format(toUtc(date));
+
+/** Today's date and time on this device. */
+export function localNow(now = new Date()) {
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return {
+    date: `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`,
+    time: `${pad(now.getHours())}:${pad(now.getMinutes())}`,
+  };
+}
+
+export const addDays = (date: string, days: number) => new Date(toUtc(date) + days * DAY).toISOString().slice(0, 10);
+export const daysBetween = (from: string, to: string) => Math.round((toUtc(to) - toUtc(from)) / DAY);
+
+/** '3 June' */
+export const shortDate = (date: string) => format(date, { day: 'numeric', month: 'long' });
+/** 'Friday 4 June' */
+export const longDate = (date: string) => format(date, { weekday: 'long', day: 'numeric', month: 'long' }).replace(',', '');
+
+/** '28 to 30 May', or '30 May to 3 June' */
+export function dateRange(from: string, to: string) {
+  const sameMonth = from.slice(0, 7) === to.slice(0, 7);
+  return `${sameMonth ? Number(from.slice(8)) : shortDate(from)} to ${shortDate(to)}`;
+}
+
+export const count = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
