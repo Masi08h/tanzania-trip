@@ -1,22 +1,26 @@
-import { useState, type ReactNode } from 'react';
+import { useState } from 'react';
 import { Icon } from '../../components/Icon';
+import { pictureFor } from '../../data/photos';
 import { clock, localNow, onDay } from '../../lib/dates';
 import { suggestDay, type Gap, type GuideDay } from '../../lib/guide';
 import { startOf, type Entry } from '../../lib/slots';
+import { researchOn } from '../../lib/suggestions';
 import { useTrip } from '../../state/TripContext';
 import { useMe } from '../people/MeProvider';
+import { PlacePicture } from './PlacePicture';
 import { PlaceSummary } from './PlaceSummary';
+import { usePicture } from './usePicture';
 import { isAlone, useSuggest } from './useSuggest';
 
 interface DayGuideProps {
   day: GuideDay;
-  /** Shown across the top when this is the first thing on the page. */
-  picture?: ReactNode;
+  /** The first thing on the page gets a picture across the top, and the main button. */
+  isFirst?: boolean;
   onOpen: (entry: Entry) => void;
 }
 
 /** A day planned for us: swap anything we don't fancy, then put it all to the vote. */
-export function DayGuide({ day, picture, onOpen }: DayGuideProps) {
+export function DayGuide({ day, isFirst, onOpen }: DayGuideProps) {
   const trip = useTrip();
   const { asMe } = useMe();
   const suggest = useSuggest();
@@ -27,6 +31,8 @@ export function DayGuide({ day, picture, onOpen }: DayGuideProps) {
   const what = gaps.length > 1 ? 'this day' : 'it';
   const when = onDay(date, localNow().date);
   const pickFor = ({ entry, picks }: Gap) => picks[(swaps[entry.id] ?? 0) % picks.length];
+  // The first place we have a real picture of. A picture of something similar would leave you guessing which place it isn't.
+  const picture = usePicture(gaps.map(pickFor).find((place) => researchOn(place)?.photo?.isPlace));
 
   const suggestAll = () => asMe((me) => {
     const plan = gaps.map((gap) => ({ slot: gap.entry.slot, place: pickFor(gap) }));
@@ -34,8 +40,8 @@ export function DayGuide({ day, picture, onOpen }: DayGuideProps) {
   });
 
   return (
-    <section className={`glass day-guide ${picture ? 'first' : ''}`}>
-      {picture}
+    <section className={`glass day-guide ${isFirst ? 'first' : ''}`}>
+      {isFirst && <PlacePicture picture={picture} area={pictureFor(stop.name)} />}
       <div className="next-text">
         <div className="section">
           <h2 className="name">An idea for {when}</h2>
@@ -59,7 +65,7 @@ export function DayGuide({ day, picture, onOpen }: DayGuideProps) {
             );
           })}
         </ul>
-        <button className={`btn ${picture ? 'primary' : ''}`} onClick={suggestAll}>{isAlone(trip) ? `Add ${what} to the calendar` : `Put ${what} to the vote`}</button>
+        <button className={`btn ${isFirst ? 'primary' : ''}`} onClick={suggestAll}>{isAlone(trip) ? `Add ${what} to the calendar` : `Put ${what} to the vote`}</button>
       </div>
     </section>
   );
