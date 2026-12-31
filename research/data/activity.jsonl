@@ -601,3 +601,4 @@
 {"at": "2026-12-30T17:52:44-06:00", "who": "photo-finder", "text": "Writing photo shortlists for the picker", "why": "A second worker now downloads and crops"}
 {"at": "2026-12-30T17:54:41-06:00", "who": "app-manager", "text": "The app now runs on all 172 places, and every test passes", "why": "Next come the cards, the details and the map, which were built for 27 places"}
 {"at": "2026-12-30T17:59:43-06:00", "who": "app-manager", "text": "Cards show a picture and the short facts, and details have the rest", "why": "Lists of up to 44 places stay quick to read: the best eight first, then the rest on request"}
+{"at": "2026-12-30T18:02:09-06:00", "who": "photo-finder", "text": "Listed Arusha, the north and Stone Town", "why": "Beaches next; 49 shortlists ready"}
