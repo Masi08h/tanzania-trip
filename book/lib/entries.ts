@@ -1,4 +1,5 @@
 import type { Area } from '../../src/data/suggestions';
+import { glutenDegreeOf } from './details';
 import type { Region } from '../types';
 
 const todoEntries = ({ todo }: Region) => [...todo.top, ...todo.more];
@@ -24,7 +25,7 @@ export function problemsIn(regions: Region[], areas: Pick<Area, 'name' | 'items'
         else {
           if (found.kind !== kind) problems.push(`${place} is in the wrong section of ${region.title}.`);
           if (!region.areas.some(({ name }) => name === found.area)) problems.push(`${place} is in ${region.title}, but the research has it in ${found.area}.`);
-          if (found.gluten?.level === 'unsafe' && !gluten) problems.push(`${place} has a known gluten problem, and the book doesn't say what it is.`);
+          if (found.kind === 'food' && ['reports', 'menu', 'risk'].includes(glutenDegreeOf(found)) && !gluten) problems.push(`${place} has a gluten badge that the book doesn't explain.`);
         }
       }
     }

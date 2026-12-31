@@ -32,12 +32,17 @@ try {
 
   const photos: PhotoPlace[] = await view.evaluate((points) => {
     const pages = [...document.querySelectorAll('.page')];
+    const rounded = (value: number) => Math.round(value * points * 100) / 100;
+    const glassOn = (page: Element) => {
+      const sheet = page.querySelector('.sheet')!;
+      return { y: rounded(sheet.getBoundingClientRect().top - page.getBoundingClientRect().top), corner: rounded(parseFloat(getComputedStyle(sheet).borderTopLeftRadius)) };
+    };
     return [...document.querySelectorAll<HTMLElement>('[data-photo]')].map((spot) => {
       const page = spot.closest('.page')!;
       const [box, edge] = [spot.getBoundingClientRect(), page.getBoundingClientRect()];
       const inPoints = { x: box.left - edge.left, y: box.top - edge.top, width: box.width, height: box.height, corner: parseFloat(getComputedStyle(spot).borderRadius) || 0 };
-      const [x, y, width, height, corner] = Object.values(inPoints).map((value) => Math.round(value * points * 100) / 100);
-      return { page: pages.indexOf(page), link: spot.dataset.photo!, x, y, width, height, corner, ...('strip' in spot.dataset && { isStrip: true }) };
+      const [x, y, width, height, corner] = Object.values(inPoints).map(rounded);
+      return { page: pages.indexOf(page), link: spot.dataset.photo!, x, y, width, height, corner, ...('strip' in spot.dataset && { isStrip: true, glass: glassOn(page) }) };
     });
   }, POINTS);
 

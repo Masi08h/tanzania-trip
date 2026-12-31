@@ -3,7 +3,7 @@ import {
   type PDFPage,
 } from 'pdf-lib';
 import type { PhotoPlace } from './photoPlaces';
-import { cutToFit, plainColour, softPage, type Picture } from './pictures';
+import { cutToFit, plainColour, shaded, softPage, type Picture } from './pictures';
 
 const TURQUOISE = '#0b6e70';
 /** A quarter circle's handles sit this far from its corner, for a corner of 1. */
@@ -23,13 +23,13 @@ function outlineOf({ x: left, width, height, corner }: Box, bottom: number) {
   ];
 }
 
-/** Draws a JPEG on a page: over what's there, or behind it. */
-async function draw(document: PDFDocument, page: PDFPage, jpeg: Uint8Array, box: Box, isBehind = false) {
+/** Draws a JPEG on a page: over what's there, or behind it. `inside` cuts it to another outline than its own. */
+async function draw(document: PDFDocument, page: PDFPage, jpeg: Uint8Array, box: Box, { isBehind = false, inside = box } = {}) {
   const { ref } = await document.embedJpg(jpeg);
   const bottom = page.getHeight() - box.y - box.height;
   const name = page.node.newXObject('Photo', ref);
   const drawing = document.context.register(document.context.contentStream([
-    pushGraphicsState(), ...outlineOf(box, bottom), clip(), endPath(),
+    pushGraphicsState(), ...outlineOf(inside, page.getHeight() - inside.y - inside.height), clip(), endPath(),
     concatTransformationMatrix(box.width, 0, 0, box.height, box.x, bottom), drawObject(name), popGraphicsState(),
   ]));
   if (isBehind) (page.node.Contents() as PDFArray).insert(0, drawing);
@@ -46,10 +46,13 @@ export async function openPages(file: ArrayBuffer) {
       const page = pages[place.page];
       if (place.isStrip) {
         const photo = picture ?? plainColour(TURQUOISE);
-        const whole = { x: 0, y: 0, corner: 0, ...page.getSize() };
-        // The last one drawn behind is furthest back.
-        await draw(document, page, await cutToFit(photo, place), place, true);
-        await draw(document, page, await softPage(photo, place, whole), whole, true);
+        const { width, height } = page.getSize();
+        const whole = { x: 0, y: 0, corner: 0, width, height };
+        // Below the page's edge, so only the glass's top corners show.
+        const inside = place.glass && { x: 0, y: place.glass.y, width, height: height - place.glass.y + place.glass.corner, corner: place.glass.corner };
+        // The last one drawn behind is furthest back. The clear photo goes there, so no edge of it shows through the glass.
+        await draw(document, page, await softPage(photo, place, whole), whole, { isBehind: true, inside });
+        await draw(document, page, await cutToFit(photo, place, shaded), place, { isBehind: true });
       } else if (picture) await draw(document, page, await cutToFit(picture, place), place);
     },
     save: async () => new Blob([await document.save() as Uint8Array<ArrayBuffer>], { type: 'application/pdf' }),

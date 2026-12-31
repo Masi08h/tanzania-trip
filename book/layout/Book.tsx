@@ -8,11 +8,8 @@ import { Opener } from './Opener';
 
 /** The height for words on a page, in pixels. The stylesheet leaves the same between its margins. */
 const ROOM = 946;
-/** What's left at the end of a region is for notes, if it's worth it. */
-const ROOM_FOR_NOTES = 150;
-/** On other pages the large photos share what's left, up to this much each. */
-const MOST_GROWTH = 76;
-const LINE = 30;
+/** The large photos on a page share the height that's left, up to this much each. */
+const MOST_GROWTH = 110;
 
 /** Pieces only have their real height once the browser has laid them out, so they're all drawn once, out of the way. */
 function Measure({ chapters, onDone }: { chapters: Chapter[]; onDone: (heights: Map<string, number>) => void }) {
@@ -40,11 +37,10 @@ function Leaf({ number, title, className = '', id, children }: { number: number;
   );
 }
 
-function Flow({ chapter, page, isLast }: { chapter: Chapter; page: Page; isLast: boolean }) {
+function Flow({ chapter, page }: { chapter: Chapter; page: Page }) {
   const pieceOf = new Map(chapter.pieces.map((piece) => [piece.id, piece]));
-  const hasNotes = isLast && chapter.region && page.spare > ROOM_FOR_NOTES;
   const growing = page.rows.flat(2).filter((id) => pieceOf.get(id)!.canGrow).length;
-  const growth = hasNotes || !growing ? 0 : Math.min(page.spare / growing, MOST_GROWTH);
+  const growth = growing ? Math.min(page.spare / growing, MOST_GROWTH) : 0;
   return (
     <div className="flow" style={{ '--growth': `${growth}px` } as CSSProperties}>
       {page.rows.map((columns) => (
@@ -52,7 +48,6 @@ function Flow({ chapter, page, isLast }: { chapter: Chapter; page: Page; isLast:
           {columns.map((ids, index) => <div key={index}>{ids.map((id) => <div key={id} className="piece">{pieceOf.get(id)!.content}</div>)}</div>)}
         </div>
       ))}
-      {hasNotes && <div className="notes"><h3>Notes</h3>{Array.from({ length: Math.floor((page.spare - 60) / LINE) }, (_, index) => <hr key={index} />)}</div>}
     </div>
   );
 }
@@ -86,7 +81,7 @@ export function Book() {
         return [
           chapter.region && <Leaf key={id} number={first - 1} title={chapter.title} className="on-photo" id={id}><Opener region={chapter.region} numberOf={numberOf} /></Leaf>,
           ...pages.map((page, index) => (
-            <Leaf key={`${id} ${index}`} number={first + index} title={chapter.title}><Flow chapter={chapter} page={page} isLast={index === pages.length - 1} /></Leaf>
+            <Leaf key={`${id} ${index}`} number={first + index} title={chapter.title}><Flow chapter={chapter} page={page} /></Leaf>
           )),
         ];
       })}

@@ -1,4 +1,4 @@
-import { suggestions, type Suggestion } from '../../src/data/suggestions';
+import { suggestions, type GlutenDegree, type Suggestion } from '../../src/data/suggestions';
 import { slugOf } from '../../src/lib/slug';
 import type { Entry } from '../types';
 
@@ -25,17 +25,21 @@ export function shortAddress(address: string) {
   return page.length > LONG_ADDRESS ? site : page;
 }
 
+/** What the badge says. A known problem always counts most. */
+export const glutenDegreeOf = ({ gluten }: Pick<Suggestion, 'gluten'>): GlutenDegree | 'nothing' =>
+  !gluten ? 'nothing' : gluten.level === 'unsafe' ? 'risk' : gluten.degree ?? 'tag';
+
 /** Everything to print about a place: the book's own words where it has them, and the research for the rest. */
 export function detailsOf(entry: Entry) {
   const place = research.get(entry.place);
   if (!place?.photo) throw new Error(`There's no research, or no photo, for ${entry.place}`);
-  const { kind, icon, photo, closed, splurge, website, price, hours, gluten } = place;
+  const { kind, icon, photo, closed, splurge, website, price, hours } = place;
   return {
     id: slugOf(entry.place),
     kind, icon, photo, closed, splurge, website,
     price: entry.price ?? price,
     hours: entry.hours ?? hours,
     score: scoreOf(place),
-    glutenLevel: gluten?.level ?? ('none' as const),
+    glutenDegree: glutenDegreeOf(place),
   };
 }

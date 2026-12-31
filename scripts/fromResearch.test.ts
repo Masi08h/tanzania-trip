@@ -33,6 +33,8 @@ test('a place that closes in May says so in a few words', () => {
 test('gluten and links stay strict', () => {
   expect(only(place('A', { gluten: { level: 'none', note: 'Nothing found.' } })).gluten).toBeUndefined();
   expect(only(place('A', { gluten: { level: 'food', note: 'Has a menu.' } })).gluten).toEqual({ level: 'food', by: '', date: '2026-12-30', note: 'Has a menu.' });
+  expect(only(place('A', { gluten: { level: 'food', degree: 'menu', note: 'Has a menu.' } })).gluten?.degree).toBe('menu');
+  expect(problemsIn([section(place('A', { gluten: { level: 'none', degree: 'risk' } }))])).toHaveLength(1);
   expect(problemsIn([section(place('A', { gluten: { level: 'kitchen' as 'food' } }))])).toHaveLength(1);
   // Its own website first, then a page that's about it. Never a list.
   expect(only(place('A')).link).toBe('https://example.com/cafe');

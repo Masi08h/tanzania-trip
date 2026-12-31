@@ -11,6 +11,8 @@ export interface PhotoPlace {
   corner: number;
   /** True for the wide photo at the start of a region. It goes behind the words, and softly behind the glass below it too. */
   isStrip?: true;
+  /** For a strip: the glass over the rest of the page. The soft photo fills exactly that. */
+  glass?: { y: number; corner: number };
 }
 
 /** What `npm run book` writes beside the printed pages. */

@@ -1,5 +1,5 @@
 import type { IconName } from '../src/components/Icon.tsx';
-import type { PartOfDay, PlacePhoto, Suggestion, Suggestions } from '../src/data/suggestions.ts';
+import type { GlutenDegree, PartOfDay, PlacePhoto, Suggestion, Suggestions } from '../src/data/suggestions.ts';
 import type { IdeaKind } from '../src/data/types.ts';
 import { slugOf } from '../src/lib/slug.ts';
 
@@ -29,7 +29,7 @@ export interface ResearchPlace {
   website?: string;
   websitePicture?: boolean;
   rating?: { score: number; count: number; where: string };
-  gluten?: { level: 'food' | 'unsafe' | 'none'; note?: string };
+  gluten?: { level: 'food' | 'unsafe' | 'none'; degree?: GlutenDegree | 'nothing'; note?: string };
   photo?: PlacePhoto;
   sources: { url: string }[];
   checked?: string;
@@ -64,8 +64,15 @@ export const closedIn = (mayJune = '') => /^[^.:]*\bclosed\b[^.:]*\bMay\b[^.:]*/
 /** Pages that list many places say little about any one of them. */
 const isList = (url: string) => /wanderlog\.com\/list|tripadvisor\.[^/]+\/(Restaurants|Attractions)-/.test(url);
 
+/** Nothing found is the same as no check at all. */
+function glutenOf({ gluten, checked = '' }: ResearchPlace): Suggestion['gluten'] {
+  if (!gluten || gluten.level === 'none') return undefined;
+  const { level, degree, note = '' } = gluten;
+  return { level, ...(degree && degree !== 'nothing' && { degree }), by: '', date: checked, note };
+}
+
 function toSuggestion(place: ResearchPlace): Suggestion {
-  const { kind, name, formerly, icon, at, rough, best, start, splurge, why, rating, caution, website, websitePicture, gluten, photo, checked = '' } = place;
+  const { kind, name, formerly, icon, at, rough, best, start, splurge, why, rating, caution, website, websitePicture, photo } = place;
   return {
     kind, name, formerly, icon, at,
     rough: rough || undefined,
@@ -75,7 +82,7 @@ function toSuggestion(place: ResearchPlace): Suggestion {
     best, start,
     splurge: splurge || undefined,
     closed: closedIn(place.mayJune),
-    gluten: gluten && gluten.level !== 'none' ? { level: gluten.level, by: '', date: checked, note: gluten.note ?? '' } : undefined,
+    gluten: glutenOf(place),
     photo: photo && { link: photo.link, page: photo.page, shows: photo.shows, credit: photo.credit, isPlace: photo.isPlace },
     why,
     mayJune: worthSaying(place.mayJune) || undefined,
@@ -96,6 +103,7 @@ export function problemsIn(sections: Section[]): string[] {
     return [
       ...(twin ? [`${name}: two places have this name`] : []),
       ...(gluten && !['food', 'unsafe', 'none'].includes(gluten.level) ? [`${name}: research can't confirm a kitchen, only one of us can`] : []),
+      ...(gluten?.level === 'none' && gluten.degree && gluten.degree !== 'nothing' ? [`${name}: its gluten level says nothing was found, but its degree says otherwise`] : []),
       ...(photo && !isPicture(photo) ? [`${name}: its photo needs a link and a page on Wikimedia, what it shows and a credit`] : []),
     ];
   });

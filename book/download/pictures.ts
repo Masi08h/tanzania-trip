@@ -5,7 +5,7 @@ const QUALITY = 0.82;
 /** Printers and good screens show about this many pixels per point, which is 288 to an inch. */
 const SHARPEST = 4;
 /** The widest a picture ever needs to be, to keep the file small enough to email. */
-const WIDEST = 1600;
+const WIDEST = 1400;
 /** So few pixels across a page that only soft colours are left. */
 const SOFT = 56;
 
@@ -31,12 +31,26 @@ export function middlePart(picture: { width: number; height: number }, box: { wi
 }
 
 /** The middle of a picture, cut to fit a box that's measured in points. */
-export function cutToFit(picture: Picture, box: { width: number; height: number }) {
+export function cutToFit(picture: Picture, box: { width: number; height: number }, finish?: (context: CanvasRenderingContext2D, scale: number) => void) {
   const part = middlePart(picture, box);
   const width = Math.min(part.width, box.width * SHARPEST, WIDEST);
   const { canvas, context } = blank(width, (width * box.height) / box.width);
   context.drawImage(picture, part.x, part.y, part.width, part.height, 0, 0, canvas.width, canvas.height);
+  finish?.(context, width / box.width);
   return asJpeg(canvas);
+}
+
+/** How dark a wide photo gets towards its lower edge, so a white title can be read on it: [points above that edge, darkness]. */
+const SHADE = [[0, 0.6], [128, 0.4], [225, 0]];
+
+/** Darkens the lower part of a photo. Part of the photo itself, so it can't show through the glass. */
+export function shaded(context: CanvasRenderingContext2D, scale: number) {
+  const { width, height } = context.canvas;
+  const top = SHADE[SHADE.length - 1][0] * scale;
+  const shade = context.createLinearGradient(0, height, 0, height - top);
+  for (const [above, darkness] of SHADE) shade.addColorStop((above * scale) / top, `rgba(0, 0, 0, ${darkness})`);
+  context.fillStyle = shade;
+  context.fillRect(0, height - top, width, top);
 }
 
 /** The photo for behind the glass: flipped again and again below itself, so it carries on down the page, then blurred. */

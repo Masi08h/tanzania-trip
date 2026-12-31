@@ -23,7 +23,7 @@ test('it says what doesn\'t match', () => {
   expect(problemsIn([region([entry('Boat'), entry('Boat'), entry('Bakery'), entry('Museum')], [])], areas)).toEqual([
     'Boat is in the book twice.',
     'Bakery is in the wrong section of North.',
-    'Bakery has a known gluten problem, and the book doesn\'t say what it is.',
+    'Bakery has a gluten badge that the book doesn\'t explain.',
     'Museum isn\'t in the research.',
   ]);
   expect(problemsIn([region([entry('Boat')], [])], [...areas, { name: 'Coast', items: [item('Beach', 'todo')] }])).toEqual(['Bakery isn\'t in the book.', 'Beach isn\'t in the book.']);

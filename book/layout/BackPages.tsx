@@ -4,8 +4,7 @@ import { card } from '../content/card';
 export const GlutenCard = () => (
   <>
     <h1 className="title">Gluten card</h1>
-    <p>Cut along the line, fold it in the middle and show it to whoever is cooking. Before the trip, ask someone who speaks Swahili to check the Swahili side.</p>
-    <p className="mark"><span className="tick" /><span>Checked by a Swahili speaker</span></p>
+    <p>Cut along the line, fold it in the middle and show it to whoever is cooking. The Swahili side hasn't been checked by a Swahili speaker yet, so ask one to read it before you rely on it.</p>
     <div className="cut-out">
       {card.map(({ language, hello, illness, cannotEat, canEat, please, question, unsure }) => (
         <section key={language} lang={language === 'English' ? 'en' : 'sw'}>

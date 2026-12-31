@@ -17,6 +17,12 @@ export interface PlacePhoto {
   isPlace: boolean;
 }
 
+/**
+ * How far the evidence on gluten goes, best first: someone avoiding gluten ate there and was fine, the place itself offers
+ * gluten-free dishes, only a label or a mention, or signs of flour or shared fryers. None of them means a kitchen is safe.
+ */
+export type GlutenDegree = 'reports' | 'menu' | 'tag' | 'risk';
+
 export interface Suggestion {
   kind: IdeaKind;
   name: string;
@@ -42,7 +48,7 @@ export interface Suggestion {
   /** Set if it closes in May: what to say about that on its card. */
   closed?: string;
   /** Only from a source, and never 'kitchen': that takes one of us asking. */
-  gluten?: GlutenCheck & { level: 'food' | 'unsafe' };
+  gluten?: GlutenCheck & { level: 'food' | 'unsafe'; degree?: GlutenDegree };
   photo?: PlacePhoto;
 
   // The rest only shows on its details.

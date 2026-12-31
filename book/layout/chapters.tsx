@@ -35,7 +35,9 @@ const Heading = ({ id, icon, note, children }: { id: string; icon?: IconName; no
   </div>
 );
 
-const entryPiece = (entry: Entry, size: EntrySize): Piece => ({ id: detailsOf(entry).id, half: size === 'short', canGrow: size === 'top', content: <PlaceEntry entry={entry} size={size} /> });
+const entryPiece = (entry: Entry, size: EntrySize): Piece => ({
+  id: detailsOf(entry).id, half: size === 'short', canGrow: size !== 'short' && size !== 'wide', content: <PlaceEntry entry={entry} size={size} />,
+});
 
 /** Headings with short entries under them, in two columns. One that's alone gets the whole width. */
 function shortPieces(id: string, groups: { title: string; entries: Entry[] }[]): Piece[] {
@@ -51,7 +53,8 @@ function regionChapter(region: Region): Chapter {
   /** The only place of its kind needs no heading. */
   const top = (kind: string, entries: Entry[], others: number): Piece[] => [
     ...(entries.length + others > 1 && entries.length > 0 ? [{ id: `${id}: top ${kind}`, heading: true, content: <h3>Top picks</h3> }] : []),
-    ...entries.map((entry) => entryPiece(entry, 'top')),
+    // The best one gets the page's whole width. The photos of the others are on the left and right in turn.
+    ...entries.map((entry, index) => entryPiece(entry, index === 0 ? 'feature' : index % 2 === 1 ? 'top' : 'flipped')),
   ];
   return {
     id, title, region,
