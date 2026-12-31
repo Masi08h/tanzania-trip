@@ -69,7 +69,7 @@ Small casual spot near Nungwi House for local street food, coffee and sandwiches
 - **Price:** Mid-range (Luxa Terra price sign)
 - **Reviews:** 4.8 from 448 on Google
 - **Gluten evidence:** Flour risk
-- **Gluten:** Has gluten-free food, kitchen not confirmed. A coeliac map reports many gluten-free choices, including a birthday cake. It also bakes its own ciabatta and has a pastry counter. Nothing shows how these are kept apart. Ask before ordering. [Source](https://luxaterra.com/passion-and-thyme/)
+- **Gluten:** **Not safe**. A coeliac map reports many gluten-free choices, including a birthday cake. It also bakes its own ciabatta and has a pastry counter. Nothing shows how these are kept apart. Ask before ordering. [Source](https://luxaterra.com/passion-and-thyme/)
 - **Sure of:** Tripadvisor 4.9 from 107 reviews; Not marked closed on a list read in late 2026
 - **Not sure of:** No recent review dates seen; Map pin is only for Nungwi village; Hours not found
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings and open status, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10), [atly.com](https://www.atly.com/gluten-free/location/Passion-Thyme) (gluten-free dishes described by diners, 2026), [luxaterra.com](https://luxaterra.com/passion-and-thyme/) (homemade bread, pastry counter, price sign, 2026)
@@ -347,7 +347,7 @@ Restaurant at the Lapili residence in Kairo village, Kiwengwa.
 - **Price:** Not found
 - **Reviews:** 5.0 from 205 on Tripadvisor
 - **Gluten evidence:** Flour risk
-- **Gluten:** Nothing found. An Italian kitchen serving pizza and homemade pasta. Nothing found about gluten-free food or keeping flour apart. [Source](https://wanderlog.com/place/details/2803508/la-capannina-zanzibar)
+- **Gluten:** **Not safe**. An Italian kitchen serving pizza and homemade pasta. Nothing found about gluten-free food or keeping flour apart. [Source](https://wanderlog.com/place/details/2803508/la-capannina-zanzibar)
 - **Sure of:** Google 4.9 from 264 reviews on the list read; Not marked closed
 - **Not sure of:** Pin is for Kiwengwa beach; Prices not found
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, address, open status, 2026-10), [wanderlog.com](https://wanderlog.com/place/details/2803508/la-capannina-zanzibar) (hours, pizza and pasta, 2026-12)
@@ -405,8 +405,8 @@ Local restaurant in Kiwengwa.
 - **May and June:** Listed as open in late 2026; May opening not confirmed.
 - **Price:** Not found
 - **Reviews:** 4.7 from 62 on Tripadvisor
-- **Gluten evidence:** Nothing found
-- **Gluten:** Nothing found. No gluten-free mention. It serves vegetable chapati rolls, so there is wheat flour on the menu. [Source](https://wanderlog.com/list/geoCategory/205596)
+- **Gluten evidence:** Flour risk
+- **Gluten:** **Not safe**. No gluten-free mention. It serves vegetable chapati rolls, so there is wheat flour on the menu. [Source](https://wanderlog.com/list/geoCategory/205596)
 - **Sure of:** Google 4.4 from 98 reviews; Not marked closed
 - **Not sure of:** Menu, prices and hours not found; Pin is for Kiwengwa beach
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, 2026-10)
@@ -517,8 +517,8 @@ Food stalls on the road to Paje beach with seafood, Asian, Mexican and pizza.
 - **May and June:** No May closure found. Cover from rain not checked.
 - **Price:** Mid-range
 - **Reviews:** 4.6 from 896 on Google
-- **Gluten evidence:** Nothing found
-- **Gluten:** Nothing found. Nothing found. Stalls sell pizza, crepes and pancakes, so ask about flour and shared equipment. [Source](https://worldoflina.com/?p=32006)
+- **Gluten evidence:** Flour risk
+- **Gluten:** **Not safe**. Nothing found. Stalls sell pizza, crepes and pancakes, so ask about flour and shared equipment. [Source](https://worldoflina.com/?p=32006)
 - **Sure of:** Live music at weekends, per two sources; In a Paje guide updated February 2026
 - **Not sure of:** Music nights in May and June not confirmed; No Tripadvisor rating seen; Map pin is only for Paje village
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (rating and music, 2026-12), [worldoflina.com](https://worldoflina.com/?p=32006) (stalls and music, 2026-02)

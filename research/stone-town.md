@@ -29,7 +29,7 @@ Busy local eatery where you pick Zanzibari dishes at the counter: biryani, cocon
 - **Price:** Budget, per Wanderlog; no figures found
 - **Reviews:** 4.2 from 5753 on Google, shown on Wanderlog
 - **Gluten evidence:** Flour risk
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Lonely Planet lists fresh naan and fried fish, so expect flour in the kitchen. A March 2026 gluten-free guide says there are gluten-free options, with nothing on fryers or training. Ask before ordering. [Source](https://www.lonelyplanet.com/pois/1501073)
+- **Gluten:** **Not safe**. Lonely Planet lists fresh naan and fried fish, so expect flour in the kitchen. A March 2026 gluten-free guide says there are gluten-free options, with nothing on fryers or training. Ask before ordering. [Source](https://www.lonelyplanet.com/pois/1501073)
 - **Sure of:** By the Mkunazini baobab tree, New Mkunazini Road; Rated 4.2 on Google (5,753) and 4.1 on Tripadvisor (1,486), seen October 2026; Listed as operating in a guide revised May 2026
 - **Not sure of:** Hours come from one source; No prices found; Whether fried food shares oil with anything floured
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (ratings and address, 2026-10), [altezzatravel.com](https://altezzatravel.com/articles/restaurants-in-zanzibar) (food, hours, address, 2026-05), [lonelyplanet.com](https://www.lonelyplanet.com/pois/1501073) (counter service and dishes, including naan), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten-free note, 2026-03), [lonelyplanet.com](https://www.lonelyplanet.com/pois/1501073) (naan and fried fish, undated)
@@ -49,7 +49,7 @@ Restaurant on Shangani Street in the old town's waterfront quarter.
 - **Price:** Mains 26,000 to 140,000 TSh (about US$10 to 56), undated menu
 - **Reviews:** 4.4 from 1689 on Google, shown on Wanderlog
 - **Gluten evidence:** Flour risk
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Its menu has a gluten legend, and a March 2026 guide says choices are labelled and staff trained. It also serves pizza, focaccia and battered food; nothing on fryers or keeping flour apart. Ask before ordering. [Source](https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/znzph/documents/BHZ_Food_Menu.pdf)
+- **Gluten:** **Not safe**. Its menu has a gluten legend, and a March 2026 guide says choices are labelled and staff trained. It also serves pizza, focaccia and battered food; nothing on fryers or keeping flour apart. Ask before ordering. [Source](https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/znzph/documents/BHZ_Food_Menu.pdf)
 - **Sure of:** Shangani Street; Rated 4.4 on Google (1,689) and 4.5 on Tripadvisor (904), seen October 2026; Named in a gluten-free guide published March 2026
 - **Not sure of:** Gluten handling rests on one guide; Map point marks the neighbourhood only and did not come from a source; Which dishes the menu marks for gluten
 - **Website:** https://www.hyatt.com/park-hyatt/en-US/znzph-park-hyatt-zanzibar/dining
@@ -70,7 +70,7 @@ Waterfront restaurant at Shangani serving Zanzibari dishes with a modern turn, p
 - **Price:** Mains about 22,000 to 80,000 TSh (US$9 to 32), menu filed 2023
 - **Reviews:** 4.3 from 2028 on Google, shown on Wanderlog
 - **Gluten evidence:** Flour risk
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Its own menu has pizza, home-baked bread, chapati and flatbreads, and marks no gluten-free dishes. Tripadvisor tags it for gluten-free options. Ask before ordering. [Source](https://6degreessouth.co.tz/home/wp-content/uploads/2023/05/6-ZNZ-FOOD-MENU-WEB.pdf)
+- **Gluten:** **Not safe**. Its own menu has pizza, home-baked bread, chapati and flatbreads, and marks no gluten-free dishes. Tripadvisor tags it for gluten-free options. Ask before ordering. [Source](https://6degreessouth.co.tz/home/wp-content/uploads/2023/05/6-ZNZ-FOOD-MENU-WEB.pdf)
 - **Sure of:** Plot 60, Shangani waterfront; Rated 4.3 on Google (2,028) and 4.3 on Tripadvisor (1,764), seen October 2026; Listed in a guide revised May 2026
 - **Not sure of:** Map point marks the neighbourhood only and did not come from a source; Menu prices may be older than 2026
 - **Website:** http://www.6degreessouth.co.tz/
@@ -154,7 +154,7 @@ Coffee house on Mkunazini Street.
 - **Price:** Not found
 - **Reviews:** 4.6 from 1435 on Google, shown on Wanderlog
 - **Gluten evidence:** Flour risk
-- **Gluten:** Nothing found. Its own site lists cakes, muffins, wraps and mini pizzas, and says nothing about gluten-free food. Ask before ordering. [Source](https://www.utengule.com/zanzibar-coffee-house)
+- **Gluten:** **Not safe**. Its own site lists cakes, muffins, wraps and mini pizzas, and says nothing about gluten-free food. Ask before ordering. [Source](https://www.utengule.com/zanzibar-coffee-house)
 - **Sure of:** 64 Mkunazini Street; Google 4.6 (1,435), Tripadvisor 4.5 (1,115)
 - **Not sure of:** Map point marks the street area only and did not come from a source; Price
 - **Website:** https://www.utengule.com/zanzibar-coffee-house
@@ -297,7 +297,7 @@ Italian restaurant and pizzeria on Benjamin Mkapa Road.
 - **Price:** Not found
 - **Reviews:** 4.4 from 972 on Google, shown on Wanderlog
 - **Gluten evidence:** Flour risk
-- **Gluten:** Has gluten-free food, kitchen not confirmed. A pizzeria. Wanderlog says it offers gluten-free options, but nothing shows how they are kept apart from wheat dough. Ask before ordering. [Source](https://wanderlog.com/list/geoCategory/34692/)
+- **Gluten:** **Not safe**. A pizzeria. Wanderlog says it offers gluten-free options, but nothing shows how they are kept apart from wheat dough. Ask before ordering. [Source](https://wanderlog.com/list/geoCategory/34692/)
 - **Sure of:** Google 4.4 (972), Tripadvisor 4.5 (320); Not marked closed in a list updated June 2026
 - **Not sure of:** How gluten-free food is prepared; Map point is approximate and not from a source
 - **Website:** https://da-luigi-ristorante-pizzeria.mystrikingly.com/

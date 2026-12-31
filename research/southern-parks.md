@@ -111,7 +111,7 @@ Italian restaurant in a former convent courtyard about 3 km from Iringa's centre
 - **Price:** About 40,000 to 50,000 shillings a person (US$16 to 20; Restaurant Guru, 2026)
 - **Reviews:** 4.7 from 139 on Tripadvisor (shown on Wanderlog)
 - **Gluten evidence:** Flour risk
-- **Gluten:** Nothing found. A pizzeria with brick-oven pizza, so expect wheat flour about. No gluten-free dishes or separate preparation found. [Source](https://mytanzaniatimes.blogspot.com/2024/09/restaurant-review-iringa-mama-iringa.html)
+- **Gluten:** **Not safe**. A pizzeria with brick-oven pizza, so expect wheat flour about. No gluten-free dishes or separate preparation found. [Source](https://mytanzaniatimes.blogspot.com/2024/09/restaurant-review-iringa-mama-iringa.html)
 - **Sure of:** Reviewed within a few months of December 2026; Serves pizza, gnocchi, lasagne and salads
 - **Not sure of:** Whether any dish can be made without gluten; Current prices
 - **Website:** https://mamairinga.co.tz/
@@ -132,7 +132,7 @@ Daytime cafe at the Neema Crafts centre in Iringa, serving European and Swahili 
 - **Price:** Not found
 - **Reviews:** 4.4 from 428 on Google (shown on Wanderlog)
 - **Gluten evidence:** Flour risk
-- **Gluten:** Nothing found. A guidebook lists cakes, cookies and cinnamon buns, so expect wheat flour about. No gluten-free dishes found. [Source](https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants)
+- **Gluten:** **Not safe**. A guidebook lists cakes, cookies and cinnamon buns, so expect wheat flour about. No gluten-free dishes found. [Source](https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants)
 - **Sure of:** Listed as open on Wanderlog in October 2026
 - **Not sure of:** Current prices and hours; Map point is approximate
 - **Website:** https://neemacrafts.com/cafe

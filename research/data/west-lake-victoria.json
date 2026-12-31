@@ -344,7 +344,7 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "none",
+    "level": "unsafe",
     "degree": "risk",
     "note": "A 2021 review mentions butter naan, so expect wheat flour in the kitchen. No gluten-free dishes found.",
     "source": "https://www.tripadvisor.com/Restaurant_Review-g678707-d19975609-Reviews-Mo_Pragz_Kitchen-Mwanza_Mwanza_Region.html"

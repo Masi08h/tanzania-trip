@@ -321,8 +321,8 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "food",
-    "degree": "tag",
+    "level": "unsafe",
+    "degree": "risk",
     "note": "Tripadvisor lists gluten-free options; that is only a label, and nothing describes them. Reviews mention pizza, burgers and chapati, so expect flour in the kitchen. Nothing on fryers. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html"
    },

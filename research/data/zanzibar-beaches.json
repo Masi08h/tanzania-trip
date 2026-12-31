@@ -327,7 +327,7 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "food",
+    "level": "unsafe",
     "degree": "risk",
     "note": "A coeliac map reports many gluten-free choices, including a birthday cake. It also bakes its own ciabatta and has a pastry counter. Nothing shows how these are kept apart. Ask before ordering.",
     "source": "https://luxaterra.com/passion-and-thyme/"
@@ -530,8 +530,8 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "degree": "nothing",
+    "level": "unsafe",
+    "degree": "risk",
     "note": "Nothing found. Stalls sell pizza, crepes and pancakes, so ask about flour and shared equipment.",
     "source": "https://worldoflina.com/?p=32006"
    },
@@ -1981,7 +1981,7 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "none",
+    "level": "unsafe",
     "degree": "risk",
     "note": "An Italian kitchen serving pizza and homemade pasta. Nothing found about gluten-free food or keeping flour apart.",
     "source": "https://wanderlog.com/place/details/2803508/la-capannina-zanzibar"
@@ -2151,8 +2151,8 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "none",
-    "degree": "nothing",
+    "level": "unsafe",
+    "degree": "risk",
     "note": "No gluten-free mention. It serves vegetable chapati rolls, so there is wheat flour on the menu.",
     "source": "https://wanderlog.com/list/geoCategory/205596"
    },

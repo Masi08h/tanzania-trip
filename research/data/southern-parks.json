@@ -147,7 +147,7 @@
     "where": "Tripadvisor (shown on Wanderlog)"
    },
    "gluten": {
-    "level": "none",
+    "level": "unsafe",
     "degree": "risk",
     "note": "A pizzeria with brick-oven pizza, so expect wheat flour about. No gluten-free dishes or separate preparation found.",
     "source": "https://mytanzaniatimes.blogspot.com/2024/09/restaurant-review-iringa-mama-iringa.html"
@@ -281,7 +281,7 @@
     "where": "Google (shown on Wanderlog)"
    },
    "gluten": {
-    "level": "none",
+    "level": "unsafe",
     "degree": "risk",
     "note": "A guidebook lists cakes, cookies and cinnamon buns, so expect wheat flour about. No gluten-free dishes found.",
     "source": "https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants"
