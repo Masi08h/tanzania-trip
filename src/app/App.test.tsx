@@ -565,6 +565,26 @@ test('the map has every researched place, and tapping one offers the way there a
   expect(card().getByText('On the calendar, 29 May')).toBeTruthy();
 });
 
+test('places that share a pin open as a list, with a way back to it', async () => {
+  const { user } = open('map');
+  await user.click(screen.getByRole('button', { name: /places:.*The Blue Heron/ }));
+  const list = () => within(screen.getByRole('region', { name: 'Places here' }));
+  await user.click(list().getByRole('button', { name: 'The Blue Heron' }));
+  const card = within(screen.getByRole('region', { name: 'The Blue Heron' }));
+  await user.click(card.getByRole('button', { name: 'Back to the list' }));
+  expect(list().getByRole('button', { name: "George's Tavern" })).toBeTruthy();
+});
+
+test('a place too far from our stops is on the map, but cannot go on a day', async () => {
+  const { user } = open('map');
+  await user.click(screen.getByRole('button', { name: 'Kilwa Kisiwani ruins' }));
+  const card = within(screen.getByRole('region', { name: 'Kilwa Kisiwani ruins' }));
+  expect(card.getByText(/too far from where we're staying/)).toBeTruthy();
+  expect(card.queryByRole('button', { name: 'Suggest' })).toBeNull();
+  await user.click(card.getByRole('button', { name: 'Details' }));
+  expect(dialog().queryByRole('button', { name: 'Suggest it for a day' })).toBeNull();
+});
+
 test('a second activity on a day can be extra, or go up against the first', async () => {
   const { user, store } = open('ideas');
   await anaAndBen(store);

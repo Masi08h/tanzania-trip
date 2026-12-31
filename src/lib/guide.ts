@@ -100,16 +100,20 @@ function isGoodPick(place: Place, stop: Stop, { date, time }: Slot) {
 /**
  * What a guide would suggest for every open slot from now on. Each slot gets a different place that suits
  * its time. Nowhere with a known gluten problem, or closed that month, is put forward, and when the
- * restaurants nearby run out, or there are none, it's a meal where we're staying.
+ * restaurants nearby run out, or there are none, it's a meal where we're staying. A day trip leaves
+ * lunch open, because we won't be back for it.
  */
 export function guide(trip: Trip, now: { date: string; time: string }): GuideDay[] {
   const used = onCalendar(trip);
   return routeOf(trip.stops).flatMap((stop) => daysAt(trip, stop).filter((date) => date >= now.date).flatMap((date): GuideDay[] => {
     const entries = entriesOn(trip, date).filter(({ phase }) => phase === 'empty');
-    const gaps = (date === now.date ? stillToCome(entries, now.time) : entries).map((entry): Gap => {
+    let isAway = false;
+    const gaps = (date === now.date ? stillToCome(entries, now.time) : entries).flatMap((entry): Gap[] => {
+      if (isAway && entry.kind === 'lunch') return [];
       const fresh = placesFor(trip, stop, entry.slot).filter((place) => isGoodPick(place, stop, entry.slot) && !used.has(keyOf(place)));
       if (fresh[0]) used.add(keyOf(fresh[0]));
-      return { entry, picks: entry.kind === 'activity' ? fresh : [...fresh, stayIdea(trip, stop)] };
+      if (entry.kind === 'activity') isAway = fresh[0] !== undefined && kmFrom(stop, fresh[0]) > MEAL_TRIP;
+      return [{ entry, picks: entry.kind === 'activity' ? fresh : [...fresh, stayIdea(trip, stop)] }];
     });
     return gaps.length ? [{ date, stop, gaps }] : [];
   }));
