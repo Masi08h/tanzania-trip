@@ -272,9 +272,9 @@ Quiet north-east beach facing Mnemba, with a wide reef flat at low tide.
 
 Boat trip from the north-east coast to snorkel the reef around Mnemba island.
 
-![Diving at Mnemba Atoll](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Mnemba_Atoll_-_51861330922.jpg/960px-Mnemba_Atoll_-_51861330922.jpg)
+![A lionfish at Mnemba Atoll](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Mnemba_Atoll_-_51861330922.jpg/960px-Mnemba_Atoll_-_51861330922.jpg)
 
-<sub>Diving at Mnemba Atoll. [I've Got It On Film!, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mnemba_Atoll_-_51861330922.jpg)</sub>
+<sub>A lionfish at Mnemba Atoll. [I've Got It On Film!, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mnemba_Atoll_-_51861330922.jpg)</sub>
 
 - **Why it made the list:** The best-known reef off this coast, rated 4.6 from over 800 Google ratings.
 - **May and June:** Choose June over May: May is reported rough with poor visibility. June is reported calm and clear, but afternoons can be breezy, so go early.
@@ -284,7 +284,7 @@ Boat trip from the north-east coast to snorkel the reef around Mnemba island.
 - **Sure of:** Tripadvisor 4.3 from 484 reviews; The island itself is private; Mnemba area fee is US$25 per non-East African adult
 - **Not sure of:** Pin is the Matemwe shore, not the reef; Whether tour prices include the area fee
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (price, crowding, season, 2026-05), [thecitizen.co.tz](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-revises-marine-conservation-entry-fees-5177588) (Mnemba area fee)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ## Kiwengwa and Pongwe
 
