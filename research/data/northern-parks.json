@@ -204,10 +204,10 @@
    "checked": "2026-12-30",
    "start": "05:00",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg/960px-Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg",
-    "shows": "Fans inflating a safari balloon in the Serengeti",
-    "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Balloon_Safari_2012_06_01_3085_%287522686414%29.jpg/960px-Balloon_Safari_2012_06_01_3085_%287522686414%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Balloon_Safari_2012_06_01_3085_(7522686414).jpg",
+    "shows": "A balloon about to lift off in the Serengeti in June",
+    "credit": "Harvey Barrison, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": true
    }
   },
@@ -338,7 +338,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://www.lilactanzania.com/"
+   "website": "http://www.lilactanzania.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg",
+    "shows": "Fresh fruit juice",
+    "credit": "Amuzujoe, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Olduvai Gorge museum",
@@ -665,10 +672,10 @@
    ],
    "checked": "2026-12-30",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg/960px-Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg",
-    "shows": "A baobab in Tarangire National Park",
-    "credit": "Diego Delso, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/2024-06-06_Tarangire_landscape_0095.jpg/960px-2024-06-06_Tarangire_landscape_0095.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-06-06_Tarangire_landscape_0095.jpg",
+    "shows": "The Tarangire River in June",
+    "credit": "Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
    }
   },
@@ -711,7 +718,14 @@
      "shows": "Google and Tripadvisor scores and address"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "shows": "Coffee beans from a farm in Tanzania",
+    "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Gibbs Farm coffee tour and lunch",
@@ -763,7 +777,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Coffee_Bean_Drying_Table_-_Tanzania.jpg/960px-Coffee_Bean_Drying_Table_-_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Coffee_Bean_Drying_Table_-_Tanzania.jpg",
+    "shows": "Coffee beans drying on a farm in Tanzania",
+    "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Retina Hippo Pool",
@@ -800,7 +821,14 @@
      "shows": "hippo pool score"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Western_Serengeti_2012_06_03_3771_%287557809160%29.jpg/960px-Western_Serengeti_2012_06_03_3771_%287557809160%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Western_Serengeti_2012_06_03_3771_(7557809160).jpg",
+    "shows": "Hippos in the Grumeti River, further west in the Serengeti",
+    "credit": "Harvey Barrison, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Engare Sero footprints",
@@ -1004,10 +1032,10 @@
    "price": "Not found",
    "checked": "2026-12-30",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Dalbergia_melanoxylon_%28tree%29.jpg/960px-Dalbergia_melanoxylon_%28tree%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Dalbergia_melanoxylon_%28tree%29.jpg",
-    "shows": "An African ebony tree at Lake Manyara",
-    "credit": "Marie-Elisabeth GORGE, Public domain, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_%281%29_%2828581222315%29.jpg/960px-Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_%281%29_%2828581222315%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_(1)_(28581222315).jpg",
+    "shows": "Lake Manyara National Park from the escarpment",
+    "credit": "Richard Mortel, CC BY 2.0, Wikimedia Commons",
     "isPlace": true
    }
   }

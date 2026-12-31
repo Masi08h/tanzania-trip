@@ -195,7 +195,14 @@
     "count": 13,
     "where": "SafariBookings"
    },
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Adult_male_chimps_in_mahale.jpg/960px-Adult_male_chimps_in_mahale.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Adult_male_chimps_in_mahale.jpg",
+    "shows": "Chimpanzees in Mahale",
+    "credit": "Caelio, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Katavi National Park safari",
@@ -242,7 +249,14 @@
      "shows": "park position"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Katavi.jpg/960px-Katavi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Katavi.jpg",
+    "shows": "A river in Katavi National Park",
+    "credit": "Calle v H, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Salma Cone",
@@ -287,7 +301,14 @@
      "shows": "address and second score"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+    "shows": "A margherita pizza",
+    "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Mo & Pragz Kitchen",
@@ -333,7 +354,14 @@
      "shows": "traveller comments"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+    "shows": "Grilled meat and fish",
+    "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Rubondo Island chimpanzee and forest walks",
@@ -383,7 +411,14 @@
      "shows": "position"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Rubondo_National_Park.jpg/960px-Rubondo_National_Park.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rubondo_National_Park.jpg",
+    "shows": "Rubondo Island and Lake Victoria",
+    "credit": "Asterlegorch367, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   }
  ],
  "leftOut": [

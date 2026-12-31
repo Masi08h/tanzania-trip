@@ -19,6 +19,10 @@ Sources: [responsibletravel.com](https://www.responsibletravel.com/holidays/safa
 
 Cheap local restaurant in Utende serving fresh seafood, grilled fish and vegetarian and chicken dishes.
 
+![Grilled meat and fish](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg)
+
+<sub>Grilled meat and fish (a stand-in, not this place). [Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg)</sub>
+
 - **Why it made the list:** Rated 4.9 from 58 Tripadvisor reviews, reviewed into August 2026, and close to the Chole Bay boats.
 - **May and June:** No May or June closure found. A review is dated May 2025. Check locally that it is serving.
 - **Price:** Cheap by reviewers' accounts; no dish prices found
@@ -34,6 +38,10 @@ Cheap local restaurant in Utende serving fresh seafood, grilled fish and vegetar
 #### Snorkelling in Mafia Island Marine Park
 
 Boat trips to reefs and sandbanks inside the protected marine park around Chole Bay.
+
+![A beach on Mafia Island](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Mafia_Island%2C_Tanzania.jpg/960px-Mafia_Island%2C_Tanzania.jpg)
+
+<sub>A beach on Mafia Island. [Gill Penney, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mafia_Island,_Tanzania.jpg)</sub>
 
 - **Why it made the list:** The main reason to come to Mafia, with a fair overall rating, though recent reviews are mixed.
 - **May and June:** Chole Bay is dived all year; outer sites are best October to March. Expect June to be better than May, when rain may cut visibility.
@@ -71,6 +79,10 @@ Sources: [kilwa.co.tz](https://kilwa.co.tz/kilwa-ruins-tour/) (crossing and tide
 #### Kilwa Kisiwani ruins
 
 Boat trip to a ruined medieval Swahili port with a mosque, palace and fort. Songo Mnara can be added: about US$148 for one or US$247 for two for both.
+
+![Inside the Great Mosque of Kilwa](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Great_Mosque_Kilwa_Kisiwani_Tanzania.jpg/960px-Great_Mosque_Kilwa_Kisiwani_Tanzania.jpg)
+
+<sub>Inside the Great Mosque of Kilwa. [Janetmpurdy, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Great_Mosque_Kilwa_Kisiwani_Tanzania.jpg)</sub>
 
 - **Why it made the list:** A UNESCO site that visitors rate very highly for its ruins, local guides and lack of crowds.
 - **May and June:** Nothing found on May or June closures. The long rains may linger into May; it is hot, so carry water.

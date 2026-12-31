@@ -177,7 +177,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://mamairinga.co.tz/"
+   "website": "https://mamairinga.co.tz/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+    "shows": "A margherita pizza",
+    "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Ruaha National Park",
@@ -220,7 +227,14 @@
     -7.5,
     35.0
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Dry_Great_Ruaha_River_and.jpg/960px-Dry_Great_Ruaha_River_and.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dry_Great_Ruaha_River_and.jpg",
+    "shows": "A giraffe by the Great Ruaha River",
+    "credit": "Paul Shaffner, Iringa, Tanzania, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Neema Crafts Cafe",
@@ -276,7 +290,14 @@
      "date": "undated"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG",
+    "shows": "A fruit salad",
+    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Isimila Stone Age Site",
@@ -321,7 +342,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Oldupai_Gorge_monolith.jpg/960px-Oldupai_Gorge_monolith.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oldupai_Gorge_monolith.jpg",
+    "shows": "A rock pillar at Olduvai Gorge, further north",
+    "credit": "D. Gordon E. Robertson, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Nyerere boat safari",
@@ -364,7 +392,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Along_the_Rufiji_River_in_Selous_Game_Reserve_%2816%29_%2828422571683%29.jpg/960px-Along_the_Rufiji_River_in_Selous_Game_Reserve_%2816%29_%2828422571683%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Along_the_Rufiji_River_in_Selous_Game_Reserve_(16)_(28422571683).jpg",
+    "shows": "The Rufiji River in the park",
+    "credit": "Richard Mortel, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Mikumi National Park",
@@ -405,7 +440,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Mikumi_%283_of_29%29.jpg/960px-Mikumi_%283_of_29%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mikumi_(3_of_29).jpg",
+    "shows": "A giraffe in Mikumi National Park",
+    "credit": "Abdallah Josephat Mallya, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Lake Ngozi",
@@ -446,7 +488,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lake_Ngosi.jpg/960px-Lake_Ngosi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Ngosi.jpg",
+    "shows": "Lake Ngozi in its crater",
+    "credit": "Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Clock Tower Cafe",
@@ -486,7 +535,14 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "shows": "A cappuccino in Dar es Salaam",
+    "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Maua Cafe",
@@ -526,7 +582,14 @@
      "date": "2026-12"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG",
+    "shows": "A fruit salad",
+    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Sanje Waterfall hike, Udzungwa",
@@ -577,7 +640,14 @@
      "date": "2022-07"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Sanje_Waterfall_from_Udzungwa_Mountain.jpg/960px-Sanje_Waterfall_from_Udzungwa_Mountain.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sanje_Waterfall_from_Udzungwa_Mountain.jpg",
+    "shows": "The Sanje waterfall",
+    "credit": "Elinami John, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   }
  ],
  "leftOut": [

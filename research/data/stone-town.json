@@ -154,7 +154,14 @@
      "date": "2026-09"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Boutres_près_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
+    "shows": "Dhows off Stone Town's seafront",
+    "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Lukmaan Restaurant",
@@ -213,7 +220,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": ""
+   "website": "",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg/960px-Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Swahili_restaurant_in_Mkunazini,_Mjini,_Zanzibar.jpg",
+    "shows": "A Swahili restaurant in Stone Town",
+    "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Beach House Zanzibar",
@@ -263,7 +277,14 @@
     -6.162,
     39.187
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Boutres_près_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
+    "shows": "Dhows off Stone Town's seafront",
+    "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "6 Degrees South",
@@ -317,7 +338,14 @@
     39.187
    ],
    "checked": "2026-12-30",
-   "website": "http://www.6degreessouth.co.tz/"
+   "website": "http://www.6degreessouth.co.tz/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Boutres_près_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
+    "shows": "Dhows off Stone Town's seafront",
+    "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Taarab Restaurant",
@@ -368,7 +396,14 @@
     -6.162688,
     39.186937
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+    "shows": "A typical Tanzanian dinner",
+    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Former slave market and Anglican Cathedral",
@@ -537,7 +572,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://www.emerson-on-hurumzi.com/"
+   "website": "https://www.emerson-on-hurumzi.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
+    "shows": "Sunset in Zanzibar",
+    "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "The Secret Garden at Emerson Spice",
@@ -588,7 +630,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://emersonzanzibar.com/emerson-spice-hotel-stone-town/"
+   "website": "https://emersonzanzibar.com/emerson-spice-hotel-stone-town/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Restaurant_%286693734769%29.jpg/960px-Restaurant_%286693734769%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_(6693734769).jpg",
+    "shows": "A restaurant in Zanzibar",
+    "credit": "Martijn.Munneke, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Zanzibar Coffee House",
@@ -634,7 +683,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://www.utengule.com/zanzibar-coffee-house"
+   "website": "https://www.utengule.com/zanzibar-coffee-house",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "shows": "Coffee beans from a farm in Tanzania",
+    "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Zanzibar Spice Tour & Cooking Class",
@@ -679,7 +735,14 @@
      "date": "2025-05"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Grains_in_the_market.JPG/960px-Grains_in_the_market.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Grains_in_the_market.JPG",
+    "shows": "Spices at a market in Stone Town",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Jozani Chwaka Bay National Park",
@@ -942,10 +1005,10 @@
    ],
    "checked": "2026-12-30",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Scooters_in_Public_Square.jpg/960px-Scooters_in_Public_Square.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Scooters_in_Public_Square.jpg",
-    "shows": "Scooters in a square in Stone Town",
-    "credit": "Thobani Gumede, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Shangani_streets.jpg/960px-Shangani_streets.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shangani_streets.jpg",
+    "shows": "A street in Shangani, Stone Town",
+    "credit": "Mo son, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -1035,7 +1098,14 @@
      "date": "2026-06"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg",
+    "shows": "Fresh fruit juice",
+    "credit": "Amuzujoe, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Masa Japanese Restaurant",
@@ -1078,7 +1148,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://www.masazanzibar.com/"
+   "website": "http://www.masazanzibar.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg",
+    "shows": "A table set in an Asian restaurant",
+    "credit": "User:PCStuff, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Harbour Indian Kitchen",
@@ -1120,7 +1197,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://www.harbourkitchen.co.tz/"
+   "website": "https://www.harbourkitchen.co.tz/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "shows": "Chicken biryani in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Abyssinian Maritim",
@@ -1170,7 +1254,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://abyssinianmaritim1.wixsite.com/amer"
+   "website": "https://abyssinianmaritim1.wixsite.com/amer",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+    "shows": "A typical Tanzanian dinner",
+    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Archipelago",
@@ -1211,7 +1302,14 @@
      "date": "2026-06"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Boutres_près_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
+    "shows": "Dhows off Stone Town's seafront",
+    "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Da Luigi Ristorante - Pizzeria",
@@ -1254,7 +1352,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://da-luigi-ristorante-pizzeria.mystrikingly.com/"
+   "website": "https://da-luigi-ristorante-pizzeria.mystrikingly.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+    "shows": "A margherita pizza",
+    "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Forodhani night market",
@@ -1320,7 +1425,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "hours": "Daily, about 6 to 9 pm"
+   "hours": "Daily, about 6 to 9 pm",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Forodhani_food_zanzibar.jpg/960px-Forodhani_food_zanzibar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Forodhani_food_zanzibar.jpg",
+    "shows": "A food stall at Forodhani",
+    "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Sunset dhow cruise",

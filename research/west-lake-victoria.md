@@ -19,6 +19,10 @@ Sources: [safiritanzania.com](https://www.safiritanzania.com/destinations/lake-w
 
 Casual Italian and American food on Bantu Street in central Mwanza.
 
+![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG)
+
+<sub>A margherita pizza (a stand-in, not this place). [Sarahinloes, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG)</sub>
+
 - **Why it made the list:** Scores 4.8 from 67 Tripadvisor reviews and 4.0 from 1,010 in a business directory, with nothing seen suggesting it has closed.
 - **May and June:** Nothing seen suggests a seasonal closure.
 - **Price:** Mid-range
@@ -32,6 +36,10 @@ Casual Italian and American food on Bantu Street in central Mwanza.
 #### Mo & Pragz Kitchen
 
 Lakeside restaurant by the yacht club with a long menu including Chinese, Indian and Italian dishes.
+
+![Grilled meat and fish](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg)
+
+<sub>Grilled meat and fish (a stand-in, not this place). [Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg)</sub>
 
 - **Why it made the list:** Scores 4.9 from 54 Tripadvisor reviews, and travellers on iOverlander like the lake view and food, with mixed word on prawns.
 - **May and June:** Nothing seen suggests a seasonal closure.
@@ -59,6 +67,10 @@ Sources: [asiliaafrica.com](https://asiliaafrica.com/camps-lodges/rubondo-island
 #### Rubondo Island chimpanzee and forest walks · splurge
 
 Guided chimpanzee tracking and forest walks on a forested island in Lake Victoria, with boat safaris.
+
+![Rubondo Island and Lake Victoria](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Rubondo_National_Park.jpg/960px-Rubondo_National_Park.jpg)
+
+<sub>Rubondo Island and Lake Victoria. [Asterlegorch367, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rubondo_National_Park.jpg)</sub>
 
 - **Why it made the list:** Guidebook writers rate the island 4, 4 and 3 out of 5, and an April 2025 visitor gave 5, though the chimps can be wary.
 - **May and June:** Closed in May: the main camp shuts in April and May. June works.
@@ -97,6 +109,10 @@ Sources: [expertafrica.com](https://expertafrica.com/tanzania/mahale-mountains-n
 
 Guided forest treks to see wild chimpanzees in a remote mountain park on Lake Tanganyika, with boat outings on the lake.
 
+![Chimpanzees in Mahale](https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Adult_male_chimps_in_mahale.jpg/960px-Adult_male_chimps_in_mahale.jpg)
+
+<sub>Chimpanzees in Mahale. [Caelio, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adult_male_chimps_in_mahale.jpg)</sub>
+
 - **Why it made the list:** Visitors in April, September and November 2025 rated it highly, with time near the chimpanzees the main draw.
 - **May and June:** Closed in May at the lodge checked: shut March to May, opens 1 June. Plan for June.
 - **Careful:** Canada advises caution around Lake Tanganyika near the Congo border because of a kidnapping risk. Treks can be long, hot and steep. The lake is fresh water, so swimming carries a schistosomiasis risk.
@@ -122,6 +138,10 @@ Sources: [safaribookings.com](https://www.safaribookings.com/katavi/user-reviews
 #### Katavi National Park safari · splurge
 
 Game viewing in a large, remote and little visited national park.
+
+![A river in Katavi National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Katavi.jpg/960px-Katavi.jpg)
+
+<sub>A river in Katavi National Park. [Calle v H, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Katavi.jpg)</sub>
 
 - **Why it made the list:** Recent visitors praised the wild, uncrowded feel, in reviews from 2025 and September 2026.
 - **May and June:** Aim for June. No recent June visit was found; older visitor reviews include June trips. May is unconfirmed.

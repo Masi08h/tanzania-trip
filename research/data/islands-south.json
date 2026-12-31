@@ -157,7 +157,14 @@
     -7.969645,
     39.74207
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Mafia_Island%2C_Tanzania.jpg/960px-Mafia_Island%2C_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mafia_Island,_Tanzania.jpg",
+    "shows": "A beach on Mafia Island",
+    "credit": "Gill Penney, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Kilwa Kisiwani ruins",
@@ -219,7 +226,14 @@
     -8.96,
     39.5128
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Great_Mosque_Kilwa_Kisiwani_Tanzania.jpg/960px-Great_Mosque_Kilwa_Kisiwani_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Mosque_Kilwa_Kisiwani_Tanzania.jpg",
+    "shows": "Inside the Great Mosque of Kilwa",
+    "credit": "Janetmpurdy, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Swahili Local Restaurants",
@@ -264,7 +278,14 @@
      "date": "2025"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+    "shows": "Grilled meat and fish",
+    "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   }
  ],
  "leftOut": [

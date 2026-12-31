@@ -170,7 +170,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Ranges_of_the_Usambara.jpg/960px-Ranges_of_the_Usambara.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ranges_of_the_Usambara.jpg",
+    "shows": "The Usambara Mountains",
+    "credit": "Erasmus Kamugisha, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Irente Viewpoint walk",
@@ -215,7 +222,14 @@
      "date": "2025-04"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Lushoto_and_Same_Mountains_-_Tanzania.jpg/960px-Lushoto_and_Same_Mountains_-_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lushoto_and_Same_Mountains_-_Tanzania.jpg",
+    "shows": "The mountains around Lushoto",
+    "credit": "Albertdea2, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Irente Farm",
@@ -265,7 +279,14 @@
      "date": "2026-12-30"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Lushoto_%282012%29.JPG/960px-Lushoto_%282012%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Lushoto_(2012).JPG",
+    "shows": "The hills around Lushoto",
+    "credit": "Pequod76, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Amani Nature Forest Reserve",
@@ -357,7 +378,14 @@
      "shows": "road access and beach restaurants"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Beach_on_Funguni_Island%2C_Mwera_ward%2C_Pangani_District.jpg/960px-Beach_on_Funguni_Island%2C_Mwera_ward%2C_Pangani_District.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach_on_Funguni_Island,_Mwera_ward,_Pangani_District.jpg",
+    "shows": "A beach near Pangani",
+    "credit": "Mnazini, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Maziwe Island boat trip",
@@ -404,7 +432,14 @@
      "shows": "position"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Maziwi_Island_Sands.jpg/960px-Maziwi_Island_Sands.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Maziwi_Island_Sands.jpg",
+    "shows": "The sands of Maziwe Island",
+    "credit": "Halidtz, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Mbudya Island",
@@ -676,10 +711,10 @@
    ],
    "checked": "2026-12-30",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Punda_Milia_Baba_na_Mama.jpg/960px-Punda_Milia_Baba_na_Mama.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Punda_Milia_Baba_na_Mama.jpg",
-    "shows": "A Tingatinga painting, a Tanzanian style",
-    "credit": "Ingo Koll (scan) - Rubuni Rashid Said (artist), CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Tingatinga_House.jpg/960px-Tingatinga_House.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tingatinga_House.jpg",
+    "shows": "Tingatinga paintings at the Slipway, Dar es Salaam",
+    "credit": "Jeremy Weate, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -849,7 +884,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://www.addisindar.com/"
+   "website": "http://www.addisindar.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+    "shows": "A typical Tanzanian dinner",
+    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Karambezi Cafe",
@@ -905,7 +947,14 @@
    ],
    "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
    "checked": "2026-12-30",
-   "website": "http://karambezicafe.com/"
+   "website": "http://karambezicafe.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
+    "shows": "Sunset in Zanzibar",
+    "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "The Waterfront",
@@ -956,7 +1005,14 @@
    ],
    "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
    "checked": "2026-12-30",
-   "website": "https://www.hotelslipway.com/waterfront/"
+   "website": "https://www.hotelslipway.com/waterfront/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
+    "shows": "Prawns and steak in Kendwa, Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Bagamoyo old town and museums",
@@ -996,10 +1052,10 @@
    ],
    "checked": "2026-12-30",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg/960px-13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg",
-    "shows": "An old grave at Kaole, Bagamoyo",
-    "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg/960px-Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg",
+    "shows": "The old German Boma in Bagamoyo",
+    "credit": "Janetmpurdy, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
    }
   },
@@ -1041,7 +1097,14 @@
      "date": "2026-12"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Usambara_Mountains%2C_Tanzania_%282392824133%29.jpg/960px-Usambara_Mountains%2C_Tanzania_%282392824133%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Usambara_Mountains,_Tanzania_(2392824133).jpg",
+    "shows": "The Usambara Mountains near Magamba",
+    "credit": "Joachim Huber, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Epi d'or",
@@ -1091,7 +1154,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://epidor.co.tz/"
+   "website": "https://epidor.co.tz/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "shows": "A cappuccino in Dar es Salaam",
+    "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Grand Restaurant",
@@ -1141,7 +1211,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://www.grand.co.tz/"
+   "website": "http://www.grand.co.tz/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "shows": "Chicken biryani in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Chili and Lime",
@@ -1184,7 +1261,14 @@
      "date": "2026-07"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
+    "shows": "Prawns and steak in Kendwa, Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Chef's Pride Restaurant",
@@ -1228,7 +1312,14 @@
      "date": "2026-07"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "shows": "Chicken biryani in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "305 Karafuu Restaurant",
@@ -1277,7 +1368,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://www.305karafuu.co.tz/"
+   "website": "http://www.305karafuu.co.tz/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "shows": "Chicken biryani in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Cape Town Fish Market",
@@ -1333,7 +1431,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": ""
+   "website": "",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+    "shows": "Grilled meat and fish",
+    "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Mediterraneo Hotel and Restaurant",
@@ -1383,7 +1488,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://www.mediterraneotanzania.com/"
+   "website": "http://www.mediterraneotanzania.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
+    "shows": "Steak and mashed potatoes in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Jumatano Groove at Alliance Française",
@@ -1423,7 +1535,14 @@
      "date": "2026-03"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Behind_the_source.jpg/960px-Behind_the_source.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Behind_the_source.jpg",
+    "shows": "Someone playing music",
+    "credit": "Ronyyz, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Level 8 Rooftop Bar",
@@ -1462,7 +1581,14 @@
      "date": "2026-09"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/A_ship_leaving_Dar_es_salaam_port.jpg/960px-A_ship_leaving_Dar_es_salaam_port.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_ship_leaving_Dar_es_salaam_port.jpg",
+    "shows": "A ship leaving the port of Dar es Salaam",
+    "credit": "FredyVC, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Amboni Caves",
@@ -1510,7 +1636,14 @@
      "shows": "position"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Cave_on_Bongoyo_island_%283190813396%29.jpg/960px-Cave_on_Bongoyo_island_%283190813396%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cave_on_Bongoyo_island_(3190813396).jpg",
+    "shows": "A cave on Bongoyo Island, further south",
+    "credit": "mwanasimba, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Tanga town and Ndumi Village Market",
@@ -1549,7 +1682,14 @@
      "shows": "market and sights"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Historic_Street_Pangani%2C_Pangani_District%2C_Tanga_Region.jpg/960px-Historic_Street_Pangani%2C_Pangani_District%2C_Tanga_Region.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Historic_Street_Pangani,_Pangani_District,_Tanga_Region.jpg",
+    "shows": "An old street in Pangani, the next town along",
+    "credit": "Mnazini, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Kind Earth Eatery",
@@ -1594,7 +1734,14 @@
     }
    ],
    "rough": false,
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG",
+    "shows": "A fruit salad",
+    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Poa Poa Restaurant",
@@ -1635,7 +1782,14 @@
      "date": "2026-12"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg",
+    "shows": "Ugali with tilapia",
+    "credit": "Paul Masua, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Nashe's Café",
@@ -1676,7 +1830,14 @@
      "date": "2026-12"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "shows": "Coffee beans from a farm in Tanzania",
+    "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Kaole Ruins",

@@ -19,9 +19,9 @@ Sources: [footslopestours.com](https://footslopestours.com/when-to-go/serengeti-
 
 A one hour sunrise balloon flight over the plains followed by a bush breakfast.
 
-![Fans inflating a safari balloon in the Serengeti](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg/960px-Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg)
+![A balloon about to lift off in the Serengeti in June](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Balloon_Safari_2012_06_01_3085_%287522686414%29.jpg/960px-Balloon_Safari_2012_06_01_3085_%287522686414%29.jpg)
 
-<sub>Fans inflating a safari balloon in the Serengeti. [This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg)</sub>
+<sub>A balloon about to lift off in the Serengeti in June. [Harvey Barrison, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Balloon_Safari_2012_06_01_3085_(7522686414).jpg)</sub>
 
 - **Why it made the list:** Both main operators are rated 4.9 and 5.0 from thousands of Tripadvisor reviews, with reviews from late 2026. The obvious splurge of the park.
 - **May and June:** Central Serengeti flies all year; Ndutu does not fly April or May. Western Corridor start is given as mid-May or June. Long rains can run to early June; weather can cancel.
@@ -55,6 +55,10 @@ Game drives along the Grumeti River in the west of the park.
 #### Retina Hippo Pool
 
 A pool in the Serengeti where crowds of hippos can be watched from the bank on a game drive.
+
+![Hippos in the Grumeti River, further west in the Serengeti](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Western_Serengeti_2012_06_03_3771_%287557809160%29.jpg/960px-Western_Serengeti_2012_06_03_3771_%287557809160%29.jpg)
+
+<sub>Hippos in the Grumeti River, further west in the Serengeti (a stand-in, not this place). [Harvey Barrison, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Western_Serengeti_2012_06_03_3771_(7557809160).jpg)</sub>
 
 - **Why it made the list:** Tripadvisor's Serengeti hippo pool listing scores 4.6 from 1,299 reviews, and a 2026-updated guide praises Retina pool.
 - **May and June:** A stop on a game drive. Nothing found about May or June access; black soil tracks can be muddy in early May.
@@ -181,9 +185,9 @@ Sources: [en.wikipedia.org](https://en.wikipedia.org/wiki/Tarangire_National_Par
 
 Game drives among baobab trees, known for large numbers of elephants.
 
-![A baobab in Tarangire National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg/960px-Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg)
+![The Tarangire River in June](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/2024-06-06_Tarangire_landscape_0095.jpg/960px-2024-06-06_Tarangire_landscape_0095.jpg)
 
-<sub>A baobab in Tarangire National Park. [Diego Delso, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg)</sub>
+<sub>The Tarangire River in June. [Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024-06-06_Tarangire_landscape_0095.jpg)</sub>
 
 - **Why it made the list:** Rated 4.6 from 415 visitor reviews, with many praising the elephants and baobabs.
 - **May and June:** June starts the dry season, when animals gather toward the river. May is at the end of the rains, so wildlife may be more spread out.
@@ -210,6 +214,10 @@ Sources: [safaribookings.com](https://www.safaribookings.com/manyara) (wet and d
 
 Cafe in central Karatu, next to Exim Bank on the main road, with coffee, juices, pizza, burgers and local rice dishes.
 
+![Fresh fruit juice](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg)
+
+<sub>Fresh fruit juice (a stand-in, not this place). [Amuzujoe, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg)</sub>
+
 - **Why it made the list:** Rated 4.9 from 139 Tripadvisor reviews, with one from December 2026, and ranked first for restaurants in Karatu.
 - **May and June:** A town cafe, so an easy stop between the crater and Lake Manyara. Nothing found about May or June closures.
 - **Hours:** Sunday to Wednesday 8 am to 7 pm, Thursday to Saturday 8 am to 10 pm
@@ -226,6 +234,10 @@ Cafe in central Karatu, next to Exim Bank on the main road, with coffee, juices,
 
 Coffee stop on the main road in Mto wa Mbu, serving espresso drinks and iced coffee and selling beans.
 
+![Coffee beans from a farm in Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)
+
+<sub>Coffee beans from a farm in Tanzania (a stand-in, not this place). [Harald Ulver, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)</sub>
+
 - **Why it made the list:** Rated 4.9 from 91 Tripadvisor reviews and 4.5 from 162 on Google, a handy stop on the Manyara road.
 - **May and June:** A village cafe on the main road. Nothing found about May or June closures.
 - **Price:** Not found
@@ -240,6 +252,10 @@ Coffee stop on the main road in Mto wa Mbu, serving espresso drinks and iced cof
 #### Gibbs Farm coffee tour and lunch · splurge
 
 Working farm and lodge near Karatu where day visitors can have a buffet lunch from the garden and tour the farm and coffee.
+
+![Coffee beans drying on a farm in Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Coffee_Bean_Drying_Table_-_Tanzania.jpg/960px-Coffee_Bean_Drying_Table_-_Tanzania.jpg)
+
+<sub>Coffee beans drying on a farm in Tanzania (a stand-in, not this place). [Harald Ulver, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coffee_Bean_Drying_Table_-_Tanzania.jpg)</sub>
 
 - **Why it made the list:** Rated 4.8 from 1,033 Tripadvisor reviews, and visitors in August and September 2026 who only came for the day praised the lunch and tours.
 - **May and June:** Lodge rates cover the whole year with no closed season. Expect possible rain in early May on the farm walk.
@@ -275,9 +291,9 @@ Guided walk in Mto wa Mbu village, taking in banana farms, woodcarvers and the l
 
 Game drive in a compact, green park beside Lake Manyara, with monkeys, baboons, elephants and many birds.
 
-![An African ebony tree at Lake Manyara](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Dalbergia_melanoxylon_%28tree%29.jpg/960px-Dalbergia_melanoxylon_%28tree%29.jpg)
+![Lake Manyara National Park from the escarpment](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_%281%29_%2828581222315%29.jpg/960px-Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_%281%29_%2828581222315%29.jpg)
 
-<sub>An African ebony tree at Lake Manyara. [Marie-Elisabeth GORGE, Public domain, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dalbergia_melanoxylon_%28tree%29.jpg)</sub>
+<sub>Lake Manyara National Park from the escarpment. [Richard Mortel, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_(1)_(28581222315).jpg)</sub>
 
 - **Why it made the list:** Praised in a 2025 trip report and a December 2026 review; SafariBookings visitors average 3.97 from 323.
 - **May and June:** SafariBookings puts March to May in the rains, with March and April very wet. June is dry, with cool early mornings.

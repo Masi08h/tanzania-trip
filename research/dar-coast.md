@@ -19,6 +19,10 @@ Sources: [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-note
 
 Ethiopian restaurant on Ursino Street serving injera, tibs, vegetable dishes and coffee.
 
+![A typical Tanzanian dinner](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG)
+
+<sub>A typical Tanzanian dinner (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG)</sub>
+
 - **Why it made the list:** Scores 4.5 on Google and 4.4 on TripAdvisor, each from hundreds of reviews.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Price:** Not found
@@ -33,6 +37,10 @@ Ethiopian restaurant on Ursino Street serving injera, tibs, vegetable dishes and
 #### Karambezi Cafe
 
 Cafe-restaurant at the Sea Cliff Hotel on Toure Drive in Masaki, with a broad menu.
+
+![Sunset in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg)
+
+<sub>Sunset in Zanzibar (a stand-in, not this place). [Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg)</sub>
 
 - **Why it made the list:** Scores 4.5 on Google from over 4,000 reviews and 4.3 on TripAdvisor from about 1,000.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
@@ -50,6 +58,10 @@ Cafe-restaurant at the Sea Cliff Hotel on Toure Drive in Masaki, with a broad me
 
 Seafood restaurant by the water at the Slipway.
 
+![Prawns and steak in Kendwa, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG)
+
+<sub>Prawns and steak in Kendwa, Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG)</sub>
+
 - **Why it made the list:** Scores 4.3 on Google and 4.0 on TripAdvisor, and sits where the Bongoyo boats leave.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Careful:** Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.
@@ -65,6 +77,10 @@ Seafood restaurant by the water at the Slipway.
 #### Epi d'or
 
 Cafe and bakery on Haile Selassie Road, Masaki, serving breakfast and light meals.
+
+![A cappuccino in Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)
+
+<sub>A cappuccino in Dar es Salaam (a stand-in, not this place). [Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)</sub>
 
 - **Why it made the list:** Scores 4.5 on Google from about 2,700 reviews and 4.1 on TripAdvisor.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
@@ -82,6 +98,10 @@ Cafe and bakery on Haile Selassie Road, Masaki, serving breakfast and light meal
 
 Indian and Chinese restaurant on Samora Avenue in the city centre.
 
+![Chicken biryani in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)
+
+<sub>Chicken biryani in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)</sub>
+
 - **Why it made the list:** Scores 4.5 on Google from about 1,750 reviews and 4.4 on TripAdvisor, and is handy for the National Museum.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Price:** Not found
@@ -97,6 +117,10 @@ Indian and Chinese restaurant on Samora Avenue in the city centre.
 
 Street-food style restaurant with local flavours on Kisutu Street in the city centre.
 
+![Prawns and steak in Kendwa, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG)
+
+<sub>Prawns and steak in Kendwa, Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG)</sub>
+
 - **Why it made the list:** Scores 4.5 on Google from about 300 reviews and 4.6 on TripAdvisor.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Price:** Not found
@@ -111,6 +135,10 @@ Street-food style restaurant with local flavours on Kisutu Street in the city ce
 
 Budget East African eatery on Chagga Street in the city centre, good for breakfast and brunch.
 
+![Chicken biryani in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)
+
+<sub>Chicken biryani in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)</sub>
+
 - **Why it made the list:** A cheap central stop scoring 4.4 on Google from about 2,500 reviews, though TripAdvisor is lower at 3.8.
 - **May and June:** No seasonal closure found. Ask for an indoor table on rainy May days.
 - **Price:** Budget
@@ -124,6 +152,10 @@ Budget East African eatery on Chagga Street in the city centre, good for breakfa
 #### 305 Karafuu Restaurant
 
 Indian restaurant on Zambia Road serving vegetarian and meat thalis.
+
+![Chicken biryani in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)
+
+<sub>Chicken biryani in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)</sub>
 
 - **Why it made the list:** A strong Indian dinner choice: 4.4 on Google from about 600 reviews and 4.6 on TripAdvisor from about 340.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
@@ -140,6 +172,10 @@ Indian restaurant on Zambia Road serving vegetarian and meat thalis.
 
 Seafood restaurant by the sea on Msasani Bay with a South African style menu, suited to families.
 
+![Grilled meat and fish](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg)
+
+<sub>Grilled meat and fish (a stand-in, not this place). [Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg)</sub>
+
 - **Why it made the list:** Scores 4.4 on Google from about 6,800 reviews and 4.1 on TripAdvisor, and an independent guide names it.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Careful:** Canada advises a high degree of caution in Masaki and Oyster Bay. Take a taxi door to door.
@@ -155,6 +191,10 @@ Seafood restaurant by the sea on Msasani Bay with a South African style menu, su
 
 Hotel restaurant on Tuari Road with Mediterranean food in a Swahili coast setting.
 
+![Steak and mashed potatoes in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG)
+
+<sub>Steak and mashed potatoes in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG)</sub>
+
 - **Why it made the list:** A coastal dinner spot scoring 4.4 on Google from about 2,600 reviews and 4.0 on TripAdvisor.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Price:** Not found
@@ -169,6 +209,10 @@ Hotel restaurant on Tuari Road with Mediterranean food in a Swahili coast settin
 #### Kind Earth Eatery
 
 Plant-leaning eatery on Kahama Road.
+
+![A fruit salad](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG)
+
+<sub>A fruit salad (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG)</sub>
 
 - **Why it made the list:** Scores very highly on TripAdvisor.
 - **May and June:** No seasonal closure seen. Check hours before going in the long rains.
@@ -258,9 +302,9 @@ Central museum covering human origins, colonial and independence history, and Ta
 
 Contemporary art centre in Mikocheni with studios, exhibitions and concerts.
 
-![A Tingatinga painting, a Tanzanian style](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Punda_Milia_Baba_na_Mama.jpg/960px-Punda_Milia_Baba_na_Mama.jpg)
+![Tingatinga paintings at the Slipway, Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Tingatinga_House.jpg/960px-Tingatinga_House.jpg)
 
-<sub>A Tingatinga painting, a Tanzanian style (a stand-in, not this place). [Ingo Koll (scan) - Rubuni Rashid Said (artist), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Punda_Milia_Baba_na_Mama.jpg)</sub>
+<sub>Tingatinga paintings at the Slipway, Dar es Salaam (a stand-in, not this place). [Jeremy Weate, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tingatinga_House.jpg)</sub>
 
 - **Why it made the list:** Scores 4.7 on Google and 4.6 on TripAdvisor, praised in November 2026, and it is a non-club place to hear music.
 - **May and June:** Check what is on before going; rain may affect outdoor events.
@@ -310,6 +354,10 @@ Old coastal forest about 20 km from the city, with walks, birds, monkeys and a c
 
 Weekly Wednesday evening concert with musicians from the region, held at the French cultural centre.
 
+![Someone playing music](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Behind_the_source.jpg/960px-Behind_the_source.jpg)
+
+<sub>Someone playing music (a stand-in, not this place). [Ronyyz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Behind_the_source.jpg)</sub>
+
 - **Why it made the list:** A regular, relaxed, non-club music night, still running in March 2026.
 - **May and June:** Held in the centre's garden in March 2026, so ask what happens if it rains in May.
 - **Price:** Free for the March 2026 concert; usual price not found
@@ -321,6 +369,10 @@ Weekly Wednesday evening concert with musicians from the region, held at the Fre
 #### Level 8 Rooftop Bar
 
 Rooftop bar at the Hyatt Regency on Kivukoni Road, with live music and a harbour-side city setting.
+
+![A ship leaving the port of Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/A_ship_leaving_Dar_es_salaam_port.jpg/960px-A_ship_leaving_Dar_es_salaam_port.jpg)
+
+<sub>A ship leaving the port of Dar es Salaam (a stand-in, not this place). [FredyVC, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_ship_leaving_Dar_es_salaam_port.jpg)</sub>
 
 - **Why it made the list:** Scores 4.5 on Google from 122 reviews and is listed as having live music through the week.
 - **May and June:** An open rooftop, so go on a dry evening.
@@ -348,6 +400,10 @@ Sources: [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-note
 
 Swahili and continental food in a garden setting in Bagamoyo.
 
+![Ugali with tilapia](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg)
+
+<sub>Ugali with tilapia (a stand-in, not this place). [Paul Masua, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg)</sub>
+
 - **Why it made the list:** Well scored on both Google and TripAdvisor from plenty of visitors.
 - **May and June:** No seasonal closure seen. Ask locally in the long rains, which can last into May.
 - **Price:** Not found
@@ -361,6 +417,10 @@ Swahili and continental food in a garden setting in Bagamoyo.
 #### Nashe's Café
 
 Cafe with coffee and rooftop seating in Bagamoyo.
+
+![Coffee beans from a farm in Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)
+
+<sub>Coffee beans from a farm in Tanzania (a stand-in, not this place). [Harald Ulver, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)</sub>
 
 - **Why it made the list:** One of the best scored places to eat in town on both Google and TripAdvisor.
 - **May and June:** No seasonal closure seen. Ask locally in the long rains, which can last into May.
@@ -378,9 +438,9 @@ Cafe with coffee and rooftop seating in Bagamoyo.
 
 Old Swahili and German-era streets with carved doors, the Caravan Serai museum and the Catholic mission museum.
 
-![An old grave at Kaole, Bagamoyo](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg/960px-13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg)
+![The old German Boma in Bagamoyo](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg/960px-Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg)
 
-<sub>An old grave at Kaole, Bagamoyo. [Mangapwani, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg)</sub>
+<sub>The old German Boma in Bagamoyo. [Janetmpurdy, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg)</sub>
 
 - **Why it made the list:** Two independent guides recommend it for the history of the caravan and slave trade on this coast.
 - **May and June:** Long rains can last into May and leave lanes muddy. June is easier.
@@ -423,6 +483,10 @@ Sources: [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-note
 
 Long, quiet white-sand beach with coconut palms near Pangani, reached over the Pangani River ferry.
 
+![A beach near Pangani](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Beach_on_Funguni_Island%2C_Mwera_ward%2C_Pangani_District.jpg/960px-Beach_on_Funguni_Island%2C_Mwera_ward%2C_Pangani_District.jpg)
+
+<sub>A beach near Pangani (a stand-in, not this place). [Mnazini, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_on_Funguni_Island,_Mwera_ward,_Pangani_District.jpg)</sub>
+
 - **Why it made the list:** A calm beach stop, far less busy than Zanzibar's.
 - **May and June:** May is in the long rains. June starts the dry season.
 - **Careful:** Canada warns of strong currents along the coast. The last ferry leaves around 6:00 to 6:30 pm. Avoid walking alone at night.
@@ -435,6 +499,10 @@ Long, quiet white-sand beach with coconut palms near Pangani, reached over the P
 #### Maziwe Island boat trip
 
 Boat trip of about an hour from Pangani to a small sandbar in a marine reserve, for snorkelling and swimming.
+
+![The sands of Maziwe Island](https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Maziwi_Island_Sands.jpg/960px-Maziwi_Island_Sands.jpg)
+
+<sub>The sands of Maziwe Island. [Halidtz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maziwi_Island_Sands.jpg)</sub>
 
 - **Why it made the list:** Clear-water snorkelling off a bare sandbank, with a chance of dolphins.
 - **May and June:** One guide says long rains cut some boat trips in April and May. June is a better bet.
@@ -462,6 +530,10 @@ Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-
 
 Working farm and lodge near the viewpoint, serving lunches built on its own cheese, bread, jam and juice.
 
+![The hills around Lushoto](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Lushoto_%282012%29.JPG/960px-Lushoto_%282012%29.JPG)
+
+<sub>The hills around Lushoto (a stand-in, not this place). [Pequod76, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lushoto_(2012).JPG)</sub>
+
 - **Why it made the list:** A natural lunch stop on the viewpoint walk, with good marks for the cheese. Reviews of the rest of the food are mixed.
 - **May and June:** The walk there can be muddy in May.
 - **Hours:** Book lunch ahead, especially at weekends
@@ -479,6 +551,10 @@ Working farm and lodge near the viewpoint, serving lunches built on its own chee
 
 Lushoto guiding outfit for day walks to waterfalls, forest and viewpoints, and longer village-to-village hikes towards Mambo.
 
+![The Usambara Mountains](https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Ranges_of_the_Usambara.jpg/960px-Ranges_of_the_Usambara.jpg)
+
+<sub>The Usambara Mountains. [Erasmus Kamugisha, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ranges_of_the_Usambara.jpg)</sub>
+
 - **Why it made the list:** Recent walkers rate it very highly and praise what the guides know about plants and birds.
 - **May and June:** May can be very muddy. June is in the dry season and a better bet.
 - **Careful:** Some routes are steep. One 2024 review reported trouble arranging meals, so settle food before setting out, especially for a gluten-free diet.
@@ -492,6 +568,10 @@ Lushoto guiding outfit for day walks to waterfalls, forest and viewpoints, and l
 #### Irente Viewpoint walk
 
 Walk from Lushoto to a cliff edge looking far down over the Maasai plains, about 3 to 4 hours there and back.
+
+![The mountains around Lushoto](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Lushoto_and_Same_Mountains_-_Tanzania.jpg/960px-Lushoto_and_Same_Mountains_-_Tanzania.jpg)
+
+<sub>The mountains around Lushoto (a stand-in, not this place). [Albertdea2, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lushoto_and_Same_Mountains_-_Tanzania.jpg)</sub>
 
 - **Why it made the list:** The easiest big view in the area, and all three Lushoto guides checked include it.
 - **May and June:** Go early, as cloud often hides the view later in the day. Expect mud in May.
@@ -523,6 +603,10 @@ Rainforest reserve in the East Usambaras with short forest paths, night walks, w
 
 Cool mountain forest near Lushoto with trails, colobus monkeys and chameleons, about half a day.
 
+![The Usambara Mountains near Magamba](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Usambara_Mountains%2C_Tanzania_%282392824133%29.jpg/960px-Usambara_Mountains%2C_Tanzania_%282392824133%29.jpg)
+
+<sub>The Usambara Mountains near Magamba (a stand-in, not this place). [Joachim Huber, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Usambara_Mountains,_Tanzania_(2392824133).jpg)</sub>
+
 - **Why it made the list:** Two guides recommend it as the forest walk near Lushoto.
 - **May and June:** Trails are muddy in the long rains; June is better.
 - **Careful:** Take a guide: trails branch and mist comes in fast.
@@ -546,6 +630,10 @@ Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-
 
 Large limestone cave system a few kilometres north of Tanga, seen on a guided torch-lit tour.
 
+![A cave on Bongoyo Island, further south](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Cave_on_Bongoyo_island_%283190813396%29.jpg/960px-Cave_on_Bongoyo_island_%283190813396%29.jpg)
+
+<sub>A cave on Bongoyo Island, further south (a stand-in, not this place). [mwanasimba, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cave_on_Bongoyo_island_(3190813396).jpg)</sub>
+
 - **Why it made the list:** Scores 4.4 on Google from about 400 reviews, and a guide recommends it.
 - **May and June:** Expect mud and slippery ground after May rain; June should be easier.
 - **Careful:** Cave floors can be slippery. Wear shoes with grip and stay with the guide.
@@ -559,6 +647,10 @@ Large limestone cave system a few kilometres north of Tanga, seen on a guided to
 #### Tanga town and Ndumi Village Market
 
 A quiet port city to stroll, with a local market for spices, baskets, fresh juice and grilled meat skewers.
+
+![An old street in Pangani, the next town along](https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Historic_Street_Pangani%2C_Pangani_District%2C_Tanga_Region.jpg/960px-Historic_Street_Pangani%2C_Pangani_District%2C_Tanga_Region.jpg)
+
+<sub>An old street in Pangani, the next town along (a stand-in, not this place). [Mnazini, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Historic_Street_Pangani,_Pangani_District,_Tanga_Region.jpg)</sub>
 
 - **Why it made the list:** Two independent guides describe it as a relaxed stop, and it has the local market the area otherwise lacks.
 - **May and June:** Long rains can last into May. June is easier for walking.

@@ -208,7 +208,14 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
+    "shows": "A beach bar in Uroa, Zanzibar",
+    "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Sexy Fish",
@@ -267,7 +274,14 @@
    ],
    "checked": "2026-12-30",
    "website": "https://www.thezhotel.com/facilities/restaurants#Sexy-Fish",
-   "hours": "Daily, 12 to 3 pm and 6:30 to 10:30 pm, when not closed for the rains"
+   "hours": "Daily, 12 to 3 pm and 6:30 to 10:30 pm, when not closed for the rains",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
+    "shows": "Prawns and steak in Kendwa, Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Passion & Thyme",
@@ -318,7 +332,14 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg",
+    "shows": "Fresh fruit juice",
+    "credit": "Amuzujoe, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Hello Capitano",
@@ -369,7 +390,14 @@
      "date": "2026-02"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
+    "shows": "A beach bar in Uroa, Zanzibar",
+    "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Mr. Kahawa",
@@ -426,7 +454,14 @@
      "date": "2026-03"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "shows": "A cappuccino in Dar es Salaam",
+    "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Bento Paje Food Court",
@@ -476,7 +511,14 @@
      "date": "2026-02"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+    "shows": "Grilled meat and fish",
+    "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "The Rock Restaurant",
@@ -535,7 +577,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://www.therockrestaurantzanzibar.com/"
+   "website": "http://www.therockrestaurantzanzibar.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Rock_Restaurant%2C_Zanzibar_%2817197688480%29.jpg/960px-The_Rock_Restaurant%2C_Zanzibar_%2817197688480%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Rock_Restaurant,_Zanzibar_(17197688480).jpg",
+    "shows": "The Rock restaurant",
+    "credit": "Rod Waddington, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Nungwi Beach",
@@ -1006,7 +1055,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://www.sharazadzanzibar.com/"
+   "website": "http://www.sharazadzanzibar.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
+    "shows": "Sunset in Zanzibar",
+    "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Kuza Cave",
@@ -1059,7 +1115,14 @@
      "shows": "price, hours, swimming, music"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Cave_on_Bongoyo_island_%283189966893%29.jpg/960px-Cave_on_Bongoyo_island_%283189966893%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cave_on_Bongoyo_island_(3189966893).jpg",
+    "shows": "A cave on Bongoyo Island, on the mainland coast",
+    "credit": "mwanasimba, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Safari Blue",
@@ -1224,7 +1287,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg",
+    "shows": "Ugali with tilapia",
+    "credit": "Paul Masua, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Lost Soles Bar and Lodge",
@@ -1274,7 +1344,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://www.lostsoleslodge.com/"
+   "website": "http://www.lostsoleslodge.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
+    "shows": "A beach bar in Uroa, Zanzibar",
+    "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Lustania",
@@ -1321,7 +1398,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+    "shows": "A typical Tanzanian dinner",
+    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Bin Jabir Restaurant",
@@ -1369,7 +1453,14 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg/960px-Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach_life_-_Zanzibar_-_Low_water_time_(33952871105).jpg",
+    "shows": "A Zanzibar beach at low tide",
+    "credit": "Mussi Katz, Public domain, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Garden Bob Swahili Restaurant",
@@ -1416,7 +1507,14 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg",
+    "shows": "Chapati and beans",
+    "credit": "Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Makuti Beach Restaurant",
@@ -1464,7 +1562,14 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
+    "shows": "Prawns and steak in Kendwa, Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Furaha Local Restaurant",
@@ -1513,7 +1618,14 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+    "shows": "A typical Tanzanian dinner",
+    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Ocean Restaurant",
@@ -1560,7 +1672,14 @@
      "date": "2026-11"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg/960px-Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach_life_-_Zanzibar_-_Low_water_time_(33952871105).jpg",
+    "shows": "A Zanzibar beach at low tide",
+    "credit": "Mussi Katz, Public domain, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Fisherman's Seafood & Grill",
@@ -1604,7 +1723,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+    "shows": "Grilled meat and fish",
+    "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Cinnamon And Rooftops Restaurant",
@@ -1648,7 +1774,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
+    "shows": "Sunset in Zanzibar",
+    "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "The Island - Pongwe Restaurant",
@@ -1693,7 +1826,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beach%2C_Zanzibar_%2817196898138%29.jpg/960px-Beach%2C_Zanzibar_%2817196898138%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach,_Zanzibar_(17196898138).jpg",
+    "shows": "A beach in Zanzibar",
+    "credit": "Rod Waddington, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "La Capannina",
@@ -1735,7 +1875,14 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+    "shows": "A margherita pizza",
+    "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Poa Poa",
@@ -1777,7 +1924,14 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
+    "shows": "A beach bar in Uroa, Zanzibar",
+    "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "MOYO Restaurant & Bar",
@@ -1819,7 +1973,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://zanzibella.com/en/restaurant/"
+   "website": "https://zanzibella.com/en/restaurant/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Restaurant_%286693734769%29.jpg/960px-Restaurant_%286693734769%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_(6693734769).jpg",
+    "shows": "A restaurant in Zanzibar",
+    "credit": "Martijn.Munneke, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Eciaa local restaurant",
@@ -1862,7 +2023,14 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg",
+    "shows": "Ugali with tilapia",
+    "credit": "Paul Masua, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Matlai Restaurant",
@@ -1911,7 +2079,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://www.hotelmatlai.com/bar-restaurant"
+   "website": "https://www.hotelmatlai.com/bar-restaurant",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg/960px-Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach_life_-_Zanzibar_-_Low_water_time_(33952871105).jpg",
+    "shows": "A Zanzibar beach at low tide",
+    "credit": "Mussi Katz, Public domain, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Zanzibar Sunrise",
@@ -1955,7 +2130,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://zanzibarsunrise.com/"
+   "website": "https://zanzibarsunrise.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beach%2C_Zanzibar_%2817196898138%29.jpg/960px-Beach%2C_Zanzibar_%2817196898138%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach,_Zanzibar_(17196898138).jpg",
+    "shows": "A beach in Zanzibar",
+    "credit": "Rod Waddington, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Zanzi Barbar",
@@ -1998,7 +2180,14 @@
      "date": "2026-11"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
+    "shows": "A beach bar in Uroa, Zanzibar",
+    "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Blue Pontile Dongwe",
@@ -2042,7 +2231,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Following_the_footsteps_%2843236732551%29.jpg/960px-Following_the_footsteps_%2843236732551%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Following_the_footsteps_(43236732551).jpg",
+    "shows": "The shore at Dongwe",
+    "credit": "Roberto Faccenda, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Peter Pan Beach Lodge Restaurant",
@@ -2085,7 +2281,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+    "shows": "A margherita pizza",
+    "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Bahari Pizza Restaurant",
@@ -2130,7 +2333,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "https://www.baharibeachbungalows.com/"
+   "website": "https://www.baharibeachbungalows.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+    "shows": "A margherita pizza",
+    "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Mwani Zanzibar Seaweed Centre",

@@ -18,6 +18,10 @@ Sources: [asiliaafrica.com](https://www.asiliaafrica.com/destinations/nyerere/wh
 
 Wildlife viewing by boat on the Rufiji River and nearby lakes, inside Nyerere National Park.
 
+![The Rufiji River in the park](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Along_the_Rufiji_River_in_Selous_Game_Reserve_%2816%29_%2828422571683%29.jpg/960px-Along_the_Rufiji_River_in_Selous_Game_Reserve_%2816%29_%2828422571683%29.jpg)
+
+<sub>The Rufiji River in the park. [Richard Mortel, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Along_the_Rufiji_River_in_Selous_Game_Reserve_(16)_(28422571683).jpg)</sub>
+
 - **Why it made the list:** Hippos, crocodiles and birds seen from the water; the park scores 4.6 from 105 SafariBookings reviews and June suits boating
 - **May and June:** Many camps are closed in May: they shut from about mid-March and reopen between mid-May and June. Go in June.
 - **Careful:** Crocodiles and hippos live in the water. Do not swim, and keep to the boat guide's rules. Book the national park side, not the hunting reserve.
@@ -44,6 +48,10 @@ Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-
 
 Savanna park near Morogoro with game drives, crossed by the main road; tour firms run visits using the new railway.
 
+![A giraffe in Mikumi National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Mikumi_%283_of_29%29.jpg/960px-Mikumi_%283_of_29%29.jpg)
+
+<sub>A giraffe in Mikumi National Park. [Abdallah Josephat Mallya, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mikumi_(3_of_29).jpg)</sub>
+
 - **Why it made the list:** 4.6 from 836 TripAdvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro
 - **May and June:** Reviews include a June 2026 visit with some rain. May conditions were not checked.
 - **Careful:** The highway crosses the park, so drivers should watch for animals.
@@ -57,6 +65,10 @@ Savanna park near Morogoro with game drives, crossed by the main road; tour firm
 #### Sanje Waterfall hike, Udzungwa
 
 Guided rainforest hike to the Sanje falls in Udzungwa Mountains National Park, with pools to swim in near the top.
+
+![The Sanje waterfall](https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Sanje_Waterfall_from_Udzungwa_Mountain.jpg/960px-Sanje_Waterfall_from_Udzungwa_Mountain.jpg)
+
+<sub>The Sanje waterfall. [Elinami John, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sanje_Waterfall_from_Udzungwa_Mountain.jpg)</sub>
 
 - **Why it made the list:** Visitors score the park 4.6 from 80 reviews, and a September 2026 hiker described the falls hike and a swim
 - **May and June:** May ends the wettest season, so expect slippery paths. June starts the better hiking months.
@@ -86,6 +98,10 @@ Sources: [thetanzanianguide.com](https://www.thetanzanianguide.com/destinations/
 
 Italian restaurant in a former convent courtyard about 3 km from Iringa's centre.
 
+![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG)
+
+<sub>A margherita pizza (a stand-in, not this place). [Sarahinloes, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG)</sub>
+
 - **Why it made the list:** 4.7 from 139 TripAdvisor reviews and 4.5 from 514 on Google for Italian food in a convent courtyard
 - **May and June:** No seasonal closure found.
 - **Hours:** Tuesday to Sunday, noon to 9:30 pm; closed Monday
@@ -102,6 +118,10 @@ Italian restaurant in a former convent courtyard about 3 km from Iringa's centre
 
 Daytime cafe at the Neema Crafts centre in Iringa, serving European and Swahili dishes, coffee and baking.
 
+![A fruit salad](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG)
+
+<sub>A fruit salad (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG)</sub>
+
 - **Why it made the list:** 4.4 from more than 400 Google reviews, and an easy coffee or lunch stop in Iringa town
 - **May and June:** No seasonal closure found.
 - **Hours:** Monday to Saturday, 8 am to 6:30 pm
@@ -117,6 +137,10 @@ Daytime cafe at the Neema Crafts centre in Iringa, serving European and Swahili 
 #### Clock Tower Cafe
 
 Small cafe near the clock tower in central Iringa for coffee and light meals.
+
+![A cappuccino in Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)
+
+<sub>A cappuccino in Dar es Salaam (a stand-in, not this place). [Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)</sub>
 
 - **Why it made the list:** 4.2 from 285 Google reviews, and a handy central stop with long daily hours
 - **May and June:** No seasonal closure found.
@@ -135,6 +159,10 @@ Small cafe near the clock tower in central Iringa for coffee and light meals.
 
 Large park along the Great Ruaha River, visited on game drives and, from some camps, on foot.
 
+![A giraffe by the Great Ruaha River](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Dry_Great_Ruaha_River_and.jpg/960px-Dry_Great_Ruaha_River_and.jpg)
+
+<sub>A giraffe by the Great Ruaha River. [Paul Shaffner, Iringa, Tanzania, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dry_Great_Ruaha_River_and.jpg)</sub>
+
 - **Why it made the list:** Guests rate camps inside the park very highly, and in June animals gather toward the river with fairly few visitors
 - **May and June:** Mostly closed in May: most camps shut, the river floods and some roads can be impassable. Go in June. Exact 2027 reopening dates were not found.
 - **Price:** Park fee about US$35 per adult per day with tax; vehicle and camp extra
@@ -146,6 +174,10 @@ Large park along the Great Ruaha River, visited on game drives and, from some ca
 #### Isimila Stone Age Site
 
 Stone Age tool finds and tall eroded earth pillars about 22 km south of Iringa, seen on a guided walk of about an hour.
+
+![A rock pillar at Olduvai Gorge, further north](https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Oldupai_Gorge_monolith.jpg/960px-Oldupai_Gorge_monolith.jpg)
+
+<sub>A rock pillar at Olduvai Gorge, further north (a stand-in, not this place). [D. Gordon E. Robertson, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oldupai_Gorge_monolith.jpg)</sub>
 
 - **Why it made the list:** Human history and odd natural pillars in one short walk near Iringa, scored 4.4 from 207 Google reviews
 - **May and June:** Reachable from Iringa. Ground conditions after the rains were not checked.
@@ -177,6 +209,10 @@ Sources: [traveldojo.com](https://www.traveldojo.com/mbeya/) (what the area offe
 
 Cafe in Mbeya, also listed as Maua Cafe and Activities.
 
+![A fruit salad](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG)
+
+<sub>A fruit salad (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG)</sub>
+
 - **Why it made the list:** Top of TripAdvisor's Mbeya restaurant list, 4.7 from 32 reviews
 - **May and June:** No seasonal closure found.
 - **Price:** Not found
@@ -192,6 +228,10 @@ Cafe in Mbeya, also listed as Maua Cafe and Activities.
 #### Lake Ngozi
 
 Forested crater lake in the Poroto Mountains near Tukuyu, in Mbeya Region.
+
+![Lake Ngozi in its crater](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lake_Ngosi.jpg/960px-Lake_Ngosi.jpg)
+
+<sub>Lake Ngozi in its crater. [Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_Ngosi.jpg)</sub>
 
 - **Why it made the list:** One of Africa's largest crater lakes, ringed by forest and scored 4.6 from 68 Google reviews
 - **May and June:** Not checked. The long rains may still affect the access road and path in May.
