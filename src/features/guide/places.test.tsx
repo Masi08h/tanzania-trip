@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, within } from '@testing-library/react';
+import { act, fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { expect, test, vi } from 'vitest';
 import { suggestions, type Suggestion } from '../../data/suggestions';
@@ -58,6 +58,24 @@ test('without internet the details use the copy from the list, and if there is n
   expect(thumb.querySelector('img')!.getAttribute('src')).toContain('500px-Grill.jpg');
   fireEvent.error(thumb.querySelector('img')!);
   expect([thumb.querySelector('img'), Boolean(thumb.querySelector('svg'))]).toEqual([null, true]);
+});
+
+test("a picture from the place's own website takes over from a stand-in once it has loaded, but never from a picture of the place", () => {
+  const asked: { src: string; onload: (() => void) | null }[] = [];
+  vi.stubGlobal('Image', class { src = ''; onload = null; constructor() { asked.push(this); } });
+  const { unmount } = details(withResearch('Lukmaan Restaurant', { photo, website: 'https://lukmaan.example', websitePicture: true }));
+  expect(screen.getByText('Not this restaurant')).toBeTruthy();
+  expect(asked.map(({ src }) => src)).toEqual(['picture/lukmaan-restaurant']);
+  act(() => asked[0].onload!());
+  expect(screen.getByRole('img', { name: 'Lukmaan Restaurant' }).getAttribute('src')).toBe('picture/lukmaan-restaurant');
+  expect(screen.queryByText('Not this restaurant')).toBeNull();
+  expect(screen.getByRole('link', { name: 'Their own website' }).getAttribute('href')).toBe('https://lukmaan.example');
+  unmount();
+
+  details(withResearch('Lukmaan Restaurant', { photo: { ...photo, isPlace: true } })).unmount();
+  details(withResearch('Lukmaan Restaurant', { photo, websitePicture: undefined }));
+  expect(asked).toHaveLength(1);
+  vi.unstubAllGlobals();
 });
 
 test('without a picture or anything known, nothing looks missing', () => {

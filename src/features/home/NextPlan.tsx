@@ -6,6 +6,7 @@ import { placeOf, type Entry } from '../../lib/slots';
 import { FoodWarning } from '../calendar/FoodWarning';
 import { Going } from '../calendar/Going';
 import { PlacePicture } from '../guide/PlacePicture';
+import { usePicture } from '../guide/usePicture';
 
 interface NextPlanProps {
   /** Missing while nothing is decided yet. */
@@ -19,7 +20,7 @@ interface NextPlanProps {
 
 /** What we're doing now or next, with its photo and the way there. Tapping anywhere else on it shows the details. */
 export function NextPlan({ entry, now, stop, hasDates, onOpen }: NextPlanProps) {
-  const picture = <PlacePicture place={entry && (entry.idea ?? { name: entry.title })} area={pictureFor(stop?.name)} />;
+  const picture = <PlacePicture picture={usePicture(entry && (entry.idea ?? { name: entry.title }))} area={pictureFor(stop?.name)} />;
 
   if (!entry) {
     return (
