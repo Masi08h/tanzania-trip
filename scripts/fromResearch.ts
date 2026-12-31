@@ -27,6 +27,7 @@ export interface ResearchPlace {
   hours?: string;
   caution?: string;
   website?: string;
+  websitePicture?: boolean;
   rating?: { score: number; count: number; where: string };
   gluten?: { level: 'food' | 'unsafe' | 'none'; note?: string };
   photo?: PlacePhoto;
@@ -64,7 +65,7 @@ export const closedIn = (mayJune = '') => /^[^.:]*\bclosed\b[^.:]*\bMay\b[^.:]*/
 const isList = (url: string) => /wanderlog\.com\/list|tripadvisor\.[^/]+\/(Restaurants|Attractions)-/.test(url);
 
 function toSuggestion(place: ResearchPlace): Suggestion {
-  const { kind, name, formerly, icon, at, rough, best, start, splurge, why, rating, caution, website, gluten, photo, checked = '' } = place;
+  const { kind, name, formerly, icon, at, rough, best, start, splurge, why, rating, caution, website, websitePicture, gluten, photo, checked = '' } = place;
   return {
     kind, name, formerly, icon, at,
     rough: rough || undefined,
@@ -82,6 +83,7 @@ function toSuggestion(place: ResearchPlace): Suggestion {
     hours: known(place.hours) || undefined,
     caution: caution || undefined,
     website: website || undefined,
+    websitePicture: websitePicture || undefined,
   };
 }
 

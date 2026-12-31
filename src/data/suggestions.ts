@@ -56,6 +56,8 @@ export interface Suggestion {
   caution?: string;
   /** Only its own. */
   website?: string;
+  /** True once one of us has seen that the picture its website offers for link previews is a photo of the place, not a logo. */
+  websitePicture?: boolean;
 }
 
 /** A part of the country, and what a guide would tell us on arrival. */

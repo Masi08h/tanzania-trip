@@ -13,5 +13,5 @@
     "allowImportingTsExtensions": true,
     "skipLibCheck": true
   },
-  "include": ["src", "scripts", "supabase", "*.ts"]
+  "include": ["src", "scripts", "functions", "supabase", "*.ts"]
 }
