@@ -2,6 +2,49 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Thu 31 Dec, 2:13 AM · **Moshi and Karatu restaurants** · Filled in the Karatu places. Cafe hours found; gluten evidence is still thin
+- Thu 31 Dec, 2:13 AM · **Moshi and Karatu restaurants** · Filled in five more Moshi places. Hours for each, and one own menu with a gluten-free option
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added the gluten rating for Bin Jabir. Only a review site's label was found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added a website for The Island at Pongwe. The lodge's own site is linked from its listing
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for five Matemwe places. Little published; one price and one allergy note found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for five Kiwengwa and Pongwe places. Some hours, a website and gluten evidence found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for Fisherman's and Cinnamon in Nungwi. Hours, menu prices and gluten evidence found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for Maisha Beach, Sexy Fish and Passion & Thyme. Menus and gluten evidence found
+- Thu 31 Dec, 2:12 AM · **Arusha restaurants** · Filled in details for 4 Arusha restaurants. Gluten evidence, prices and hours help people choose
+- Thu 31 Dec, 2:12 AM · **Arusha restaurants** · Filled in details for 5 Arusha restaurants. Gluten evidence, prices and hours help people choose
+- Thu 31 Dec, 2:12 AM · **South-east Zanzibar restaurants** · Added gluten, price and hours details. Readers need these at the top of each place
+- Thu 31 Dec, 2:12 AM · **South and west** · Added western park fees, websites and hours. From park tariffs and listings
+- Thu 31 Dec, 2:12 AM · **South and west** · Added Mafia park fee and website. From park tariffs and listings
+- Thu 31 Dec, 2:12 AM · **South and west** · Added southern gluten notes, park fees and websites. From park tariffs and listings
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 4. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 3. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 2. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 1. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Dar and coast restaurants** · Added Addis in Dar's menu prices and hours. Its own site gives both
+- Thu 31 Dec, 2:12 AM · **Dar and coast restaurants** · Added gluten, price, hours and websites for Dar and coast eateries. Readers need these before choosing where to eat
+- Thu 31 Dec, 2:12 AM · **Northern things to do** · Finished: web calls used up. Small sights had no official page or price that was found
+- Thu 31 Dec, 2:12 AM · **Northern things to do** · Added official sites and fees for ten park visits. Park authority pages and 2026 fee lists
+- Thu 31 Dec, 2:12 AM · **Northern things to do** · Added park sites for two mountain and park walks. Park authority pages and fee list
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added the last prices for coast sights. Shortened so they fit at the top of each entry
+- Thu 31 Dec, 2:12 AM · **Moshi and Karatu restaurants** · Filled in four Moshi places. Menus and listings gave hours and some prices
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added the forest reserve fee for three forests. A general schedule, not confirmed for each one
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added prices for Mbudya, Amboni, Kaole and Bagamoyo. From visitors and guides, marked where unofficial
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added sites and hours for five Dar es Salaam places. Taken from their own pages where possible
+- Thu 31 Dec, 2:12 AM · **Zanzibar things to do** · Added Safari Blue's own website and prices. Its site gives adult and child rates
+- Thu 31 Dec, 2:12 AM · **Zanzibar things to do** · Added websites, prices and hours in and around Stone Town. Taken from each place's own site where one was found
+- Thu 31 Dec, 2:11 AM · **Northern things to do** · Added sites and prices for four Arusha places. Official pages and a listing gave them
+- Thu 31 Dec, 2:09 AM · **Moshi and Karatu restaurants** · Looking for menus and gluten news in Moshi and Karatu. Prices, hours and websites are mostly missing
+- Thu 31 Dec, 2:09 AM · **Zanzibar things to do** · Looking for official websites in Zanzibar. Prices and hours should come from whoever runs each place
+- Thu 31 Dec, 2:09 AM · **Northern things to do** · Looking up official park fees and websites. Park authority pages cover many places at once
+- Thu 31 Dec, 2:09 AM · **Dar and coast restaurants** · Checking gluten-free guides for Dar es Salaam. One guide may cover several places at once
+- Thu 31 Dec, 2:09 AM · **Dar and coast things to do** · Looking for official pages for coast and Usambara sights. Official sites give the surest prices and hours
+- Thu 31 Dec, 2:09 AM · **North Zanzibar restaurants** · Looking up north Zanzibar places to eat. Prices, hours, websites and gluten evidence are missing
+- Thu 31 Dec, 2:09 AM · **Arusha restaurants** · Reading Arusha gluten guides and listings. They cover several restaurants at once
+- Thu 31 Dec, 2:09 AM · **South and west** · Looking up places in the south and west. Filling in gluten, prices, hours and websites
+- Thu 31 Dec, 2:09 AM · **Stone Town restaurants** · Starting on Stone Town eating places. Filling gluten, price, hours and website
+- Thu 31 Dec, 2:09 AM · **South-east Zanzibar restaurants** · Reading menus for Paje and Jambiani places. Filling gluten, price, hours and websites
+- Thu 31 Dec, 2:09 AM · **Coordinator** · Started a new round on gluten, prices, hours and websites. Most of the 91 restaurants had only a review-site label for gluten, and few had prices
+- Thu 31 Dec, 12:31 AM · **Coordinator** · Version 1.9.0 of the app is ready in the preview, with all 172 places. Every test passes, and each photo has been looked at
 - Thu 31 Dec, 12:28 AM · **Coordinator** · Wrote Tripadvisor the same way everywhere. It was spelled two ways, sometimes on the same card
 - Thu 31 Dec, 12:24 AM · **Coordinator** · Corrected what two photos show. The words came from the file's name, not from looking at it
 - Thu 31 Dec, 12:20 AM · **Coordinator** · Looked at every photo and swapped the weak ones. Some were wrong or ugly, and many restaurants shared the same one

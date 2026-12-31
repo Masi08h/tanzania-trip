@@ -38,6 +38,8 @@ LONGEST = {'what': 80, 'why': 130}
 PRIVATE = re.compile(r"\b(our|the) family\b|\bfamily's\b|\bfamily member|\b(one|a) (traveller|person|of us)\b[^.]*\b(sick|gluten|celiac|allerg)", re.I)
 ORDER = ['arusha-kilimanjaro', 'northern-parks', 'stone-town', 'zanzibar-beaches', 'dar-coast', 'southern-parks', 'islands-south', 'west-lake-victoria']
 STATES = {'waiting': 'Waiting', 'working': '**Working**', 'checking': 'Being checked', 'finished': 'Finished', 'stopped': 'Stopped'}
+# How far the gluten evidence goes, best first. None of them is a promise: only the kitchen can give that.
+DEGREES = {'reports': 'Good reports', 'menu': 'Gluten-free menu', 'tag': 'Only a mention', 'nothing': 'Nothing found', 'risk': 'Flour risk'}
 KINDS = {'food': 'Places to eat', 'todo': 'Things to do'}
 ICONS = ['food', 'coffee', 'park', 'boat', 'wildlife', 'balloon', 'shop', 'view', 'info', 'leaf', 'beach', 'walk', 'mountain', 'todo']
 PARTS = ['morning', 'afternoon', 'evening']
@@ -158,6 +160,10 @@ def problems(place, areas):
             found.append('gluten.level must be "food", "unsafe" or "none"')
         elif gluten['level'] != 'none' and not (gluten.get('note') and is_link(gluten.get('source'))):
             found.append('gluten needs a note and a source link, unless nothing was found')
+        if gluten.get('degree') and gluten['degree'] not in DEGREES:
+            found.append(f"gluten.degree must be one of: {', '.join(DEGREES)}")
+        elif gluten.get('degree') in ('reports', 'menu', 'risk') and not (gluten.get('note') and is_link(gluten.get('source'))):
+            found.append(f"gluten.degree {gluten['degree']} needs a note and a source link")
     if place.get('best') and not (isinstance(place['best'], list) and set(place['best']) <= set(PARTS)):
         found.append(f"best can only hold: {', '.join(PARTS)}")
     if place.get('start') and not re.fullmatch(r'\d\d:\d\d', place['start']):
@@ -183,6 +189,16 @@ def merge(old, new):
     for item in new:
         by_key[key(item)] = {**by_key.get(key(item), {}), **item}
     return list(by_key.values())
+
+
+def topped_up(old, new):
+    """`more` adds to a place's lists instead of replacing them, and `settled` drops doubts that are cleared up."""
+    more = new.get('more') or {}
+    whole = {**old, **{name: value for name, value in new.items() if name != 'more'}}
+    for name in ('sure', 'unsure', 'sources'):
+        whole[name] = whole.get(name, []) + [item for item in more.get(name, []) if item not in whole.get(name, [])]
+    whole['unsure'] = [item for item in whole['unsure'] if item not in more.get('settled', [])]
+    return whole
 
 
 def link(source):
@@ -229,6 +245,7 @@ def place_lines(place):
         ('Hours', place.get('hours')),
         ('Price', place['price']),
         ('Reviews', rating and f"{rating['score']} from {rating['count']} on {rating['where']}"),
+        ('Gluten evidence', DEGREES.get((place.get('gluten') or {}).get('degree'))),
         ('Gluten', place.get('gluten') and GLUTEN[place['gluten']['level']] + (f". {place['gluten']['note']} [Source]({place['gluten']['source']})" if place['gluten'].get('note') and place['gluten'].get('source') else '')),
         ('Sure of', '; '.join(place['sure'])),
         ('Not sure of', '; '.join(place['unsure'])),
@@ -392,7 +409,7 @@ def add(section, path, text, why='', by=''):
     good = []
     known = {key(place): place for place in data['places']}
     for place in new.get('places', []):
-        whole = {**known.get(key(place), {}), **place} if place.get('name') else place
+        whole = topped_up(known.get(key(place), {}), place) if place.get('name') else place
         wrong = problems(whole, names)
         if wrong:
             bad[place.get('name', '(no name)')] = wrong

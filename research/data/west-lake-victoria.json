@@ -150,7 +150,7 @@
    "what": "Guided forest treks to see wild chimpanzees in a remote mountain park on Lake Tanganyika, with boat outings on the lake.",
    "why": "Visitors in April, September and November 2025 rated it highly, with time near the chimpanzees the main draw.",
    "mayJune": "Closed in May at the lodge checked: shut March to May, opens 1 June. Plan for June.",
-   "price": "Not found",
+   "price": "Park fee US$80 plus VAT per adult a day (2023/24); boat, stay and flights extra",
    "splurge": true,
    "best": [
     "morning"
@@ -162,8 +162,8 @@
     "The lodge asks trekkers to be 12 or older"
    ],
    "unsure": [
-    "2027 flight days, park and permit fees, and whether masks are required",
-    "The same source also says lodges reopen toward the end of May"
+    "The same source also says lodges reopen toward the end of May",
+    "2027 flight days and fees, and whether masks are required"
    ],
    "sources": [
     {
@@ -188,6 +188,11 @@
      "url": "https://travel.gc.ca/destinations/tanzania",
      "shows": "safety advice",
      "date": "2026-10"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees, VAT extra",
+     "date": "2023-07"
     }
    ],
    "rating": {
@@ -195,14 +200,15 @@
     "count": 13,
     "where": "SafariBookings"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Adult_male_chimps_in_mahale.jpg/960px-Adult_male_chimps_in_mahale.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Adult_male_chimps_in_mahale.jpg",
     "shows": "Chimpanzees in Mahale",
     "credit": "Caelio, CC BY-SA 3.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/"
   },
   {
    "name": "Katavi National Park safari",
@@ -217,7 +223,7 @@
    "what": "Game viewing in a large, remote and little visited national park.",
    "why": "Recent visitors praised the wild, uncrowded feel, in reviews from 2025 and September 2026.",
    "mayJune": "Aim for June. No recent June visit was found; older visitor reviews include June trips. May is unconfirmed.",
-   "price": "Not found; a recent visitor calls it expensive",
+   "price": "Park fee US$30 plus VAT per adult a day (2023/24); camp and flights extra",
    "splurge": true,
    "caution": "One September 2026 visitor reports fewer lion sightings, which they put down to illegal fishing pushing lions into remote areas.",
    "sure": [
@@ -226,7 +232,7 @@
    ],
    "unsure": [
     "Which camps are open in May and June 2027",
-    "Park fees and flight costs"
+    "Flight costs"
    ],
    "rating": {
     "score": 4.6,
@@ -247,6 +253,11 @@
     {
      "url": "https://en.wikipedia.org/wiki/Katavi_National_Park",
      "shows": "park position"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees, VAT extra",
+     "date": "2023-07"
     }
    ],
    "checked": "2026-12-31",
@@ -256,7 +267,8 @@
     "shows": "Grassland and forest in Katavi National Park",
     "credit": "Calle v H, CC BY 2.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/"
   },
   {
    "name": "Salma Cone",
@@ -280,6 +292,7 @@
    },
    "gluten": {
     "level": "none",
+    "degree": "nothing",
     "note": "Nothing found either way."
    },
    "sure": [
@@ -323,7 +336,7 @@
    "what": "Lakeside restaurant by the yacht club with a long menu including Chinese, Indian and Italian dishes.",
    "why": "Scores 4.9 from 54 Tripadvisor reviews, and travellers on iOverlander like the lake view and food, with mixed word on prawns.",
    "mayJune": "Nothing seen suggests a seasonal closure.",
-   "price": "Mid-range",
+   "price": "Mid-range to higher priced (Tripadvisor)",
    "splurge": false,
    "rating": {
     "score": 4.9,
@@ -332,7 +345,9 @@
    },
    "gluten": {
     "level": "none",
-    "note": "Nothing found either way."
+    "degree": "risk",
+    "note": "A 2021 review mentions butter naan, so expect wheat flour in the kitchen. No gluten-free dishes found.",
+    "source": "https://www.tripadvisor.com/Restaurant_Review-g678707-d19975609-Reviews-Mo_Pragz_Kitchen-Mwanza_Mwanza_Region.html"
    },
    "sure": [
     "Listed on Tripadvisor's Mwanza restaurant page",
@@ -340,8 +355,9 @@
    ],
    "unsure": [
     "The map pin marks Mwanza only, not the restaurant",
-    "No dated recent review was seen",
-    "Opening hours and prices"
+    "Newest review seen was January 2024",
+    "Hours may be out of date",
+    "Dish prices"
    ],
    "sources": [
     {
@@ -352,6 +368,11 @@
     {
      "url": "https://app.ioverlander.com/places/158589-mo-pragz-kitchen",
      "shows": "traveller comments"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g678707-d19975609-Reviews-Mo_Pragz_Kitchen-Mwanza_Mwanza_Region.html",
+     "shows": "hours, price sign, dishes",
+     "date": "2024-01"
     }
    ],
    "checked": "2026-12-31",
@@ -361,7 +382,8 @@
     "shows": "Grilled meat and fish",
     "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Sun to Wed 12:30 to 10:30 pm; Thu from noon; Fri and Sat 12:30 to 11 pm"
   },
   {
    "name": "Rubondo Island chimpanzee and forest walks",
@@ -409,16 +431,22 @@
     {
      "url": "https://en.wikipedia.org/wiki/Rubondo_Island_National_Park",
      "shows": "position"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees, VAT extra",
+     "date": "2023-07"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Rubondo_National_Park.jpg/960px-Rubondo_National_Park.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Rubondo_National_Park.jpg",
     "shows": "Rubondo Island and Lake Victoria",
     "credit": "Asterlegorch367, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/"
   }
  ],
  "leftOut": [

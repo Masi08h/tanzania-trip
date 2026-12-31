@@ -148,7 +148,7 @@
    "what": "Garden restaurant known for pizza, with a small workshop and clothes boutique on site.",
    "why": "Well rated on Tripadvisor and Google, with reviews through late 2026. A relaxed garden meal in town.",
    "mayJune": "No May or June closure found, and it was reviewed in both months of 2026. Ask for a covered table if it rains.",
-   "price": "Not found",
+   "price": "Mid-range to higher priced (Tripadvisor)",
    "hours": "Sunday to Friday 10 am to 10 pm, Saturday 9 am to 10 pm",
    "best": [
     "afternoon",
@@ -165,18 +165,20 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+    "level": "unsafe",
+    "degree": "risk",
+    "note": "Reviewers describe wood-fired pizzas, so expect wheat flour in the kitchen. Tripadvisor only tags gluten-free options. Nothing found on how food is kept apart, or on fryers.",
+    "source": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html"
    },
    "sure": [
     "Tripadvisor tags it for gluten-free options (a tag only)",
-    "Listed with live music"
+    "Listed with live music",
+    "Serves wood-fired pizza, going by reviews"
    ],
    "unsure": [
     "Which nights have live music: a guide says evenings",
-    "Prices",
-    "The pin marks only Arusha town, not the restaurant"
+    "The pin marks only Arusha town, not the restaurant",
+    "No price for a main dish found"
    ],
    "sources": [
     {
@@ -193,6 +195,11 @@
      "url": "https://thebeastofafrica.co.tz/guides/arusha-nightlife-bars/",
      "shows": "evening live music",
      "date": "2026-09"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html",
+     "shows": "price band, hours, wood-fired pizza, gluten-free tag",
+     "date": "2026-12"
     }
    ],
    "checked": "2026-12-31",
@@ -212,8 +219,8 @@
    "what": "Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.",
    "why": "Highly rated on Tripadvisor and Google, with reviews as recent as November 2026.",
    "mayJune": "No seasonal closure found. An indoor or covered table is worth asking for on a wet evening.",
-   "price": "Not found",
-   "hours": "Closed Monday. Tuesday to Sunday, about 10 or 11 am to 11 pm",
+   "price": "Sushi plates 25,000 to 30,000 TZS (US$10 to 12), kids' dishes 15,000 TZS (US$6), 2026",
+   "hours": "Tuesday to Sunday, 11 am to 11 pm. Closed Monday",
    "best": [
     "afternoon",
     "evening"
@@ -230,21 +237,24 @@
    },
    "gluten": {
     "level": "unsafe",
-    "note": "A 2019 report of flour beside the gluten-free pizza was found in an earlier check. It stands, though nobody could open the review again. An undated Wanderlog listing mentions rice-flour pizza, and Tripadvisor tags gluten-free options.",
-    "source": "https://wanderlog.com/list/geoCategory/557572"
+    "degree": "risk",
+    "note": "Its own menu offers a gluten-free pizza base. A 2019 report of flour beside that pizza was found in an earlier check; the review could not be reopened. The menu also has pitta, garlic bread and fried dishes. Nothing on fryers.",
+    "source": "https://georges.co.tz/our-menu/"
    },
    "caution": "Not safe for a strict gluten-free diet: a 2019 report put flour beside the gluten-free pizza.",
    "sure": [
     "Open: reviewed in November 2026",
     "A listing reports gluten-free options",
-    "A 2026 guide lists live bands, best on Friday and Saturday"
+    "A 2026 guide lists live bands, best on Friday and Saturday",
+    "Its own menu offers a gluten-free pizza base",
+    "Its own site gives the hours"
    ],
    "unsure": [
-    "Opening time: one site says 10 am, another 11 am",
     "A smaller vegetarian site rates it only 3 out of 5",
     "The pin marks only Arusha town, not the restaurant",
     "A 2024 visitor account of gluten-free catering was not reopened",
-    "The 2019 flour report could not be reopened"
+    "The 2019 flour report could not be reopened",
+    "No price seen for the pizzas or other mains"
    ],
    "sources": [
     {
@@ -271,6 +281,16 @@
      "url": "https://www.gnadesafaris.com/post/nightlife-in-arusha",
      "shows": "live bands on Friday and Saturday",
      "date": "2026-10"
+    },
+    {
+     "url": "https://georges.co.tz/our-menu/",
+     "shows": "menu prices and gluten-free pizza base",
+     "date": "2026"
+    },
+    {
+     "url": "http://www.georges.co.tz/",
+     "shows": "hours",
+     "date": "2026"
     }
    ],
    "checked": "2026-12-31",
@@ -291,7 +311,7 @@
    "icon": "food",
    "what": "Street barbecue on Mosque Street, a motor-parts shop by day, serving chicken, kebabs and salads in the evening.",
    "why": "Scores 4.6 from over 1,000 Tripadvisor reviews and 4.4 to 4.5 on Google; a lively, cheap taste of Arusha street barbecue.",
-   "price": "Not found",
+   "price": "Mixed plate about 22,000 to 26,000 TZS (US$9 to 10)",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "at": [
     -3.37,
@@ -305,6 +325,7 @@
    },
    "gluten": {
     "level": "food",
+    "degree": "tag",
     "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
@@ -314,8 +335,8 @@
    ],
    "unsure": [
     "No date seen for the latest review",
-    "Opening time: said to start around sunset",
-    "The pin marks only the town, not the spot"
+    "The pin marks only the town, not the spot",
+    "The price comes from visitor tips with no year seen"
    ],
    "sources": [
     {
@@ -332,6 +353,11 @@
      "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
      "shows": "gluten-free options listing",
      "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/2378677",
+     "shows": "hours and what a mixed plate costs",
+     "date": "2026"
     }
    ],
    "best": [
@@ -345,7 +371,8 @@
     "shows": "Skewers on a charcoal grill in Tanzania",
     "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 6 pm to midnight"
   },
   {
    "name": "Five Chutneys",
@@ -354,7 +381,7 @@
    "icon": "food",
    "what": "Small vegetarian and vegan Indian eatery on Azimio Street with dosas and other street food.",
    "why": "Scores 4.8 from about 300 Tripadvisor reviews and 4.7 from 642 on Google, and it is cheap.",
-   "price": "Not found",
+   "price": "Budget (HappyCow)",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "at": [
     -3.37,
@@ -368,6 +395,7 @@
    },
    "gluten": {
     "level": "food",
+    "degree": "tag",
     "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
@@ -400,6 +428,11 @@
      "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
      "shows": "gluten-free options listing",
      "date": "2026"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/arusha/print",
+     "shows": "price level and hours",
+     "date": "2026"
     }
    ],
    "hours": "About 8:30 am to 8:30 pm, Sunday 9 am to 5 pm",
@@ -423,7 +456,7 @@
    "icon": "food",
    "what": "Chinese and international restaurant upstairs at Njiro Complex.",
    "why": "Scores 4.8 from 710 Tripadvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.",
-   "price": "Not found",
+   "price": "Mid-range (HappyCow)",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "at": [
     -3.37,
@@ -437,6 +470,7 @@
    },
    "gluten": {
     "level": "food",
+    "degree": "tag",
     "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
@@ -446,7 +480,8 @@
    ],
    "unsure": [
     "No date seen for the latest review",
-    "The pin marks only the town, not the spot"
+    "The pin marks only the town, not the spot",
+    "HappyCow gives slightly different Monday and Friday hours"
    ],
    "sources": [
     {
@@ -463,6 +498,16 @@
      "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
      "shows": "gluten-free options listing",
      "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/1009303/chinese-whispers",
+     "shows": "hours and website",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/arusha/print",
+     "shows": "price level and hours",
+     "date": "2026"
     }
    ],
    "best": [
@@ -476,7 +521,8 @@
     "shows": "Fried rice with seafood",
     "credit": "Geoffreyrabbit, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Mon to Thu 11 am to 3 pm and 6 to 10:30 pm; Fri to Sun 11 am to 11 pm"
   },
   {
    "name": "Kuonana",
@@ -499,14 +545,17 @@
    },
    "gluten": {
     "level": "none",
+    "degree": "nothing",
     "note": "Nothing found. Ask before ordering."
    },
    "sure": [
-    "Listed as open in December 2026"
+    "Listed as open in December 2026",
+    "Hours as listed on Wanderlog"
    ],
    "unsure": [
-    "Hours and prices",
-    "The pin marks only the town, not the spot"
+    "The pin marks only the town, not the spot",
+    "Hours rest on one listing",
+    "No prices found"
    ],
    "sources": [
     {
@@ -518,6 +567,11 @@
      "url": "https://wanderlog.com/list/geoCategory/205426",
      "shows": "Google score and address",
      "date": "2026-12"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/2800651/kuonana-africa-restaurant",
+     "shows": "hours",
+     "date": "2026-10"
     }
    ],
    "best": [
@@ -530,7 +584,8 @@
     "shows": "Steak and mashed potatoes in Zanzibar",
     "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 11:30 am to 10 pm (Tuesday to 10:30 pm)"
   },
   {
    "name": "Jackfruit Cafe",
@@ -539,7 +594,7 @@
    "icon": "coffee",
    "what": "Cafe on Peter's Road known for Italian food and pizza.",
    "why": "Scores 4.9 on Tripadvisor and 4.7 from 459 on Google, one of the best liked in Moshi.",
-   "price": "Not found",
+   "price": "Mains about TZS 15,000 to 25,000 (US$6 to 10), We Are Tanzania guide, undated",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "at": [
     -3.336813,
@@ -553,14 +608,18 @@
    },
    "gluten": {
     "level": "none",
-    "note": "Nothing found. Ask before ordering."
+    "degree": "nothing",
+    "note": "Nothing found on gluten-free food. It makes stone-baked pizza, burgers and pasta, so expect flour in the kitchen. Ask before ordering.",
+    "source": "https://wearetanzania.nuxt.dev/jackfruit-cafe-moshi"
    },
    "sure": [
-    "Listed as open in December 2026"
+    "Listed as open in December 2026",
+    "Kitchen hours agree between HappyCow and a local guide"
    ],
    "unsure": [
-    "Hours and prices",
-    "Whether pizza flour is shared with other dishes"
+    "Whether pizza flour is shared with other dishes",
+    "The Instagram name comes from a guide and was not opened",
+    "The price guide is undated"
    ],
    "sources": [
     {
@@ -577,6 +636,15 @@
      "url": "https://www.happycow.net/africa/tanzania/moshi/print",
      "shows": "map code",
      "date": "2026-10"
+    },
+    {
+     "url": "https://wearetanzania.nuxt.dev/jackfruit-cafe-moshi",
+     "shows": "menu, price range, hours, Instagram name"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/moshi/print",
+     "shows": "hours",
+     "date": "2026"
     }
    ],
    "best": [
@@ -589,7 +657,9 @@
     "shows": "A Neapolitan pizza",
     "credit": "Missvain, CC0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily; kitchen 11 am to 8 pm",
+   "website": "https://www.instagram.com/jackfruitcafetz/"
   },
   {
    "name": "Milan's",
@@ -598,7 +668,7 @@
    "icon": "food",
    "what": "Cheap Indian restaurant on Mawenzi Road that also does pizza.",
    "why": "Scores 4.7 from over 700 Tripadvisor reviews and 4.3 on Google, at low prices.",
-   "price": "Not found",
+   "price": "About TZS 7,000 (US$3) for a curry, We Are Tanzania guide, undated",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "at": [
     -3.35,
@@ -612,16 +682,18 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "tag",
+    "note": "Tripadvisor lists it under gluten-free options; that is only a label. It serves Indian and Chinese food and vegetarian pizza, so expect flour in the kitchen. Nothing on fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "sure": [
     "Cheap price band",
-    "Listed as open in December 2026"
+    "Listed as open in December 2026",
+    "Wanderlog and HappyCow give the same hours"
    ],
    "unsure": [
-    "Hours",
-    "The pin marks only the town, not the spot"
+    "The pin marks only the town, not the spot",
+    "The price guide is undated"
    ],
    "sources": [
     {
@@ -638,6 +710,20 @@
      "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
      "shows": "gluten-free options listing",
      "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/2800678/milans-restaurant-indian-vegetarian-cuisine",
+     "shows": "hours",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/moshi/print",
+     "shows": "hours, food, cash only",
+     "date": "2026"
+    },
+    {
+     "url": "https://wearetanzania.nuxt.dev/vegan-vegetarian-guide-moshi-tanzania",
+     "shows": "curry price"
     }
    ],
    "best": [
@@ -650,7 +736,8 @@
     "shows": "An Indian thali",
     "credit": "Vishluck007, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 9 am to 9:30 pm"
   },
   {
    "name": "Union Coffee",
@@ -659,7 +746,7 @@
    "icon": "coffee",
    "what": "Coffee house linked to the local coffee growers' cooperative, on Arusha Road.",
    "why": "Scores 4.2 from about 1,500 Google and 600 Tripadvisor reviews; an easy coffee stop with a local story.",
-   "price": "Not found",
+   "price": "Budget, going by Wanderlog's label; no menu prices found",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "at": [
     -3.354187,
@@ -673,14 +760,17 @@
    },
    "gluten": {
     "level": "none",
-    "note": "Nothing found. Ask before ordering."
+    "degree": "nothing",
+    "note": "Nothing found on gluten-free food. It serves made-to-order pizza, sandwiches, cakes and pastries, so expect flour in the kitchen. Ask before ordering.",
+    "source": "https://kncutanzania.com/"
    },
    "sure": [
-    "Listed as open"
+    "Listed as open",
+    "The cooperative's site describes the cafe and its food"
    ],
    "unsure": [
-    "Hours and prices",
-    "The cooperative link rests on its website address, kncutanzania.com"
+    "Wanderlog shows closing at 9 pm",
+    "The cooperative site page is undated"
    ],
    "sources": [
     {
@@ -692,6 +782,15 @@
      "url": "https://wanderlog.com/explore/79312/moshi",
      "shows": "address code and open status",
      "date": "2026-10"
+    },
+    {
+     "url": "https://kncutanzania.com/",
+     "shows": "cafe food and order hours"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/39232",
+     "shows": "hours and price label",
+     "date": "2026-11"
     }
    ],
    "best": [
@@ -705,7 +804,9 @@
     "shows": "Coffee beans from a farm in Tanzania",
     "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 8 am to 10 pm for orders (cooperative's site)",
+   "website": "https://kncutanzania.com/"
   },
   {
    "name": "Africafe",
@@ -715,7 +816,7 @@
    "what": "Cafe and restaurant on Boma Road with a mixed menu.",
    "why": "Scores 4.2 from about 500 Tripadvisor reviews and 4.3 from over 800 on Google; handy near the museums.",
    "mayJune": "No May or June closure found.",
-   "price": "Not found",
+   "price": "Mid-range to higher priced (Tripadvisor)",
    "at": [
     -3.37,
     36.69
@@ -736,14 +837,20 @@
      "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
      "shows": "gluten-free options listing",
      "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2333563-Reviews-Africafe-Arusha_Arusha_Region.html",
+     "shows": "hours, price band, gluten-free tag",
+     "date": "2026-10"
     }
    ],
    "sure": [
     "On Boma Road"
    ],
    "unsure": [
-    "Hours and prices",
-    "The pin is approximate"
+    "The pin is approximate",
+    "No price for a main dish found",
+    "No website of the cafe's own found: the one saved before sells packaged coffee"
    ],
    "rating": {
     "score": 4.2,
@@ -752,18 +859,20 @@
    },
    "gluten": {
     "level": "food",
+    "degree": "tag",
     "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "checked": "2026-12-31",
-   "website": "http://africafecoffee.com/",
+   "website": "",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
     "shows": "A cappuccino in Dar es Salaam",
     "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 7 am to 9:30 pm"
   },
   {
    "name": "Jay's Kitchen",
@@ -773,7 +882,7 @@
    "what": "Korean and Asian food with a coffee shop, on Boma Road.",
    "why": "Scores 4.7 from about 160 Tripadvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.",
    "mayJune": "No May or June closure found.",
-   "price": "Not found",
+   "price": "Mains about TZS 15,000 to 30,000 (US$6 to 12), own online menu seen 2026",
    "at": [
     -3.35,
     37.34
@@ -794,14 +903,20 @@
      "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
      "shows": "gluten-free options listing",
      "date": "2026"
+    },
+    {
+     "url": "https://www.jaystz.com/online-ordering",
+     "shows": "menu, prices and hours",
+     "date": "2026"
     }
    ],
    "sure": [
-    "Listed as open in December 2026"
+    "Listed as open in December 2026",
+    "Prices and hours from its own ordering page"
    ],
    "unsure": [
-    "Hours and prices",
-    "The pin is approximate"
+    "The pin is approximate",
+    "Wanderlog shows longer hours, from 6:30 am to 10 or 11 pm"
    ],
    "rating": {
     "score": 4.7,
@@ -810,7 +925,8 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "tag",
+    "note": "Tripadvisor lists it under gluten-free options; that is only a label. Its online menu marks nothing gluten-free and has fried chicken, noodles and dumpling-style Korean dishes; a listing also mentions cheesecake. Nothing on fryers or flour. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "checked": "2026-12-31",
@@ -821,7 +937,8 @@
     "shows": "Bibimbap, a Korean rice dish",
     "credit": "andrewarchy, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 11 am to 9 pm (its online ordering page)"
   },
   {
    "name": "Moshi Delight",
@@ -831,7 +948,7 @@
    "what": "Italian and Indian restaurant on Boma Road.",
    "why": "Scores 4.9 on Tripadvisor and 4.6 from 268 on Google.",
    "mayJune": "No May or June closure found.",
-   "price": "Not found",
+   "price": "About US$5 to 15, the range its own site gives for gluten-free food (2026)",
    "at": [
     -3.35,
     37.34
@@ -852,14 +969,25 @@
      "url": "https://www.happycow.net/africa/tanzania/moshi/print",
      "shows": "gluten-free tag",
      "date": "2026"
+    },
+    {
+     "url": "https://moshidelightrestaurant.com/",
+     "shows": "hours",
+     "date": "2026"
+    },
+    {
+     "url": "https://moshidelightrestaurant.com/gluten-food-in-moshi/",
+     "shows": "gluten-free claim and price range",
+     "date": "2026"
     }
    ],
    "sure": [
-    "Listed as open in December 2026"
+    "Listed as open in December 2026",
+    "Hours from its own site"
    ],
    "unsure": [
-    "Hours and prices",
-    "The pin is approximate"
+    "The pin is approximate",
+    "The gluten-free menu claim is general text with no dishes named"
    ],
    "rating": {
     "score": 4.6,
@@ -869,8 +997,9 @@
    "website": "https://moshidelightrestaurant.com",
    "gluten": {
     "level": "food",
-    "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.happycow.net/africa/tanzania/moshi/print"
+    "degree": "tag",
+    "note": "Its own site says it has a gluten-free menu but names no dishes and says nothing on preparation, and another line there praises bread and pasta. HappyCow also tags it gluten-free and lists a bakery. Ask before ordering.",
+    "source": "https://moshidelightrestaurant.com/gluten-food-in-moshi/"
    },
    "checked": "2026-12-31",
    "photo": {
@@ -879,7 +1008,8 @@
     "shows": "A margherita pizza",
     "credit": "Mario56, CC BY-SA 3.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 6 am to 10:30 pm"
   },
   {
    "name": "Cultural Heritage Centre",
@@ -905,6 +1035,11 @@
      "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
      "shows": "what is there",
      "date": "2025-06"
+    },
+    {
+     "url": "http://www.culturalheritage.co.tz/",
+     "shows": "the centre's own site: gallery, shops, restaurant",
+     "date": "2026"
     }
    ],
    "sure": [
@@ -926,7 +1061,8 @@
     "shows": "Carved masks for sale in Stone Town",
     "credit": "DjordjeMarkovic, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "http://www.culturalheritage.co.tz/"
   },
   {
    "name": "Shanga workshop",
@@ -936,7 +1072,7 @@
    "what": "Craft workshop that employs people with disabilities and uses recycled materials.",
    "why": "Scores 4.6 from 179 Google reviews; you can see things being made, with a social purpose.",
    "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
-   "price": "Not found",
+   "price": "Guided tour free, donations and purchases encouraged (one listing)",
    "at": [
     -3.374313,
     36.644063
@@ -952,13 +1088,20 @@
      "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
      "shows": "listed as worth a visit",
      "date": "2025-06"
+    },
+    {
+     "url": "https://airial.travel/attractions/tanzania/arusha/shanga-arusha-fhmUfU0D",
+     "shows": "hours and free tour",
+     "date": "2026"
     }
    ],
    "sure": [
-    "Listed as open"
+    "Listed as open",
+    "A listing site gives 9 am to 4:30 pm and a free guided tour"
    ],
    "unsure": [
-    "Hours and visit times"
+    "Hours and visit times",
+    "Hours and free tour come from one undated listing"
    ],
    "rating": {
     "score": 4.6,
@@ -966,14 +1109,18 @@
     "where": "Google"
    },
    "website": "https://shanga.org",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg/960px-Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Kanga_and_kitenge_in_Tengeru_Market,_Arusha,_Tanzania.jpg",
     "shows": "Printed cloth at Tengeru market near Arusha",
     "credit": "Fanny Schertzer, CC BY-SA 3.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "9 am to 4:30 pm (one listing; may vary)",
+   "settled": [
+    "Hours and visit times"
+   ]
   },
   {
    "name": "National Natural History Museum",
@@ -983,7 +1130,7 @@
    "what": "Museum in the old German fort, with human origins exhibits.",
    "why": "Scores 4.2 from 284 Google reviews; the best short history stop in town.",
    "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
-   "price": "Not found",
+   "price": "National Museum rate: US$6 for foreign adults, US$3 for students (check at the door)",
    "at": [
     -3.369563,
     36.696063
@@ -999,6 +1146,11 @@
      "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
      "shows": "building and exhibits",
      "date": "2025-06"
+    },
+    {
+     "url": "https://www.nmt.go.tz/pages/nmt-fees",
+     "shows": "general entry fees for National Museum sites",
+     "date": "2026"
     }
    ],
    "sure": [
@@ -1007,21 +1159,23 @@
    ],
    "unsure": [
     "Hours and fee",
-    "Tripadvisor lists the Old Boma at only 3.8"
+    "Tripadvisor lists the Old Boma at only 3.8",
+    "The fee is the National Museum's general rate; no Arusha fee was listed"
    ],
    "rating": {
     "score": 4.2,
     "count": 284,
     "where": "Google"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Olduvai_Museum.jpg/960px-Olduvai_Museum.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Olduvai_Museum.jpg",
     "shows": "Inside the museum at Olduvai Gorge",
     "credit": "David Berkowitz, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.nmt.go.tz/"
   },
   {
    "name": "Arusha Declaration Museum",
@@ -1031,7 +1185,7 @@
    "what": "Small museum on independence and the 1967 Arusha Declaration.",
    "why": "Scores 4.2 from 128 Google reviews; adds the modern political history of Tanzania.",
    "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
-   "price": "Not found",
+   "price": "National Museum rate: US$6 for foreign adults, US$3 for students (check at the door)",
    "at": [
     -3.368938,
     36.687938
@@ -1047,27 +1201,34 @@
      "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
      "shows": "what it covers",
      "date": "2025-06"
+    },
+    {
+     "url": "https://www.nmt.go.tz/pages/nmt-fees",
+     "shows": "general entry fees for National Museum sites",
+     "date": "2026"
     }
    ],
    "sure": [
     "Covers the 1967 Arusha Declaration"
    ],
    "unsure": [
-    "Hours and fee"
+    "Hours and fee",
+    "The fee is the National Museum's general rate; no Arusha fee was listed"
    ],
    "rating": {
     "score": 4.2,
     "count": 128,
     "where": "Google"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Arusha_Declaration_Monument_by_Jaba1977_02.jpg/960px-Arusha_Declaration_Monument_by_Jaba1977_02.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Arusha_Declaration_Monument_by_Jaba1977_02.jpg",
     "shows": "The Arusha Declaration Monument",
     "credit": "Jaba1977, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.nmt.go.tz/"
   },
   {
    "name": "Arusha Central Market",
@@ -1152,6 +1313,11 @@
      "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
      "shows": "official park fees 2023/24, before VAT; low season 15 Mar to 15 May",
      "date": "2023-07"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1730810409-QUICKREFERENCEGUIDEFINAL.pdf",
+     "shows": "official canoe fee US$20 per 2 hours and short walk fee US$20, 2023/24",
+     "date": "2024-10"
     }
    ],
    "sure": [
@@ -1164,7 +1330,8 @@
     "Whether canoeing runs in May",
     "The pin is approximate",
     "The park fee list found is for July 2023 to June 2024; no 2027 list seen",
-    "Whether tour prices include the park fees"
+    "Whether tour prices include the park fees",
+    "The park authority's 2023/24 list gives US$20 for 2 hours of canoeing and US$20 for a short walk; check whether VAT and tour prices include them"
    ],
    "rating": {
     "score": 4.8,
@@ -1173,7 +1340,7 @@
    },
    "splurge": true,
    "caution": "Hippos live in the lakes: canoe only with a guide.",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "formerly": [
     "Arusha National Park"
    ],
@@ -1183,7 +1350,8 @@
     "shows": "Arusha National Park",
     "credit": "Roman Boed, CC BY 2.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/"
   },
   {
    "name": "Lake Duluti canoeing",
@@ -1425,6 +1593,11 @@
      "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
      "shows": "official park fees 2023/24, before VAT; low season 15 Mar to 15 May",
      "date": "2023-07"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/en/kilimanjaro",
+     "shows": "park authority's Kilimanjaro page",
+     "date": "2026"
     }
    ],
    "sure": [
@@ -1443,14 +1616,15 @@
     "where": "Tripadvisor"
    },
    "caution": "Tell the guide at once if you feel unwell at height.",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg/960px-Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg",
     "shows": "Kilimanjaro seen from the Marangu route",
     "credit": "Christoph Strässler from Oberdorf BL, Schweiz, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/en/kilimanjaro"
   },
   {
    "name": "Themi Living Garden",
@@ -1460,7 +1634,7 @@
    "what": "Daytime garden restaurant with an outdoor gallery on Old Moshi Road, by the Themi bridge.",
    "why": "Scores 4.5 from 232 Google reviews and 4.7 from 19 on Tripadvisor, and HappyCow tags it gluten-free.",
    "mayJune": "No seasonal closure found. It is a garden spot, so expect to want cover on a wet day.",
-   "price": "Not found",
+   "price": "Budget (HappyCow)",
    "hours": "Monday to Saturday about 9 am to 4 pm, closed Sunday",
    "best": [
     "afternoon"
@@ -1477,6 +1651,7 @@
    },
    "gluten": {
     "level": "food",
+    "degree": "tag",
     "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.happycow.net/africa/tanzania/arusha/print"
    },
@@ -1487,7 +1662,8 @@
    "unsure": [
     "Lunch may only be served about 1 to 3 pm",
     "No live music night found",
-    "Prices"
+    "HappyCow lists it as open Monday to Friday only",
+    "No price for a main dish found"
    ],
    "sources": [
     {
@@ -1499,6 +1675,16 @@
      "url": "https://www.happycow.net/africa/tanzania/arusha/print",
      "shows": "gluten-free tag",
      "date": "2026-10"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557572",
+     "shows": "its Facebook page",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/arusha/print",
+     "shows": "price level and hours",
+     "date": "2026"
     }
    ],
    "checked": "2026-12-31",
@@ -1508,7 +1694,8 @@
     "shows": "Makande, a Tanzanian dish of maize and beans",
     "credit": "Pare Editor, CC BY 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.facebook.com/themilivinggarden"
   },
   {
    "name": "Rivertrees Restaurant",
@@ -1530,23 +1717,30 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+    "level": "unsafe",
+    "degree": "risk",
+    "note": "Its own site says pizzas are baked in a wood-burning oven, so expect wheat flour in the kitchen. Tripadvisor only tags gluten-free options. Nothing found on how food is kept apart, or on fryers.",
+    "source": "https://rivertrees.com/restaurant/"
    },
    "sure": [
-    "Tripadvisor tags it for gluten-free options (a tag only)"
+    "Tripadvisor tags it for gluten-free options (a tag only)",
+    "Its own site says it serves three meals and wood-oven pizza"
    ],
    "unsure": [
     "No date seen for the latest review",
-    "Hours and prices",
     "The garden and riverside setting was not confirmed by a page read",
-    "The pin is approximate"
+    "The pin is approximate",
+    "Exact opening times and prices"
    ],
    "sources": [
     {
      "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
      "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://rivertrees.com/restaurant/",
+     "shows": "opening all day and wood-oven pizza",
      "date": "2026"
     }
    ],
@@ -1558,7 +1752,8 @@
     "shows": "Bananas cooked with meat and vegetables in Tanzania",
     "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Open all day for breakfast, lunch and dinner"
   },
   {
    "name": "More Than A Drop",
@@ -1568,7 +1763,7 @@
    "what": "Restaurant and small hotel in Moshi.",
    "why": "Scores 4.8 from 170 Tripadvisor reviews and 4.7 from 160 on Google.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
-   "price": "Not found",
+   "price": "Mid-range, going by Tripadvisor's price sign; no menu prices found",
    "at": [
     -3.35,
     37.34
@@ -1581,16 +1776,18 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "tag",
+    "note": "Tripadvisor lists it under gluten-free options; that is only a label. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "sure": [
-    "Tripadvisor tags it for gluten-free options (a tag only)"
+    "Tripadvisor tags it for gluten-free options (a tag only)",
+    "Hours as listed on HappyCow"
    ],
    "unsure": [
     "No date seen for the latest review",
-    "Hours and prices",
-    "The pin is approximate"
+    "The pin is approximate",
+    "Hours rest on one listing"
    ],
    "sources": [
     {
@@ -1602,6 +1799,11 @@
      "url": "https://wanderlog.com/list/geoCategory/205426",
      "shows": "Google score, address, not marked closed",
      "date": "2026-12"
+    },
+    {
+     "url": "https://www.happycow.net/reviews/more-than-a-drop-moshi-233139",
+     "shows": "hours",
+     "date": "2026"
     }
    ],
    "checked": "2026-12-31",
@@ -1612,7 +1814,8 @@
     "shows": "A garden salad",
     "credit": "FitTasteTic, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Monday to Saturday 7 am to 10 pm, Sunday 8 am to 10 pm"
   },
   {
    "name": "Courage Cafe",
@@ -1622,7 +1825,7 @@
    "what": "Cafe on Lema Road in Moshi.",
    "why": "Scores 4.6 from 322 Google reviews and 4.7 from 68 on Tripadvisor.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
-   "price": "Not found",
+   "price": "Lunch box TZS 15,000 (US$6), kids' pizza TZS 8,000 (US$3); own menu, undated",
    "at": [
     -3.35,
     37.34
@@ -1635,16 +1838,18 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
+    "degree": "menu",
+    "note": "Its own undated menu offers lunch boxes in a gluten-free option, without saying what is in it. It also serves pizza and cakes, so expect flour in the kitchen. Nothing on fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.courageworldwide.org/_files/ugd/309cc7_2516d32877c64d1eaa3f8983f2327e7a.pdf"
    },
    "sure": [
-    "Tripadvisor tags it for gluten-free options (a tag only)"
+    "Tripadvisor tags it for gluten-free options (a tag only)",
+    "Its own menu lists a gluten-free lunch box option"
    ],
    "unsure": [
-    "No date seen for the latest review",
-    "Hours and prices",
-    "The pin is approximate"
+    "The pin is approximate",
+    "The menu is undated",
+    "Wanderlog shows Sunday opening, 11 am to 6 pm"
    ],
    "sources": [
     {
@@ -1656,6 +1861,19 @@
      "url": "https://wanderlog.com/list/geoCategory/205426",
      "shows": "Google score, address, not marked closed",
      "date": "2026-12"
+    },
+    {
+     "url": "https://courageworldwide.org/courage-house/locations/tanzania/cafe-event-center/",
+     "shows": "hours"
+    },
+    {
+     "url": "https://www.courageworldwide.org/_files/ugd/309cc7_2516d32877c64d1eaa3f8983f2327e7a.pdf",
+     "shows": "menu, prices, gluten-free lunch box"
+    },
+    {
+     "url": "https://www.happycow.net/reviews/courage-cafe-moshi-343886",
+     "shows": "same hours",
+     "date": "2023-04"
     }
    ],
    "checked": "2026-12-31",
@@ -1665,7 +1883,9 @@
     "shows": "A cappuccino",
     "credit": "Peachyeung316, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Monday to Saturday 8 am to 8 pm, closed Sunday (its own site)",
+   "website": "https://courageworldwide.org/courage-house/locations/tanzania/cafe-event-center/"
   },
   {
    "name": "Indoitaliano",
@@ -1675,7 +1895,7 @@
    "what": "Indian and Italian restaurant on Lindi Street in Moshi.",
    "why": "Scores 4.2 from 616 Tripadvisor reviews.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
-   "price": "Not found",
+   "price": "Mid-range, going by Tripadvisor's price sign; no menu prices found",
    "at": [
     -3.35,
     37.34
@@ -1688,16 +1908,18 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "tag",
+    "note": "Tripadvisor lists it under gluten-free options; that is only a label. It serves pizza, pasta and naan, so expect flour in the kitchen. Nothing on fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "sure": [
-    "Tripadvisor tags it for gluten-free options (a tag only)"
+    "Tripadvisor tags it for gluten-free options (a tag only)",
+    "Hours as listed on Wanderlog"
    ],
    "unsure": [
     "No date seen for the latest review",
-    "Hours and prices",
-    "The pin is approximate"
+    "The pin is approximate",
+    "Hours rest on one listing"
    ],
    "sources": [
     {
@@ -1709,6 +1931,11 @@
      "url": "https://wanderlog.com/list/geoCategory/205426",
      "shows": "Google score, address, not marked closed",
      "date": "2026-12"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/2800700/indoitaliano-restaurant-delivery-available",
+     "shows": "hours and food",
+     "date": "2026-10"
     }
    ],
    "checked": "2026-12-31",
@@ -1718,7 +1945,8 @@
     "shows": "Butter chicken, chickpeas, naan and a samosa",
     "credit": "T.Tseng, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 7 am to 11 pm"
   },
   {
    "name": "The Baobab Restaurant",
@@ -1741,6 +1969,7 @@
    },
    "gluten": {
     "level": "food",
+    "degree": "tag",
     "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
@@ -1782,7 +2011,7 @@
    "what": "Coffee and pastry shop in Arusha.",
    "why": "Scores 4.9 from 155 Tripadvisor reviews.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
-   "price": "Not found",
+   "price": "Mid-range (HappyCow)",
    "at": [
     -3.37,
     36.69
@@ -1795,6 +2024,7 @@
    },
    "gluten": {
     "level": "unsafe",
+    "degree": "risk",
     "note": "Tripadvisor tags it for gluten-free options, but that is only a tag. It is a pastry shop, so expect wheat flour in the kitchen. Nothing found on how food is kept apart.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
@@ -1803,13 +2033,23 @@
    ],
    "unsure": [
     "No date seen for the latest review",
-    "Hours and prices",
-    "The pin is approximate"
+    "The pin is approximate",
+    "No price for a dish found"
    ],
    "sources": [
     {
      "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
      "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/arusha/print",
+     "shows": "price level and hours",
+     "date": "2026"
+    },
+    {
+     "url": "https://travelpal.ai/destinations/africa/tanzania/arusha/artisan-coffee-patissier-sable-square",
+     "shows": "hours and address",
      "date": "2026"
     }
    ],
@@ -1821,7 +2061,8 @@
     "shows": "A croissant and hot chocolate",
     "credit": "Peachyeung316, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 7:30 am to 6:30 pm"
   },
   {
    "name": "Kitamu Picasso",
@@ -1831,7 +2072,7 @@
    "what": "Cafe and restaurant in Arusha.",
    "why": "Scores 4.5 from 353 Tripadvisor reviews.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
-   "price": "Not found",
+   "price": "Mid-range to higher priced (Tripadvisor)",
    "at": [
     -3.37,
     36.69
@@ -1843,22 +2084,29 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+    "level": "unsafe",
+    "degree": "risk",
+    "note": "Reviewers describe wood-fired, brick-oven pizza, so expect wheat flour in the kitchen. Tripadvisor only tags gluten-free options. Nothing found on how food is kept apart, or on fryers.",
+    "source": "https://www.tripadvisor.in/Restaurant_Review-g297913-d1752775-Reviews-Pablo_Picasso_Cafe-Arusha_Arusha_Region.html"
    },
    "sure": [
-    "Tripadvisor tags it for gluten-free options (a tag only)"
+    "Tripadvisor tags it for gluten-free options (a tag only)",
+    "Serves wood-oven pizza, going by reviews"
    ],
    "unsure": [
     "No date seen for the latest review",
-    "Hours and prices",
-    "The pin is approximate"
+    "The pin is approximate",
+    "No price for a main dish found"
    ],
    "sources": [
     {
      "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
      "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.in/Restaurant_Review-g297913-d1752775-Reviews-Pablo_Picasso_Cafe-Arusha_Arusha_Region.html",
+     "shows": "hours, price band, pizza, gluten-free tag",
      "date": "2026"
     }
    ],
@@ -1869,7 +2117,8 @@
     "shows": "A cappuccino and something sweet",
     "credit": "TricksterWildcat, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 7 am to 11 pm"
   },
   {
    "name": "Machweo Fine Dining at Onsea House",
@@ -1879,7 +2128,7 @@
    "what": "Fine dining restaurant at Onsea House, Arusha.",
    "why": "Scores 4.6 from 232 Tripadvisor reviews; one for a special dinner.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
-   "price": "Not found",
+   "price": "Dinner about US$65 a person (guide updated June 2026)",
    "at": [
     -3.37,
     36.69
@@ -1891,23 +2140,35 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+    "level": "unsafe",
+    "degree": "risk",
+    "note": "A guide says the house bakes its own bread, so expect flour in the kitchen. Tripadvisor only tags gluten-free options. Nothing on how food is kept apart. Ask well ahead.",
+    "source": "https://independenttravelcats.com/fine-european-gourmet-dining-arusha-tanzania/"
    },
    "sure": [
-    "Tripadvisor tags it for gluten-free options (a tag only)"
+    "Tripadvisor tags it for gluten-free options (a tag only)",
+    "Non-guests can book dinner, by calling ahead"
    ],
    "unsure": [
     "No date seen for the latest review",
-    "Hours and prices",
     "The pin is approximate",
-    "Whether diners not staying there need to book"
+    "Dinner hours",
+    "The price may be older than the guide's 2026 update"
    ],
    "sources": [
     {
      "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
      "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://independenttravelcats.com/fine-european-gourmet-dining-arusha-tanzania/",
+     "shows": "dinner price, booking and homemade bread",
+     "date": "2026-06"
+    },
+    {
+     "url": "https://www.onseahouse.com/machweo/",
+     "shows": "set dinner and booking",
      "date": "2026"
     }
    ],
@@ -1919,7 +2180,8 @@
     "shows": "A plate of scallops",
     "credit": "Fantinisapizza, CC0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.onseahouse.com/machweo/"
   },
   {
    "name": "Tandoori Bites",
@@ -1942,6 +2204,7 @@
    },
    "gluten": {
     "level": "food",
+    "degree": "tag",
     "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
@@ -1977,7 +2240,7 @@
    "what": "Coffee shop on Goliondoi Avenue.",
    "why": "Scores 4.6 from 163 Tripadvisor reviews.",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
-   "price": "Not found",
+   "price": "Mid-range (HappyCow)",
    "at": [
     -3.37,
     36.69
@@ -1990,6 +2253,7 @@
    },
    "gluten": {
     "level": "food",
+    "degree": "tag",
     "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
@@ -1998,14 +2262,20 @@
    ],
    "unsure": [
     "No date seen for the latest review",
-    "Hours and prices",
     "The pin is approximate",
-    "HappyCow rates it only 3 out of 5"
+    "HappyCow rates it only 3 out of 5",
+    "Hours: the one listing seen gives times that make no sense",
+    "No price for a dish found"
    ],
    "sources": [
     {
      "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
      "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/arusha/print",
+     "shows": "price level and hours",
      "date": "2026"
     }
    ],

@@ -152,6 +152,10 @@
      "url": "https://wanderlog.com/list/geoCategory/134957",
      "shows": "still listed, concerts around 8 pm",
      "date": "2026-09"
+    },
+    {
+     "url": "https://musicinafrica.net/directory-professional/dhow-countries-music-academy-dcma/",
+     "shows": "the academy's website address"
     }
    ],
    "checked": "2026-12-31",
@@ -161,7 +165,8 @@
     "shows": "Dhows off Stone Town's seafront",
     "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "http://www.zanzibarmusic.org"
   },
   {
    "name": "Lukmaan Restaurant",
@@ -171,7 +176,7 @@
    "what": "Busy local eatery where you pick Zanzibari dishes at the counter: biryani, coconut curries, fried fish and grilled skewers.",
    "why": "Very large numbers of visitor ratings, and they are good on two review sites. Guides call it cheap and filling.",
    "mayJune": "No May or June closure found. Rain seating was not checked.",
-   "price": "Cheap; no figures found",
+   "price": "Budget, per Wanderlog; no figures found",
    "splurge": false,
    "hours": "8 am to 10 pm, per a tour company's guide",
    "at": [
@@ -186,8 +191,9 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Only one guide vouches for it: a March 2026 gluten-free guide says there are a number of gluten-free options, with nothing on labels or training. Ask about bread: Lonely Planet was noted as listing fresh naan (not reopened). Ask before ordering.",
-    "source": "https://globallysauced.com/gluten-free-zanzibar/"
+    "degree": "risk",
+    "note": "Lonely Planet lists fresh naan and fried fish, so expect flour in the kitchen. A March 2026 gluten-free guide says there are gluten-free options, with nothing on fryers or training. Ask before ordering.",
+    "source": "https://www.lonelyplanet.com/pois/1501073"
    },
    "sure": [
     "By the Mkunazini baobab tree, New Mkunazini Road",
@@ -196,7 +202,8 @@
    ],
    "unsure": [
     "Hours come from one source",
-    "No prices found"
+    "No prices found",
+    "Whether fried food shares oil with anything floured"
    ],
    "sources": [
     {
@@ -217,6 +224,11 @@
      "url": "https://globallysauced.com/gluten-free-zanzibar/",
      "shows": "gluten-free note",
      "date": "2026-03"
+    },
+    {
+     "url": "https://www.lonelyplanet.com/pois/1501073",
+     "shows": "naan and fried fish",
+     "date": "undated"
     }
    ],
    "checked": "2026-12-31",
@@ -237,9 +249,9 @@
    "what": "Restaurant on Shangani Street in the old town's waterfront quarter.",
    "why": "Well rated on two review sites. A gluten-free guide reports labelled choices and trained staff; not confirmed with the kitchen.",
    "mayJune": "No May or June closure found. Check how much seating is under cover.",
-   "price": "Not found",
+   "price": "Mains 26,000 to 140,000 TSh (about US$10 to 56), undated menu",
    "splurge": false,
-   "hours": "Not found",
+   "hours": "Monday to Friday and Sunday 6:30 to 11 pm; Saturday noon to 11 pm",
    "rough": true,
    "rating": {
     "score": 4.4,
@@ -248,8 +260,9 @@
    },
    "gluten": {
     "level": "food",
-    "note": "A March 2026 gluten-free guide, which reports no visit of its own, says choices are labelled and staff are trained on cross-contamination. Tripadvisor also lists it under gluten-free options. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering.",
-    "source": "https://globallysauced.com/gluten-free-zanzibar/"
+    "degree": "risk",
+    "note": "Its menu has a gluten legend, and a March 2026 guide says choices are labelled and staff trained. It also serves pizza, focaccia and battered food; nothing on fryers or keeping flour apart. Ask before ordering.",
+    "source": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/znzph/documents/BHZ_Food_Menu.pdf"
    },
    "sure": [
     "Shangani Street",
@@ -258,8 +271,8 @@
    ],
    "unsure": [
     "Gluten handling rests on one guide",
-    "Menu, prices and hours not checked",
-    "Map point marks the neighbourhood only and did not come from a source"
+    "Map point marks the neighbourhood only and did not come from a source",
+    "Which dishes the menu marks for gluten"
    ],
    "sources": [
     {
@@ -271,6 +284,16 @@
      "url": "https://globallysauced.com/gluten-free-zanzibar/",
      "shows": "gluten-free options and staff training",
      "date": "2026-03"
+    },
+    {
+     "url": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/znzph/documents/BHZ_Food_Menu.pdf",
+     "shows": "prices, gluten legend, pizza and fried dishes",
+     "date": "undated"
+    },
+    {
+     "url": "https://www.hyatt.com/park-hyatt/en-US/znzph-park-hyatt-zanzibar/dining",
+     "shows": "hours",
+     "date": "2026"
     }
    ],
    "at": [
@@ -284,7 +307,8 @@
     "shows": "A dhow off Zanzibar",
     "credit": "Raf24~commonswiki, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.hyatt.com/park-hyatt/en-US/znzph-park-hyatt-zanzibar/dining"
   },
   {
    "name": "6 Degrees South",
@@ -294,9 +318,9 @@
    "what": "Waterfront restaurant at Shangani serving Zanzibari dishes with a modern turn, plus burgers and steaks.",
    "why": "Consistently well rated across a large number of reviews, in a sea-front setting.",
    "mayJune": "No May or June closure found.",
-   "price": "Higher than local eateries; no figures found",
+   "price": "Mains about 22,000 to 80,000 TSh (US$9 to 32), menu filed 2023",
    "splurge": true,
-   "hours": "Noon to midnight",
+   "hours": "Daily, noon to midnight",
    "best": [
     "evening"
    ],
@@ -308,8 +332,9 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
+    "degree": "risk",
+    "note": "Its own menu has pizza, home-baked bread, chapati and flatbreads, and marks no gluten-free dishes. Tripadvisor tags it for gluten-free options. Ask before ordering.",
+    "source": "https://6degreessouth.co.tz/home/wp-content/uploads/2023/05/6-ZNZ-FOOD-MENU-WEB.pdf"
    },
    "sure": [
     "Plot 60, Shangani waterfront",
@@ -317,9 +342,8 @@
     "Listed in a guide revised May 2026"
    ],
    "unsure": [
-    "Hours come from one source",
-    "No prices found",
-    "Map point marks the neighbourhood only and did not come from a source"
+    "Map point marks the neighbourhood only and did not come from a source",
+    "Menu prices may be older than 2026"
    ],
    "sources": [
     {
@@ -331,6 +355,16 @@
      "url": "https://altezzatravel.com/articles/restaurants-in-zanzibar",
      "shows": "menu style, hours",
      "date": "2026-05"
+    },
+    {
+     "url": "https://6degreessouth.co.tz/home/wp-content/uploads/2023/05/6-ZNZ-FOOD-MENU-WEB.pdf",
+     "shows": "prices, pizza and home-baked bread",
+     "date": "2023"
+    },
+    {
+     "url": "http://www.6degreessouth.co.tz/",
+     "shows": "hours",
+     "date": "2026"
     }
    ],
    "at": [
@@ -355,7 +389,7 @@
    "what": "Zanzibari and Arabic food at the Spice Tree Hotel in Shangani, with live taarab music.",
    "why": "Dinner and the island's own music in one sitting, with good ratings.",
    "mayJune": "No May or June closure found. Ask which nights have musicians.",
-   "price": "Not found",
+   "price": "Higher priced, per reviews on Wanderlog; no figures found",
    "splurge": false,
    "hours": "7 am to 10:30 pm, per a tour company's guide",
    "best": [
@@ -369,7 +403,8 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "tag",
+    "note": "Only Tripadvisor's gluten-free options tag. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -378,7 +413,7 @@
    ],
    "unsure": [
     "Which nights and times there is music",
-    "Prices not found"
+    "Prices in figures"
    ],
    "sources": [
     {
@@ -390,6 +425,11 @@
      "url": "https://altezzatravel.com/articles/restaurants-in-zanzibar",
      "shows": "address, hours, live music",
      "date": "2026-05"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/75745",
+     "shows": "Facebook page and price comments",
+     "date": "2026"
     }
    ],
    "at": [
@@ -403,7 +443,8 @@
     "shows": "Chicken biryani in Zanzibar",
     "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://m.facebook.com/TaarabRestaurant"
   },
   {
    "name": "Former slave market and Anglican Cathedral",
@@ -413,8 +454,8 @@
    "what": "The cathedral built on the old slave market site, with holding chambers below that you can visit and an exhibition.",
    "why": "The most important history stop in town, well rated by many visitors.",
    "mayJune": "A good choice for a wet day in part, though walking there is outdoors.",
-   "price": "Not found",
-   "hours": "Not found",
+   "price": "About US$5 a person (a guide's figure, not an official tariff)",
+   "hours": "Opens around 8 am; closing time not found. Sunday services can limit access",
    "rough": false,
    "rating": {
     "score": 4.3,
@@ -425,10 +466,11 @@
    "sure": [
     "Mkunazini Street",
     "Cathedral: Google 4.3 (341), Tripadvisor 4.2 (219)",
-    "Slave trade exhibition: Google 4.4 (1,533)"
+    "Slave trade exhibition: Google 4.4 (1,533)",
+    "The diocese site lists Sunday cathedral services from 6:30 to 11:45 am"
    ],
    "unsure": [
-    "Entry price and opening hours"
+    "Official entry price and closing time"
    ],
    "sources": [
     {
@@ -445,20 +487,29 @@
      "url": "https://en.wikipedia.org/wiki/Christ_Church,_Zanzibar",
      "shows": "position of the cathedral",
      "date": "2026"
+    },
+    {
+     "url": "https://www.zanzibaranglican.or.tz/worship",
+     "shows": "cathedral service times"
+    },
+    {
+     "url": "https://www.nomadotravel.app/en/attractions/slave-trade-museum",
+     "shows": "price and opening time"
     }
    ],
    "at": [
     -6.1629,
     39.1925
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Anglican_church_Slave_market.jpg/960px-Anglican_church_Slave_market.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Anglican_church_Slave_market.jpg",
     "shows": "The Anglican cathedral on the old slave market site",
     "credit": "LUCY MBUNGO, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.zanzibaranglican.or.tz/worship"
   },
   {
    "name": "Darajani Market",
@@ -546,7 +597,8 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A 2026 guide advises naming dietary needs when booking. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "tag",
+    "note": "Only Tripadvisor's gluten-free options tag. A 2026 guide advises naming dietary needs when booking. Nothing on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -557,7 +609,8 @@
    "unsure": [
     "Price",
     "Recent views on food and service are mixed",
-    "One review mentions refurbishment work"
+    "One review mentions refurbishment work",
+    "The hotel's site, emerson-on-hurumzi.com, names rooftop and ballroom restaurants but no Tea House"
    ],
    "sources": [
     {
@@ -604,7 +657,8 @@
    },
    "gluten": {
     "level": "food",
-    "note": "A March 2026 gluten-free guide, which reports no visit of its own, says the menu at \"The Secret Garden\" is labelled and staff are trained on cross-contamination. It does not name Emerson Spice. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering.",
+    "degree": "tag",
+    "note": "A March 2026 guide with no stated visit says a Secret Garden menu is labelled and staff trained, without naming Emerson Spice. Its own dining page says nothing on gluten. Ask before ordering.",
     "source": "https://globallysauced.com/gluten-free-zanzibar/"
    },
    "sure": [
@@ -627,10 +681,15 @@
      "url": "https://globallysauced.com/gluten-free-zanzibar/",
      "shows": "gluten handling",
      "date": "2026-03"
+    },
+    {
+     "url": "https://emersonspice.com/dining/",
+     "shows": "hours, live music",
+     "date": "2026"
     }
    ],
    "checked": "2026-12-31",
-   "website": "https://emersonzanzibar.com/emerson-spice-hotel-stone-town/",
+   "website": "https://emersonspice.com/",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Stone_Town_2022_179.jpg/960px-Stone_Town_2022_179.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Stone_Town_2022_179.jpg",
@@ -661,15 +720,17 @@
    },
    "gluten": {
     "level": "none",
-    "note": "Nothing found."
+    "degree": "risk",
+    "note": "Its own site lists cakes, muffins, wraps and mini pizzas, and says nothing about gluten-free food. Ask before ordering.",
+    "source": "https://www.utengule.com/zanzibar-coffee-house"
    },
    "sure": [
     "64 Mkunazini Street",
     "Google 4.6 (1,435), Tripadvisor 4.5 (1,115)"
    ],
    "unsure": [
-    "Menu, hours and price",
-    "Map point marks the street area only and did not come from a source"
+    "Map point marks the street area only and did not come from a source",
+    "Price"
    ],
    "sources": [
     {
@@ -681,6 +742,11 @@
      "url": "https://wanderlog.com/list/geoCategory/105772",
      "shows": "scores",
      "date": "2026-11"
+    },
+    {
+     "url": "https://www.utengule.com/zanzibar-coffee-house",
+     "shows": "hours and food",
+     "date": "2026"
     }
    ],
    "checked": "2026-12-31",
@@ -691,7 +757,8 @@
     "shows": "A cup of coffee",
     "credit": "Athena Lam thecupandtheroad, CC0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Ground floor cafe daily 8:30 am to 6 pm; rooftop 11 am to 3 pm"
   },
   {
    "name": "Zanzibar Spice Tour & Cooking Class",
@@ -714,6 +781,7 @@
    },
    "gluten": {
     "level": "none",
+    "degree": "nothing",
     "note": "Nothing found. Ask the host before booking."
    },
    "sure": [
@@ -923,7 +991,7 @@
    "what": "Guided walk of about three hours through the lanes and the former slave market. The rated listing is called Gos tour.",
    "why": "A guide makes sense of the maze of lanes; this tour scores 4.3 from 771 Tripadvisor reviews.",
    "mayJune": "Go early; lanes can flood briefly in heavy rain.",
-   "price": "Not found",
+   "price": "About US$20 a person for a private 90-minute walk (one review)",
    "best": [
     "morning"
    ],
@@ -943,8 +1011,8 @@
     "Google 4.4 (540), Tripadvisor 4.3 (771)"
    ],
    "unsure": [
-    "Price and booking method",
-    "Map point marks the area only, not from a source"
+    "Map point marks the area only, not from a source",
+    "Price is one visitor's, for an unnamed guide"
    ],
    "sources": [
     {
@@ -956,6 +1024,11 @@
      "url": "https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do",
      "shows": "guided walk advice",
      "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/106173/",
+     "shows": "a review giving a walking tour price",
+     "date": "2026-09"
     }
    ],
    "checked": "2026-12-31",
@@ -975,7 +1048,7 @@
    "what": "Small museum about a sultan's daughter who eloped with a German merchant, shown with a guided talk.",
    "why": "A personal story of old Zanzibar, scoring 4.7 from 63 Google reviews.",
    "mayJune": "Indoors, so a good rainy-hour stop.",
-   "price": "Not found",
+   "price": "10,000 shillings (US$4) on your own, 20,000 (US$8) guided (2025 review)",
    "at": [
     -6.161013,
     39.191056
@@ -991,7 +1064,8 @@
     "Google 4.7 (63)"
    ],
    "unsure": [
-    "Hours, price and whether the curator is there"
+    "Price is from one January 2025 review",
+    "Whether the curator is there"
    ],
    "sources": [
     {
@@ -1002,6 +1076,16 @@
     {
      "url": "https://www.lonelyplanet.com/tanzania/zanzibar-archipelago/attractions",
      "shows": "what it covers"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/1008530/princess-salme-museum",
+     "shows": "price in a review",
+     "date": "2026-01"
+    },
+    {
+     "url": "https://fumba.town/2025/09/29/zanzibars-7-best-museums/",
+     "shows": "opening days and hours",
+     "date": "2025-09"
     }
    ],
    "checked": "2026-12-31",
@@ -1011,7 +1095,8 @@
     "shows": "The House of Wonders, another royal building in Stone Town",
     "credit": "Vito Cirielli, Public domain, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Monday to Saturday, 10 am to 4 pm (2025 guide)"
   },
   {
    "name": "Mtoni Palace Ruins",
@@ -1021,7 +1106,7 @@
    "what": "Ruins of a sultan's palace of the 1830s just north of town, seen with a guide.",
    "why": "A quieter history stop, scoring 4.5 from 96 Tripadvisor reviews.",
    "mayJune": "Outdoor ruins; pick a dry spell.",
-   "price": "About 12,000 shillings in older reviews",
+   "price": "About 12,000 shillings (US$5) an adult, 5,000 (US$2) a child, guide included",
    "at": [
     -6.125,
     39.212
@@ -1037,8 +1122,9 @@
     "Tripadvisor 4.5 (96), Google 4.2 (66)"
    ],
    "unsure": [
-    "Current price and hours",
-    "Map point is approximate, not from a source"
+    "Map point is approximate, not from a source",
+    "Price comes from visitor reviews, the newest seen from July 2025",
+    "Opening hours: a listing says open all day, which is doubtful for a ticketed site"
    ],
    "sources": [
     {
@@ -1050,9 +1136,14 @@
      "url": "https://wanderlog.com/list/geoCategory/105772",
      "shows": "scores",
      "date": "2026-11"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/576952/mtoni-palace-ruins",
+     "shows": "price in reviews",
+     "date": "2025-07"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Mtoni_Palace%2C_Zanzibar_2010.jpg/960px-Mtoni_Palace%2C_Zanzibar_2010.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Mtoni_Palace%2C_Zanzibar_2010.jpg",
@@ -1069,7 +1160,7 @@
    "what": "Cafe on Shangani Street in the old town.",
    "why": "Well liked on two review sites: 4.6 on Google from 286 and 4.4 on Tripadvisor from 424.",
    "mayJune": "No May or June closure found.",
-   "price": "Not found",
+   "price": "Budget, per reviews on Wanderlog; no figures found",
    "at": [
     -6.163062,
     39.187938
@@ -1082,7 +1173,8 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "tag",
+    "note": "Only Tripadvisor's gluten-free options tag. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -1090,13 +1182,18 @@
     "Not marked closed in a list updated June 2026"
    ],
    "unsure": [
-    "Hours, menu and prices"
+    "Menu, and prices in figures"
    ],
    "sources": [
     {
      "url": "https://wanderlog.com/list/geoCategory/34692/",
      "shows": "scores and map code",
      "date": "2026-06"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/1174204",
+     "shows": "hours, Facebook page, price comments",
+     "date": "2026"
     }
    ],
    "checked": "2026-12-31",
@@ -1106,7 +1203,9 @@
     "shows": "Fresh fruit juices",
     "credit": "Bert Kaufmann, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Monday to Saturday, noon to 4 pm and 6 to 10 pm; closed Sunday",
+   "website": "https://www.facebook.com/pages/Lazuli/400911843264331"
   },
   {
    "name": "Masa Japanese Restaurant",
@@ -1129,7 +1228,8 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Soy sauce often contains wheat, and nothing was found about it here. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "tag",
+    "note": "Only Tripadvisor's gluten-free options tag. Soy sauce often contains wheat; nothing found on it, flour or fryers here. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "caution": "Japanese sauces often contain wheat: ask about soy sauce.",
@@ -1179,7 +1279,8 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "tag",
+    "note": "Only Tripadvisor's gluten-free options tag. Its website says nothing on gluten, breads or fryers. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -1230,8 +1331,9 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen says whether the injera is pure teff or mixed with wheat. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurant_Review-g488129-d3264221-Reviews-or15-Abyssinian_Maritim_Ethiopian_Traditional_Restaurant-Stone_Town_Zanzibar_City.html"
+    "degree": "tag",
+    "note": "Only Tripadvisor's gluten-free options tag. No source seen says whether the injera is pure teff or mixed with wheat. Ask before ordering.",
+    "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "caution": "Injera can be mixed with wheat flour: do not eat it without confirming it is pure teff.",
    "sure": [
@@ -1273,7 +1375,7 @@
    "what": "Waterfront cafe-restaurant on Shangani Street.",
    "why": "By the water, scoring 4.4 on Google from 692 reviews.",
    "mayJune": "No May or June closure found.",
-   "price": "Not found",
+   "price": "Budget, per reviews on Wanderlog; no figures found",
    "at": [
     -6.1625,
     39.187
@@ -1286,7 +1388,8 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "tag",
+    "note": "Only Tripadvisor's gluten-free options tag. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "sure": [
@@ -1294,13 +1397,18 @@
     "Not marked closed in a list updated June 2026"
    ],
    "unsure": [
-    "Hours and prices",
-    "Map point marks the Shangani area only"
+    "Map point marks the Shangani area only",
+    "Hours, and prices in figures"
    ],
    "sources": [
     {
      "url": "https://wanderlog.com/list/geoCategory/34692/",
      "shows": "scores and address",
+     "date": "2026-06"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/1174190",
+     "shows": "price comments, recent reviews",
      "date": "2026-06"
     }
    ],
@@ -1334,7 +1442,8 @@
    },
    "gluten": {
     "level": "food",
-    "note": "A Wanderlog listing says it offers gluten-free options. That is only a listing tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "risk",
+    "note": "A pizzeria. Wanderlog says it offers gluten-free options, but nothing shows how they are kept apart from wheat dough. Ask before ordering.",
     "source": "https://wanderlog.com/list/geoCategory/34692/"
    },
    "caution": "A pizzeria: ask about flour in the kitchen and oven before ordering.",
@@ -1387,7 +1496,8 @@
    },
    "gluten": {
     "level": "unsafe",
-    "note": "A March 2026 gluten-free guide says the market fryers are shared, batter is almost always wheat, and Zanzibar pizza and urojo soup may contain wheat.",
+    "degree": "risk",
+    "note": "A March 2026 gluten-free guide says market fryers are shared, batter is almost always wheat, and Zanzibar pizza is made of wheat dough.",
     "source": "https://globallysauced.com/gluten-free-zanzibar/"
    },
    "caution": "Gluten: shared frying oil and wheat batter. Reviews report overcharging, one about US$100 for skewers, and pushy sellers. Ask prices first; watch bags.",
@@ -1516,7 +1626,8 @@
    ],
    "unsure": [
     "2027 reopening date and price",
-    "Map point is approximate, not from a source"
+    "Map point is approximate, not from a source",
+    "Return time for day visitors"
    ],
    "sources": [
     {
@@ -1527,6 +1638,10 @@
     {
      "url": "https://chumbeisland.com/best-time-to-visit-chumbe/",
      "shows": "yearly closure, reopening and June wind"
+    },
+    {
+     "url": "https://chumbeisland.com/trip-to-chumbe-faq/",
+     "shows": "boat departure and check-in"
     }
    ],
    "checked": "2026-12-31",
@@ -1536,7 +1651,9 @@
     "shows": "Chumbe Island and its reef from above",
     "credit": "Zenith4237, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://chumbeisland.com/",
+   "hours": "Boat leaves 10 am; check in 9:30 am at Jungle Paradise Resort"
   },
   {
    "name": "Prison Island (Changuu)",
@@ -1574,7 +1691,8 @@
    ],
    "unsure": [
     "Whether boats carry life jackets",
-    "Boat price is negotiated"
+    "Boat price is negotiated",
+    "Whether the US$22 includes the US$10 marine conservation fee set in September 2025"
    ],
    "sources": [
     {
@@ -1591,9 +1709,14 @@
      "url": "https://pongwe.com/prison-island-changuu/",
      "shows": "fees, boat, hours, tortoise rules",
      "date": "2026-12"
+    },
+    {
+     "url": "https://atta.travel/resource/zanzibar-revises-entry-fees-for-marine-conservation-areas.html",
+     "shows": "marine conservation fee",
+     "date": "2025-09"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Prisi%C3%B3n%2C_isla_Changuu%2C_Tanzania%2C_2024-05-31%2C_DD_16.jpg/960px-Prisi%C3%B3n%2C_isla_Changuu%2C_Tanzania%2C_2024-05-31%2C_DD_16.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Prisi%C3%B3n%2C_isla_Changuu%2C_Tanzania%2C_2024-05-31%2C_DD_16.jpg",

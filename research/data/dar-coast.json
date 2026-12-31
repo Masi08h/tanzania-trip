@@ -239,7 +239,7 @@
    "what": "Working farm and lodge near the viewpoint, serving lunches built on its own cheese, bread, jam and juice.",
    "why": "A natural lunch stop on the viewpoint walk, with good marks for the cheese. Reviews of the rest of the food are mixed.",
    "mayJune": "The walk there can be muddy in May.",
-   "price": "About US$5 to 10 a lunch",
+   "price": "Lunch about US$5 to 10; one visitor paid about TSh 12,000 (about US$5), year not shown",
    "hours": "Book lunch ahead, especially at weekends",
    "best": [
     "afternoon"
@@ -255,17 +255,21 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "none",
-    "note": "No gluten information found. The farm is known for its own bread. One reviewer found staff aware of allergies, which does not settle anything about gluten.",
-    "source": "https://www.tripadvisor.com/Hotel_Review-g1152711-d3701228-Reviews-Irente_Farm_Lodge_Biodiversity_Reserve-Lushoto_Tanga_Region.html"
+    "level": "unsafe",
+    "note": "The farm bakes and sells its own brown and rye bread, so expect flour about. No gluten-free information found. One reviewer found staff aware of allergies, which does not settle anything.",
+    "source": "https://app.ioverlander.com/places/4167-irente-farm",
+    "degree": "risk"
    },
    "sure": [
-    "Reviewed in April 2025 and listed in a guide updated December 2026"
+    "Reviewed in April 2025 and listed in a guide updated December 2026",
+    "Bakes brown and rye bread on the farm"
    ],
    "unsure": [
     "Whether lunch is served daily to people not staying",
     "Whether there is a gluten-free option",
-    "Map pin is Lushoto town, not the farm"
+    "Map pin is Lushoto town, not the farm",
+    "Website is as listed on iOverlander and was not opened",
+    "Lunch times"
    ],
    "sources": [
     {
@@ -277,16 +281,21 @@
      "url": "https://safarani.co.tz/guides/usambara",
      "shows": "lunch price and booking ahead",
      "date": "2026-12-30"
+    },
+    {
+     "url": "https://app.ioverlander.com/places/4167-irente-farm",
+     "shows": "bread, lunch price, website"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Lushoto_%282012%29.JPG/960px-Lushoto_%282012%29.JPG",
     "page": "https://commons.wikimedia.org/wiki/File:Lushoto_(2012).JPG",
     "shows": "The hills around Lushoto",
     "credit": "Pequod76, CC BY-SA 3.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "http://www.irentefarmlodge.com"
   },
   {
    "name": "Amani Nature Forest Reserve",
@@ -296,7 +305,7 @@
    "what": "Rainforest reserve in the East Usambaras with short forest paths, night walks, waterfalls, a botanical garden and hundreds of bird species.",
    "why": "Chameleons, rare plants and birds in an old forest, with visitor numbers rising in 2025 and 2026.",
    "mayJune": "The East Usambaras are wet. Expect mud and slow roads in May; June should be easier.",
-   "price": "Not found",
+   "price": "Forest fee US$10 a day, ages 5 to 17 US$5; general rate, not confirmed here",
    "best": [
     "morning",
     "evening"
@@ -314,7 +323,8 @@
    "unsure": [
     "Entry and guide fees",
     "Road conditions in May",
-    "No recent individual visitor reviews were checked"
+    "No recent individual visitor reviews were checked",
+    "The forest reserve fee is a general schedule that does not name this reserve"
    ],
    "sources": [
     {
@@ -329,6 +339,10 @@
     {
      "url": "https://en.wikipedia.org/wiki/Amani_Nature_Reserve",
      "shows": "position"
+    },
+    {
+     "url": "https://www.nature-reserves.go.tz/index.php/about/about.html",
+     "shows": "government forest reserve fee schedule"
     }
    ],
    "checked": "2026-12-31",
@@ -449,7 +463,7 @@
    "what": "Uninhabited island off Dar with sandy beaches, snorkelling and grilled seafood, about half an hour by boat.",
    "why": "Scores 4.5 on Google and 4.3 from about 500 Tripadvisor reviews: the best-reviewed easy beach day from the city.",
    "mayJune": "Boats may be rough or cancelled on rainy May days. June is a better bet.",
-   "price": "Reserve entry about US$17 (one undated guide); boat extra",
+   "price": "Entry 48,000 shillings (US$19), boat 10,000 (US$4): one visitor, 2025",
    "at": [
     -6.67,
     39.25
@@ -461,13 +475,13 @@
     "where": "Google"
    },
    "sure": [
-    "Recommended by a guide and listed with both scores"
+    "Recommended by a guide and listed with both scores",
+    "Reviewed in April and May 2026"
    ],
    "unsure": [
-    "No dated recent review seen",
     "Map pin is a rough placement, not taken from a source",
-    "The US$17 entry fee is from one undated travel site, not the reserve",
-    "Boat fare and May boat running"
+    "Boat fare and May boat running",
+    "Fee and fare come from one visitor, not the reserve"
    ],
    "sources": [
     {
@@ -488,20 +502,26 @@
      "url": "https://safarifind.com/destinations/mbudya-island",
      "shows": "entry fee only; page is undated",
      "date": "2026-12"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Attraction_Review-g293748-d3513268-Reviews-or10-Mbudya_Island-Dar_es_Salaam_Dar_Es_Salaam_Region.html",
+     "shows": "fares, boat times and recent reviews",
+     "date": "2026-05"
     }
    ],
    "best": [
     "morning"
    ],
    "caution": "At low tide you may wade barefoot to the boat. Ask for life jackets. Canada warns of strong currents along the coast.",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Mbudya.jpg/960px-Mbudya.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Mbudya.jpg",
     "shows": "A beach on Mbudya Island",
     "credit": "Robert E Mawere, CC BY-SA 3.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "hours": "No official hours; reviews say boats go from about 9:30 or 10 am, last back 6 to 7 pm"
   },
   {
    "name": "Bongoyo Island",
@@ -567,7 +587,7 @@
    "what": "Open-air museum of traditional homesteads from many Tanzanian peoples, with traditional dance.",
    "why": "Scores 4.4 from over 2,400 Google reviews, and gives a quick, lively view of the country's cultures.",
    "mayJune": "Mostly outdoors, so bring rain cover in May.",
-   "price": "A review cites about 46,000 shillings (about US$18) with a guide",
+   "price": "Foreign adults US$6 (official); a review cites 46,000 shillings (US$18) with a guide",
    "at": [
     -6.775188,
     39.246313
@@ -584,7 +604,8 @@
    "unsure": [
     "Dance show times",
     "Current fee",
-    "No dated recent review seen"
+    "No dated recent review seen",
+    "The official fee and hours are not listed for this museum by name"
    ],
    "sources": [
     {
@@ -596,19 +617,33 @@
      "url": "https://www.tripadvisor.com/Attractions-g293748.html",
      "shows": "Tripadvisor score and comments",
      "date": "2026"
+    },
+    {
+     "url": "https://www.nmt.go.tz/pages/nmt-fees",
+     "shows": "national museum entrance fee"
+    },
+    {
+     "url": "https://www.nmt.go.tz/",
+     "shows": "opening hours"
+    },
+    {
+     "url": "https://www.nmt.go.tz/pages/village-museum",
+     "shows": "official page"
     }
    ],
    "best": [
     "afternoon"
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Baraza_of_Mwera_House%2C_at_Kijiji_Cha_Makumbusho%2C_Mikocheni%2C_Kinondoni_MC%2C_Dar_es_Salaam.jpg/960px-Baraza_of_Mwera_House%2C_at_Kijiji_Cha_Makumbusho%2C_Mikocheni%2C_Kinondoni_MC%2C_Dar_es_Salaam.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Baraza_of_Mwera_House%2C_at_Kijiji_Cha_Makumbusho%2C_Mikocheni%2C_Kinondoni_MC%2C_Dar_es_Salaam.jpg",
     "shows": "A traditional house at the Village Museum",
     "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.nmt.go.tz/pages/village-museum",
+   "hours": "Daily, 9:30 am to 6 pm (general national museum hours)"
   },
   {
    "name": "National Museum and House of Culture",
@@ -618,7 +653,7 @@
    "what": "Central museum covering human origins, colonial and independence history, and Tanzanian art.",
    "why": "Scores 4.3 from about 2,000 Google reviews and was recommended in a December 2026 review. Tripadvisor is cooler at 3.3.",
    "mayJune": "Mostly a good rainy-day choice.",
-   "price": "Foreigners about US$6 or 16,000 shillings, cash only",
+   "price": "Foreign adults US$6 (about 15,900 shillings), foreign students US$3; year not stated",
    "at": [
     -6.815,
     39.291
@@ -631,11 +666,11 @@
    },
    "sure": [
     "Recommended in a December 2026 Tripadvisor review",
-    "A guide updated October 2025 gives US$6 or 16,000 shillings, cash"
+    "A guide updated October 2025 gives US$6 or 16,000 shillings, cash",
+    "Fee and hours from the national museums' own site"
    ],
    "unsure": [
-    "Map pin is a rough placement, not taken from a source",
-    "Fee and hours come from one guide, not the museum"
+    "Map pin is a rough placement, not taken from a source"
    ],
    "sources": [
     {
@@ -652,20 +687,29 @@
      "url": "https://www.cestee.com/destination/tanzania/dar-es-salaam/national-museum",
      "shows": "fee, cash only, hours",
      "date": "2025-10"
+    },
+    {
+     "url": "https://www.nmt.go.tz/pages/nmt-fees",
+     "shows": "entrance fees"
+    },
+    {
+     "url": "https://www.nmt.go.tz/",
+     "shows": "opening hours"
     }
    ],
    "best": [
     "morning"
    ],
    "checked": "2026-12-31",
-   "hours": "Daily, 9:30 am to 6 pm (one guide)",
+   "hours": "Daily, 9:30 am to 6 pm, holidays included",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/AM11.jpg/960px-AM11.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:AM11.jpg",
     "shows": "An old print of Kilwa at the National Museum",
     "credit": "O.Mustafin, CC0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.nmt.go.tz/"
   },
   {
    "name": "Nafasi Art Space",
@@ -675,7 +719,7 @@
    "what": "Contemporary art centre in Mikocheni with studios, exhibitions and concerts.",
    "why": "Scores 4.7 on Google and 4.6 on Tripadvisor, praised in November 2026, and it is a non-club place to hear music.",
    "mayJune": "Check what is on before going; rain may affect outdoor events.",
-   "price": "Not found",
+   "price": "Free entry",
    "at": [
     -6.766,
     39.245
@@ -688,7 +732,8 @@
    },
    "sure": [
     "Hosts concerts and performances",
-    "Praised in a November 2026 review"
+    "Praised in a November 2026 review",
+    "Free entry and hours from its own site"
    ],
    "unsure": [
     "Concert dates in May and June 2027",
@@ -704,6 +749,11 @@
      "url": "https://www.tripadvisor.com/Attractions-g293748.html",
      "shows": "Tripadvisor score and comments",
      "date": "2026"
+    },
+    {
+     "url": "https://www.nafasiartspace.org/contact/",
+     "shows": "hours and free entry",
+     "date": "2026"
     }
    ],
    "best": [
@@ -716,7 +766,9 @@
     "shows": "A Tingatinga painting of zebras",
     "credit": "Ingo Koll, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.nafasiartspace.org/",
+   "hours": "Mon to Fri 9 am to 5 pm, Sat 10 am to 4 pm; closed Sundays and public holidays"
   },
   {
    "name": "Mzizima (Kivukoni) Fish Market",
@@ -777,7 +829,7 @@
    "what": "Old coastal forest about 20 km from the city, with walks, birds, monkeys and a city viewpoint.",
    "why": "A guide recommends it, it scores 4.4 on Google and 4.8 on Tripadvisor, and it is a real hike near Dar.",
    "mayJune": "Trails are likely muddy in May. June should be easier.",
-   "price": "Entry fee not found; a guided day tour is listed from US$99 per adult",
+   "price": "Forest fee about US$10 a day (general rate); day tours from US$99",
    "at": [
     -6.910313,
     39.093688
@@ -794,7 +846,8 @@
    "unsure": [
     "Entry fee",
     "Trail conditions",
-    "No dated recent review seen"
+    "No dated recent review seen",
+    "The forest reserve fee is a general schedule that does not name this reserve"
    ],
    "sources": [
     {
@@ -810,6 +863,10 @@
     {
      "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
      "shows": "independent guide"
+    },
+    {
+     "url": "https://www.nature-reserves.go.tz/index.php/about/about.html",
+     "shows": "government forest reserve fee schedule"
     }
    ],
    "best": [
@@ -832,7 +889,7 @@
    "what": "Ethiopian restaurant on Ursino Street serving injera, tibs, vegetable dishes and coffee.",
    "why": "Scores 4.5 on Google and 4.4 on Tripadvisor, each from hundreds of reviews.",
    "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
-   "price": "Not found",
+   "price": "Mostly TSh 15,000 to 33,000 an item (US$6 to 13), June 2026 menu",
    "splurge": false,
    "best": [
     "evening"
@@ -849,19 +906,20 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Two reviewers in early 2022 said the injera was made with rice, not teff. That is old and says nothing about wheat or cross-contact. Ask what flour is used that day.",
-    "source": "https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html"
+    "note": "Its own site says its food is gluten-free. Two reviewers in early 2022 said the injera was made with rice, not teff. Nothing found on cross-contact or drinks. Ask what flour is used that day.",
+    "source": "http://www.addisindar.com/",
+    "degree": "menu"
    },
    "sure": [
     "Listed as not closed on a list updated July 2026",
-    "Also named by an independent guide"
+    "Also named by an independent guide",
+    "Its site says the food is gluten-free",
+    "Dinner hours and Tuesday closing from its own site"
    ],
    "unsure": [
     "Map pin is a rough placement, not taken from a source",
-    "How the kitchen handles gluten: nothing found",
     "Whether the injera is pure teff, rice or mixed with wheat today",
-    "Sources give the street number as 17 or 35 Ursino Street",
-    "Tripadvisor shows it closed on Tuesdays"
+    "Which menu prices are main dishes"
    ],
    "sources": [
     {
@@ -881,6 +939,16 @@
      "url": "https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html",
      "shows": "injera comments, gluten-free options, recent reviews",
      "date": "2025-10"
+    },
+    {
+     "url": "http://www.addisindar.com/",
+     "shows": "hours, closed day, address, gluten-free statement",
+     "date": "2026"
+    },
+    {
+     "url": "https://addisindar.com/wp-content/uploads/2026/06/Addis-Final-Menu-June-2026.pdf",
+     "shows": "menu prices",
+     "date": "2026-06"
     }
    ],
    "checked": "2026-12-31",
@@ -891,7 +959,8 @@
     "shows": "An Ethiopian vegetarian plate",
     "credit": "Suyash Dwivedi, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Dinner 6 to 10:30 pm; closed Tuesdays"
   },
   {
    "name": "Karambezi Cafe",
@@ -901,7 +970,7 @@
    "what": "Cafe-restaurant at the Sea Cliff Hotel on Toure Drive in Masaki, with a broad menu.",
    "why": "Scores 4.5 on Google from over 4,000 reviews and 4.3 on Tripadvisor from about 1,000.",
    "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
-   "price": "Not found",
+   "price": "Marked affordable on Wanderlog; no menu prices found",
    "splurge": false,
    "best": [
     "evening"
@@ -917,18 +986,21 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+    "level": "unsafe",
+    "note": "Tripadvisor tags it for gluten-free options, but that is only a tag. The kitchen also makes pizzas and burgers, so expect flour about. Nothing found on fryers or cross-contact.",
+    "source": "https://hotelseacliff.com/karambezi",
+    "degree": "risk"
    },
    "sure": [
     "Listed as not closed on a list updated July 2026",
-    "Also named by an independent guide"
+    "Also named by an independent guide",
+    "Hours and pizzas from the Sea Cliff hotel's page"
    ],
    "unsure": [
     "Prices",
     "Map pin is a rough placement, not taken from a source",
-    "How the kitchen handles gluten: nothing found"
+    "How the kitchen handles gluten: nothing found",
+    "Its own website showed only a maintenance notice"
    ],
    "sources": [
     {
@@ -943,6 +1015,15 @@
     {
      "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
      "shows": "listed under gluten-free options"
+    },
+    {
+     "url": "https://hotelseacliff.com/karambezi",
+     "shows": "hours and food served"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557581",
+     "shows": "price label",
+     "date": "2026-12"
     }
    ],
    "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
@@ -954,7 +1035,8 @@
     "shows": "Prawns and rice",
     "credit": "Amal Aglan, CC0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, from 6 am until late evening"
   },
   {
    "name": "The Waterfront",
@@ -981,7 +1063,9 @@
    },
    "gluten": {
     "level": "none",
-    "note": ""
+    "note": "Nothing found about gluten-free food or kitchen handling.",
+    "degree": "nothing",
+    "source": "https://wanderlog.com/place/details/2108049/the-waterfront"
    },
    "sure": [
     "Listed as not closed on a list updated July 2026",
@@ -1001,6 +1085,11 @@
     {
      "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
      "shows": "recommended restaurants"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/2108049/the-waterfront",
+     "shows": "hours",
+     "date": "2026-10"
     }
    ],
    "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
@@ -1012,7 +1101,8 @@
     "shows": "Grilled lobster",
     "credit": "Prayitno, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 11:30 am to midnight"
   },
   {
    "name": "Bagamoyo old town and museums",
@@ -1022,7 +1112,7 @@
    "what": "Old Swahili and German-era streets with carved doors, the Caravan Serai museum and the Catholic mission museum.",
    "why": "Two independent guides recommend it for the history of the caravan and slave trade on this coast.",
    "mayJune": "Long rains can last into May and leave lanes muddy. June is easier.",
-   "price": "Not found",
+   "price": "One guide: Catholic Mission museum US$5, Kaole Ruins US$5, German Boma US$3 to 5",
    "best": [
     "morning"
    ],
@@ -1036,7 +1126,8 @@
    ],
    "unsure": [
     "Opening hours and fees",
-    "Map pin is a rough placement, not taken from a source"
+    "Map pin is a rough placement, not taken from a source",
+    "Caravan Serai fee not found"
    ],
    "caution": "Arrange transport after dark.",
    "sources": [
@@ -1048,9 +1139,14 @@
      "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-kaole-ruins/",
      "shows": "old town, museums and safety",
      "date": "2026-12"
+    },
+    {
+     "url": "https://safarani.co.tz/guides/bagamoyo",
+     "shows": "museum fees",
+     "date": "2026"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg/960px-Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg",
@@ -1067,7 +1163,7 @@
    "what": "Cool mountain forest near Lushoto with trails, colobus monkeys and chameleons, about half a day.",
    "why": "Two guides recommend it as the forest walk near Lushoto.",
    "mayJune": "Trails are muddy in the long rains; June is better.",
-   "price": "A guide is about US$10 to 20, plus the reserve fee",
+   "price": "Guide US$10 to 20, plus forest fee of about US$10 a day (general rate)",
    "best": [
     "morning"
    ],
@@ -1083,7 +1179,8 @@
    "unsure": [
     "Reserve fee",
     "No visitor reviews checked",
-    "Map pin is Lushoto town"
+    "Map pin is Lushoto town",
+    "The forest reserve fee is a general schedule that does not name this reserve"
    ],
    "sources": [
     {
@@ -1095,9 +1192,13 @@
      "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-lushoto/",
      "shows": "trails and guide cost",
      "date": "2026-12"
+    },
+    {
+     "url": "https://www.nature-reserves.go.tz/index.php/about/about.html",
+     "shows": "government forest reserve fee schedule"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Usambara_Mountains%2C_Tanzania_%282392824133%29.jpg/960px-Usambara_Mountains%2C_Tanzania_%282392824133%29.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Usambara_Mountains,_Tanzania_(2392824133).jpg",
@@ -1130,17 +1231,19 @@
    },
    "gluten": {
     "level": "unsafe",
-    "note": "Tripadvisor tags it for gluten-free options, but that is only a tag. It is a bakery, so expect wheat flour in the same space.",
-    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+    "note": "A bakery that makes its own bread, pastries and cakes, so expect wheat flour in the same space. Tripadvisor tags it for gluten-free options, but that is only a tag.",
+    "source": "https://epidor.co.tz/restaurant/",
+    "degree": "risk"
    },
    "caution": "Canada advises a high degree of caution in Masaki. Take a taxi door to door.",
    "sure": [
-    "Listed as not closed on a list updated July 2026"
+    "Listed as not closed on a list updated July 2026",
+    "Hours from its own site"
    ],
    "unsure": [
-    "Prices and hours",
     "Map pin is a rough placement, not taken from a source",
-    "How the kitchen handles gluten: nothing found"
+    "How the kitchen handles gluten: nothing found",
+    "Prices"
    ],
    "sources": [
     {
@@ -1151,6 +1254,11 @@
     {
      "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
      "shows": "listed under gluten-free options"
+    },
+    {
+     "url": "https://epidor.co.tz/restaurant/",
+     "shows": "hours, bakery",
+     "date": "2026-12"
     }
    ],
    "checked": "2026-12-31",
@@ -1161,7 +1269,8 @@
     "shows": "Fresh croissants",
     "credit": "Raysonho @ Open Grid Scheduler / Grid Engine, CC0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Tuesday to Sunday, 7:30 am to 10:30 pm; closed Monday"
   },
   {
    "name": "Grand Restaurant",
@@ -1188,16 +1297,18 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+    "note": "Only a Tripadvisor tag for gluten-free options; the kitchen was not checked. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+    "degree": "tag"
    },
    "sure": [
-    "Listed as not closed on a list updated July 2026"
+    "Listed as not closed on a list updated July 2026",
+    "Its site says it is open 24 hours"
    ],
    "unsure": [
-    "Prices and hours",
     "Map pin is a rough placement, not taken from a source",
-    "How the kitchen handles gluten: nothing found"
+    "How the kitchen handles gluten: nothing found",
+    "Prices"
    ],
    "sources": [
     {
@@ -1208,6 +1319,10 @@
     {
      "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
      "shows": "listed under gluten-free options"
+    },
+    {
+     "url": "http://www.grand.co.tz/",
+     "shows": "hours, cuisines"
     }
    ],
    "checked": "2026-12-31",
@@ -1218,7 +1333,8 @@
     "shows": "Butter chicken and beef masala",
     "credit": "Alpha, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Open 24 hours"
   },
   {
    "name": "Chili and Lime",
@@ -1228,7 +1344,7 @@
    "what": "Street-food style restaurant with local flavours on Kisutu Street in the city centre.",
    "why": "Scores 4.5 on Google from about 300 reviews and 4.6 on Tripadvisor.",
    "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
-   "price": "Not found",
+   "price": "Budget, going by reviews on Wanderlog",
    "best": [
     "evening"
    ],
@@ -1244,21 +1360,28 @@
    },
    "gluten": {
     "level": "none",
-    "note": ""
+    "note": "Nothing found about gluten-free food or kitchen handling.",
+    "degree": "nothing",
+    "source": "https://wanderlog.com/place/details/3191499/chili-and-lime"
    },
    "sure": [
     "Listed as not closed on a list updated July 2026"
    ],
    "unsure": [
-    "Prices and hours",
     "Gluten-free options and kitchen handling: nothing found",
-    "Map pin is a rough placement, not taken from a source"
+    "Map pin is a rough placement, not taken from a source",
+    "Facebook page is as listed on Wanderlog and was not opened"
    ],
    "sources": [
     {
      "url": "https://wanderlog.com/list/geoCategory/205431/",
      "shows": "scores, address, not marked closed",
      "date": "2026-07"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/3191499/chili-and-lime",
+     "shows": "hours, price, Facebook page",
+     "date": "2026-10"
     }
    ],
    "checked": "2026-12-31",
@@ -1268,7 +1391,9 @@
     "shows": "Chipsi mayai, an omelette with chips, in Morogoro",
     "credit": "Josefito123, CC0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Monday to Saturday, 9 am to 10 pm; Sunday, 7 am to 10 pm",
+   "website": "https://m.facebook.com/chiliandlimeluxurystreetfood/"
   },
   {
    "name": "Chef's Pride Restaurant",
@@ -1295,21 +1420,34 @@
    },
    "gluten": {
     "level": "none",
-    "note": ""
+    "note": "Nothing found about gluten-free food or kitchen handling.",
+    "degree": "nothing",
+    "source": "https://wanderlog.com/place/details/3191278/chefs-pride"
    },
    "sure": [
     "Listed as not closed on a list updated July 2026"
    ],
    "unsure": [
-    "Prices and hours",
     "Gluten-free options and kitchen handling: nothing found",
-    "Map pin is a rough placement, not taken from a source"
+    "Map pin is a rough placement, not taken from a source",
+    "One Wanderlog list (December 2026) marks it temporarily closed; its own listing does not",
+    "Facebook page was not opened"
    ],
    "sources": [
     {
      "url": "https://wanderlog.com/list/geoCategory/205431/",
      "shows": "scores, address, not marked closed",
      "date": "2026-07"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/3191278/chefs-pride",
+     "shows": "hours, Facebook page",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557581",
+     "shows": "temporarily closed mark",
+     "date": "2026-12"
     }
    ],
    "checked": "2026-12-31",
@@ -1319,7 +1457,9 @@
     "shows": "Ugali with tilapia",
     "credit": "Paul Masua, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 8 am to 11 pm",
+   "website": "https://m.facebook.com/thechefpride/"
   },
   {
    "name": "305 Karafuu Restaurant",
@@ -1329,7 +1469,7 @@
    "what": "Indian restaurant on Zambia Road serving vegetarian and meat thalis.",
    "why": "A strong Indian dinner choice: 4.4 on Google from about 600 reviews and 4.6 on Tripadvisor from about 340.",
    "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
-   "price": "Not found",
+   "price": "Marked affordable on Wanderlog; no menu prices found",
    "best": [
     "evening"
    ],
@@ -1345,16 +1485,17 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+    "note": "Only a Tripadvisor tag for gluten-free options; the kitchen was not checked. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+    "degree": "tag"
    },
    "sure": [
     "Listed as not closed on a list updated July 2026"
    ],
    "unsure": [
-    "Prices and hours",
     "Map pin is a rough placement, not taken from a source",
-    "How the kitchen handles gluten: nothing found"
+    "How the kitchen handles gluten: nothing found",
+    "Hours"
    ],
    "sources": [
     {
@@ -1365,6 +1506,11 @@
     {
      "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
      "shows": "listed under gluten-free options"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557581",
+     "shows": "price label",
+     "date": "2026-12"
     }
    ],
    "checked": "2026-12-31",
@@ -1385,7 +1531,7 @@
    "what": "Seafood restaurant by the sea on Msasani Bay with a South African style menu, suited to families.",
    "why": "Scores 4.4 on Google from about 6,800 reviews and 4.1 on Tripadvisor, and an independent guide names it.",
    "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
-   "price": "Not found",
+   "price": "Higher priced, by Wanderlog's price label",
    "best": [
     "evening"
    ],
@@ -1401,8 +1547,9 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+    "note": "Only a Tripadvisor tag for gluten-free options; the kitchen was not checked. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+    "degree": "tag"
    },
    "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay. Take a taxi door to door.",
    "sure": [
@@ -1411,9 +1558,10 @@
     "One list names it as Dar Fish Market (Cape Town Fish Market), so they are one place"
    ],
    "unsure": [
-    "Prices and hours",
     "Map pin is a rough placement, not taken from a source",
-    "How the kitchen handles gluten: nothing found"
+    "How the kitchen handles gluten: nothing found",
+    "Hours",
+    "Website is as listed on Wanderlog and could not be opened"
    ],
    "sources": [
     {
@@ -1428,10 +1576,15 @@
     {
      "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
      "shows": "listed under gluten-free options"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557581",
+     "shows": "price label",
+     "date": "2026-12"
     }
    ],
    "checked": "2026-12-31",
-   "website": "",
+   "website": "http://www.ctfm.co.tz/",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/CFC_Grilled_Fish.jpg/960px-CFC_Grilled_Fish.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:CFC_Grilled_Fish.jpg",
@@ -1463,18 +1616,20 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+    "level": "unsafe",
+    "note": "Makes homemade pasta and wood-fired pizzas, so expect flour about. Tripadvisor tags it for gluten-free options, but that is only a tag. Nothing on fryers.",
+    "source": "https://www.mediterraneotanzania.com/menu",
+    "degree": "risk"
    },
    "sure": [
-    "Listed as not closed on a list updated July 2026"
+    "Listed as not closed on a list updated July 2026",
+    "Hours, homemade pasta and pizzas from its own site"
    ],
    "unsure": [
-    "Prices and hours",
     "Whether it is right on the water",
     "Map pin is a rough placement, not taken from a source",
-    "How the kitchen handles gluten: nothing found"
+    "How the kitchen handles gluten: nothing found",
+    "Prices"
    ],
    "sources": [
     {
@@ -1485,6 +1640,14 @@
     {
      "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
      "shows": "listed under gluten-free options"
+    },
+    {
+     "url": "http://www.mediterraneotanzania.com/",
+     "shows": "hours"
+    },
+    {
+     "url": "https://www.mediterraneotanzania.com/menu",
+     "shows": "pasta and pizza"
     }
    ],
    "checked": "2026-12-31",
@@ -1496,7 +1659,8 @@
     "credit": "Alacoolwiki, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
    },
-   "websitePicture": true
+   "websitePicture": true,
+   "hours": "Daily: breakfast 7 to 10:30 am; lunch and dinner noon to 11 pm"
   },
   {
    "name": "Jumatano Groove at Alliance Française",
@@ -1522,7 +1686,8 @@
    "unsure": [
     "Whether it runs every week in May and June 2027",
     "Current start time and price",
-    "Map pin is a rough placement, not taken from a source"
+    "Map pin is a rough placement, not taken from a source",
+    "Its website was found in a search but not opened"
    ],
    "sources": [
     {
@@ -1534,6 +1699,10 @@
      "url": "https://20mars.francophonie.org/events/music-jumatano-groove-170-tyson-meya-drc-congolese-jazz",
      "shows": "Wednesday concert in 2026",
      "date": "2026-03"
+    },
+    {
+     "url": "https://afdar.com/cultural-events-2__trashed/concerts/",
+     "shows": "Alliance Française site, seen in search only"
     }
    ],
    "checked": "2026-12-31",
@@ -1543,7 +1712,8 @@
     "shows": "A singer with his guitar on a stage in Tanzania",
     "credit": "Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://afdar.com/"
   },
   {
    "name": "Level 8 Rooftop Bar",
@@ -1580,6 +1750,10 @@
      "url": "https://wanderlog.com/list/geoCategory/1710214/best-nightlife-in-dar-es-salaam",
      "shows": "scores, live music, not marked closed",
      "date": "2026-09"
+    },
+    {
+     "url": "https://www.hyattrestaurants.com/en/dar-es-salaam/bar/level-8",
+     "shows": "the hotel's page for the bar"
     }
    ],
    "checked": "2026-12-31",
@@ -1589,7 +1763,8 @@
     "shows": "Sunset in Dar es Salaam",
     "credit": "Mo son, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.hyattrestaurants.com/en/dar-es-salaam/bar/level-8"
   },
   {
    "name": "Amboni Caves",
@@ -1599,7 +1774,7 @@
    "what": "Large limestone cave system a few kilometres north of Tanga, seen on a guided torch-lit tour.",
    "why": "Scores 4.4 on Google from about 400 reviews, and a guide recommends it.",
    "mayJune": "Expect mud and slippery ground after May rain; June should be easier.",
-   "price": "Not found",
+   "price": "About €25 (roughly US$27) for two adults and a teenager with a guide, one visitor in 2022",
    "best": [
     "morning"
    ],
@@ -1621,7 +1796,8 @@
     "Fee and hours",
     "Whether tours run after heavy rain",
     "No dated recent review seen",
-    "Map pin is only approximate"
+    "Map pin is only approximate",
+    "Price is from 2022"
    ],
    "sources": [
     {
@@ -1635,16 +1811,22 @@
     {
      "url": "https://en.wikipedia.org/wiki/Amboni_Caves",
      "shows": "position"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g641709-d7736292-Reviews-Amboni_Caves-Tanga_Tanga_Region.html",
+     "shows": "listed hours, a visitor's price and reviews",
+     "date": "2024-12"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Cave_on_Bongoyo_island_%283190813396%29.jpg/960px-Cave_on_Bongoyo_island_%283190813396%29.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Cave_on_Bongoyo_island_(3190813396).jpg",
     "shows": "A cave on Bongoyo Island, further south",
     "credit": "mwanasimba, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily hours not confirmed; Tripadvisor lists 8 am to 6 pm"
   },
   {
    "name": "Tanga town and Ndumi Village Market",
@@ -1700,7 +1882,7 @@
    "what": "Plant-leaning eatery on Kahama Road.",
    "why": "Scores very highly on Tripadvisor.",
    "mayJune": "No seasonal closure seen. Check hours before going in the long rains.",
-   "price": "Not found",
+   "price": "Higher priced for the area, going by reviews on HappyCow",
    "hours": "Monday to Saturday, 1 to 10 pm; closed Sunday",
    "at": [
     -6.753993,
@@ -1713,8 +1895,9 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+    "note": "Reviewers on HappyCow, in 2017 and 2024, describe gluten-free dishes on offer. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.happycow.net/reviews/kind-earth-eatery-dar-es-salaam-73137",
+    "degree": "menu"
    },
    "sure": [
     "4.9 from 43 on Tripadvisor and 4.5 from 136 on Google"
@@ -1722,7 +1905,7 @@
    "unsure": [
     "No dated recent review seen",
     "How the kitchen handles gluten: nothing found",
-    "Prices"
+    "Facebook page is as linked on HappyCow and was not opened"
    ],
    "sources": [
     {
@@ -1732,6 +1915,11 @@
     {
      "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
      "shows": "listed under gluten-free options"
+    },
+    {
+     "url": "https://www.happycow.net/reviews/kind-earth-eatery-dar-es-salaam-73137",
+     "shows": "gluten-free dishes, price, hours, Facebook",
+     "date": "2024-12"
     }
    ],
    "rough": false,
@@ -1742,7 +1930,8 @@
     "shows": "Smoothie bowls with fruit",
     "credit": "Brenda Godinez cravethebenefits, CC0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.facebook.com/Kind-Earth-Eatery-1602852189937282"
   },
   {
    "name": "Poa Poa Restaurant",
@@ -1766,7 +1955,8 @@
    "gluten": {
     "level": "none",
     "note": "Nothing found about gluten-free food or kitchen handling.",
-    "source": "https://wanderlog.com/list/geoCategory/208593/"
+    "source": "https://wanderlog.com/list/geoCategory/208593/",
+    "degree": "nothing"
    },
    "sure": [
     "4.5 from 317 on Google and 4.4 from 126 on Tripadvisor",
@@ -1814,7 +2004,8 @@
    "gluten": {
     "level": "none",
     "note": "Nothing found about gluten-free food or kitchen handling.",
-    "source": "https://wanderlog.com/list/geoCategory/208593/"
+    "source": "https://wanderlog.com/list/geoCategory/208593/",
+    "degree": "nothing"
    },
    "sure": [
     "4.6 from 231 on Google and 4.6 from 83 on Tripadvisor",
@@ -1848,7 +2039,7 @@
    "what": "Remains of two 13th-century mosques and a group of pillar tombs near Bagamoyo, with a small museum.",
    "why": "Two guides recommend it, and it adds much older coastal history to a day in Bagamoyo.",
    "mayJune": "Go in the morning. Expect wet ground if the long rains run into May.",
-   "price": "Entry about US$3 to 10 (the guide gives two ranges)",
+   "price": "About US$4 to 6 for foreign visitors",
    "best": [
     "morning"
    ],
@@ -1878,9 +2069,19 @@
     {
      "url": "https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/",
      "shows": "recommends the ruins"
+    },
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-kaole-ruins/",
+     "shows": "entry fee",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://safarani.co.tz/guides/bagamoyo",
+     "shows": "entry fee",
+     "date": "2026"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/13th_century_Kaole_mosque.jpg/960px-13th_century_Kaole_mosque.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:13th_century_Kaole_mosque.jpg",

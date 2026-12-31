@@ -2,12 +2,12 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Thu 31 Dec, 12:28 AM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Thu 31 Dec, 2:13 AM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
 - **Claude** (in charge)
-  - **Places** (finished)
+  - **Places** (working)
     - **Arusha and Kilimanjaro** (finished)
     - **Northern parks** (finished)
     - **Stone Town** (finished)
@@ -18,6 +18,16 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
     - **The west** (finished)
     - **Near misses** (finished)
     - **Area introductions** (finished)
+    - **Arusha restaurants** (finished)
+    - **Moshi and Karatu restaurants** (finished)
+    - **Stone Town restaurants** (finished)
+    - **North Zanzibar restaurants** (finished)
+    - **South-east Zanzibar restaurants** (finished)
+    - **Dar and coast restaurants** (finished)
+    - **South and west** (finished)
+    - **Northern things to do** (finished)
+    - **Zanzibar things to do** (finished)
+    - **Dar and coast things to do** (finished)
   - **Checks** (finished)
     - **Gluten sources** (finished)
     - **Map positions** (finished)
@@ -44,50 +54,50 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Wrote Tripadvisor the same way everywhere. It was spelled two ways, sometimes on the same card
+**Coordinator:** Started a new round on gluten, prices, hours and websites. Most of the 91 restaurants had only a review-site label for gluten, and few had prices
 
 ## Latest activity
 
-- Thu 31 Dec, 12:28 AM · **Coordinator** · Wrote Tripadvisor the same way everywhere. It was spelled two ways, sometimes on the same card
-- Thu 31 Dec, 12:24 AM · **Coordinator** · Corrected what two photos show. The words came from the file's name, not from looking at it
-- Thu 31 Dec, 12:20 AM · **Coordinator** · Looked at every photo and swapped the weak ones. Some were wrong or ugly, and many restaurants shared the same one
-- Wed 30 Dec, 11:58 PM · **Coordinator** · Checked which websites offer a real photo. 11 do. The rest offer a logo or nothing, so those keep a free photo
-- Wed 30 Dec, 11:55 PM · **Coordinator** · Looking at every photo in the app itself. So far only names and descriptions were read, and a wrong picture would mislead whoever votes
-- Wed 30 Dec, 11:49 PM · **Coordinator** · Chose the last photos. So every place has a picture, labelled when it shows somewhere else
-- Wed 30 Dec, 6:19 PM · **Photo finder** · Listing the south, west and food categories. 74 shortlists ready for the picker
-- Wed 30 Dec, 6:17 PM · **App** · Photos now load by link, with a smaller copy for lists. Next the app saves the ones for our stops, slowly, so they're there without internet
-- Wed 30 Dec, 6:13 PM · **App** · Map done: places that share a spot open as a list. It stays as quick as before with 172 places, even on a processor slowed down six times
-- Wed 30 Dec, 6:10 PM · **Photo picker** · Added photos. So each place has a preview
-- Wed 30 Dec, 6:05 PM · **Coordinator** · Photos will load straight from the free library, by link. It refuses most downloads from here, and by link the app stays small and phones still keep them for offline
-- Wed 30 Dec, 6:02 PM · **Photo finder** · Listed Arusha, the north and Stone Town. Beaches next; 49 shortlists ready
-- Wed 30 Dec, 5:59 PM · **App** · Cards show a picture and the short facts, and details have the rest. Lists of up to 44 places stay quick to read: the best eight first, then the rest on request
-- Wed 30 Dec, 5:54 PM · **App** · The app now runs on all 172 places, and every test passes. Next come the cards, the details and the map, which were built for 27 places
-- Wed 30 Dec, 5:52 PM · **Photo finder** · Writing photo shortlists for the picker. A second worker now downloads and crops
-- Wed 30 Dec, 5:50 PM · **Coordinator** · Put version 1.8.0 of the app live. It was tested and waiting. The new places follow once the App team finishes
-- Wed 30 Dec, 5:50 PM · **Stone Town** · Moved the dhow cruise's start time here from the app. These were typed in the app itself, and now the research is the only place facts are kept
-- Wed 30 Dec, 5:50 PM · **Northern parks** · Moved two start times here from the app. These were typed in the app itself, and now the research is the only place facts are kept
-- Wed 30 Dec, 5:50 PM · **Arusha and Kilimanjaro** · Noted the park walk's earlier name in the app. Plans saved under the old name keep their details
-- Wed 30 Dec, 5:48 PM · **Photo picker** · Reading candidate photos. To pick a preview for each place
-- Wed 30 Dec, 5:47 PM · **Coordinator** · Split the photo job between two people. The library limits how fast anyone can ask, but choosing and cropping can happen at the same time
-- Wed 30 Dec, 5:47 PM · **App** · Starting again on the script that turns the research into app places. A restart lost the first try, so each step that works now gets saved straight away
-- Wed 30 Dec, 5:47 PM · **Photos** · Split the photo work between a finder and a picker. Listing and downloading have separate limits, so both can run at once
-- Wed 30 Dec, 5:46 PM · **Coordinator** · Restarted the App and Photos people after an interruption. The session stopped for a moment. Everything was saved, so they carry on where they were
-- Wed 30 Dec, 5:44 PM · **App** · Writing the script that turns the research into the app's places. Then the research is the only place anyone types this, and the app can't drift from it
-- Wed 30 Dec, 5:43 PM · **Photo finder** · Listing free photo categories on Wikimedia Commons. Parks, Stone Town and beaches first
-- Wed 30 Dec, 5:41 PM · **Area introductions** · Finished nine area introductions. Each tip has a source behind it
-- Wed 30 Dec, 5:41 PM · **Area introductions** · Added area introductions. Visitors need them on arrival
-- Wed 30 Dec, 5:41 PM · **Checks** · Finished the last review of the saved places. May closures now lead their line, and notes about who is travelling are gone
-- Wed 30 Dec, 5:41 PM · **Checks** · Reworded one gluten caution. Keep cautions about the kitchen, not about anyone
-- Wed 30 Dec, 5:41 PM · **Checks** · Made one price line clearer. It mixed a missing entry fee with a tour price
-- Wed 30 Dec, 5:41 PM · **Checks** · Put May closures at the start of the May and June line. People read that line when choosing dates
-- Wed 30 Dec, 5:41 PM · **Checks** · Corrected the Western Corridor night fee. The US$50 is the fee for staying at a lodge or camp inside the park
-- Wed 30 Dec, 5:40 PM · **Coordinator** · Asked for fewer, better photos. The free photo library lets us ask about twice a minute, so the most visited places come first
-- Wed 30 Dec, 5:40 PM · **Checks** · Doing a last review of the saved places. May closures, private details and contradictions
-- Wed 30 Dec, 5:40 PM · **Area introductions** · Writing area introductions. Visitors need a short guide on arrival
-- Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Flagged May closures; updated Kuza Cave. Two places to eat are likely shut in part of May
-- Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Checked May hours, fees and Eid in Stone Town. May facts matter before picking days
-- Wed 30 Dec, 5:38 PM · **Places** · Lists closed; last job is area introductions. Nine areas still need a short welcome and tips
-- Wed 30 Dec, 5:38 PM · **Mainland facts** · Finished checking mainland facts. Web call limit reached; 2027 fees are still not published in what I found
+- Thu 31 Dec, 2:13 AM · **Moshi and Karatu restaurants** · Filled in the Karatu places. Cafe hours found; gluten evidence is still thin
+- Thu 31 Dec, 2:13 AM · **Moshi and Karatu restaurants** · Filled in five more Moshi places. Hours for each, and one own menu with a gluten-free option
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added the gluten rating for Bin Jabir. Only a review site's label was found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added a website for The Island at Pongwe. The lodge's own site is linked from its listing
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for five Matemwe places. Little published; one price and one allergy note found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for five Kiwengwa and Pongwe places. Some hours, a website and gluten evidence found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for Fisherman's and Cinnamon in Nungwi. Hours, menu prices and gluten evidence found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for Maisha Beach, Sexy Fish and Passion & Thyme. Menus and gluten evidence found
+- Thu 31 Dec, 2:12 AM · **Arusha restaurants** · Filled in details for 4 Arusha restaurants. Gluten evidence, prices and hours help people choose
+- Thu 31 Dec, 2:12 AM · **Arusha restaurants** · Filled in details for 5 Arusha restaurants. Gluten evidence, prices and hours help people choose
+- Thu 31 Dec, 2:12 AM · **South-east Zanzibar restaurants** · Added gluten, price and hours details. Readers need these at the top of each place
+- Thu 31 Dec, 2:12 AM · **South and west** · Added western park fees, websites and hours. From park tariffs and listings
+- Thu 31 Dec, 2:12 AM · **South and west** · Added Mafia park fee and website. From park tariffs and listings
+- Thu 31 Dec, 2:12 AM · **South and west** · Added southern gluten notes, park fees and websites. From park tariffs and listings
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 4. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 3. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 2. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 1. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Dar and coast restaurants** · Added Addis in Dar's menu prices and hours. Its own site gives both
+- Thu 31 Dec, 2:12 AM · **Dar and coast restaurants** · Added gluten, price, hours and websites for Dar and coast eateries. Readers need these before choosing where to eat
+- Thu 31 Dec, 2:12 AM · **Northern things to do** · Finished: web calls used up. Small sights had no official page or price that was found
+- Thu 31 Dec, 2:12 AM · **Northern things to do** · Added official sites and fees for ten park visits. Park authority pages and 2026 fee lists
+- Thu 31 Dec, 2:12 AM · **Northern things to do** · Added park sites for two mountain and park walks. Park authority pages and fee list
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added the last prices for coast sights. Shortened so they fit at the top of each entry
+- Thu 31 Dec, 2:12 AM · **Moshi and Karatu restaurants** · Filled in four Moshi places. Menus and listings gave hours and some prices
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added the forest reserve fee for three forests. A general schedule, not confirmed for each one
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added prices for Mbudya, Amboni, Kaole and Bagamoyo. From visitors and guides, marked where unofficial
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added sites and hours for five Dar es Salaam places. Taken from their own pages where possible
+- Thu 31 Dec, 2:12 AM · **Zanzibar things to do** · Added Safari Blue's own website and prices. Its site gives adult and child rates
+- Thu 31 Dec, 2:12 AM · **Zanzibar things to do** · Added websites, prices and hours in and around Stone Town. Taken from each place's own site where one was found
+- Thu 31 Dec, 2:11 AM · **Northern things to do** · Added sites and prices for four Arusha places. Official pages and a listing gave them
+- Thu 31 Dec, 2:09 AM · **Moshi and Karatu restaurants** · Looking for menus and gluten news in Moshi and Karatu. Prices, hours and websites are mostly missing
+- Thu 31 Dec, 2:09 AM · **Zanzibar things to do** · Looking for official websites in Zanzibar. Prices and hours should come from whoever runs each place
+- Thu 31 Dec, 2:09 AM · **Northern things to do** · Looking up official park fees and websites. Park authority pages cover many places at once
+- Thu 31 Dec, 2:09 AM · **Dar and coast restaurants** · Checking gluten-free guides for Dar es Salaam. One guide may cover several places at once
+- Thu 31 Dec, 2:09 AM · **Dar and coast things to do** · Looking for official pages for coast and Usambara sights. Official sites give the surest prices and hours
+- Thu 31 Dec, 2:09 AM · **North Zanzibar restaurants** · Looking up north Zanzibar places to eat. Prices, hours, websites and gluten evidence are missing
+- Thu 31 Dec, 2:09 AM · **Arusha restaurants** · Reading Arusha gluten guides and listings. They cover several restaurants at once
+- Thu 31 Dec, 2:09 AM · **South and west** · Looking up places in the south and west. Filling in gluten, prices, hours and websites
+- Thu 31 Dec, 2:09 AM · **Stone Town restaurants** · Starting on Stone Town eating places. Filling gluten, price, hours and website
 
 Everything since the start is in the [full activity log](activity.md).
 

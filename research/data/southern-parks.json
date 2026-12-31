@@ -129,7 +129,7 @@
    "what": "Italian restaurant in a former convent courtyard about 3 km from Iringa's centre.",
    "why": "4.7 from 139 Tripadvisor reviews and 4.5 from 514 on Google for Italian food in a convent courtyard",
    "mayJune": "No seasonal closure found.",
-   "price": "About 40,000 to 50,000 shillings a person (our estimate: roughly US$15 to 20)",
+   "price": "About 40,000 to 50,000 shillings a person (US$16 to 20; Restaurant Guru, 2026)",
    "splurge": false,
    "hours": "Tuesday to Sunday, noon to 9:30 pm; closed Monday",
    "best": [
@@ -148,8 +148,9 @@
    },
    "gluten": {
     "level": "none",
-    "note": "No gluten-free information found. It is a pizza and pasta kitchen, so expect wheat flour in use.",
-    "source": "https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants"
+    "degree": "risk",
+    "note": "A pizzeria with brick-oven pizza, so expect wheat flour about. No gluten-free dishes or separate preparation found.",
+    "source": "https://mytanzaniatimes.blogspot.com/2024/09/restaurant-review-iringa-mama-iringa.html"
    },
    "sure": [
     "Reviewed within a few months of December 2026",
@@ -174,6 +175,11 @@
      "url": "https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants",
      "shows": "setting and menu",
      "date": "undated"
+    },
+    {
+     "url": "https://mytanzaniatimes.blogspot.com/2024/09/restaurant-review-iringa-mama-iringa.html",
+     "shows": "brick-oven pizza",
+     "date": "2024-09"
     }
    ],
    "checked": "2026-12-31",
@@ -194,7 +200,7 @@
    "what": "Large park along the Great Ruaha River, visited on game drives and, from some camps, on foot.",
    "why": "Guests rate camps inside the park very highly, and in June animals gather toward the river with fairly few visitors",
    "mayJune": "Mostly closed in May: most camps shut, the river floods and some roads can be impassable. Go in June. Exact 2027 reopening dates were not found.",
-   "price": "Park fee about US$35 per adult per day with tax; vehicle and camp extra",
+   "price": "Park fee US$30 plus VAT (US$35.40) per adult a day; vehicle and camp extra",
    "splurge": true,
    "rough": true,
    "sure": [
@@ -204,7 +210,9 @@
    ],
    "unsure": [
     "Which camps will be open on a given date in June 2027",
-    "Cost and length of a trip from Iringa"
+    "Cost and length of a trip from Iringa",
+    "An independent guide says the park authority's own Ruaha page lists US$70, not US$30",
+    "Gate hours come from one independent guide"
    ],
    "sources": [
     {
@@ -221,20 +229,32 @@
      "url": "https://en.wikipedia.org/wiki/Ruaha_National_Park",
      "shows": "position",
      "date": "2026"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees, VAT extra",
+     "date": "2023-07"
+    },
+    {
+     "url": "https://visitruaha.com/entry-fees/",
+     "shows": "gate hours and fee (independent guide)",
+     "date": "2026"
     }
    ],
    "at": [
     -7.5,
     35.0
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Dry_Great_Ruaha_River_and.jpg/960px-Dry_Great_Ruaha_River_and.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Dry_Great_Ruaha_River_and.jpg",
     "shows": "A giraffe by the Great Ruaha River",
     "credit": "Paul Shaffner, Iringa, Tanzania, CC BY 2.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/",
+   "hours": "Gates 6 am to 6 pm"
   },
   {
    "name": "Neema Crafts Cafe",
@@ -262,7 +282,8 @@
    },
    "gluten": {
     "level": "none",
-    "note": "No gluten-free information found. A guidebook mentions cakes, cookies and cinnamon buns, so expect wheat flour in use.",
+    "degree": "risk",
+    "note": "A guidebook lists cakes, cookies and cinnamon buns, so expect wheat flour about. No gluten-free dishes found.",
     "source": "https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants"
    },
    "website": "https://neemacrafts.com/cafe",
@@ -360,7 +381,7 @@
    "what": "Wildlife viewing by boat on the Rufiji River and nearby lakes, inside Nyerere National Park.",
    "why": "Hippos, crocodiles and birds seen from the water; the park scores 4.6 from 105 SafariBookings reviews and June suits boating",
    "mayJune": "Many camps are closed in May: they shut from about mid-March and reopen between mid-May and June. Go in June.",
-   "price": "Not found",
+   "price": "Park US$70 (US$60 to 15 May) plus US$20 boating, before 18% VAT; operator extra",
    "splurge": true,
    "rough": true,
    "at": [
@@ -379,7 +400,8 @@
    ],
    "unsure": [
     "Which camps and boats will run on your dates",
-    "Map point is approximate"
+    "Map point is approximate",
+    "Fees are from the 2023/24 tariff"
    ],
    "sources": [
     {
@@ -391,16 +413,22 @@
      "url": "https://www.asiliaafrica.com/destinations/nyerere/when-to-go/",
      "shows": "rains, closures, June boating (a camp operator)",
      "date": "2026"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees, VAT extra",
+     "date": "2023-07"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Along_the_Rufiji_River_in_Selous_Game_Reserve_%2816%29_%2828422571683%29.jpg/960px-Along_the_Rufiji_River_in_Selous_Game_Reserve_%2816%29_%2828422571683%29.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Along_the_Rufiji_River_in_Selous_Game_Reserve_(16)_(28422571683).jpg",
     "shows": "The Rufiji River in the park",
     "credit": "Richard Mortel, CC BY 2.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/"
   },
   {
    "name": "Mikumi National Park",
@@ -410,7 +438,7 @@
    "what": "Savanna park near Morogoro with game drives, crossed by the main road; tour firms run visits using the new railway.",
    "why": "4.6 from 836 Tripadvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro",
    "mayJune": "Reviews include a June 2026 visit with some rain. May conditions were not checked.",
-   "price": "Not found",
+   "price": "Park fee US$30 plus VAT (US$35.40) per adult a day, by the 2023/24 tariff",
    "at": [
     -7.35,
     37.15
@@ -427,7 +455,7 @@
    ],
    "unsure": [
     "Track conditions in May",
-    "Train times, fees and day-trip prices"
+    "Train times and day-trip prices"
    ],
    "sources": [
     {
@@ -439,6 +467,11 @@
      "url": "https://en.wikipedia.org/wiki/Mikumi_National_Park",
      "shows": "position and the road through the park",
      "date": "2026"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees, VAT extra",
+     "date": "2023-07"
     }
    ],
    "checked": "2026-12-31",
@@ -448,7 +481,8 @@
     "shows": "Baobab trees in Mikumi National Park",
     "credit": "Prof.Chen Hualin, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/"
   },
   {
    "name": "Lake Ngozi",
@@ -520,7 +554,8 @@
    },
    "gluten": {
     "level": "none",
-    "note": ""
+    "degree": "nothing",
+    "note": "Nothing found either way."
    },
    "sure": [
     "Listed as open on Wanderlog in October 2026"
@@ -566,7 +601,9 @@
    },
    "gluten": {
     "level": "none",
-    "note": ""
+    "degree": "nothing",
+    "note": "No gluten-free information found. A listing mentions carrot cake, so expect some flour.",
+    "source": "https://www.realjourneytravels.com/places/maua-cafe-and-activities/"
    },
    "sure": [
     "On Tripadvisor's Mbeya list in December 2026 with no permanent closure shown"
@@ -581,6 +618,10 @@
      "url": "https://www.tripadvisor.co.uk/Restaurants-g806321-Mbeya_Mbeya_Region.html",
      "shows": "score and listing",
      "date": "2026-12"
+    },
+    {
+     "url": "https://www.realjourneytravels.com/places/maua-cafe-and-activities/",
+     "shows": "kinds of food, carrot cake"
     }
    ],
    "checked": "2026-12-31",
@@ -601,7 +642,7 @@
    "why": "Visitors score the park 4.6 from 80 reviews, and a September 2026 hiker described the falls hike and a swim",
    "mayJune": "May ends the wettest season, so expect slippery paths. June starts the better hiking months.",
    "hours": "About 4 to 5 hours return",
-   "price": "Park fee about US$30 plus VAT per adult; guide about US$20 a day per group",
+   "price": "Park US$30 plus VAT; walking fee US$20 to 25 may be added; guide about US$20",
    "at": [
     -7.768302,
     36.902412
@@ -622,7 +663,7 @@
    ],
    "unsure": [
     "How slippery or open the trail is in May",
-    "Fees come from one visitor"
+    "Guide price comes from one visitor"
    ],
    "sources": [
     {
@@ -639,16 +680,22 @@
      "url": "https://www.komoot.com/highlight/4643700",
      "shows": "position",
      "date": "2022-07"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees, VAT extra",
+     "date": "2023-07"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Sanje_Waterfall_from_Udzungwa_Mountain.jpg/960px-Sanje_Waterfall_from_Udzungwa_Mountain.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Sanje_Waterfall_from_Udzungwa_Mountain.jpg",
     "shows": "The Sanje waterfall",
     "credit": "Elinami John, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/"
   }
  ],
  "leftOut": [

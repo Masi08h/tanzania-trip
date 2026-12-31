@@ -120,3 +120,30 @@ Every part is optional, so send only what's new. A place with the same name is u
 - `gluten` is only for places to eat.
 - `websitePicture` is optional: `true` once someone has seen that the picture the place's **own** website offers for link previews is a photo of the place, and not a logo. The app then links to it.
 - `price` can be `Not found`.
+
+## Filling in details (31 December 2026)
+
+This round adds no places. It fills in what's missing for the ones we have: gluten, prices, hours and websites. Use the same `add` command, and send only the name and what's new:
+
+```json
+{ "places": [{
+  "name": "Example Cafe",
+  "price": "Mains about US$8 to 12 (2025 menu)",
+  "hours": "Daily, 10 am to 9 pm",
+  "website": "https://example.com",
+  "gluten": { "level": "food", "degree": "menu", "note": "Its own menu marks four gluten-free mains. It also bakes bread. Nothing on fryers.", "source": "https://example.com/menu" },
+  "more": { "sure": ["Prices from its 2025 menu"], "sources": [{ "url": "https://example.com/menu", "shows": "menu, prices and gluten-free marks", "date": "2025" }], "settled": ["No prices found"] }
+}] }
+```
+
+`more` adds to the lists already saved. `settled` removes doubts from `unsure`: copy them exactly.
+
+**How far the gluten evidence goes** (`gluten.degree`, best first):
+
+- `reports`: a named source says someone avoiding gluten for medical reasons ate there and was fine, or that the kitchen prepares gluten-free food separately. Say which, and when.
+- `menu`: the place itself marks or offers gluten-free dishes, on its menu, website or social page, or a review describes being served them.
+- `tag`: only a review site's label or a passing mention.
+- `nothing`: nothing found.
+- `risk`: a source describes shared fryers, flour in the same space or someone getting sick, or the place is mainly a bakery, pizzeria or pastry shop and nothing shows how it keeps food apart.
+
+If two fit, `risk` wins over everything except `reports`. Put flour, bread, batter and shared fryers in the note whenever a source shows them. None of these means a kitchen is safe, and no note may say so. `level` stays `food`, `unsafe` or `none`, as above.

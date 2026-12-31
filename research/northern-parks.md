@@ -30,9 +30,10 @@ A one hour sunrise balloon flight over the plains followed by a bush breakfast.
 - **Reviews:** 4.9 from 3740 on Tripadvisor (one operator listing)
 - **Gluten:** Nothing found. Nothing found about the bush breakfast. Ask the operator ahead. [Source](https://www.dumaexplorer.com/blog/serengeti-balloon-safari-cost)
 - **Sure of:** Operating: reviews dated November and December 2026; Two operators: Serengeti Balloon Safaris and Miracle Experience; Serengeti Balloon Safaris flies central Serengeti all year and refunds flights it cancels for weather
-- **Not sure of:** Exact launch site, which varies with the season; the map point is approximate and not taken from a source; Visitor praise was checked on Tripadvisor only; the second source is a safari company's price guide; Which launch site flies in May 2027
+- **Not sure of:** Exact launch site, which varies with the season; the map point is approximate and not taken from a source; Visitor praise was checked on Tripadvisor only; the second source is a safari company's price guide; Which launch site flies in May 2027; The website is one balloon operator's, not every company's
+- **Website:** https://www.balloonsafaris.com/
 - **Sources:** [tripadvisor.ca](https://www.tripadvisor.ca/Attractions-g293751-Activities-c61-t213-Serengeti_National_Park.html) (ratings and recent review dates, 2026-12), [dumaexplorer.com](https://www.dumaexplorer.com/blog/serengeti-balloon-safari-cost) (2026 price, operators, inclusions, age limit), [balloonsafaris.com](https://www.balloonsafaris.com/faqs) (operator: seasons, price, age, cancellation)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Western Corridor game drive
 
@@ -49,8 +50,9 @@ Game drives along the Grumeti River in the west of the park.
 - **Reviews:** 4.9 from 596 on SafariBookings (whole Serengeti)
 - **Sure of:** Grumeti crossings usually fall in June to early July; Official park fee before VAT: US$60 to 15 May, US$70 from 16 May (age 16 up); US$20 age 5 to 15; A hotel concession fee of US$50 an adult plus VAT a night applies in May and June when staying inside the park
 - **Not sure of:** Herd timing shifts with the rains; The rating covers the whole park; Exact position; Map point is approximate and not taken from a source for this spot; The park fee list found is for July 2023 to June 2024; no 2027 list seen
-- **Sources:** [safaribookings.com](https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc) (park rating, reviews from late 2026, 2026-12), [footslopestours.com](https://footslopestours.com/when-to-go/serengeti-in-may) (May herds, roads, tsetse), [travel.africageographic.com](https://travel.africageographic.com/destinations/tanzania/serengeti-national-park/serengeti-month-by-month-guide) (June herds and crossings), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (same fees with 18% VAT; Ngorongoro entry and crater fee, 2026-03)
-- **Checked:** 2026-12-30
+- **Website:** https://www.tanzaniaparks.go.tz/en/serengeti
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc) (park rating, reviews from late 2026, 2026-12), [footslopestours.com](https://footslopestours.com/when-to-go/serengeti-in-may) (May herds, roads, tsetse), [travel.africageographic.com](https://travel.africageographic.com/destinations/tanzania/serengeti-national-park/serengeti-month-by-month-guide) (June herds and crossings), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (same fees with 18% VAT; Ngorongoro entry and crater fee, 2026-03), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/en/serengeti) (park authority's Serengeti page, 2026)
+- **Checked:** 2026-12-31
 
 #### Retina Hippo Pool
 
@@ -63,12 +65,13 @@ A pool in the Serengeti where crowds of hippos can be watched from the bank on a
 - **Why it made the list:** Tripadvisor's Serengeti hippo pool listing scores 4.6 from 1,299 reviews, and a 2026-updated guide praises Retina pool.
 - **May and June:** A stop on a game drive. Nothing found about May or June access; black soil tracks can be muddy in early May.
 - **Careful:** Hippos are dangerous. Stay where your guide tells you.
-- **Price:** Not found
+- **Price:** Serengeti adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h
 - **Reviews:** 4.6 from 1299 on Tripadvisor (listed as Serengeti Hippo Pool)
 - **Sure of:** The Serengeti hippo pool listing is scored 4.6 from 1,299 reviews
-- **Not sure of:** That the Tripadvisor listing is the same pool as Retina; Map point is approximate and not from a source; Fees beyond park entry
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html) (hippo pool score)
-- **Checked:** 2026-12-30
+- **Not sure of:** That the Tripadvisor listing is the same pool as Retina; Map point is approximate and not from a source; Fees beyond park entry; No 2027 park fee list seen
+- **Website:** https://www.tanzaniaparks.go.tz/en/serengeti
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html) (hippo pool score), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (park fees with VAT, 2026-03), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official 2023/24 fees and season dates, 2023-07)
+- **Checked:** 2026-12-31
 
 #### Naabi Hill viewpoint
 
@@ -80,12 +83,13 @@ Rocky hill at the entrance from Ngorongoro, with views over the plains, picnic t
 
 - **Why it made the list:** Scored 4.1 from 199 Tripadvisor reviews, and it is an easy stop on the way in from Ngorongoro.
 - **May and June:** No May or June information found for the hill itself.
-- **Price:** Not found
+- **Price:** Serengeti adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h
 - **Reviews:** 4.1 from 199 on Tripadvisor
 - **Sure of:** Scored 4.1 from 199 reviews; Visitors describe it as the main entrance from Ngorongoro, with parking, picnic tables, toilets, a small refreshment stall and viewpoints
-- **Not sure of:** No review dates seen; Waiting time at the gate; Map point is approximate and not from a source
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html) (score and visitor descriptions)
-- **Checked:** 2026-12-30
+- **Not sure of:** No review dates seen; Waiting time at the gate; Map point is approximate and not from a source; No 2027 park fee list seen
+- **Website:** https://www.tanzaniaparks.go.tz/en/serengeti
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html) (score and visitor descriptions), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (park fees with VAT, 2026-03), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official 2023/24 fees and season dates, 2023-07)
+- **Checked:** 2026-12-31
 
 ## Ngorongoro
 
@@ -117,7 +121,8 @@ A full day game drive on the crater floor, reached by steep winding roads, takin
 - **Gluten:** Nothing found
 - **Sure of:** Open: visitor review dated December 2026; Picnic spot at a hippo pool on the floor; Two 2026 guides give US$70.80 adult entry and US$295 a vehicle; one says VAT is included; The crater floor allowance is 6 hours; guides say it is loosely enforced
 - **Not sure of:** Map point is approximate and not taken from a source; The visitor rating covers the whole area, and the second source is a tour company's guide rather than visitor reviews; The official Ngorongoro tariff page was empty (new site due January 2027); 2027 fees not seen; Exact gate hours come from one company's guide
-- **Sources:** [safaribookings.com](https://safaribookings.com/ngorongoro) (visitor rating and December 2026 review, 2026-12), [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the drive involves, 2026-11), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (same fees with 18% VAT; Ngorongoro entry and crater fee, 2026-03), [safaribookings.com](https://www.safaribookings.com/blog/guide-to-visiting-ngorongoro-crater-all-you-need-to-know) (fees, sunrise opening, 6-hour crater limit, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/ngorongoro-crater-safari-planning-guide) (descent gate hours and 6-hour limit, 2026)
+- **Website:** https://www.ncaa.go.tz/
+- **Sources:** [safaribookings.com](https://safaribookings.com/ngorongoro) (visitor rating and December 2026 review, 2026-12), [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the drive involves, 2026-11), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (same fees with 18% VAT; Ngorongoro entry and crater fee, 2026-03), [safaribookings.com](https://www.safaribookings.com/blog/guide-to-visiting-ngorongoro-crater-all-you-need-to-know) (fees, sunrise opening, 6-hour crater limit, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/ngorongoro-crater-safari-planning-guide) (descent gate hours and 6-hour limit, 2026), [ncaa.go.tz](https://www.ncaa.go.tz/tariffs/) (authority's site; new site with fees and gates due January 2027, 2026)
 - **Checked:** 2026-12-31
 
 #### Olduvai Gorge museum
@@ -130,11 +135,12 @@ A museum on the rim of the gorge with fossils and exhibits on early human finds.
 
 - **Why it made the list:** One of the key sites for human origins; two guides describe the museum as modern and very good.
 - **May and June:** We found no May or June closure. The museum is a short stop on the way between the crater and the Serengeti side.
-- **Price:** Not found
+- **Price:** Ngorongoro entry US$70.80 an adult per 24h (2026); museum fee not found
 - **Sure of:** Described in a November 2026 guide; On the gorge rim at the junction with the side gorge
 - **Not sure of:** Hours and entry fee; Map point is for the gorge, not the museum door; No visitor score was checked
-- **Sources:** [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the visit involves, 2026-11), [safaribookings.com](https://safaribookings.com/ngorongoro) (praise for Olduvai, Empakaai and Olmoti, 2026-12), [en.wikipedia.org](https://en.wikipedia.org/wiki/Olduvai_Gorge) (position and museum site)
-- **Checked:** 2026-12-30
+- **Website:** https://www.ncaa.go.tz/olduvai-gorge-museum/
+- **Sources:** [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the visit involves, 2026-11), [safaribookings.com](https://safaribookings.com/ngorongoro) (praise for Olduvai, Empakaai and Olmoti, 2026-12), [en.wikipedia.org](https://en.wikipedia.org/wiki/Olduvai_Gorge) (position and museum site), [ncaa.go.tz](https://www.ncaa.go.tz/olduvai-gorge-museum/) (authority's museum page; no fee or hours, 2026), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (2026 park fees with VAT, 2026)
+- **Checked:** 2026-12-31
 
 #### Empakaai crater hike
 
@@ -147,11 +153,12 @@ A full day outing to walk down into a smaller crater with a lake, with an armed 
 - **Why it made the list:** A real hike in the highlands that few day visitors make; guides call it scenic and good for walking.
 - **May and June:** No month-specific report found. The road in can take hours and May may still be wet, so bring boots and a rain jacket.
 - **Careful:** Steep path at altitude. Wear hiking boots.
-- **Price:** Not found
+- **Price:** Ngorongoro entry US$70.80 an adult per 24h (2026); hike or ranger fee not found
 - **Sure of:** About 30 minutes down; the climb back takes longer; Ranger and guide go with the group
 - **Not sure of:** Fees; Road state in May; No visitor score was checked
-- **Sources:** [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the visit involves, 2026-11), [safaribookings.com](https://safaribookings.com/ngorongoro) (praise for Olduvai, Empakaai and Olmoti, 2026-12), [en.wikipedia.org](https://en.wikipedia.org/wiki/Empakaai_Crater) (position)
-- **Checked:** 2026-12-30
+- **Website:** https://www.ncaa.go.tz/
+- **Sources:** [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the visit involves, 2026-11), [safaribookings.com](https://safaribookings.com/ngorongoro) (praise for Olduvai, Empakaai and Olmoti, 2026-12), [en.wikipedia.org](https://en.wikipedia.org/wiki/Empakaai_Crater) (position), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (2026 park fees with VAT, 2026)
+- **Checked:** 2026-12-31
 
 #### Olmoti crater walk
 
@@ -163,11 +170,12 @@ A one to two hour walk with a Maasai guide and armed ranger, less than 20 km fro
 
 - **Why it made the list:** An easier highland walk than Empakaai that fits around a crater visit.
 - **May and June:** No month-specific report found. Expect mud if the rains run late.
-- **Price:** Not found
+- **Price:** Ngorongoro entry US$70.80 an adult per 24h (2026); walk or ranger fee not found
 - **Sure of:** One to two hours, easier than Empakaai; Ranger and guide go with the group
 - **Not sure of:** Fees; Exact position; Map point is approximate and not taken from a source for this spot
-- **Sources:** [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the visit involves, 2026-11), [safaribookings.com](https://safaribookings.com/ngorongoro) (praise for Olduvai, Empakaai and Olmoti, 2026-12)
-- **Checked:** 2026-12-30
+- **Website:** https://www.ncaa.go.tz/
+- **Sources:** [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the visit involves, 2026-11), [safaribookings.com](https://safaribookings.com/ngorongoro) (praise for Olduvai, Empakaai and Olmoti, 2026-12), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (2026 park fees with VAT, 2026)
+- **Checked:** 2026-12-31
 
 ## Tarangire
 
@@ -195,8 +203,9 @@ Game drives among baobab trees, known for large numbers of elephants.
 - **Reviews:** 4.6 from 415 on SafariBookings
 - **Sure of:** Reviews from visits in late 2026; Official fee before VAT: US$45 to 15 May, US$50 from 16 May (age 16 up); US$15 age 5 to 15
 - **Not sure of:** What May is like on the ground; No May or June reviews were seen; The park fee list found is for July 2023 to June 2024; no 2027 list seen
-- **Sources:** [safaribookings.com](https://www.safaribookings.com/tarangire/user-reviews) (visitor rating and late 2026 reviews, 2026-11), [en.wikipedia.org](https://en.wikipedia.org/wiki/Tarangire_National_Park) (position and dry season wildlife), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (same fees with 18% VAT; Ngorongoro entry and crater fee, 2026-03)
-- **Checked:** 2026-12-30
+- **Website:** https://www.tanzaniaparks.go.tz/en/tarangire
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/tarangire/user-reviews) (visitor rating and late 2026 reviews, 2026-11), [en.wikipedia.org](https://en.wikipedia.org/wiki/Tarangire_National_Park) (position and dry season wildlife), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (same fees with 18% VAT; Ngorongoro entry and crater fee, 2026-03), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/en/tarangire) (park authority's Tarangire page, 2026)
+- **Checked:** 2026-12-31
 
 ## Karatu and Lake Manyara
 
@@ -223,9 +232,10 @@ Cafe in central Karatu, next to Exim Bank on the main road, with coffee, juices,
 - **Hours:** Sunday to Wednesday 8 am to 7 pm, Thursday to Saturday 8 am to 10 pm
 - **Price:** Budget; one visitor put a large main and a drink at about GBP 12
 - **Reviews:** 4.9 from 139 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen describes them. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html)
+- **Gluten evidence:** Only a mention
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor lists gluten-free options; that is only a label, and nothing describes them. Reviews mention pizza, burgers and chapati, so expect flour in the kitchen. Nothing on fryers. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html)
 - **Sure of:** Open: reviewed in December 2026; Tripadvisor tags it for gluten-free options (a tag only)
-- **Not sure of:** How gluten-free food is prepared; Map point is only the town; Only Tripadvisor was checked
+- **Not sure of:** How gluten-free food is prepared; Map point is only the town; Only Tripadvisor was checked; Its own website could not be opened to check it
 - **Website:** http://www.lilactanzania.com/
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html) (score, gluten-free option, hours, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/293017/best-coffee-shops-and-best-cafes-in-arusha-region) (4.4 from 306 Google reviews)
 - **Checked:** 2026-12-31
@@ -240,13 +250,15 @@ Coffee stop on the main road in Mto wa Mbu, serving espresso drinks and iced cof
 
 - **Why it made the list:** Rated 4.9 from 91 Tripadvisor reviews and 4.5 from 162 on Google, a handy stop on the Manyara road.
 - **May and June:** A village cafe on the main road. Nothing found about May or June closures.
-- **Price:** Not found
+- **Hours:** Daily, 8 am to 5 pm
+- **Price:** Budget, going by Wanderlog's label; no menu prices found
 - **Reviews:** 4.9 from 91 on Tripadvisor
-- **Gluten:** Nothing found
-- **Sure of:** Listed and not marked closed on Wanderlog; On the south side of the B144 road in Mto wa Mbu
-- **Not sure of:** No review dates seen; Hours, prices and food menu; Map point is only the village and is not from a source
+- **Gluten evidence:** Nothing found
+- **Gluten:** Nothing found. Nothing found on gluten-free food. Listed as a coffee shop that also has pastries. Ask before ordering. [Source](https://wanderlog.com/place/details/3407916)
+- **Sure of:** Listed and not marked closed on Wanderlog; On the south side of the B144 road in Mto wa Mbu; Hours as listed on Wanderlog
+- **Not sure of:** No review dates seen; Map point is only the village and is not from a source; Its own website could not be opened to check it; Hours rest on one listing
 - **Website:** http://www.cafekabisa.com/
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/293017/best-coffee-shops-and-best-cafes-in-arusha-region) (Google and Tripadvisor scores and address)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/293017/best-coffee-shops-and-best-cafes-in-arusha-region) (Google and Tripadvisor scores and address), [wanderlog.com](https://wanderlog.com/place/details/3407916) (hours, price label, drinks, 2026-10)
 - **Checked:** 2026-12-31
 
 #### Gibbs Farm coffee tour and lunch · splurge
@@ -262,12 +274,13 @@ Working farm and lodge near Karatu where day visitors can have a buffet lunch fr
 - **Careful:** Lunch is a buffet, so ask about shared serving spoons and flour before going.
 - **Price:** Not found
 - **Reviews:** 4.8 from 1033 on Tripadvisor (whole property)
-- **Gluten:** Nothing found
+- **Gluten evidence:** Nothing found
+- **Gluten:** Nothing found. Nothing found that names gluten. One review says a restrictive diet was handled, which shows nothing about gluten. Ask ahead, especially for the buffet. [Source](https://www.gibbsfarm.com)
 - **Sure of:** Open: reviewed in September and October 2026; Visitors not staying have had lunch and a coffee tour
 - **Not sure of:** Lunch and tour prices, and whether booking is needed; Gluten handling; Map point is approximate and not from a source
 - **Website:** https://www.gibbsfarm.com
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Hotel_Review-g317085-d597670-Reviews-Gibb_s_Farm-Ngorongoro_Conservation_Area_Arusha_Region.html) (score and day visitor reviews, 2026-10), [gibbsfarm.com](https://www.gibbsfarm.com/wp-content/uploads/Rack_Rates_2026.pdf) (year-round seasons, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ### Things to do
 
@@ -298,12 +311,13 @@ Game drive in a compact, green park beside Lake Manyara, with monkeys, baboons, 
 - **Why it made the list:** Praised in a 2025 trip report and a December 2026 review; SafariBookings visitors average 3.97 from 323.
 - **May and June:** SafariBookings puts March to May in the rains, with March and April very wet. June is dry, with cool early mornings.
 - **Careful:** Expect less than in bigger parks: high water removed the shore track, there are no rhinos, and it can be crowded in the afternoon.
-- **Price:** Not found
+- **Price:** Adult park fee US$53.10 to 15 May, US$59 from 16 May, per 24h; tour extra
 - **Reviews:** 3.97 from 323 on SafariBookings
 - **Sure of:** SafariBookings visitors average 3.97 from 323 reviews, and its newest is a 5 out of 5 from December 2026; A trip report posted December 2025 describes elephants, giraffes, hippos, baboons and blue monkeys and is mostly delighted; High lake water has removed the shore track, which hurts wildlife and bird viewing
 - **Not sure of:** The score is a shade under 4.0; The trip report does not state the year of the September visit; Park fees for 2027; Map point is approximate and not from a source
-- **Sources:** [safaribookings.com](https://www.safaribookings.com/manyara) (visitor score, seasons, drawbacks, 2026-12), [missknikki.blogspot.com](https://missknikki.blogspot.com/2025/12/tanzania-part-four-lake-manyara-arusha.html) (independent visitor account of a game drive, 2025-12)
-- **Checked:** 2026-12-30
+- **Website:** https://www.tanzaniaparks.go.tz/lake-manyara
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/manyara) (visitor score, seasons, drawbacks, 2026-12), [missknikki.blogspot.com](https://missknikki.blogspot.com/2025/12/tanzania-part-four-lake-manyara-arusha.html) (independent visitor account of a game drive, 2025-12), [jaynevytours.com](https://www.jaynevytours.com/tanzania-safari-park-fees.html) (2026 park fees with VAT, 2026), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official 2023/24 fees and season dates, 2023-07)
+- **Checked:** 2026-12-31
 
 ## Lake Natron
 

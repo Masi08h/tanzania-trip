@@ -2,7 +2,7 @@
  "places-manager": {
   "title": "Places",
   "boss": "coordinator",
-  "state": "finished"
+  "state": "working"
  },
  "checks-manager": {
   "title": "Checks",
@@ -99,6 +99,56 @@
  "photo-picker": {
   "title": "Photo picker",
   "boss": "photos-manager",
+  "state": "finished"
+ },
+ "details-arusha": {
+  "title": "Arusha restaurants",
+  "boss": "places-manager",
+  "state": "finished"
+ },
+ "details-moshi": {
+  "title": "Moshi and Karatu restaurants",
+  "boss": "places-manager",
+  "state": "finished"
+ },
+ "details-stone-town": {
+  "title": "Stone Town restaurants",
+  "boss": "places-manager",
+  "state": "finished"
+ },
+ "details-north-zanzibar": {
+  "title": "North Zanzibar restaurants",
+  "boss": "places-manager",
+  "state": "finished"
+ },
+ "details-south-zanzibar": {
+  "title": "South-east Zanzibar restaurants",
+  "boss": "places-manager",
+  "state": "finished"
+ },
+ "details-dar": {
+  "title": "Dar and coast restaurants",
+  "boss": "places-manager",
+  "state": "finished"
+ },
+ "details-south-west": {
+  "title": "South and west",
+  "boss": "places-manager",
+  "state": "finished"
+ },
+ "sites-north": {
+  "title": "Northern things to do",
+  "boss": "places-manager",
+  "state": "finished"
+ },
+ "sites-zanzibar": {
+  "title": "Zanzibar things to do",
+  "boss": "places-manager",
+  "state": "finished"
+ },
+ "sites-dar": {
+  "title": "Dar and coast things to do",
+  "boss": "places-manager",
   "state": "finished"
  }
 }

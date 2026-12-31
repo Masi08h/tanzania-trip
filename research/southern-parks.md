@@ -25,12 +25,13 @@ Wildlife viewing by boat on the Rufiji River and nearby lakes, inside Nyerere Na
 - **Why it made the list:** Hippos, crocodiles and birds seen from the water; the park scores 4.6 from 105 SafariBookings reviews and June suits boating
 - **May and June:** Many camps are closed in May: they shut from about mid-March and reopen between mid-May and June. Go in June.
 - **Careful:** Crocodiles and hippos live in the water. Do not swim, and keep to the boat guide's rules. Book the national park side, not the hunting reserve.
-- **Price:** Not found
+- **Price:** Park US$70 (US$60 to 15 May) plus US$20 boating, before 18% VAT; operator extra
 - **Reviews:** 4.6 from 105 on SafariBookings (whole park)
 - **Sure of:** A camp operator says June boating is very good; Many lodges close in April and May
-- **Not sure of:** Which camps and boats will run on your dates; Map point is approximate
-- **Sources:** [safaribookings.com](https://www.safaribookings.com/nyerere) (score, boat trips, lodge closures, 2026-12), [asiliaafrica.com](https://www.asiliaafrica.com/destinations/nyerere/when-to-go/) (rains, closures, June boating (a camp operator), 2026)
-- **Checked:** 2026-12-30
+- **Not sure of:** Which camps and boats will run on your dates; Map point is approximate; Fees are from the 2023/24 tariff
+- **Website:** https://www.tanzaniaparks.go.tz/
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/nyerere) (score, boat trips, lodge closures, 2026-12), [asiliaafrica.com](https://www.asiliaafrica.com/destinations/nyerere/when-to-go/) (rains, closures, June boating (a camp operator), 2026), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees, VAT extra, 2023-07)
+- **Checked:** 2026-12-31
 
 ## Mikumi and Udzungwa
 
@@ -55,11 +56,12 @@ Savanna park near Morogoro with game drives, crossed by the main road; tour firm
 - **Why it made the list:** 4.6 from 836 Tripadvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro
 - **May and June:** Reviews include a June 2026 visit with some rain. May conditions were not checked.
 - **Careful:** The highway crosses the park, so drivers should watch for animals.
-- **Price:** Not found
+- **Price:** Park fee US$30 plus VAT (US$35.40) per adult a day, by the 2023/24 tariff
 - **Reviews:** 4.6 from 836 on Tripadvisor
 - **Sure of:** Reviewed in November 2026
-- **Not sure of:** Track conditions in May; Train times, fees and day-trip prices
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g608449-d4790606-Reviews-Mikumi_National_Park-Mikumi_National_Park_Morogoro_Region.html) (score and recent reviews, 2026-11), [en.wikipedia.org](https://en.wikipedia.org/wiki/Mikumi_National_Park) (position and the road through the park, 2026)
+- **Not sure of:** Track conditions in May; Train times and day-trip prices
+- **Website:** https://www.tanzaniaparks.go.tz/
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g608449-d4790606-Reviews-Mikumi_National_Park-Mikumi_National_Park_Morogoro_Region.html) (score and recent reviews, 2026-11), [en.wikipedia.org](https://en.wikipedia.org/wiki/Mikumi_National_Park) (position and the road through the park, 2026), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees, VAT extra, 2023-07)
 - **Checked:** 2026-12-31
 
 #### Sanje Waterfall hike, Udzungwa
@@ -74,12 +76,13 @@ Guided rainforest hike to the Sanje falls in Udzungwa Mountains National Park, w
 - **May and June:** May ends the wettest season, so expect slippery paths. June starts the better hiking months.
 - **Careful:** Steep, and tiring if you are not used to long walks. The pools are fresh water, which can carry schistosomiasis; swimming is your own call.
 - **Hours:** About 4 to 5 hours return
-- **Price:** Park fee about US$30 plus VAT per adult; guide about US$20 a day per group
+- **Price:** Park US$30 plus VAT; walking fee US$20 to 25 may be added; guide about US$20
 - **Reviews:** 4.6 from 80 on Tripadvisor (whole park)
 - **Sure of:** A September 2026 visitor hiked to the falls and swam in the pools; A ranger or guide is required
-- **Not sure of:** How slippery or open the trail is in May; Fees come from one visitor
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Attraction_Review-g806325-d7106692-Reviews-Udzungwa_Mountains_National_Park-Morogoro_Morogoro_Region.html) (score, 2026 reviews, hike length and fees, 2026-10), [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/hike-sanje-waterfall-trail/) (the trail and seasons, 2026-12), [komoot.com](https://www.komoot.com/highlight/4643700) (position, 2022-07)
-- **Checked:** 2026-12-30
+- **Not sure of:** How slippery or open the trail is in May; Guide price comes from one visitor
+- **Website:** https://www.tanzaniaparks.go.tz/
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Attraction_Review-g806325-d7106692-Reviews-Udzungwa_Mountains_National_Park-Morogoro_Morogoro_Region.html) (score, 2026 reviews, hike length and fees, 2026-10), [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/hike-sanje-waterfall-trail/) (the trail and seasons, 2026-12), [komoot.com](https://www.komoot.com/highlight/4643700) (position, 2022-07), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees, VAT extra, 2023-07)
+- **Checked:** 2026-12-31
 
 ## Ruaha and Iringa
 
@@ -105,13 +108,14 @@ Italian restaurant in a former convent courtyard about 3 km from Iringa's centre
 - **Why it made the list:** 4.7 from 139 Tripadvisor reviews and 4.5 from 514 on Google for Italian food in a convent courtyard
 - **May and June:** No seasonal closure found.
 - **Hours:** Tuesday to Sunday, noon to 9:30 pm; closed Monday
-- **Price:** About 40,000 to 50,000 shillings a person (our estimate: roughly US$15 to 20)
+- **Price:** About 40,000 to 50,000 shillings a person (US$16 to 20; Restaurant Guru, 2026)
 - **Reviews:** 4.7 from 139 on Tripadvisor (shown on Wanderlog)
-- **Gluten:** Nothing found. No gluten-free information found. It is a pizza and pasta kitchen, so expect wheat flour in use. [Source](https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants)
+- **Gluten evidence:** Flour risk
+- **Gluten:** Nothing found. A pizzeria with brick-oven pizza, so expect wheat flour about. No gluten-free dishes or separate preparation found. [Source](https://mytanzaniatimes.blogspot.com/2024/09/restaurant-review-iringa-mama-iringa.html)
 - **Sure of:** Reviewed within a few months of December 2026; Serves pizza, gnocchi, lasagne and salads
 - **Not sure of:** Whether any dish can be made without gluten; Current prices
 - **Website:** https://mamairinga.co.tz/
-- **Sources:** [restaurantguru.com](https://restaurantguru.com/Mama-Iringa-Iringa) (recent reviews, hours, position, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/208576/restaurants) (Google and Tripadvisor scores, 2026-10), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants) (setting and menu, undated)
+- **Sources:** [restaurantguru.com](https://restaurantguru.com/Mama-Iringa-Iringa) (recent reviews, hours, position, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/208576/restaurants) (Google and Tripadvisor scores, 2026-10), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants) (setting and menu, undated), [mytanzaniatimes.blogspot.com](https://mytanzaniatimes.blogspot.com/2024/09/restaurant-review-iringa-mama-iringa.html) (brick-oven pizza, 2024-09)
 - **Checked:** 2026-12-31
 
 #### Neema Crafts Cafe
@@ -127,7 +131,8 @@ Daytime cafe at the Neema Crafts centre in Iringa, serving European and Swahili 
 - **Hours:** Monday to Saturday, 8 am to 6:30 pm
 - **Price:** Not found
 - **Reviews:** 4.4 from 428 on Google (shown on Wanderlog)
-- **Gluten:** Nothing found. No gluten-free information found. A guidebook mentions cakes, cookies and cinnamon buns, so expect wheat flour in use. [Source](https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants)
+- **Gluten evidence:** Flour risk
+- **Gluten:** Nothing found. A guidebook lists cakes, cookies and cinnamon buns, so expect wheat flour about. No gluten-free dishes found. [Source](https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants)
 - **Sure of:** Listed as open on Wanderlog in October 2026
 - **Not sure of:** Current prices and hours; Map point is approximate
 - **Website:** https://neemacrafts.com/cafe
@@ -147,6 +152,7 @@ Small cafe near the clock tower in central Iringa for coffee and light meals.
 - **Hours:** Daily, 8 am to 9 pm
 - **Price:** Not found
 - **Reviews:** 4.2 from 285 on Google (shown on Wanderlog)
+- **Gluten evidence:** Nothing found
 - **Gluten:** Nothing found
 - **Sure of:** Listed as open on Wanderlog in October 2026
 - **Not sure of:** Map point is only central Iringa; Menu and prices
@@ -165,11 +171,13 @@ Large park along the Great Ruaha River, visited on game drives and, from some ca
 
 - **Why it made the list:** Guests rate camps inside the park very highly, and in June animals gather toward the river with fairly few visitors
 - **May and June:** Mostly closed in May: most camps shut, the river floods and some roads can be impassable. Go in June. Exact 2027 reopening dates were not found.
-- **Price:** Park fee about US$35 per adult per day with tax; vehicle and camp extra
+- **Hours:** Gates 6 am to 6 pm
+- **Price:** Park fee US$30 plus VAT (US$35.40) per adult a day; vehicle and camp extra
 - **Sure of:** A guest who stayed in June 2026 rated a camp there excellent; Two sources say June is the start of the good season and May is very limited; Iringa to Msembe gate is about 3 to 4 hours by road
-- **Not sure of:** Which camps will be open on a given date in June 2027; Cost and length of a trip from Iringa
-- **Sources:** [thetanzanianguide.com](https://www.thetanzanianguide.com/destinations/ruaha-national-park/) (May and June conditions, fee, drive time, 2026-12), [expertafrica.com](https://www.expertafrica.com/tanzania/ruaha-national-park) (traveller ratings of camps and June conditions (sells safaris), 2026), [en.wikipedia.org](https://en.wikipedia.org/wiki/Ruaha_National_Park) (position, 2026)
-- **Checked:** 2026-12-30
+- **Not sure of:** Which camps will be open on a given date in June 2027; Cost and length of a trip from Iringa; An independent guide says the park authority's own Ruaha page lists US$70, not US$30; Gate hours come from one independent guide
+- **Website:** https://www.tanzaniaparks.go.tz/
+- **Sources:** [thetanzanianguide.com](https://www.thetanzanianguide.com/destinations/ruaha-national-park/) (May and June conditions, fee, drive time, 2026-12), [expertafrica.com](https://www.expertafrica.com/tanzania/ruaha-national-park) (traveller ratings of camps and June conditions (sells safaris), 2026), [en.wikipedia.org](https://en.wikipedia.org/wiki/Ruaha_National_Park) (position, 2026), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees, VAT extra, 2023-07), [visitruaha.com](https://visitruaha.com/entry-fees/) (gate hours and fee (independent guide), 2026)
+- **Checked:** 2026-12-31
 
 #### Isimila Stone Age Site
 
@@ -217,10 +225,11 @@ Cafe in Mbeya, also listed as Maua Cafe and Activities.
 - **May and June:** No seasonal closure found.
 - **Price:** Not found
 - **Reviews:** 4.7 from 32 on Tripadvisor
-- **Gluten:** Nothing found
+- **Gluten evidence:** Nothing found
+- **Gluten:** Nothing found. No gluten-free information found. A listing mentions carrot cake, so expect some flour. [Source](https://www.realjourneytravels.com/places/maua-cafe-and-activities/)
 - **Sure of:** On Tripadvisor's Mbeya list in December 2026 with no permanent closure shown
 - **Not sure of:** Date of the latest review; Map point is only central Mbeya; Menu, hours and prices
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g806321-Mbeya_Mbeya_Region.html) (score and listing, 2026-12)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g806321-Mbeya_Mbeya_Region.html) (score and listing, 2026-12), [realjourneytravels.com](https://www.realjourneytravels.com/places/maua-cafe-and-activities/) (kinds of food, carrot cake)
 - **Checked:** 2026-12-31
 
 ### Things to do

@@ -613,3 +613,46 @@
 {"at": "2026-12-31T00:20:30-06:00", "who": "coordinator", "text": "Looked at every photo and swapped the weak ones", "why": "Some were wrong or ugly, and many restaurants shared the same one"}
 {"at": "2026-12-31T00:24:23-06:00", "who": "coordinator", "text": "Corrected what two photos show", "why": "The words came from the file's name, not from looking at it"}
 {"at": "2026-12-31T00:28:40-06:00", "who": "coordinator", "text": "Wrote Tripadvisor the same way everywhere", "why": "It was spelled two ways, sometimes on the same card"}
+{"at": "2026-12-31T00:31:25-06:00", "who": "coordinator", "text": "Version 1.9.0 of the app is ready in the preview, with all 172 places", "why": "Every test passes, and each photo has been looked at"}
+{"at": "2026-12-31T02:09:10-06:00", "who": "coordinator", "text": "Started a new round on gluten, prices, hours and websites", "why": "Most of the 91 restaurants had only a review-site label for gluten, and few had prices"}
+{"at": "2026-12-31T02:09:50-06:00", "who": "details-south-zanzibar", "text": "Reading menus for Paje and Jambiani places", "why": "Filling gluten, price, hours and websites"}
+{"at": "2026-12-31T02:09:50-06:00", "who": "details-stone-town", "text": "Starting on Stone Town eating places", "why": "Filling gluten, price, hours and website"}
+{"at": "2026-12-31T02:09:51-06:00", "who": "details-south-west", "text": "Looking up places in the south and west", "why": "Filling in gluten, prices, hours and websites"}
+{"at": "2026-12-31T02:09:52-06:00", "who": "details-arusha", "text": "Reading Arusha gluten guides and listings", "why": "They cover several restaurants at once"}
+{"at": "2026-12-31T02:09:53-06:00", "who": "details-north-zanzibar", "text": "Looking up north Zanzibar places to eat", "why": "Prices, hours, websites and gluten evidence are missing"}
+{"at": "2026-12-31T02:09:53-06:00", "who": "sites-dar", "text": "Looking for official pages for coast and Usambara sights", "why": "Official sites give the surest prices and hours"}
+{"at": "2026-12-31T02:09:54-06:00", "who": "details-dar", "text": "Checking gluten-free guides for Dar es Salaam", "why": "One guide may cover several places at once"}
+{"at": "2026-12-31T02:09:54-06:00", "who": "sites-north", "text": "Looking up official park fees and websites", "why": "Park authority pages cover many places at once"}
+{"at": "2026-12-31T02:09:54-06:00", "who": "sites-zanzibar", "text": "Looking for official websites in Zanzibar", "why": "Prices and hours should come from whoever runs each place"}
+{"at": "2026-12-31T02:09:54-06:00", "who": "details-moshi", "text": "Looking for menus and gluten news in Moshi and Karatu", "why": "Prices, hours and websites are mostly missing"}
+{"at": "2026-12-31T02:11:45-06:00", "who": "sites-north", "text": "Added sites and prices for four Arusha places", "why": "Official pages and a listing gave them"}
+{"at": "2026-12-31T02:12:19-06:00", "who": "sites-zanzibar", "text": "Added websites, prices and hours in and around Stone Town", "why": "Taken from each place's own site where one was found"}
+{"at": "2026-12-31T02:12:19-06:00", "who": "sites-zanzibar", "text": "Added Safari Blue's own website and prices", "why": "Its site gives adult and child rates"}
+{"at": "2026-12-31T02:12:24-06:00", "who": "sites-dar", "text": "Added sites and hours for five Dar es Salaam places", "why": "Taken from their own pages where possible"}
+{"at": "2026-12-31T02:12:24-06:00", "who": "sites-dar", "text": "Added prices for Mbudya, Amboni, Kaole and Bagamoyo", "why": "From visitors and guides, marked where unofficial"}
+{"at": "2026-12-31T02:12:24-06:00", "who": "sites-dar", "text": "Added the forest reserve fee for three forests", "why": "A general schedule, not confirmed for each one"}
+{"at": "2026-12-31T02:12:28-06:00", "who": "details-moshi", "text": "Filled in four Moshi places", "why": "Menus and listings gave hours and some prices"}
+{"at": "2026-12-31T02:12:30-06:00", "who": "sites-dar", "text": "Added the last prices for coast sights", "why": "Shortened so they fit at the top of each entry"}
+{"at": "2026-12-31T02:12:31-06:00", "who": "sites-north", "text": "Added park sites for two mountain and park walks", "why": "Park authority pages and fee list"}
+{"at": "2026-12-31T02:12:31-06:00", "who": "sites-north", "text": "Added official sites and fees for ten park visits", "why": "Park authority pages and 2026 fee lists"}
+{"at": "2026-12-31T02:12:31-06:00", "who": "sites-north", "text": "Finished: web calls used up", "why": "Small sights had no official page or price that was found"}
+{"at": "2026-12-31T02:12:35-06:00", "who": "details-dar", "text": "Added gluten, price, hours and websites for Dar and coast eateries", "why": "Readers need these before choosing where to eat"}
+{"at": "2026-12-31T02:12:39-06:00", "who": "details-dar", "text": "Added Addis in Dar's menu prices and hours", "why": "Its own site gives both"}
+{"at": "2026-12-31T02:12:40-06:00", "who": "details-stone-town", "text": "Filled in Stone Town eating places, part 1", "why": "Adding gluten evidence, prices, hours and websites"}
+{"at": "2026-12-31T02:12:40-06:00", "who": "details-stone-town", "text": "Filled in Stone Town eating places, part 2", "why": "Adding gluten evidence, prices, hours and websites"}
+{"at": "2026-12-31T02:12:40-06:00", "who": "details-stone-town", "text": "Filled in Stone Town eating places, part 3", "why": "Adding gluten evidence, prices, hours and websites"}
+{"at": "2026-12-31T02:12:40-06:00", "who": "details-stone-town", "text": "Filled in Stone Town eating places, part 4", "why": "Adding gluten evidence, prices, hours and websites"}
+{"at": "2026-12-31T02:12:46-06:00", "who": "details-south-west", "text": "Added southern gluten notes, park fees and websites", "why": "From park tariffs and listings"}
+{"at": "2026-12-31T02:12:46-06:00", "who": "details-south-west", "text": "Added Mafia park fee and website", "why": "From park tariffs and listings"}
+{"at": "2026-12-31T02:12:46-06:00", "who": "details-south-west", "text": "Added western park fees, websites and hours", "why": "From park tariffs and listings"}
+{"at": "2026-12-31T02:12:49-06:00", "who": "details-south-zanzibar", "text": "Added gluten, price and hours details", "why": "Readers need these at the top of each place"}
+{"at": "2026-12-31T02:12:57-06:00", "who": "details-arusha", "text": "Filled in details for 5 Arusha restaurants", "why": "Gluten evidence, prices and hours help people choose"}
+{"at": "2026-12-31T02:12:57-06:00", "who": "details-arusha", "text": "Filled in details for 4 Arusha restaurants", "why": "Gluten evidence, prices and hours help people choose"}
+{"at": "2026-12-31T02:13:15-06:00", "who": "details-north-zanzibar", "text": "Added details for Maisha Beach, Sexy Fish and Passion & Thyme", "why": "Menus and gluten evidence found"}
+{"at": "2026-12-31T02:13:15-06:00", "who": "details-north-zanzibar", "text": "Added details for Fisherman's and Cinnamon in Nungwi", "why": "Hours, menu prices and gluten evidence found"}
+{"at": "2026-12-31T02:13:15-06:00", "who": "details-north-zanzibar", "text": "Added details for five Kiwengwa and Pongwe places", "why": "Some hours, a website and gluten evidence found"}
+{"at": "2026-12-31T02:13:15-06:00", "who": "details-north-zanzibar", "text": "Added details for five Matemwe places", "why": "Little published; one price and one allergy note found"}
+{"at": "2026-12-31T02:13:24-06:00", "who": "details-north-zanzibar", "text": "Added a website for The Island at Pongwe", "why": "The lodge's own site is linked from its listing"}
+{"at": "2026-12-31T02:13:24-06:00", "who": "details-north-zanzibar", "text": "Added the gluten rating for Bin Jabir", "why": "Only a review site's label was found"}
+{"at": "2026-12-31T02:13:41-06:00", "who": "details-moshi", "text": "Filled in five more Moshi places", "why": "Hours for each, and one own menu with a gluten-free option"}
+{"at": "2026-12-31T02:13:41-06:00", "who": "details-moshi", "text": "Filled in the Karatu places", "why": "Cafe hours found; gluten evidence is still thin"}
