@@ -60,7 +60,7 @@ Seafood restaurant by the water at the Slipway.
 
 ![Grilled lobster](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Grilled_Lobster_%288558909573%29.jpg/960px-Grilled_Lobster_%288558909573%29.jpg)
 
-<sub>Grilled lobster (a stand-in, not this place). [Prayitno / Thank you for (12 millions +) view, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_Lobster_(8558909573).jpg)</sub>
+<sub>Grilled lobster (a stand-in, not this place). [Prayitno, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_Lobster_(8558909573).jpg)</sub>
 
 - **Why it made the list:** Scores 4.3 on Google and 4.0 on Tripadvisor, and sits where the Bongoyo boats leave.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.

@@ -100,5 +100,10 @@
   "title": "Photo picker",
   "boss": "photos-manager",
   "state": "finished"
+ },
+ "details-arusha": {
+  "title": "Arusha restaurants",
+  "boss": "places-manager",
+  "state": "working"
  }
 }

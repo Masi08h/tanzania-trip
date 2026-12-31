@@ -398,7 +398,7 @@ East-coast beach with Italian restaurants and a very big tide.
 
 ![A palm-lined beach near Kizimkazi, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Beach_Coconut_Kizimkazi_Zanzibar_Nov26_A7CR_17906.jpg/960px-Beach_Coconut_Kizimkazi_Zanzibar_Nov26_A7CR_17906.jpg)
 
-<sub>A palm-lined beach near Kizimkazi, Zanzibar (a stand-in, not this place). [This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_Coconut_Kizimkazi_Zanzibar_Nov26_A7CR_17906.jpg)</sub>
+<sub>A palm-lined beach near Kizimkazi, Zanzibar (a stand-in, not this place). [Timothy A. Gonsalves, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_Coconut_Kizimkazi_Zanzibar_Nov26_A7CR_17906.jpg)</sub>
 
 - **Why it made the list:** Best for long low-tide walks, with 4.4 on Google from about 200 ratings.
 - **May and June:** June is among the cleaner months for drift seaweed and is windier. No closures checked.
