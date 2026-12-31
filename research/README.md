@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Thu 31 Dec, 12:28 AM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Thu 31 Dec, 12:31 AM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -44,10 +44,11 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Wrote Tripadvisor the same way everywhere. It was spelled two ways, sometimes on the same card
+**Coordinator:** Version 1.9.0 of the app is ready in the preview, with all 172 places. Every test passes, and each photo has been looked at
 
 ## Latest activity
 
+- Thu 31 Dec, 12:31 AM · **Coordinator** · Version 1.9.0 of the app is ready in the preview, with all 172 places. Every test passes, and each photo has been looked at
 - Thu 31 Dec, 12:28 AM · **Coordinator** · Wrote Tripadvisor the same way everywhere. It was spelled two ways, sometimes on the same card
 - Thu 31 Dec, 12:24 AM · **Coordinator** · Corrected what two photos show. The words came from the file's name, not from looking at it
 - Thu 31 Dec, 12:20 AM · **Coordinator** · Looked at every photo and swapped the weak ones. Some were wrong or ugly, and many restaurants shared the same one
@@ -87,7 +88,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Flagged May closures; updated Kuza Cave. Two places to eat are likely shut in part of May
 - Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Checked May hours, fees and Eid in Stone Town. May facts matter before picking days
 - Wed 30 Dec, 5:38 PM · **Places** · Lists closed; last job is area introductions. Nine areas still need a short welcome and tips
-- Wed 30 Dec, 5:38 PM · **Mainland facts** · Finished checking mainland facts. Web call limit reached; 2027 fees are still not published in what I found
 
 Everything since the start is in the [full activity log](activity.md).
 

@@ -613,3 +613,4 @@
 {"at": "2026-12-31T00:20:30-06:00", "who": "coordinator", "text": "Looked at every photo and swapped the weak ones", "why": "Some were wrong or ugly, and many restaurants shared the same one"}
 {"at": "2026-12-31T00:24:23-06:00", "who": "coordinator", "text": "Corrected what two photos show", "why": "The words came from the file's name, not from looking at it"}
 {"at": "2026-12-31T00:28:40-06:00", "who": "coordinator", "text": "Wrote Tripadvisor the same way everywhere", "why": "It was spelled two ways, sometimes on the same card"}
+{"at": "2026-12-31T00:31:25-06:00", "who": "coordinator", "text": "Version 1.9.0 of the app is ready in the preview, with all 172 places", "why": "Every test passes, and each photo has been looked at"}

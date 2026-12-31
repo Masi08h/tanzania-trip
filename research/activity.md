@@ -2,6 +2,7 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Thu 31 Dec, 12:31 AM · **Coordinator** · Version 1.9.0 of the app is ready in the preview, with all 172 places. Every test passes, and each photo has been looked at
 - Thu 31 Dec, 12:28 AM · **Coordinator** · Wrote Tripadvisor the same way everywhere. It was spelled two ways, sometimes on the same card
 - Thu 31 Dec, 12:24 AM · **Coordinator** · Corrected what two photos show. The words came from the file's name, not from looking at it
 - Thu 31 Dec, 12:20 AM · **Coordinator** · Looked at every photo and swapped the weak ones. Some were wrong or ugly, and many restaurants shared the same one
