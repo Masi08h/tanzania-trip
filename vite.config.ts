@@ -5,8 +5,15 @@ import { defineConfig } from 'vitest/config';
 // Tests expect times and dates the British way, whatever the computer they run on.
 if (process.env.VITEST) process.env.LC_ALL = 'en_GB.UTF-8';
 
+/**
+ * Cloudflare builds a copy of every branch, each at its own address. Only `main` is the real app. Any other shows the
+ * sample trip: it isn't given the family's database, so there's nothing to sign in to and nothing to change by mistake.
+ */
+const branch = process.env.CF_PAGES_BRANCH ?? 'main';
+
 export default defineConfig({
   base: './', // relative paths, so the site works from any address
+  envPrefix: branch === 'main' ? 'VITE_' : 'SAMPLE_',
   plugins: [
     react(),
     // Saves the whole app on the phone, so it opens without signal on safari.
@@ -20,6 +27,12 @@ export default defineConfig({
             urlPattern: ({ url }) => url.hostname === 'tile.openstreetmap.org',
             handler: 'CacheFirst',
             options: { cacheName: 'map', expiration: { maxEntries: 2000, maxAgeSeconds: 180 * 24 * 60 * 60 } },
+          },
+          // Small pictures of places: the ones src/app/keepPhotos.ts saved for our route, and any someone has looked at.
+          {
+            urlPattern: ({ url }) => url.hostname === 'upload.wikimedia.org' && url.pathname.includes('/500px-'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'place-photos', matchOptions: { ignoreVary: true } },
           },
         ],
       },
