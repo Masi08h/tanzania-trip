@@ -1,0 +1,6 @@
+/* What the download page needs beyond the app's own styles. */
+.lead { font: 350 1.3125rem/1.45 var(--ui); }
+progress { width: 100%; height: 10px; border: 0; border-radius: 5px; overflow: hidden; background: rgba(0, 0, 0, .12); accent-color: var(--accent); appearance: none; }
+progress::-webkit-progress-bar { background: rgba(0, 0, 0, .12); }
+progress::-webkit-progress-value { background: var(--accent); transition: inline-size .3s; }
+progress::-moz-progress-bar { background: var(--accent); }

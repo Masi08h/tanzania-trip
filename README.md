@@ -10,6 +10,7 @@ npm run dev     # open the app while you work on it
 npm test        # run the tests
 npm run build   # make the version that goes online
 npm run places  # bring in the newest research
+npm run book    # print the guide book again, after changing its words or the research
 ```
 
 Pushing to `main` puts the new version live at <https://tanzania-trip.pages.dev> in about a minute. Cloudflare Pages does this, and only if the tests pass: its build command is `npm test && npm run build`, and it serves `dist`.
@@ -30,6 +31,7 @@ Every other branch gets its own address, such as <https://preview.tanzania-trip.
 | `src/styles` | Shared styles. Start with `tokens.css` |
 | `research` | Everything we found out about each place, and where we read it |
 | `scripts` | Turns the research into the app's places |
+| `book` | The guide book: its words, its pages and the page that downloads it |
 | `functions` | Runs on Cloudflare, not on the phone. It finds the picture a restaurant's own website offers |
 
 ## Common changes
@@ -58,6 +60,15 @@ Every other branch gets its own address, such as <https://preview.tanzania-trip.
 - **Directions** open Google Maps through a plain link (`src/lib/googleMaps.ts`). That's free and needs no key.
 - **Change who can see or edit what:** edit the rules in `supabase/schema.sql`, run `npm test`, then run the file in Supabase.
 
+## The guide book
+
+`/guide/` on the site makes a PDF of every researched place, to print or send to people. `npm run book` prints its pages, without the photos, to `public/guide`. The download page adds the photos in the reader's own browser and saves one file. That's because Wikimedia refuses to hand over this many photos to a build, but a browser can load them like any other page.
+
+- **Change its words:** each region has a file in `book/content`, and `card.ts` is the gluten card. Price, hours, score, website and photo come from the research, unless an entry gives its own. Then run `npm run book`, which needs Chrome on your computer, and commit `public/guide` as well.
+- **Add a place:** put it in its region's file. `npm run book` stops if the book and the research don't match, and says where. The app's tests don't check this, so the app can change without the book.
+- **Change how it looks:** `book/layout` draws the pages, and `book/lib/paginate.ts` decides what fits on each. To see them while you work, run `npm run dev` and open `/book/index.html`.
+- **Photos:** `book/download` loads them a few at a time and takes a break when Wikimedia asks for one. Where a photo can't be loaded, the page keeps a small sign.
+
 ## What's kept on the phone
 
 The first visit saves the app, photos, fonts, suggestions and a plain map of Tanzania with roads, towns and lakes. Streets are saved as people look at them, for six months. After that, the internet is only needed for new streets, for finding a new idea on the map, and for sharing with the family.
@@ -74,3 +85,4 @@ The first visit saves the app, photos, fonts, suggestions and a plain map of Tan
 
 - About two thirds of the places, mostly restaurants, only have a photo of something similar.
 - A background photo for Arusha.
+- Someone who speaks Swahili should check the gluten card in the guide book.

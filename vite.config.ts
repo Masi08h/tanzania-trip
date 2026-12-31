@@ -21,6 +21,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       workbox: {
         globPatterns: ['**/*.{html,js,css,webp,png,svg,woff2}'],
+        navigateFallbackDenylist: [/^\/guide(\/|$)/], // the guide book's own page, which needs internet anyway
         // Streets someone has looked at stay on the phone for six months, so home planning still helps on the trip.
         runtimeCaching: [
           {
