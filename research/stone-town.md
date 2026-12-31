@@ -300,7 +300,6 @@ Italian restaurant and pizzeria on Benjamin Mkapa Road.
 - **Gluten:** **Not safe**. A pizzeria. Wanderlog says it offers gluten-free options, but nothing shows how they are kept apart from wheat dough. Ask before ordering. [Source](https://wanderlog.com/list/geoCategory/34692/)
 - **Sure of:** Google 4.4 (972), Tripadvisor 4.5 (320); Not marked closed in a list updated June 2026
 - **Not sure of:** How gluten-free food is prepared; Map point is approximate and not from a source
-- **Website:** https://da-luigi-ristorante-pizzeria.mystrikingly.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores, address, gluten-free options, 2026-06)
 - **Checked:** 2026-12-31
 

@@ -2,6 +2,7 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Thu 31 Dec, 2:17 AM · **Coordinator** · Took out one website that doesn't open. A link in the guide should lead somewhere
 - Thu 31 Dec, 2:14 AM · **Coordinator** · Made the gluten ratings consistent everywhere. Any kitchen that makes its own pizza, pasta or bread now counts as a risk
 - Thu 31 Dec, 2:13 AM · **Moshi and Karatu restaurants** · Filled in the Karatu places. Cafe hours found; gluten evidence is still thin
 - Thu 31 Dec, 2:13 AM · **Moshi and Karatu restaurants** · Filled in five more Moshi places. Hours for each, and one own menu with a gluten-free option
