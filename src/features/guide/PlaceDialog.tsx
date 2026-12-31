@@ -1,8 +1,8 @@
-import { useState, type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { Dialog } from '../../components/Dialog';
 import type { Place } from '../../lib/guide';
-import { researchOn } from '../../lib/suggestions';
 import { PlacePicture } from './PlacePicture';
+import { usePicture } from './usePicture';
 
 interface PlaceDialogProps {
   place: Place;
@@ -11,14 +11,13 @@ interface PlaceDialogProps {
   children: ReactNode;
 }
 
-/** The card with everything about a place: its picture on top, and who took it at the end. */
+/** The card with everything about a place: its picture on top, and who it's from at the end. */
 export function PlaceDialog({ place, closeLabel, onClose, children }: PlaceDialogProps) {
-  const [isGone, setIsGone] = useState(false);
-  const photo = isGone ? undefined : researchOn(place)?.photo;
+  const picture = usePicture(place);
   return (
-    <Dialog title={place.name} picture={photo && <PlacePicture place={place} onGone={() => setIsGone(true)} />} onClose={onClose}>
+    <Dialog title={place.name} picture={picture && <PlacePicture picture={picture} />} onClose={onClose}>
       {children}
-      {photo && <p className="sub">Photo: {photo.shows}. <a href={photo.page} target="_blank" rel="noreferrer">{photo.credit}</a></p>}
+      {picture && <p className="sub">Photo: {picture.shows}. <a href={picture.page} target="_blank" rel="noreferrer">{picture.credit}</a></p>}
       <button className="btn quiet" onClick={onClose}>{closeLabel}</button>
     </Dialog>
   );

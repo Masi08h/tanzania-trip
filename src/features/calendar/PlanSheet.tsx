@@ -13,6 +13,7 @@ import { useToast } from '../../state/ToastContext';
 import { useTrip, useTripStore } from '../../state/TripContext';
 import { PlaceCaution } from '../guide/PlaceFacts';
 import { PlacePicture } from '../guide/PlacePicture';
+import { usePicture } from '../guide/usePicture';
 import { useMe } from '../people/MeProvider';
 import { AddToCalendar } from './AddToCalendar';
 import { FoodWarning } from './FoodWarning';
@@ -38,6 +39,7 @@ export function PlanSheet({ entry, onOpenEntry, onOpenIdea, onChange, onClose }:
   const { slot, idea, title, label, time } = entry;
   const stop = stopOn(trip, slot.date);
   const place = placeOf(entry, stop);
+  const picture = usePicture(idea ?? { name: title });
   const gluten = idea && checkOf(idea);
   const { coming, away } = whoComes(trip, slot.id);
   const isAway = away.some((person) => person.id === me?.id);
@@ -50,7 +52,7 @@ export function PlanSheet({ entry, onOpenEntry, onOpenIdea, onChange, onClose }:
   });
 
   return (
-    <Dialog title={title} className="plan-sheet" picture={<PlacePicture place={idea ?? { name: title }} area={pictureFor(stop?.name)} />} onClose={onClose}>
+    <Dialog title={title} className="plan-sheet" picture={<PlacePicture picture={picture} area={pictureFor(stop?.name)} />} onClose={onClose}>
       <p className="sub">{[[day, clock(time)].filter(Boolean).join(', '), label !== title && label].filter(Boolean).join(' · ')}</p>
       {trip.people.length > 0 && (
         <div className="going">
