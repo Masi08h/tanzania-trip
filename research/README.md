@@ -22,7 +22,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
     - **Moshi and Karatu restaurants** (working)
     - **Stone Town restaurants** (finished)
     - **North Zanzibar restaurants** (working)
-    - **South-east Zanzibar restaurants** (working)
+    - **South-east Zanzibar restaurants** (finished)
     - **Dar and coast restaurants** (finished)
     - **South and west** (finished)
     - **Northern things to do** (finished)
@@ -58,6 +58,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Thu 31 Dec, 2:12 AM · **South-east Zanzibar restaurants** · Added gluten, price and hours details. Readers need these at the top of each place
 - Thu 31 Dec, 2:12 AM · **South and west** · Added western park fees, websites and hours. From park tariffs and listings
 - Thu 31 Dec, 2:12 AM · **South and west** · Added Mafia park fee and website. From park tariffs and listings
 - Thu 31 Dec, 2:12 AM · **South and west** · Added southern gluten notes, park fees and websites. From park tariffs and listings
@@ -97,7 +98,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 11:55 PM · **Coordinator** · Looking at every photo in the app itself. So far only names and descriptions were read, and a wrong picture would mislead whoever votes
 - Wed 30 Dec, 11:49 PM · **Coordinator** · Chose the last photos. So every place has a picture, labelled when it shows somewhere else
 - Wed 30 Dec, 6:19 PM · **Photo finder** · Listing the south, west and food categories. 74 shortlists ready for the picker
-- Wed 30 Dec, 6:17 PM · **App** · Photos now load by link, with a smaller copy for lists. Next the app saves the ones for our stops, slowly, so they're there without internet
 
 Everything since the start is in the [full activity log](activity.md).
 

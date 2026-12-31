@@ -350,7 +350,7 @@
    "why": "Very highly rated by a lot of people, and a review mentions a Swahili night with live music on Thursdays.",
    "mayJune": "No May closure found, but not confirmed open through the rains.",
    "price": "Breakfast buffet about US$10",
-   "hours": "Breakfast buffet 8 to 11 am",
+   "hours": "Daily, 8 am to 10 pm; breakfast buffet 8 to 11 am",
    "at": [
     -6.2659,
     39.5364
@@ -367,13 +367,15 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A breakfast buffet brings a cross-contact risk. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
+    "degree": "tag",
+    "note": "Tripadvisor lists gluten-free options, and the text on its listing calls the smoothies and acai bowls gluten-free. Nothing on the menu pages checked, or on flour, fryers or cross-contact. A breakfast buffet brings a cross-contact risk. Ask before ordering.",
+    "source": "https://www.tripadvisor.com/Restaurant_Review-g616020-d24160198-Reviews-Hello_Capitano_Zanzibar-Paje_Zanzibar_Island_Zanzibar_Archipelago.html"
    },
    "website": "https://hellocapitanozanzibar.com",
    "sure": [
     "Tripadvisor 4.8 from 218 reviews",
-    "In a Paje guide updated February 2026"
+    "In a Paje guide updated February 2026",
+    "Own site and Tripadvisor give daily hours of 8 am to 10 pm"
    ],
    "unsure": [
     "The Thursday music night comes from a single review"
@@ -388,6 +390,16 @@
      "url": "https://worldoflina.com/?p=32006",
      "shows": "food and breakfast buffet",
      "date": "2026-02"
+    },
+    {
+     "url": "https://hellocapitanozanzibar.com/caffe-restaurant/",
+     "shows": "opening hours",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g616020-d24160198-Reviews-Hello_Capitano_Zanzibar-Paje_Zanzibar_Island_Zanzibar_Archipelago.html",
+     "shows": "hours and gluten-free mention",
+     "date": "2026"
     }
    ],
    "checked": "2026-12-31",
@@ -425,8 +437,9 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor lists it under gluten-free options. A March 2026 gluten-free guide says such items are marked, but to ask about cross-contamination. Not confirmed with the kitchen; nothing found on flour or fryers. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
+    "degree": "menu",
+    "note": "A March 2026 gluten-free guide says gluten-free items are clearly marked on the menu, and to ask about cross-contamination. The menu itself was not seen. Nothing found on flour or fryers. Ask before ordering.",
+    "source": "https://globallysauced.com/gluten-free-zanzibar/"
    },
    "website": "https://mrkahawa.com",
    "sure": [
@@ -487,6 +500,7 @@
    },
    "gluten": {
     "level": "none",
+    "degree": "nothing",
     "note": "Nothing found. Stalls sell pizza, crepes and pancakes, so ask about flour and shared equipment.",
     "source": "https://worldoflina.com/?p=32006"
    },
@@ -529,7 +543,7 @@
    "what": "Restaurant on a lone rock off Pingwe beach; you wade out at low tide or take a boat at high tide.",
    "why": "The setting is the reason to go, and thousands of Google reviewers rate it well.",
    "mayJune": "No May or June closure found. Book ahead, above all for sunset. Rain or rough water could spoil the crossing and view.",
-   "price": "About US$30 to 50 a person",
+   "price": "Mains about US$24 to 46, mixed seafood special US$87, tax included (own menu, 2026)",
    "hours": "Daily, noon to 8 pm (one listing says 8:30)",
    "at": [
     -6.1521,
@@ -545,19 +559,22 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found.",
-    "source": "https://joinpearl.co/restaurants/pingwe-michamvi/the-rock-restaurant-zanzibar"
+    "level": "unsafe",
+    "degree": "risk",
+    "note": "Its own menu has homemade pasta, so expect flour in the kitchen, and marks no dish gluten-free. One guide says the grilled seafood with rice and salad is largely free of gluten by nature. Nothing on fryers or cross-contact.",
+    "source": "https://www.therockrestaurantzanzibar.com/dining-cocktail-menu/"
    },
    "sure": [
     "Hours listed as of December 2026",
     "Access depends on the tide",
     "Tripadvisor 4.1 from about 5,580 reviews, seen on a page stored in October 2026",
-    "Takes bookings; reviewers advise booking ahead"
+    "Takes bookings; reviewers advise booking ahead",
+    "Own menu lists prices with 15% tax included"
    ],
    "unsure": [
     "Minimum spend",
-    "Exact closing time: listings differ"
+    "Exact closing time: listings differ",
+    "The menu shows a dollar sign without naming the currency"
    ],
    "sources": [
     {
@@ -574,6 +591,16 @@
      "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g482884-d16814845-Reviews-The_Rock-Zanzibar_Island_Zanzibar_Archipelago.html",
      "shows": "score, hours and booking",
      "date": "2026-10"
+    },
+    {
+     "url": "https://www.therockrestaurantzanzibar.com/dining-cocktail-menu/",
+     "shows": "prices and homemade pasta",
+     "date": "2026"
+    },
+    {
+     "url": "https://globallysauced.com/gluten-free-zanzibar/",
+     "shows": "seafood and gluten",
+     "date": "2026-03"
     }
    ],
    "checked": "2026-12-31",
@@ -1031,8 +1058,9 @@
    },
    "gluten": {
     "level": "none",
+    "degree": "nothing",
     "note": "Nothing found.",
-    "source": "https://wanderlog.com/list/geoCategory/205546/restaurants"
+    "source": "http://www.sharazadzanzibar.com/"
    },
    "sure": [
     "Google 4.5 from 220 ratings",
@@ -1273,8 +1301,9 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "note": "Nothing found. It serves chapati and mandazi, so wheat flour is in the kitchen.",
+    "level": "unsafe",
+    "degree": "risk",
+    "note": "It serves chapati and mandazi, so wheat flour is in the kitchen. Nothing shows gluten-free food or how it is kept apart, or anything on fryers.",
     "source": "https://wanderlog.com/explore/79503/jambiani"
    },
    "sure": [
@@ -1330,8 +1359,9 @@
    },
    "gluten": {
     "level": "none",
+    "degree": "nothing",
     "note": "Nothing found.",
-    "source": "https://wanderlog.com/explore/79503/jambiani"
+    "source": "http://www.lostsoleslodge.com/"
    },
    "sure": [
     "Google 4.7 from about 800 ratings"
@@ -1371,7 +1401,7 @@
    "what": "Swahili cooking near the beach at Kikadini, with a buffet option.",
    "why": "4.6 on Tripadvisor from 269 reviews for local food.",
    "mayJune": "No May closure found, but not confirmed open through the rains.",
-   "price": "Not found",
+   "price": "Budget (a local tour company's guide)",
    "at": [
     -6.331187,
     39.551688
@@ -1387,6 +1417,7 @@
    },
    "gluten": {
     "level": "none",
+    "degree": "nothing",
     "note": "Nothing found. A buffet brings a cross-contact risk.",
     "source": "https://wanderlog.com/explore/79503/jambiani"
    },
@@ -1405,6 +1436,11 @@
     {
      "url": "https://wanderlog.com/explore/79503/jambiani",
      "shows": "food",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.zanzibarsafaristours.com/blog/the-best-restaurants-in-jambiani-zanzibar/",
+     "shows": "price level",
      "date": "2026"
     }
    ],
@@ -1645,7 +1681,7 @@
    "what": "Paje restaurant with live music on some Fridays.",
    "why": "4.5 on Tripadvisor from 561 reviews, plus a chance of Friday music.",
    "mayJune": "No May closure found. Friday music in May and June not confirmed.",
-   "price": "Not found",
+   "price": "Mid-range (Tripadvisor)",
    "at": [
     -6.266563,
     39.536313
@@ -1661,6 +1697,7 @@
    },
    "gluten": {
     "level": "food",
+    "degree": "tag",
     "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
@@ -1680,6 +1717,11 @@
      "url": "https://wanderlog.com/list/geoCategory/208511/restaurants",
      "shows": "ratings, open status, music",
      "date": "2026-11"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "shows": "price signs and gluten-free list",
+     "date": "2026"
     }
    ],
    "checked": "2026-12-31",
@@ -2065,14 +2107,17 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none"
+    "level": "none",
+    "degree": "nothing",
+    "note": "Nothing found on its own restaurant page.",
+    "source": "https://www.hotelmatlai.com/bar-restaurant"
    },
    "sure": [
     "Tripadvisor 5.0 from 16 reviews",
-    "Offers vegan options"
+    "Offers vegan options",
+    "Its own page says non-guests are welcome"
    ],
    "unsure": [
-    "Prices and hours not found",
     "No review dates seen",
     "Whether the restaurant closes with the hotel"
    ],
@@ -2086,6 +2131,11 @@
      "url": "https://wildtosea.com/en/zanzibar/rainy-season/",
      "shows": "hotel closure for 2027",
      "date": "2026-10"
+    },
+    {
+     "url": "https://www.hotelmatlai.com/bar-restaurant",
+     "shows": "hours and outside guests",
+     "date": "2026"
     }
    ],
    "checked": "2026-12-31",
@@ -2097,7 +2147,8 @@
     "credit": "Marco Zanferrari, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": false
    },
-   "websitePicture": true
+   "websitePicture": true,
+   "hours": "Lunch and dinner from noon, last orders 9:30 pm; breakfast from 9 am for non-guests"
   },
   {
    "name": "Zanzibar Sunrise",
@@ -2174,7 +2225,10 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none"
+    "level": "none",
+    "degree": "nothing",
+    "note": "Nothing found.",
+    "source": "https://wanderlog.com/list/geoCategory/318234/best-spots-for-lunch-in-jambiani"
    },
    "sure": [
     "Listed as a live music venue",
@@ -2209,7 +2263,7 @@
    "what": "Restaurant at Dongwe, on the way up the Michamvi peninsula.",
    "why": "Scores 4.9 on Tripadvisor from over 400 reviews.",
    "mayJune": "No May closure found, but not confirmed open through the rains.",
-   "price": "Not found",
+   "price": "Mid-range (Tripadvisor)",
    "at": [
     -6.1521,
     39.5194
@@ -2225,6 +2279,7 @@
    },
    "gluten": {
     "level": "food",
+    "degree": "tag",
     "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
    },
@@ -2233,17 +2288,22 @@
    ],
    "unsure": [
     "No review dates seen",
-    "Prices and hours not found",
-    "Pin is only approximate, near Pingwe"
+    "Pin is only approximate, near Pingwe",
+    "Hours not found"
    ],
    "sources": [
     {
      "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
      "shows": "rating, gluten-free list",
      "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "shows": "price signs and gluten-free list",
+     "date": "2026"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Following_the_footsteps_%2843236732551%29.jpg/960px-Following_the_footsteps_%2843236732551%29.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Following_the_footsteps_(43236732551).jpg",
@@ -2260,7 +2320,7 @@
    "what": "Italian restaurant at a beach lodge in Jambiani.",
    "why": "Well scored from hundreds of reviews.",
    "mayJune": "No May closure found, but not confirmed open through the rains.",
-   "price": "Not found",
+   "price": "Mid-range (Tripadvisor)",
    "at": [
     -6.317563,
     39.546938
@@ -2275,9 +2335,10 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An Italian kitchen may handle flour. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
+    "level": "unsafe",
+    "degree": "risk",
+    "note": "Reviews from 2026 describe pizza from a wood oven, and pasta is served, so expect flour in the kitchen. Tripadvisor also tags gluten-free options, but no review mentions gluten. Nothing on how food is kept apart.",
+    "source": "https://www.tripadvisor.com/Restaurant_Review-g635745-d8396471-Reviews-Peter_Pan_Beach_Lodge_Italian_Restaurant-Jambiani_Zanzibar_Island_Zanzibar_Archip.html"
    },
    "sure": [
     "Tripadvisor 4.6 from 373 reviews"
@@ -2291,6 +2352,11 @@
      "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
      "shows": "rating, gluten-free list",
      "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g635745-d8396471-Reviews-Peter_Pan_Beach_Lodge_Italian_Restaurant-Jambiani_Zanzibar_Island_Zanzibar_Archip.html",
+     "shows": "hours, price sign, pizza and gluten-free tag",
+     "date": "2026-09"
     }
    ],
    "checked": "2026-12-31",
@@ -2300,7 +2366,8 @@
     "shows": "A plate of spaghetti",
     "credit": "ThereMazo, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 8 am to 10 pm"
   },
   {
    "name": "Bahari Pizza Restaurant",
@@ -2310,7 +2377,7 @@
    "what": "Pizza restaurant in Jambiani.",
    "why": "Well liked, with over 500 reviews.",
    "mayJune": "No May closure found, but not confirmed open through the rains.",
-   "price": "Not found",
+   "price": "Mid-range (Tripadvisor)",
    "at": [
     -6.317563,
     39.546938
@@ -2325,9 +2392,10 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. It is a pizza kitchen, so flour is likely about. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
+    "level": "unsafe",
+    "degree": "risk",
+    "note": "It is a pizza restaurant, so expect flour in the kitchen. Tripadvisor tags gluten-free options, and a July 2026 review praises help with allergies without naming gluten. Nothing shows how food is kept apart.",
+    "source": "https://wanderlog.com/place/details/1198913/bahari-pizza-restaurant-bungalows"
    },
    "caution": "Pizza kitchen: flour may be in the air and on surfaces.",
    "sure": [
@@ -2341,6 +2409,16 @@
     {
      "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
      "shows": "rating, gluten-free list",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/1198913/bahari-pizza-restaurant-bungalows",
+     "shows": "review on allergies",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "shows": "price signs and gluten-free list",
      "date": "2026"
     }
    ],
