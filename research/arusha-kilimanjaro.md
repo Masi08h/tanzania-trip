@@ -542,12 +542,14 @@ Cheap Indian restaurant on Mawenzi Road that also does pizza.
 
 - **Why it made the list:** Scores 4.7 from over 700 Tripadvisor reviews and 4.3 on Google, at low prices.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
-- **Price:** Not found
+- **Hours:** Daily, 9 am to 9:30 pm
+- **Price:** About TZS 7,000 (US$3) for a curry, We Are Tanzania guide, undated
 - **Reviews:** 4.7 from 765 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
-- **Sure of:** Cheap price band; Listed as open in December 2026
-- **Not sure of:** Hours; The pin marks only the town, not the spot
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (gluten-free options listing, 2026)
+- **Gluten evidence:** Only a mention
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor lists it under gluten-free options; that is only a label. It serves Indian and Chinese food and vegetarian pizza, so expect flour in the kitchen. Nothing on fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
+- **Sure of:** Cheap price band; Listed as open in December 2026; Wanderlog and HappyCow give the same hours
+- **Not sure of:** The pin marks only the town, not the spot; The price guide is undated
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (gluten-free options listing, 2026), [wanderlog.com](https://wanderlog.com/place/details/2800678/milans-restaurant-indian-vegetarian-cuisine) (hours, 2026-12), [happycow.net](https://www.happycow.net/africa/tanzania/moshi/print) (hours, food, cash only, 2026), [wearetanzania.nuxt.dev](https://wearetanzania.nuxt.dev/vegan-vegetarian-guide-moshi-tanzania) (curry price)
 - **Checked:** 2026-12-31
 
 #### Union Coffee
@@ -560,12 +562,15 @@ Coffee house linked to the local coffee growers' cooperative, on Arusha Road.
 
 - **Why it made the list:** Scores 4.2 from about 1,500 Google and 600 Tripadvisor reviews; an easy coffee stop with a local story.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
-- **Price:** Not found
+- **Hours:** Daily, 8 am to 10 pm for orders (cooperative's site)
+- **Price:** Budget, going by Wanderlog's label; no menu prices found
 - **Reviews:** 4.2 from 1485 on Google
-- **Gluten:** Nothing found
-- **Sure of:** Listed as open
-- **Not sure of:** Hours and prices; The cooperative link rests on its website address, kncutanzania.com
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (scores and address, 2026-12), [wanderlog.com](https://wanderlog.com/explore/79312/moshi) (address code and open status, 2026-10)
+- **Gluten evidence:** Nothing found
+- **Gluten:** Nothing found. Nothing found on gluten-free food. It serves made-to-order pizza, sandwiches, cakes and pastries, so expect flour in the kitchen. Ask before ordering. [Source](https://kncutanzania.com/)
+- **Sure of:** Listed as open; The cooperative's site describes the cafe and its food
+- **Not sure of:** Wanderlog shows closing at 9 pm; The cooperative site page is undated
+- **Website:** https://kncutanzania.com/
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (scores and address, 2026-12), [wanderlog.com](https://wanderlog.com/explore/79312/moshi) (address code and open status, 2026-10), [kncutanzania.com](https://kncutanzania.com/) (cafe food and order hours), [wanderlog.com](https://wanderlog.com/place/details/39232) (hours and price label, 2026-11)
 - **Checked:** 2026-12-31
 
 #### Jay's Kitchen
@@ -620,13 +625,15 @@ Restaurant and small hotel in Moshi.
 
 - **Why it made the list:** Scores 4.8 from 170 Tripadvisor reviews and 4.7 from 160 on Google.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
-- **Price:** Not found
+- **Hours:** Monday to Saturday 7 am to 10 pm, Sunday 8 am to 10 pm
+- **Price:** Mid-range, going by Tripadvisor's price sign; no menu prices found
 - **Reviews:** 4.8 from 170 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
-- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
-- **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
+- **Gluten evidence:** Only a mention
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor lists it under gluten-free options; that is only a label. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only); Hours as listed on HappyCow
+- **Not sure of:** No date seen for the latest review; The pin is approximate; Hours rest on one listing
 - **Website:** http://bnb.morethanadrop.org/
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (score and gluten-free options listing, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score, address, not marked closed, 2026-12)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (score and gluten-free options listing, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score, address, not marked closed, 2026-12), [happycow.net](https://www.happycow.net/reviews/more-than-a-drop-moshi-233139) (hours, 2026)
 - **Checked:** 2026-12-31
 
 #### Courage Cafe
@@ -639,12 +646,15 @@ Cafe on Lema Road in Moshi.
 
 - **Why it made the list:** Scores 4.6 from 322 Google reviews and 4.7 from 68 on Tripadvisor.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
-- **Price:** Not found
+- **Hours:** Monday to Saturday 8 am to 8 pm, closed Sunday (its own site)
+- **Price:** Lunch box TZS 15,000 (US$6), kids' pizza TZS 8,000 (US$3); own menu, undated
 - **Reviews:** 4.6 from 322 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
-- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
-- **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (score and gluten-free options listing, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score, address, not marked closed, 2026-12)
+- **Gluten evidence:** Gluten-free menu
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Its own undated menu offers lunch boxes in a gluten-free option, without saying what is in it. It also serves pizza and cakes, so expect flour in the kitchen. Nothing on fryers or cross-contact. Ask before ordering. [Source](https://www.courageworldwide.org/_files/ugd/309cc7_2516d32877c64d1eaa3f8983f2327e7a.pdf)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only); Its own menu lists a gluten-free lunch box option
+- **Not sure of:** The pin is approximate; The menu is undated; Wanderlog shows Sunday opening, 11 am to 6 pm
+- **Website:** https://courageworldwide.org/courage-house/locations/tanzania/cafe-event-center/
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (score and gluten-free options listing, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score, address, not marked closed, 2026-12), [courageworldwide.org](https://courageworldwide.org/courage-house/locations/tanzania/cafe-event-center/) (hours), [courageworldwide.org](https://www.courageworldwide.org/_files/ugd/309cc7_2516d32877c64d1eaa3f8983f2327e7a.pdf) (menu, prices, gluten-free lunch box), [happycow.net](https://www.happycow.net/reviews/courage-cafe-moshi-343886) (same hours, 2023-04)
 - **Checked:** 2026-12-31
 
 #### Indoitaliano
@@ -657,12 +667,14 @@ Indian and Italian restaurant on Lindi Street in Moshi.
 
 - **Why it made the list:** Scores 4.2 from 616 Tripadvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
-- **Price:** Not found
+- **Hours:** Daily, 7 am to 11 pm
+- **Price:** Mid-range, going by Tripadvisor's price sign; no menu prices found
 - **Reviews:** 4.2 from 616 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
-- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
-- **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (score and gluten-free options listing, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score, address, not marked closed, 2026-12)
+- **Gluten evidence:** Only a mention
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor lists it under gluten-free options; that is only a label. It serves pizza, pasta and naan, so expect flour in the kitchen. Nothing on fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only); Hours as listed on Wanderlog
+- **Not sure of:** No date seen for the latest review; The pin is approximate; Hours rest on one listing
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (score and gluten-free options listing, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score, address, not marked closed, 2026-12), [wanderlog.com](https://wanderlog.com/place/details/2800700/indoitaliano-restaurant-delivery-available) (hours and food, 2026-10)
 - **Checked:** 2026-12-31
 
 ### Things to do

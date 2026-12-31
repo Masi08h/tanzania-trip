@@ -322,7 +322,8 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen describes them. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "tag",
+    "note": "Tripadvisor lists gluten-free options; that is only a label, and nothing describes them. Reviews mention pizza, burgers and chapati, so expect flour in the kitchen. Nothing on fryers. Ask before ordering.",
     "source": "https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html"
    },
    "sure": [
@@ -332,7 +333,8 @@
    "unsure": [
     "How gluten-free food is prepared",
     "Map point is only the town",
-    "Only Tripadvisor was checked"
+    "Only Tripadvisor was checked",
+    "Its own website could not be opened to check it"
    ],
    "sources": [
     {
@@ -730,7 +732,7 @@
    "what": "Coffee stop on the main road in Mto wa Mbu, serving espresso drinks and iced coffee and selling beans.",
    "why": "Rated 4.9 from 91 Tripadvisor reviews and 4.5 from 162 on Google, a handy stop on the Manyara road.",
    "mayJune": "A village cafe on the main road. Nothing found about May or June closures.",
-   "price": "Not found",
+   "price": "Budget, going by Wanderlog's label; no menu prices found",
    "splurge": false,
    "at": [
     -3.37,
@@ -743,22 +745,32 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "none"
+    "level": "none",
+    "degree": "nothing",
+    "note": "Nothing found on gluten-free food. Listed as a coffee shop that also has pastries. Ask before ordering.",
+    "source": "https://wanderlog.com/place/details/3407916"
    },
    "website": "http://www.cafekabisa.com/",
    "sure": [
     "Listed and not marked closed on Wanderlog",
-    "On the south side of the B144 road in Mto wa Mbu"
+    "On the south side of the B144 road in Mto wa Mbu",
+    "Hours as listed on Wanderlog"
    ],
    "unsure": [
     "No review dates seen",
-    "Hours, prices and food menu",
-    "Map point is only the village and is not from a source"
+    "Map point is only the village and is not from a source",
+    "Its own website could not be opened to check it",
+    "Hours rest on one listing"
    ],
    "sources": [
     {
      "url": "https://wanderlog.com/list/geoCategory/293017/best-coffee-shops-and-best-cafes-in-arusha-region",
      "shows": "Google and Tripadvisor scores and address"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/3407916",
+     "shows": "hours, price label, drinks",
+     "date": "2026-10"
     }
    ],
    "checked": "2026-12-31",
@@ -768,7 +780,8 @@
     "shows": "A cappuccino",
     "credit": "Vee Satayamas, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 8 am to 5 pm"
   },
   {
    "name": "Gibbs Farm coffee tour and lunch",
@@ -795,7 +808,9 @@
    },
    "gluten": {
     "level": "none",
-    "note": "Nothing names gluten. One review says a restrictive diet was handled, which shows nothing about gluten. Ask ahead, especially for the buffet."
+    "degree": "nothing",
+    "note": "Nothing found that names gluten. One review says a restrictive diet was handled, which shows nothing about gluten. Ask ahead, especially for the buffet.",
+    "source": "https://www.gibbsfarm.com"
    },
    "caution": "Lunch is a buffet, so ask about shared serving spoons and flour before going.",
    "website": "https://www.gibbsfarm.com",
@@ -820,7 +835,7 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Coffee_Bean_Drying_Table_-_Tanzania.jpg/960px-Coffee_Bean_Drying_Table_-_Tanzania.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Coffee_Bean_Drying_Table_-_Tanzania.jpg",
