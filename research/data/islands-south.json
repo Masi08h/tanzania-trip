@@ -116,7 +116,7 @@
    "what": "Boat trips to reefs and sandbanks inside the protected marine park around Chole Bay.",
    "why": "The main reason to come to Mafia, with a fair overall rating, though recent reviews are mixed.",
    "mayJune": "Chole Bay is dived all year; outer sites are best October to March. Expect June to be better than May, when rain may cut visibility.",
-   "price": "Park fee about US$23 to 25 per person per day (2025 and 2026 reviews), plus the boat trip",
+   "price": "Park fee US$20 a day (2021 rules; reviewers paid US$23 to 25), plus the boat",
    "best": [
     "morning"
    ],
@@ -151,20 +151,26 @@
      "url": "https://www.tripadvisor.com.my/Restaurant_Review-g12858825-d23590982-Reviews-Swahili_Local_Restaurants-Utende_Mafia_Island_Pwani_Region.html",
      "shows": "Utende position",
      "date": "2026-08"
+    },
+    {
+     "url": "https://www.marineparks.go.tz/uploads/documents/sw-1684767301-GN%20-%20496B%20THE%20MARINE%20PARKS%20AND%20RESERVES%20(USER%20FEES)%20(AMENDEMENT)%202021.pdf",
+     "shows": "official marine park entry fee",
+     "date": "2021"
     }
    ],
    "at": [
     -7.969645,
     39.74207
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Mafia_Island%2C_Tanzania.jpg/960px-Mafia_Island%2C_Tanzania.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Mafia_Island,_Tanzania.jpg",
     "shows": "A beach on Mafia Island",
     "credit": "Gill Penney, CC BY 2.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.marineparks.go.tz/"
   },
   {
    "name": "Kilwa Kisiwani ruins",
@@ -256,7 +262,8 @@
    },
    "gluten": {
     "level": "none",
-    "note": ""
+    "degree": "nothing",
+    "note": "Nothing found either way."
    },
    "sure": [
     "Open: reviewed in August 2026",

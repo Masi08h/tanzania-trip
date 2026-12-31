@@ -27,6 +27,7 @@ Casual Italian and American food on Bantu Street in central Mwanza.
 - **May and June:** Nothing seen suggests a seasonal closure.
 - **Price:** Mid-range
 - **Reviews:** 4.8 from 67 on Tripadvisor
+- **Gluten evidence:** Nothing found
 - **Gluten:** Nothing found
 - **Sure of:** Listed on Tripadvisor's Mwanza restaurant page; Address on Bantu Street with a map code
 - **Not sure of:** No dated recent review was seen; Opening hours and prices
@@ -43,12 +44,14 @@ Lakeside restaurant by the yacht club with a long menu including Chinese, Indian
 
 - **Why it made the list:** Scores 4.9 from 54 Tripadvisor reviews, and travellers on iOverlander like the lake view and food, with mixed word on prawns.
 - **May and June:** Nothing seen suggests a seasonal closure.
-- **Price:** Mid-range
+- **Hours:** Sun to Wed 12:30 to 10:30 pm; Thu from noon; Fri and Sat 12:30 to 11 pm
+- **Price:** Mid-range to higher priced (Tripadvisor)
 - **Reviews:** 4.9 from 54 on Tripadvisor
-- **Gluten:** Nothing found
+- **Gluten evidence:** Flour risk
+- **Gluten:** Nothing found. A 2021 review mentions butter naan, so expect wheat flour in the kitchen. No gluten-free dishes found. [Source](https://www.tripadvisor.com/Restaurant_Review-g678707-d19975609-Reviews-Mo_Pragz_Kitchen-Mwanza_Mwanza_Region.html)
 - **Sure of:** Listed on Tripadvisor's Mwanza restaurant page; Traveller comments place it on the lake next to a yacht club
-- **Not sure of:** The map pin marks Mwanza only, not the restaurant; No dated recent review was seen; Opening hours and prices
-- **Sources:** [tripadvisor.com.my](https://www.tripadvisor.com.my/Restaurants-g678707-Mwanza_Mwanza_Region.html) (score and cuisine, 2026), [app.ioverlander.com](https://app.ioverlander.com/places/158589-mo-pragz-kitchen) (traveller comments)
+- **Not sure of:** The map pin marks Mwanza only, not the restaurant; Newest review seen was January 2024; Hours may be out of date; Dish prices
+- **Sources:** [tripadvisor.com.my](https://www.tripadvisor.com.my/Restaurants-g678707-Mwanza_Mwanza_Region.html) (score and cuisine, 2026), [app.ioverlander.com](https://app.ioverlander.com/places/158589-mo-pragz-kitchen) (traveller comments), [tripadvisor.com](https://www.tripadvisor.com/Restaurant_Review-g678707-d19975609-Reviews-Mo_Pragz_Kitchen-Mwanza_Mwanza_Region.html) (hours, price sign, dishes, 2024-01)
 - **Checked:** 2026-12-31
 
 ## Rubondo Island
@@ -78,8 +81,9 @@ Guided chimpanzee tracking and forest walks on a forested island in Lake Victori
 - **Price:** Camp about US$690 to 940 a person a night; permit, park fees, flights extra
 - **Sure of:** Camp open June to March; Chimp trekking is for ages 12 and up, with at least two nights at the camp; Visitor review from April 2025
 - **Not sure of:** Whether you will get a clear view of chimps; Chimp permit price
-- **Sources:** [safaribookings.com](https://www.safaribookings.com/rubondo-island/user-reviews) (recent visitor praise, 2025-04), [safaribookings.com](https://www.safaribookings.com/rubondo-island/expert-reviews) (guidebook writers' ratings and chimp viewing), [asiliaafrica.com](https://asiliaafrica.com/camps-lodges/rubondo-island-camp/) (season, age limit, rates, 2026), [en.wikipedia.org](https://en.wikipedia.org/wiki/Rubondo_Island_National_Park) (position)
-- **Checked:** 2026-12-30
+- **Website:** https://www.tanzaniaparks.go.tz/
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/rubondo-island/user-reviews) (recent visitor praise, 2025-04), [safaribookings.com](https://www.safaribookings.com/rubondo-island/expert-reviews) (guidebook writers' ratings and chimp viewing), [asiliaafrica.com](https://asiliaafrica.com/camps-lodges/rubondo-island-camp/) (season, age limit, rates, 2026), [en.wikipedia.org](https://en.wikipedia.org/wiki/Rubondo_Island_National_Park) (position), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees, VAT extra, 2023-07)
+- **Checked:** 2026-12-31
 
 ## Gombe and Kigoma
 
@@ -116,12 +120,13 @@ Guided forest treks to see wild chimpanzees in a remote mountain park on Lake Ta
 - **Why it made the list:** Visitors in April, September and November 2025 rated it highly, with time near the chimpanzees the main draw.
 - **May and June:** Closed in May at the lodge checked: shut March to May, opens 1 June. Plan for June.
 - **Careful:** Canada advises caution around Lake Tanganyika near the Congo border because of a kidnapping risk. Treks can be long, hot and steep. The lake is fresh water, so swimming carries a schistosomiasis risk.
-- **Price:** Not found
+- **Price:** Park fee US$80 plus VAT per adult a day (2023/24); boat, stay and flights extra
 - **Reviews:** 4.3 from 13 on SafariBookings
 - **Sure of:** Recent visits: April 2025 reviews on SafariBookings and September and November 2025 reviews on Expert Africa; One lodge is open 1 June to 28 February, with flights Mondays and Thursdays and stays of 3, 4 or 7 nights; The lodge asks trekkers to be 12 or older
-- **Not sure of:** 2027 flight days, park and permit fees, and whether masks are required; The same source also says lodges reopen toward the end of May
-- **Sources:** [en.wikipedia.org](https://en.wikipedia.org/wiki/Mahale_Mountains_National_Park) (park position), [safaribookings.com](https://www.safaribookings.com/mahale/user-reviews) (4.3 from 13 reviews, visits in April 2025, 2025-04), [expertafrica.com](https://expertafrica.com/tanzania/mahale-mountains-national-park/reviews/1) (traveller reviews from 2025, 2025-11), [expertafrica.com](https://expertafrica.com/tanzania/mahale-mountains-national-park/mbali-mbali-mahale) (season, flights, age limit, trek demands), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (safety advice, 2026-10)
-- **Checked:** 2026-12-30
+- **Not sure of:** The same source also says lodges reopen toward the end of May; 2027 flight days and fees, and whether masks are required
+- **Website:** https://www.tanzaniaparks.go.tz/
+- **Sources:** [en.wikipedia.org](https://en.wikipedia.org/wiki/Mahale_Mountains_National_Park) (park position), [safaribookings.com](https://www.safaribookings.com/mahale/user-reviews) (4.3 from 13 reviews, visits in April 2025, 2025-04), [expertafrica.com](https://expertafrica.com/tanzania/mahale-mountains-national-park/reviews/1) (traveller reviews from 2025, 2025-11), [expertafrica.com](https://expertafrica.com/tanzania/mahale-mountains-national-park/mbali-mbali-mahale) (season, flights, age limit, trek demands), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (safety advice, 2026-10), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees, VAT extra, 2023-07)
+- **Checked:** 2026-12-31
 
 ## Katavi and Kipili
 
@@ -146,11 +151,12 @@ Game viewing in a large, remote and little visited national park.
 - **Why it made the list:** Recent visitors praised the wild, uncrowded feel, in reviews from 2025 and September 2026.
 - **May and June:** Aim for June. No recent June visit was found; older visitor reviews include June trips. May is unconfirmed.
 - **Careful:** One September 2026 visitor reports fewer lion sightings, which they put down to illegal fishing pushing lions into remote areas.
-- **Price:** Not found; a recent visitor calls it expensive
+- **Price:** Park fee US$30 plus VAT per adult a day (2023/24); camp and flights extra
 - **Reviews:** 4.6 from 27 on SafariBookings
 - **Sure of:** Visited in September 2026 and April 2025 (SafariBookings) and September to October 2025 (Expert Africa); A recent visitor reports flights twice a week and three camps
-- **Not sure of:** Which camps are open in May and June 2027; Park fees and flight costs
-- **Sources:** [safaribookings.com](https://www.safaribookings.com/katavi/user-reviews) (rating, recent and June visits, 2026-09), [expertafrica.com](https://expertafrica.com/tanzania/katavi-national-park/reviews/1) (traveller reviews, 2025-10), [en.wikipedia.org](https://en.wikipedia.org/wiki/Katavi_National_Park) (park position)
+- **Not sure of:** Which camps are open in May and June 2027; Flight costs
+- **Website:** https://www.tanzaniaparks.go.tz/
+- **Sources:** [safaribookings.com](https://www.safaribookings.com/katavi/user-reviews) (rating, recent and June visits, 2026-09), [expertafrica.com](https://expertafrica.com/tanzania/katavi-national-park/reviews/1) (traveller reviews, 2025-10), [en.wikipedia.org](https://en.wikipedia.org/wiki/Katavi_National_Park) (park position), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees, VAT extra, 2023-07)
 - **Checked:** 2026-12-31
 
 ## Bukoba

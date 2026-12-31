@@ -184,7 +184,8 @@
    "unsure": [
     "Exact launch site, which varies with the season; the map point is approximate and not taken from a source",
     "Visitor praise was checked on Tripadvisor only; the second source is a safari company's price guide",
-    "Which launch site flies in May 2027"
+    "Which launch site flies in May 2027",
+    "The website is one balloon operator's, not every company's"
    ],
    "sources": [
     {
@@ -201,7 +202,7 @@
      "shows": "operator: seasons, price, age, cancellation"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "start": "05:00",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Balloon_Safari_2012_06_01_3085_%287522686414%29.jpg/960px-Balloon_Safari_2012_06_01_3085_%287522686414%29.jpg",
@@ -209,7 +210,8 @@
     "shows": "A balloon about to lift off in the Serengeti in June",
     "credit": "Harvey Barrison, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.balloonsafaris.com/"
   },
   {
    "name": "Ngorongoro Crater floor game drive",
@@ -276,6 +278,11 @@
      "url": "https://www.dumaexplorer.com/blog/ngorongoro-crater-safari-planning-guide",
      "shows": "descent gate hours and 6-hour limit",
      "date": "2026"
+    },
+    {
+     "url": "https://www.ncaa.go.tz/tariffs/",
+     "shows": "authority's site; new site with fees and gates due January 2027",
+     "date": "2026"
     }
    ],
    "checked": "2026-12-31",
@@ -286,7 +293,8 @@
     "shows": "Looking across the Ngorongoro Crater",
     "credit": "William Warby, CC BY 2.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.ncaa.go.tz/"
   },
   {
    "name": "Lilac Cafe",
@@ -355,7 +363,7 @@
    "what": "A museum on the rim of the gorge with fossils and exhibits on early human finds.",
    "why": "One of the key sites for human origins; two guides describe the museum as modern and very good.",
    "mayJune": "We found no May or June closure. The museum is a short stop on the way between the crater and the Serengeti side.",
-   "price": "Not found",
+   "price": "Ngorongoro entry US$70.80 an adult per 24h (2026); museum fee not found",
    "splurge": false,
    "at": [
     -2.9936,
@@ -385,16 +393,27 @@
     {
      "url": "https://en.wikipedia.org/wiki/Olduvai_Gorge",
      "shows": "position and museum site"
+    },
+    {
+     "url": "https://www.ncaa.go.tz/olduvai-gorge-museum/",
+     "shows": "authority's museum page; no fee or hours",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
+     "shows": "2026 park fees with VAT",
+     "date": "2026"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Olduvai_gorge_museum.jpg/960px-Olduvai_gorge_museum.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Olduvai_gorge_museum.jpg",
     "shows": "The front of the Olduvai Gorge Museum",
     "credit": "Kufundisha, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.ncaa.go.tz/olduvai-gorge-museum/"
   },
   {
    "name": "Empakaai crater hike",
@@ -404,7 +423,7 @@
    "what": "A full day outing to walk down into a smaller crater with a lake, with an armed ranger and a Maasai guide.",
    "why": "A real hike in the highlands that few day visitors make; guides call it scenic and good for walking.",
    "mayJune": "No month-specific report found. The road in can take hours and May may still be wet, so bring boots and a rain jacket.",
-   "price": "Not found",
+   "price": "Ngorongoro entry US$70.80 an adult per 24h (2026); hike or ranger fee not found",
    "splurge": false,
    "best": [
     "morning"
@@ -433,6 +452,11 @@
     {
      "url": "https://en.wikipedia.org/wiki/Empakaai_Crater",
      "shows": "position"
+    },
+    {
+     "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
+     "shows": "2026 park fees with VAT",
+     "date": "2026"
     }
    ],
    "at": [
@@ -440,14 +464,15 @@
     35.7871
    ],
    "rough": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Empakaai_view_point%2C_Ngorongoro_District.jpg/960px-Empakaai_view_point%2C_Ngorongoro_District.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Empakaai_view_point%2C_Ngorongoro_District.jpg",
     "shows": "The view into Empakaai crater",
     "credit": "Halidtz, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.ncaa.go.tz/"
   },
   {
    "name": "Olmoti crater walk",
@@ -457,7 +482,7 @@
    "what": "A one to two hour walk with a Maasai guide and armed ranger, less than 20 km from the main crater.",
    "why": "An easier highland walk than Empakaai that fits around a crater visit.",
    "mayJune": "No month-specific report found. Expect mud if the rains run late.",
-   "price": "Not found",
+   "price": "Ngorongoro entry US$70.80 an adult per 24h (2026); walk or ranger fee not found",
    "splurge": false,
    "sure": [
     "One to two hours, easier than Empakaai",
@@ -478,6 +503,11 @@
      "url": "https://safaribookings.com/ngorongoro",
      "shows": "praise for Olduvai, Empakaai and Olmoti",
      "date": "2026-12"
+    },
+    {
+     "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
+     "shows": "2026 park fees with VAT",
+     "date": "2026"
     }
    ],
    "at": [
@@ -485,14 +515,15 @@
     35.65
    ],
    "rough": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/2024-06-08_Ngorongoro_trees_1000354.jpg/960px-2024-06-08_Ngorongoro_trees_1000354.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:2024-06-08_Ngorongoro_trees_1000354.jpg",
     "shows": "Misty highland forest at Ngorongoro",
     "credit": "Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.ncaa.go.tz/"
   },
   {
    "name": "Ngare Sero waterfall walk",
@@ -600,6 +631,11 @@
      "url": "https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania",
      "shows": "same fees with 18% VAT; Ngorongoro entry and crater fee",
      "date": "2026-03"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/en/serengeti",
+     "shows": "park authority's Serengeti page",
+     "date": "2026"
     }
    ],
    "at": [
@@ -607,7 +643,7 @@
     34.2
    ],
    "rough": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "start": "06:30",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg/960px-Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg",
@@ -615,7 +651,8 @@
     "shows": "The Grumeti River in the western Serengeti",
     "credit": "Harvey Barrison from Massapequa, NY, USA, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/en/serengeti"
   },
   {
    "name": "Tarangire game drive",
@@ -668,16 +705,22 @@
      "url": "https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania",
      "shows": "same fees with 18% VAT; Ngorongoro entry and crater fee",
      "date": "2026-03"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/en/tarangire",
+     "shows": "park authority's Tarangire page",
+     "date": "2026"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/2024-06-06_Tarangire_landscape_0095.jpg/960px-2024-06-06_Tarangire_landscape_0095.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:2024-06-06_Tarangire_landscape_0095.jpg",
     "shows": "The Tarangire River in June",
     "credit": "Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/en/tarangire"
   },
   {
    "name": "Cafe Kabisa",
@@ -795,7 +838,7 @@
    "what": "A pool in the Serengeti where crowds of hippos can be watched from the bank on a game drive.",
    "why": "Tripadvisor's Serengeti hippo pool listing scores 4.6 from 1,299 reviews, and a 2026-updated guide praises Retina pool.",
    "mayJune": "A stop on a game drive. Nothing found about May or June access; black soil tracks can be muddy in early May.",
-   "price": "Not found",
+   "price": "Serengeti adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h",
    "splurge": false,
    "at": [
     -2.43,
@@ -814,22 +857,34 @@
    "unsure": [
     "That the Tripadvisor listing is the same pool as Retina",
     "Map point is approximate and not from a source",
-    "Fees beyond park entry"
+    "Fees beyond park entry",
+    "No 2027 park fee list seen"
    ],
    "sources": [
     {
      "url": "https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html",
      "shows": "hippo pool score"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania",
+     "shows": "park fees with VAT",
+     "date": "2026-03"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official 2023/24 fees and season dates",
+     "date": "2023-07"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Western_Serengeti_2012_06_03_3771_%287557809160%29.jpg/960px-Western_Serengeti_2012_06_03_3771_%287557809160%29.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Western_Serengeti_2012_06_03_3771_(7557809160).jpg",
     "shows": "Hippos in the Grumeti River, further west in the Serengeti",
     "credit": "Harvey Barrison, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/en/serengeti"
   },
   {
    "name": "Engare Sero footprints",
@@ -968,25 +1023,37 @@
    "unsure": [
     "No review dates seen",
     "Waiting time at the gate",
-    "Map point is approximate and not from a source"
+    "Map point is approximate and not from a source",
+    "No 2027 park fee list seen"
    ],
    "sources": [
     {
      "url": "https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html",
      "shows": "score and visitor descriptions"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania",
+     "shows": "park fees with VAT",
+     "date": "2026-03"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official 2023/24 fees and season dates",
+     "date": "2023-07"
     }
    ],
    "kind": "todo",
    "rough": true,
-   "price": "Not found",
-   "checked": "2026-12-30",
+   "price": "Serengeti adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Naabi_Hill_-_panoramio.jpg/960px-Naabi_Hill_-_panoramio.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Naabi_Hill_-_panoramio.jpg",
     "shows": "Naabi Hill in the Serengeti",
     "credit": "Banja-Frans Mulder, CC BY 3.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/en/serengeti"
   },
   {
    "name": "Lake Manyara game drive",
@@ -1026,19 +1093,30 @@
      "url": "https://missknikki.blogspot.com/2025/12/tanzania-part-four-lake-manyara-arusha.html",
      "shows": "independent visitor account of a game drive",
      "date": "2025-12"
+    },
+    {
+     "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
+     "shows": "2026 park fees with VAT",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official 2023/24 fees and season dates",
+     "date": "2023-07"
     }
    ],
    "kind": "todo",
    "rough": true,
-   "price": "Not found",
-   "checked": "2026-12-30",
+   "price": "Adult park fee US$53.10 to 15 May, US$59 from 16 May, per 24h; tour extra",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_%281%29_%2828581222315%29.jpg/960px-Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_%281%29_%2828581222315%29.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_(1)_(28581222315).jpg",
     "shows": "Lake Manyara National Park from the escarpment",
     "credit": "Richard Mortel, CC BY 2.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/lake-manyara"
   }
  ],
  "leftOut": [

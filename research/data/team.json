@@ -114,7 +114,7 @@
  "details-stone-town": {
   "title": "Stone Town restaurants",
   "boss": "places-manager",
-  "state": "working"
+  "state": "finished"
  },
  "details-north-zanzibar": {
   "title": "North Zanzibar restaurants",
@@ -129,26 +129,26 @@
  "details-dar": {
   "title": "Dar and coast restaurants",
   "boss": "places-manager",
-  "state": "working"
+  "state": "finished"
  },
  "details-south-west": {
   "title": "South and west",
   "boss": "places-manager",
-  "state": "working"
+  "state": "finished"
  },
  "sites-north": {
   "title": "Northern things to do",
   "boss": "places-manager",
-  "state": "working"
+  "state": "finished"
  },
  "sites-zanzibar": {
   "title": "Zanzibar things to do",
   "boss": "places-manager",
-  "state": "working"
+  "state": "finished"
  },
  "sites-dar": {
   "title": "Dar and coast things to do",
   "boss": "places-manager",
-  "state": "working"
+  "state": "finished"
  }
 }

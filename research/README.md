@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Thu 31 Dec, 2:11 AM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Thu 31 Dec, 2:12 AM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -20,14 +20,14 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
     - **Area introductions** (finished)
     - **Arusha restaurants** (working)
     - **Moshi and Karatu restaurants** (working)
-    - **Stone Town restaurants** (working)
+    - **Stone Town restaurants** (finished)
     - **North Zanzibar restaurants** (working)
     - **South-east Zanzibar restaurants** (working)
-    - **Dar and coast restaurants** (working)
-    - **South and west** (working)
-    - **Northern things to do** (working)
-    - **Zanzibar things to do** (working)
-    - **Dar and coast things to do** (working)
+    - **Dar and coast restaurants** (finished)
+    - **South and west** (finished)
+    - **Northern things to do** (finished)
+    - **Zanzibar things to do** (finished)
+    - **Dar and coast things to do** (finished)
   - **Checks** (finished)
     - **Gluten sources** (finished)
     - **Map positions** (finished)
@@ -58,6 +58,25 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Thu 31 Dec, 2:12 AM · **South and west** · Added western park fees, websites and hours. From park tariffs and listings
+- Thu 31 Dec, 2:12 AM · **South and west** · Added Mafia park fee and website. From park tariffs and listings
+- Thu 31 Dec, 2:12 AM · **South and west** · Added southern gluten notes, park fees and websites. From park tariffs and listings
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 4. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 3. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 2. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 1. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Dar and coast restaurants** · Added Addis in Dar's menu prices and hours. Its own site gives both
+- Thu 31 Dec, 2:12 AM · **Dar and coast restaurants** · Added gluten, price, hours and websites for Dar and coast eateries. Readers need these before choosing where to eat
+- Thu 31 Dec, 2:12 AM · **Northern things to do** · Finished: web calls used up. Small sights had no official page or price that was found
+- Thu 31 Dec, 2:12 AM · **Northern things to do** · Added official sites and fees for ten park visits. Park authority pages and 2026 fee lists
+- Thu 31 Dec, 2:12 AM · **Northern things to do** · Added park sites for two mountain and park walks. Park authority pages and fee list
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added the last prices for coast sights. Shortened so they fit at the top of each entry
+- Thu 31 Dec, 2:12 AM · **Moshi and Karatu restaurants** · Filled in four Moshi places. Menus and listings gave hours and some prices
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added the forest reserve fee for three forests. A general schedule, not confirmed for each one
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added prices for Mbudya, Amboni, Kaole and Bagamoyo. From visitors and guides, marked where unofficial
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added sites and hours for five Dar es Salaam places. Taken from their own pages where possible
+- Thu 31 Dec, 2:12 AM · **Zanzibar things to do** · Added Safari Blue's own website and prices. Its site gives adult and child rates
+- Thu 31 Dec, 2:12 AM · **Zanzibar things to do** · Added websites, prices and hours in and around Stone Town. Taken from each place's own site where one was found
 - Thu 31 Dec, 2:11 AM · **Northern things to do** · Added sites and prices for four Arusha places. Official pages and a listing gave them
 - Thu 31 Dec, 2:09 AM · **Moshi and Karatu restaurants** · Looking for menus and gluten news in Moshi and Karatu. Prices, hours and websites are mostly missing
 - Thu 31 Dec, 2:09 AM · **Zanzibar things to do** · Looking for official websites in Zanzibar. Prices and hours should come from whoever runs each place
@@ -79,25 +98,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 11:49 PM · **Coordinator** · Chose the last photos. So every place has a picture, labelled when it shows somewhere else
 - Wed 30 Dec, 6:19 PM · **Photo finder** · Listing the south, west and food categories. 74 shortlists ready for the picker
 - Wed 30 Dec, 6:17 PM · **App** · Photos now load by link, with a smaller copy for lists. Next the app saves the ones for our stops, slowly, so they're there without internet
-- Wed 30 Dec, 6:13 PM · **App** · Map done: places that share a spot open as a list. It stays as quick as before with 172 places, even on a processor slowed down six times
-- Wed 30 Dec, 6:10 PM · **Photo picker** · Added photos. So each place has a preview
-- Wed 30 Dec, 6:05 PM · **Coordinator** · Photos will load straight from the free library, by link. It refuses most downloads from here, and by link the app stays small and phones still keep them for offline
-- Wed 30 Dec, 6:02 PM · **Photo finder** · Listed Arusha, the north and Stone Town. Beaches next; 49 shortlists ready
-- Wed 30 Dec, 5:59 PM · **App** · Cards show a picture and the short facts, and details have the rest. Lists of up to 44 places stay quick to read: the best eight first, then the rest on request
-- Wed 30 Dec, 5:54 PM · **App** · The app now runs on all 172 places, and every test passes. Next come the cards, the details and the map, which were built for 27 places
-- Wed 30 Dec, 5:52 PM · **Photo finder** · Writing photo shortlists for the picker. A second worker now downloads and crops
-- Wed 30 Dec, 5:50 PM · **Coordinator** · Put version 1.8.0 of the app live. It was tested and waiting. The new places follow once the App team finishes
-- Wed 30 Dec, 5:50 PM · **Stone Town** · Moved the dhow cruise's start time here from the app. These were typed in the app itself, and now the research is the only place facts are kept
-- Wed 30 Dec, 5:50 PM · **Northern parks** · Moved two start times here from the app. These were typed in the app itself, and now the research is the only place facts are kept
-- Wed 30 Dec, 5:50 PM · **Arusha and Kilimanjaro** · Noted the park walk's earlier name in the app. Plans saved under the old name keep their details
-- Wed 30 Dec, 5:48 PM · **Photo picker** · Reading candidate photos. To pick a preview for each place
-- Wed 30 Dec, 5:47 PM · **Coordinator** · Split the photo job between two people. The library limits how fast anyone can ask, but choosing and cropping can happen at the same time
-- Wed 30 Dec, 5:47 PM · **App** · Starting again on the script that turns the research into app places. A restart lost the first try, so each step that works now gets saved straight away
-- Wed 30 Dec, 5:47 PM · **Photos** · Split the photo work between a finder and a picker. Listing and downloading have separate limits, so both can run at once
-- Wed 30 Dec, 5:46 PM · **Coordinator** · Restarted the App and Photos people after an interruption. The session stopped for a moment. Everything was saved, so they carry on where they were
-- Wed 30 Dec, 5:44 PM · **App** · Writing the script that turns the research into the app's places. Then the research is the only place anyone types this, and the app can't drift from it
-- Wed 30 Dec, 5:43 PM · **Photo finder** · Listing free photo categories on Wikimedia Commons. Parks, Stone Town and beaches first
-- Wed 30 Dec, 5:41 PM · **Area introductions** · Finished nine area introductions. Each tip has a source behind it
 
 Everything since the start is in the [full activity log](activity.md).
 

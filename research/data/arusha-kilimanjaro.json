@@ -499,14 +499,17 @@
    },
    "gluten": {
     "level": "none",
+    "degree": "nothing",
     "note": "Nothing found. Ask before ordering."
    },
    "sure": [
-    "Listed as open in December 2026"
+    "Listed as open in December 2026",
+    "Hours as listed on Wanderlog"
    ],
    "unsure": [
-    "Hours and prices",
-    "The pin marks only the town, not the spot"
+    "The pin marks only the town, not the spot",
+    "Hours rest on one listing",
+    "No prices found"
    ],
    "sources": [
     {
@@ -518,6 +521,11 @@
      "url": "https://wanderlog.com/list/geoCategory/205426",
      "shows": "Google score and address",
      "date": "2026-12"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/2800651/kuonana-africa-restaurant",
+     "shows": "hours",
+     "date": "2026-10"
     }
    ],
    "best": [
@@ -530,7 +538,8 @@
     "shows": "Steak and mashed potatoes in Zanzibar",
     "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 11:30 am to 10 pm (Tuesday to 10:30 pm)"
   },
   {
    "name": "Jackfruit Cafe",
@@ -539,7 +548,7 @@
    "icon": "coffee",
    "what": "Cafe on Peter's Road known for Italian food and pizza.",
    "why": "Scores 4.9 on Tripadvisor and 4.7 from 459 on Google, one of the best liked in Moshi.",
-   "price": "Not found",
+   "price": "Mains about TZS 15,000 to 25,000 (US$6 to 10), We Are Tanzania guide, undated",
    "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
    "at": [
     -3.336813,
@@ -553,14 +562,18 @@
    },
    "gluten": {
     "level": "none",
-    "note": "Nothing found. Ask before ordering."
+    "degree": "nothing",
+    "note": "Nothing found on gluten-free food. It makes stone-baked pizza, burgers and pasta, so expect flour in the kitchen. Ask before ordering.",
+    "source": "https://wearetanzania.nuxt.dev/jackfruit-cafe-moshi"
    },
    "sure": [
-    "Listed as open in December 2026"
+    "Listed as open in December 2026",
+    "Kitchen hours agree between HappyCow and a local guide"
    ],
    "unsure": [
-    "Hours and prices",
-    "Whether pizza flour is shared with other dishes"
+    "Whether pizza flour is shared with other dishes",
+    "The Instagram name comes from a guide and was not opened",
+    "The price guide is undated"
    ],
    "sources": [
     {
@@ -577,6 +590,15 @@
      "url": "https://www.happycow.net/africa/tanzania/moshi/print",
      "shows": "map code",
      "date": "2026-10"
+    },
+    {
+     "url": "https://wearetanzania.nuxt.dev/jackfruit-cafe-moshi",
+     "shows": "menu, price range, hours, Instagram name"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/moshi/print",
+     "shows": "hours",
+     "date": "2026"
     }
    ],
    "best": [
@@ -589,7 +611,9 @@
     "shows": "A Neapolitan pizza",
     "credit": "Missvain, CC0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily; kitchen 11 am to 8 pm",
+   "website": "https://www.instagram.com/jackfruitcafetz/"
   },
   {
    "name": "Milan's",
@@ -773,7 +797,7 @@
    "what": "Korean and Asian food with a coffee shop, on Boma Road.",
    "why": "Scores 4.7 from about 160 Tripadvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.",
    "mayJune": "No May or June closure found.",
-   "price": "Not found",
+   "price": "Mains about TZS 15,000 to 30,000 (US$6 to 12), own online menu seen 2026",
    "at": [
     -3.35,
     37.34
@@ -794,14 +818,20 @@
      "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
      "shows": "gluten-free options listing",
      "date": "2026"
+    },
+    {
+     "url": "https://www.jaystz.com/online-ordering",
+     "shows": "menu, prices and hours",
+     "date": "2026"
     }
    ],
    "sure": [
-    "Listed as open in December 2026"
+    "Listed as open in December 2026",
+    "Prices and hours from its own ordering page"
    ],
    "unsure": [
-    "Hours and prices",
-    "The pin is approximate"
+    "The pin is approximate",
+    "Wanderlog shows longer hours, from 6:30 am to 10 or 11 pm"
    ],
    "rating": {
     "score": 4.7,
@@ -810,7 +840,8 @@
    },
    "gluten": {
     "level": "food",
-    "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "degree": "tag",
+    "note": "Tripadvisor lists it under gluten-free options; that is only a label. Its online menu marks nothing gluten-free and has fried chicken, noodles and dumpling-style Korean dishes; a listing also mentions cheesecake. Nothing on fryers or flour. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "checked": "2026-12-31",
@@ -821,7 +852,8 @@
     "shows": "Bibimbap, a Korean rice dish",
     "credit": "andrewarchy, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 11 am to 9 pm (its online ordering page)"
   },
   {
    "name": "Moshi Delight",
@@ -831,7 +863,7 @@
    "what": "Italian and Indian restaurant on Boma Road.",
    "why": "Scores 4.9 on Tripadvisor and 4.6 from 268 on Google.",
    "mayJune": "No May or June closure found.",
-   "price": "Not found",
+   "price": "About US$5 to 15, the range its own site gives for gluten-free food (2026)",
    "at": [
     -3.35,
     37.34
@@ -852,14 +884,25 @@
      "url": "https://www.happycow.net/africa/tanzania/moshi/print",
      "shows": "gluten-free tag",
      "date": "2026"
+    },
+    {
+     "url": "https://moshidelightrestaurant.com/",
+     "shows": "hours",
+     "date": "2026"
+    },
+    {
+     "url": "https://moshidelightrestaurant.com/gluten-food-in-moshi/",
+     "shows": "gluten-free claim and price range",
+     "date": "2026"
     }
    ],
    "sure": [
-    "Listed as open in December 2026"
+    "Listed as open in December 2026",
+    "Hours from its own site"
    ],
    "unsure": [
-    "Hours and prices",
-    "The pin is approximate"
+    "The pin is approximate",
+    "The gluten-free menu claim is general text with no dishes named"
    ],
    "rating": {
     "score": 4.6,
@@ -869,8 +912,9 @@
    "website": "https://moshidelightrestaurant.com",
    "gluten": {
     "level": "food",
-    "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.happycow.net/africa/tanzania/moshi/print"
+    "degree": "tag",
+    "note": "Its own site says it has a gluten-free menu but names no dishes and says nothing on preparation, and another line there praises bread and pasta. HappyCow also tags it gluten-free and lists a bakery. Ask before ordering.",
+    "source": "https://moshidelightrestaurant.com/gluten-food-in-moshi/"
    },
    "checked": "2026-12-31",
    "photo": {
@@ -879,7 +923,8 @@
     "shows": "A margherita pizza",
     "credit": "Mario56, CC BY-SA 3.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "Daily, 6 am to 10:30 pm"
   },
   {
    "name": "Cultural Heritage Centre",
@@ -1183,6 +1228,11 @@
      "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
      "shows": "official park fees 2023/24, before VAT; low season 15 Mar to 15 May",
      "date": "2023-07"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1730810409-QUICKREFERENCEGUIDEFINAL.pdf",
+     "shows": "official canoe fee US$20 per 2 hours and short walk fee US$20, 2023/24",
+     "date": "2024-10"
     }
    ],
    "sure": [
@@ -1195,7 +1245,8 @@
     "Whether canoeing runs in May",
     "The pin is approximate",
     "The park fee list found is for July 2023 to June 2024; no 2027 list seen",
-    "Whether tour prices include the park fees"
+    "Whether tour prices include the park fees",
+    "The park authority's 2023/24 list gives US$20 for 2 hours of canoeing and US$20 for a short walk; check whether VAT and tour prices include them"
    ],
    "rating": {
     "score": 4.8,
@@ -1204,7 +1255,7 @@
    },
    "splurge": true,
    "caution": "Hippos live in the lakes: canoe only with a guide.",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "formerly": [
     "Arusha National Park"
    ],
@@ -1214,7 +1265,8 @@
     "shows": "Arusha National Park",
     "credit": "Roman Boed, CC BY 2.0, Wikimedia Commons",
     "isPlace": true
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/"
   },
   {
    "name": "Lake Duluti canoeing",
@@ -1456,6 +1508,11 @@
      "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
      "shows": "official park fees 2023/24, before VAT; low season 15 Mar to 15 May",
      "date": "2023-07"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/en/kilimanjaro",
+     "shows": "park authority's Kilimanjaro page",
+     "date": "2026"
     }
    ],
    "sure": [
@@ -1474,14 +1531,15 @@
     "where": "Tripadvisor"
    },
    "caution": "Tell the guide at once if you feel unwell at height.",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg/960px-Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg",
     "shows": "Kilimanjaro seen from the Marangu route",
     "credit": "Christoph Strässler from Oberdorf BL, Schweiz, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.tanzaniaparks.go.tz/en/kilimanjaro"
   },
   {
    "name": "Themi Living Garden",

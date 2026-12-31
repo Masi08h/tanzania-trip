@@ -27,6 +27,7 @@ Cheap local restaurant in Utende serving fresh seafood, grilled fish and vegetar
 - **May and June:** No May or June closure found. A review is dated May 2025. Check locally that it is serving.
 - **Price:** Cheap by reviewers' accounts; no dish prices found
 - **Reviews:** 4.9 from 58 on Tripadvisor
+- **Gluten evidence:** Nothing found
 - **Gluten:** Nothing found
 - **Sure of:** Open: reviewed in August 2026; Serves seafood including lobster, octopus and fish
 - **Not sure of:** Opening hours: the listing's all-day hours look unreliable; Only Tripadvisor was read
@@ -46,12 +47,13 @@ Boat trips to reefs and sandbanks inside the protected marine park around Chole 
 - **Why it made the list:** The main reason to come to Mafia, with a fair overall rating, though recent reviews are mixed.
 - **May and June:** Chole Bay is dived all year; outer sites are best October to March. Expect June to be better than May, when rain may cut visibility.
 - **Careful:** Recent reviews report litter and boats anchoring on coral. Pick an operator that uses moorings or keeps its anchor off the reef, and check for life jackets.
-- **Price:** Park fee about US$23 to 25 per person per day (2025 and 2026 reviews), plus the boat trip
+- **Price:** Park fee US$20 a day (2021 rules; reviewers paid US$23 to 25), plus the boat
 - **Reviews:** 4.3 from 278 on Tripadvisor
 - **Sure of:** Open: reviewed in December 2026; A daily park fee applies
 - **Not sure of:** How good the snorkelling is: 2025 and 2026 reviews disagree; Which operators run in May; Map point marks Utende village on the Chole Bay shore, not a reef or departure point
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g317083-d609920-Reviews-Mafia_Marine_National_Park-Mafia_Island_Pwani_Region.html) (rating, fees, recent reviews, 2026-12), [responsibletravel.com](https://www.responsibletravel.com/holidays/safari-and-beach/travel-guide/mafia-island) (Chole Bay season, undated), [tripadvisor.com.my](https://www.tripadvisor.com.my/Restaurant_Review-g12858825-d23590982-Reviews-Swahili_Local_Restaurants-Utende_Mafia_Island_Pwani_Region.html) (Utende position, 2026-08)
-- **Checked:** 2026-12-30
+- **Website:** https://www.marineparks.go.tz/
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g317083-d609920-Reviews-Mafia_Marine_National_Park-Mafia_Island_Pwani_Region.html) (rating, fees, recent reviews, 2026-12), [responsibletravel.com](https://www.responsibletravel.com/holidays/safari-and-beach/travel-guide/mafia-island) (Chole Bay season, undated), [tripadvisor.com.my](https://www.tripadvisor.com.my/Restaurant_Review-g12858825-d23590982-Reviews-Swahili_Local_Restaurants-Utende_Mafia_Island_Pwani_Region.html) (Utende position, 2026-08), [marineparks.go.tz](https://www.marineparks.go.tz/uploads/documents/sw-1684767301-GN%20-%20496B%20THE%20MARINE%20PARKS%20AND%20RESERVES%20(USER%20FEES)%20(AMENDEMENT)%202021.pdf) (official marine park entry fee, 2021)
+- **Checked:** 2026-12-31
 
 ## Pemba
 

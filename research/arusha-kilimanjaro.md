@@ -452,9 +452,10 @@ Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or 
 - **Price:** Tours US$215 to 340; park fee US$53.10 to 15 May, US$59 from 16 May
 - **Reviews:** 4.8 from 19 on Tripadvisor
 - **Sure of:** Walks are led by a ranger; Giraffe, zebra and buffalo can be seen; Official adult park fee with 18% VAT added: US$53.10 to 15 May, US$59 from 16 May; With VAT, a 1 to 4 hour walk is US$23.60 and 2 hours of canoeing US$23.60 an adult
-- **Not sure of:** Whether canoeing runs in May; The pin is approximate; The park fee list found is for July 2023 to June 2024; no 2027 list seen; Whether tour prices include the park fees
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html) (Momella Lakes score, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (walking with a ranger and wildlife, 2025-06), [kilimania.co.tz](https://kilimania.co.tz/arusha-national-park-day-trip-guide/) (canoeing, armed ranger and tour price, 2026), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07)
-- **Checked:** 2026-12-30
+- **Not sure of:** Whether canoeing runs in May; The pin is approximate; The park fee list found is for July 2023 to June 2024; no 2027 list seen; Whether tour prices include the park fees; The park authority's 2023/24 list gives US$20 for 2 hours of canoeing and US$20 for a short walk; check whether VAT and tour prices include them
+- **Website:** https://www.tanzaniaparks.go.tz/
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html) (Momella Lakes score, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (walking with a ranger and wildlife, 2025-06), [kilimania.co.tz](https://kilimania.co.tz/arusha-national-park-day-trip-guide/) (canoeing, armed ranger and tour price, 2026), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1730810409-QUICKREFERENCEGUIDEFINAL.pdf) (official canoe fee US$20 per 2 hours and short walk fee US$20, 2023/24, 2024-10)
+- **Checked:** 2026-12-31
 
 ## Moshi
 
@@ -479,12 +480,14 @@ African and European restaurant on Kibongoto Road.
 
 - **Why it made the list:** Scores 4.8 from about 350 Tripadvisor reviews and 4.4 from 422 on Google.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
+- **Hours:** Daily, 11:30 am to 10 pm (Tuesday to 10:30 pm)
 - **Price:** Not found
 - **Reviews:** 4.8 from 353 on Tripadvisor
+- **Gluten evidence:** Nothing found
 - **Gluten:** Nothing found
-- **Sure of:** Listed as open in December 2026
-- **Not sure of:** Hours and prices; The pin marks only the town, not the spot
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12)
+- **Sure of:** Listed as open in December 2026; Hours as listed on Wanderlog
+- **Not sure of:** The pin marks only the town, not the spot; Hours rest on one listing; No prices found
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [wanderlog.com](https://wanderlog.com/place/details/2800651/kuonana-africa-restaurant) (hours, 2026-10)
 - **Checked:** 2026-12-31
 
 #### Jackfruit Cafe
@@ -497,12 +500,15 @@ Cafe on Peter's Road known for Italian food and pizza.
 
 - **Why it made the list:** Scores 4.9 on Tripadvisor and 4.7 from 459 on Google, one of the best liked in Moshi.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
-- **Price:** Not found
+- **Hours:** Daily; kitchen 11 am to 8 pm
+- **Price:** Mains about TZS 15,000 to 25,000 (US$6 to 10), We Are Tanzania guide, undated
 - **Reviews:** 4.9 from 113 on Tripadvisor
-- **Gluten:** Nothing found
-- **Sure of:** Listed as open in December 2026
-- **Not sure of:** Hours and prices; Whether pizza flour is shared with other dishes
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [happycow.net](https://www.happycow.net/africa/tanzania/moshi/print) (map code, 2026-10)
+- **Gluten evidence:** Nothing found
+- **Gluten:** Nothing found. Nothing found on gluten-free food. It makes stone-baked pizza, burgers and pasta, so expect flour in the kitchen. Ask before ordering. [Source](https://wearetanzania.nuxt.dev/jackfruit-cafe-moshi)
+- **Sure of:** Listed as open in December 2026; Kitchen hours agree between HappyCow and a local guide
+- **Not sure of:** Whether pizza flour is shared with other dishes; The Instagram name comes from a guide and was not opened; The price guide is undated
+- **Website:** https://www.instagram.com/jackfruitcafetz/
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [happycow.net](https://www.happycow.net/africa/tanzania/moshi/print) (map code, 2026-10), [wearetanzania.nuxt.dev](https://wearetanzania.nuxt.dev/jackfruit-cafe-moshi) (menu, price range, hours, Instagram name), [happycow.net](https://www.happycow.net/africa/tanzania/moshi/print) (hours, 2026)
 - **Checked:** 2026-12-31
 
 #### Milan's
@@ -551,13 +557,15 @@ Korean and Asian food with a coffee shop, on Boma Road.
 
 - **Why it made the list:** Scores 4.7 from about 160 Tripadvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.
 - **May and June:** No May or June closure found.
-- **Price:** Not found
+- **Hours:** Daily, 11 am to 9 pm (its online ordering page)
+- **Price:** Mains about TZS 15,000 to 30,000 (US$6 to 12), own online menu seen 2026
 - **Reviews:** 4.7 from 161 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
-- **Sure of:** Listed as open in December 2026
-- **Not sure of:** Hours and prices; The pin is approximate
+- **Gluten evidence:** Only a mention
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor lists it under gluten-free options; that is only a label. Its online menu marks nothing gluten-free and has fried chicken, noodles and dumpling-style Korean dishes; a listing also mentions cheesecake. Nothing on fryers or flour. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
+- **Sure of:** Listed as open in December 2026; Prices and hours from its own ordering page
+- **Not sure of:** The pin is approximate; Wanderlog shows longer hours, from 6:30 am to 10 or 11 pm
 - **Website:** https://www.jaystz.com/
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (gluten-free options listing, 2026)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (gluten-free options listing, 2026), [jaystz.com](https://www.jaystz.com/online-ordering) (menu, prices and hours, 2026)
 - **Checked:** 2026-12-31
 
 #### Moshi Delight
@@ -570,13 +578,15 @@ Italian and Indian restaurant on Boma Road.
 
 - **Why it made the list:** Scores 4.9 on Tripadvisor and 4.6 from 268 on Google.
 - **May and June:** No May or June closure found.
-- **Price:** Not found
+- **Hours:** Daily, 6 am to 10:30 pm
+- **Price:** About US$5 to 15, the range its own site gives for gluten-free food (2026)
 - **Reviews:** 4.6 from 268 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.happycow.net/africa/tanzania/moshi/print)
-- **Sure of:** Listed as open in December 2026
-- **Not sure of:** Hours and prices; The pin is approximate
+- **Gluten evidence:** Only a mention
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Its own site says it has a gluten-free menu but names no dishes and says nothing on preparation, and another line there praises bread and pasta. HappyCow also tags it gluten-free and lists a bakery. Ask before ordering. [Source](https://moshidelightrestaurant.com/gluten-food-in-moshi/)
+- **Sure of:** Listed as open in December 2026; Hours from its own site
+- **Not sure of:** The pin is approximate; The gluten-free menu claim is general text with no dishes named
 - **Website:** https://moshidelightrestaurant.com
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [happycow.net](https://www.happycow.net/africa/tanzania/moshi/print) (gluten-free tag, 2026)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [happycow.net](https://www.happycow.net/africa/tanzania/moshi/print) (gluten-free tag, 2026), [moshidelightrestaurant.com](https://moshidelightrestaurant.com/) (hours, 2026), [moshidelightrestaurant.com](https://moshidelightrestaurant.com/gluten-food-in-moshi/) (gluten-free claim and price range, 2026)
 - **Checked:** 2026-12-31
 
 #### More Than A Drop
@@ -718,8 +728,9 @@ Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi C
 - **Reviews:** 5.0 from 90 on Tripadvisor
 - **Sure of:** About 8 km each way, 5 to 7 hours; Official Kilimanjaro fee is US$70 an adult plus 18% VAT (US$82.60); US$23.60 age 5 to 15
 - **Not sure of:** The score is for one company's tour; The pin is approximate; The park fee list found is for July 2023 to June 2024; no 2027 list seen; Whether a US$20 plus VAT rescue fee also applies to a day walk
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/AttractionProductReview-g317084-d26723541-6_Hours_Kilimanjaro_Day_Hike_to_Mandara_Hut_and_Maundi_Crater-Moshi_Kilimanjaro_Re.html) (tour scores and prices, 2026), [kilimania.co.tz](https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/) (distance and time, 2026-10), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07)
-- **Checked:** 2026-12-30
+- **Website:** https://www.tanzaniaparks.go.tz/en/kilimanjaro
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/AttractionProductReview-g317084-d26723541-6_Hours_Kilimanjaro_Day_Hike_to_Mandara_Hut_and_Maundi_Crater-Moshi_Kilimanjaro_Re.html) (tour scores and prices, 2026), [kilimania.co.tz](https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/) (distance and time, 2026-10), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/en/kilimanjaro) (park authority's Kilimanjaro page, 2026)
+- **Checked:** 2026-12-31
 
 #### Ndoro waterfall
 

@@ -838,11 +838,12 @@ Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunc
 - **May and June:** A seller runs it in April and May unless weather cancels; a guide advises against those months for rough, murky seas. June is dry but breezier. Choose June if you can.
 - **Careful:** Sandbanks can have 25 or more boats on busy days, and there are copycat operators. Ask how the trip behaves around dolphins.
 - **Hours:** About 9 am to 4:30 pm
-- **Price:** About US$70 to 100 a person; one seller asks US$85 with hotel transfers
+- **Price:** US$85 an adult, US$45 a child 6 to 14 (its own site)
 - **Reviews:** 4.4 from 1170 on Google
-- **Sure of:** Departs from Fumba; Not marked closed; One seller lists April and May trips, moved to another day if weather cancels them
-- **Not sure of:** Pin is approximate for Fumba; Lunch may include shared grills; gluten not checked; Whether every operator runs in May
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1491671/) (rating and departure point, 2026), [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (price, times, crowding, season, 2026-05), [jaynevytours.com](https://www.jaynevytours.com/safari-blue-tour-zanzibar.html) (a seller: price, rainy season cancellations)
+- **Sure of:** Departs from Fumba; Not marked closed; One seller lists April and May trips, moved to another day if weather cancels them; Its own site says equipment, food and drinks are included
+- **Not sure of:** Pin is approximate for Fumba; Lunch may include shared grills; gluten not checked; Whether every operator runs in May; Departure time and whether May trips run are not on its site
+- **Website:** https://www.safariblue.net/
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1491671/) (rating and departure point, 2026), [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (price, times, crowding, season, 2026-05), [jaynevytours.com](https://www.jaynevytours.com/safari-blue-tour-zanzibar.html) (a seller: price, rainy season cancellations), [safariblue.net](https://www.safariblue.net/) (prices and what is included)
 - **Checked:** 2026-12-31
 
 ## Left out

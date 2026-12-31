@@ -2,6 +2,25 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Thu 31 Dec, 2:12 AM · **South and west** · Added western park fees, websites and hours. From park tariffs and listings
+- Thu 31 Dec, 2:12 AM · **South and west** · Added Mafia park fee and website. From park tariffs and listings
+- Thu 31 Dec, 2:12 AM · **South and west** · Added southern gluten notes, park fees and websites. From park tariffs and listings
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 4. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 3. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 2. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Stone Town restaurants** · Filled in Stone Town eating places, part 1. Adding gluten evidence, prices, hours and websites
+- Thu 31 Dec, 2:12 AM · **Dar and coast restaurants** · Added Addis in Dar's menu prices and hours. Its own site gives both
+- Thu 31 Dec, 2:12 AM · **Dar and coast restaurants** · Added gluten, price, hours and websites for Dar and coast eateries. Readers need these before choosing where to eat
+- Thu 31 Dec, 2:12 AM · **Northern things to do** · Finished: web calls used up. Small sights had no official page or price that was found
+- Thu 31 Dec, 2:12 AM · **Northern things to do** · Added official sites and fees for ten park visits. Park authority pages and 2026 fee lists
+- Thu 31 Dec, 2:12 AM · **Northern things to do** · Added park sites for two mountain and park walks. Park authority pages and fee list
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added the last prices for coast sights. Shortened so they fit at the top of each entry
+- Thu 31 Dec, 2:12 AM · **Moshi and Karatu restaurants** · Filled in four Moshi places. Menus and listings gave hours and some prices
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added the forest reserve fee for three forests. A general schedule, not confirmed for each one
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added prices for Mbudya, Amboni, Kaole and Bagamoyo. From visitors and guides, marked where unofficial
+- Thu 31 Dec, 2:12 AM · **Dar and coast things to do** · Added sites and hours for five Dar es Salaam places. Taken from their own pages where possible
+- Thu 31 Dec, 2:12 AM · **Zanzibar things to do** · Added Safari Blue's own website and prices. Its site gives adult and child rates
+- Thu 31 Dec, 2:12 AM · **Zanzibar things to do** · Added websites, prices and hours in and around Stone Town. Taken from each place's own site where one was found
 - Thu 31 Dec, 2:11 AM · **Northern things to do** · Added sites and prices for four Arusha places. Official pages and a listing gave them
 - Thu 31 Dec, 2:09 AM · **Moshi and Karatu restaurants** · Looking for menus and gluten news in Moshi and Karatu. Prices, hours and websites are mostly missing
 - Thu 31 Dec, 2:09 AM · **Zanzibar things to do** · Looking for official websites in Zanzibar. Prices and hours should come from whoever runs each place

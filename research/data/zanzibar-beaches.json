@@ -1135,7 +1135,7 @@
    "what": "Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunch.",
    "why": "The classic sandbank and dhow day, rated 4.4 from about 1,200 Google ratings.",
    "mayJune": "A seller runs it in April and May unless weather cancels; a guide advises against those months for rough, murky seas. June is dry but breezier. Choose June if you can.",
-   "price": "About US$70 to 100 a person; one seller asks US$85 with hotel transfers",
+   "price": "US$85 an adult, US$45 a child 6 to 14 (its own site)",
    "hours": "About 9 am to 4:30 pm",
    "at": [
     -6.32,
@@ -1154,12 +1154,14 @@
    "sure": [
     "Departs from Fumba",
     "Not marked closed",
-    "One seller lists April and May trips, moved to another day if weather cancels them"
+    "One seller lists April and May trips, moved to another day if weather cancels them",
+    "Its own site says equipment, food and drinks are included"
    ],
    "unsure": [
     "Pin is approximate for Fumba",
     "Lunch may include shared grills; gluten not checked",
-    "Whether every operator runs in May"
+    "Whether every operator runs in May",
+    "Departure time and whether May trips run are not on its site"
    ],
    "sources": [
     {
@@ -1175,6 +1177,10 @@
     {
      "url": "https://www.jaynevytours.com/safari-blue-tour-zanzibar.html",
      "shows": "a seller: price, rainy season cancellations"
+    },
+    {
+     "url": "https://www.safariblue.net/",
+     "shows": "prices and what is included"
     }
    ],
    "checked": "2026-12-31",
@@ -1184,7 +1190,8 @@
     "shows": "On board a dhow off Zanzibar",
     "credit": "Fanny Schertzer, CC BY 2.5, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.safariblue.net/"
   },
   {
    "name": "Mnemba atoll snorkelling",
