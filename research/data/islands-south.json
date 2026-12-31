@@ -1,0 +1,345 @@
+{
+ "id": "islands-south",
+ "title": "Mafia, Pemba and Kilwa",
+ "covers": "The quieter islands and the south coast",
+ "state": "finished",
+ "now": "Finished here",
+ "areas": [
+  {
+   "name": "Mafia",
+   "words": [
+    "mafia",
+    "chole",
+    "utende",
+    "kilindoni"
+   ],
+   "state": "done",
+   "about": "A quiet island south of Dar es Salaam, visited for its marine park, Chole island and turtles.",
+   "tips": [
+    "Whale sharks are generally a November to March sight, so do not plan a May or June trip around them. Turtle hatchings on Juani usually start in June, with better odds from mid-June.",
+    "Fly from Dar es Salaam (about 30 to 45 minutes). Canada warns that boat routes other than the main Dar to Zanzibar ferries are less reliable and often overloaded."
+   ],
+   "sources": [
+    {
+     "url": "https://www.responsibletravel.com/holidays/safari-and-beach/travel-guide/mafia-island",
+     "shows": "seasons, flights, Chole Bay diving",
+     "date": "undated"
+    },
+    {
+     "url": "https://tanzania-specialist.com/activity/turtle-hatching-mafia-island",
+     "shows": "hatching months",
+     "date": "undated"
+    },
+    {
+     "url": "https://www.easytravel.co.tz/blog/mafia-island-travel-guide/",
+     "shows": "flights",
+     "date": "undated"
+    }
+   ],
+   "note": "Further finds are unlikely to be worth a detour."
+  },
+  {
+   "name": "Pemba",
+   "words": [
+    "pemba",
+    "chake chake",
+    "kigomasha"
+   ],
+   "state": "done",
+   "about": "A green, little-visited island north of Zanzibar with coral reefs, Ngezi forest and Misali island.",
+   "tips": [
+    "Some lodges close in April and May; Manta Resort does, and Fundu Lagoon stays shut until mid-June.",
+    "May often brings heavy rain and storms. June is drier but the windiest month. Fly in rather than take a small boat."
+   ],
+   "sources": [
+    {
+     "url": "https://www.expertafrica.com/tanzania/pemba-island/fundu-lagoon/in-detail",
+     "shows": "May and June weather, lodge closure",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.expertafrica.com/tanzania/pemba-island/manta-resort",
+     "shows": "closed April and May",
+     "date": "2026"
+    }
+   ],
+   "note": "Nothing passed. No place to eat with a visitor score was found, so ask your lodge."
+  },
+  {
+   "name": "Kilwa",
+   "words": [
+    "kilwa",
+    "songo mnara"
+   ],
+   "state": "done",
+   "about": "The south coast base for the ruined Swahili trading city on Kilwa Kisiwani and nearby Songo Mnara.",
+   "tips": [
+    "The short boat crossing and walks on the island can depend on the tide, so ask the guide about timing."
+   ],
+   "sources": [
+    {
+     "url": "https://kilwa.co.tz/kilwa-ruins-tour/",
+     "shows": "crossing and tide",
+     "date": "2026"
+    }
+   ],
+   "note": "The ruins are the reason to come. No restaurant passed yet."
+  },
+  {
+   "name": "Lindi and Mikindani",
+   "words": [
+    "lindi",
+    "mikindani",
+    "mtwara"
+   ],
+   "state": "done",
+   "about": "Far south coast towns, with Mikindani known for its old Swahili port quarter.",
+   "tips": [
+    "Canada's advice (30 October 2026): high caution in Mtwara city, avoid non-essential travel between the A19 highway and the Mozambique border, and avoid all travel within 10 km of the border in Mtwara Region. Check where any outing goes."
+   ],
+   "sources": [
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "travel advice as given in the research instructions",
+     "date": "2026-10-30"
+    }
+   ],
+   "note": "Nothing passed, and the travel notice makes a detour hard to justify."
+  }
+ ],
+ "places": [
+  {
+   "name": "Snorkelling in Mafia Island Marine Park",
+   "area": "Mafia",
+   "kind": "todo",
+   "icon": "boat",
+   "what": "Boat trips to reefs and sandbanks inside the protected marine park around Chole Bay.",
+   "why": "The main reason to come to Mafia, with a fair overall rating, though recent reviews are mixed.",
+   "mayJune": "Chole Bay is dived all year; outer sites are best October to March. Expect June to be better than May, when rain may cut visibility.",
+   "price": "Park fee about US$23 to 25 per person per day (2025 and 2026 reviews), plus the boat trip",
+   "best": [
+    "morning"
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.3,
+    "count": 278,
+    "where": "Tripadvisor"
+   },
+   "caution": "Recent reviews report litter and boats anchoring on coral. Pick an operator that uses moorings or keeps its anchor off the reef, and check for life jackets.",
+   "sure": [
+    "Open: reviewed in December 2026",
+    "A daily park fee applies"
+   ],
+   "unsure": [
+    "How good the snorkelling is: 2025 and 2026 reviews disagree",
+    "Which operators run in May",
+    "Map point marks Utende village on the Chole Bay shore, not a reef or departure point"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317083-d609920-Reviews-Mafia_Marine_National_Park-Mafia_Island_Pwani_Region.html",
+     "shows": "rating, fees, recent reviews",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.responsibletravel.com/holidays/safari-and-beach/travel-guide/mafia-island",
+     "shows": "Chole Bay season",
+     "date": "undated"
+    },
+    {
+     "url": "https://www.tripadvisor.com.my/Restaurant_Review-g12858825-d23590982-Reviews-Swahili_Local_Restaurants-Utende_Mafia_Island_Pwani_Region.html",
+     "shows": "Utende position",
+     "date": "2026-08"
+    }
+   ],
+   "at": [
+    -7.969645,
+    39.74207
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Mafia_Island%2C_Tanzania.jpg/960px-Mafia_Island%2C_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mafia_Island,_Tanzania.jpg",
+    "shows": "A beach on Mafia Island",
+    "credit": "Gill Penney, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Kilwa Kisiwani ruins",
+   "area": "Kilwa",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Boat trip to a ruined medieval Swahili port with a mosque, palace and fort. Songo Mnara can be added: about US$148 for one or US$247 for two for both.",
+   "why": "A UNESCO site that visitors rate very highly for its ruins, local guides and lack of crowds.",
+   "mayJune": "Nothing found on May or June closures. The long rains may linger into May; it is hot, so carry water.",
+   "price": "From about US$40 per person with guide, boat and entry (year not given)",
+   "best": [
+    "morning"
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.8,
+    "count": 26,
+    "where": "Tripadvisor"
+   },
+   "caution": "Take a boat in good condition with life jackets, and do not cross in an overloaded one.",
+   "sure": [
+    "Open: a cruise group visited in January 2026",
+    "A guide is required and the island is reached by a short boat crossing from the mainland",
+    "Managed by the Tanzania Wildlife Management Authority"
+   ],
+   "unsure": [
+    "Current fees and permit steps",
+    "The newest Tripadvisor review seen was January 2025",
+    "Songo Mnara was not checked separately"
+   ],
+   "sources": [
+    {
+     "url": "https://allafrica.com/stories/202601160271.html",
+     "shows": "visitors in January 2026",
+     "date": "2026-01"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g14050045-d480393-Reviews-or10-Kilwa_Kisiwani_World_Heritage_Site-Kilwa_Kisiwani_Island_Lindi_Region.html",
+     "shows": "rating and reviews",
+     "date": "2025-01"
+    },
+    {
+     "url": "https://www.lonelyplanet.com/tanzania/kilwa-kisiwani/attractions/kilwa-kisiwani/a/poi-sig/1497248/1001334",
+     "shows": "fees and guide rule",
+     "date": "undated"
+    },
+    {
+     "url": "https://kilwa.co.tz/kilwa-ruins-tour/",
+     "shows": "crossing about 20 minutes, tides",
+     "date": "2026"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+     "shows": "position",
+     "date": "2026"
+    }
+   ],
+   "at": [
+    -8.96,
+    39.5128
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Great_Mosque_Kilwa_Kisiwani_Tanzania.jpg/960px-Great_Mosque_Kilwa_Kisiwani_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Mosque_Kilwa_Kisiwani_Tanzania.jpg",
+    "shows": "Inside the Great Mosque of Kilwa",
+    "credit": "Janetmpurdy, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Swahili Local Restaurants",
+   "area": "Mafia",
+   "kind": "food",
+   "icon": "food",
+   "what": "Cheap local restaurant in Utende serving fresh seafood, grilled fish and vegetarian and chicken dishes.",
+   "why": "Rated 4.9 from 58 Tripadvisor reviews, reviewed into August 2026, and close to the Chole Bay boats.",
+   "mayJune": "No May or June closure found. A review is dated May 2025. Check locally that it is serving.",
+   "price": "Cheap by reviewers' accounts; no dish prices found",
+   "at": [
+    -7.969645,
+    39.74207
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.9,
+    "count": 58,
+    "where": "Tripadvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Open: reviewed in August 2026",
+    "Serves seafood including lobster, octopus and fish"
+   ],
+   "unsure": [
+    "Opening hours: the listing's all-day hours look unreliable",
+    "Only Tripadvisor was read"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com.my/Restaurant_Review-g12858825-d23590982-Reviews-Swahili_Local_Restaurants-Utende_Mafia_Island_Pwani_Region.html",
+     "shows": "rating, reviews, dishes, position",
+     "date": "2026-08"
+    },
+    {
+     "url": "https://www.tripadvisor.com.ph/Restaurants-g317083-Mafia_Island_Pwani_Region.html",
+     "shows": "Mafia restaurant ranking",
+     "date": "2025"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Especialidad_del_Sur.JPG/960px-Especialidad_del_Sur.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Especialidad_del_Sur.JPG",
+    "shows": "Fish on the grill",
+    "credit": "Vania Reyes Castillo, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  }
+ ],
+ "leftOut": [
+  {
+   "name": "Whale shark trips",
+   "area": "Mafia",
+   "why": "Out of season: generally November to March"
+  },
+  {
+   "name": "Turtle hatching on Juani",
+   "area": "Mafia",
+   "why": "Not enough proof: no dated page or visitor report found. Season would fit from mid-June."
+  },
+  {
+   "name": "Misali Island",
+   "area": "Pemba",
+   "why": "Mixed: a January 2025 snorkel trip was disappointing, and the praise read is older."
+  },
+  {
+   "name": "Ngezi Forest Reserve",
+   "area": "Pemba",
+   "why": "Not enough proof: no visitor score or trip report read."
+  },
+  {
+   "name": "Songo Mnara",
+   "area": "Kilwa",
+   "why": "Not listed separately; it is covered as an add-on to Kilwa Kisiwani."
+  },
+  {
+   "name": "Mikindani old town",
+   "area": "Lindi and Mikindani",
+   "why": "No recent visitor account found, and it is in the high-caution south near Mtwara."
+  }
+ ],
+ "recheck": [],
+ "next": [
+  "If returning: confirm non-guests can eat at Kilwa Dreams; Pemba still has no place to eat",
+  "Find a recent account or score for the Chole ruins walk"
+ ],
+ "maybe": [
+  {
+   "name": "Kilwa Dreams Beach Resort restaurant",
+   "area": "Kilwa",
+   "why": "Resort scores 4.8 from 42 and food was praised in October 2026. Unknown whether non-guests can eat there. No gluten information found."
+  },
+  {
+   "name": "Beach Fire Kitchen - Chef Pamela",
+   "area": "Mafia",
+   "why": "Utende, 5.0 on Tripadvisor but from 29 reviews, one short of the bar. No gluten information found."
+  },
+  {
+   "name": "Chole island ruins and village walk",
+   "area": "Mafia",
+   "why": "2025 lodge reviews praise the village and mention the ruins, but none describes the walk and no score was found. Go with a guide"
+  }
+ ]
+}

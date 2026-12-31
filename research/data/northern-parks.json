@@ -1,0 +1,1096 @@
+{
+ "id": "northern-parks",
+ "title": "Northern parks",
+ "covers": "Serengeti, Ngorongoro, Tarangire, Lake Manyara, Lake Natron and Lake Eyasi",
+ "state": "finished",
+ "now": "Moved two start times here from the app",
+ "areas": [
+  {
+   "name": "Serengeti",
+   "words": [
+    "serengeti",
+    "seronera",
+    "grumeti",
+    "kogatende",
+    "ndutu"
+   ],
+   "state": "done",
+   "about": "Tanzania's best known park, reached mostly for game drives and the wildebeest migration.",
+   "tips": [
+    "In May the herds are usually in the centre and moving northwest; by June many are in the Western Corridor, with first Grumeti River crossings possible.",
+    "Early May can still be rainy, with muddy black soil tracks and some seasonal camps closed or moving, mainly in the south. Tsetse flies occur in wooded western areas; avoid dark blue and black clothes."
+   ],
+   "sources": [
+    {
+     "url": "https://footslopestours.com/when-to-go/serengeti-in-may",
+     "shows": "herds, rain, muddy tracks, camps and tsetse in May"
+    },
+    {
+     "url": "https://travel.africageographic.com/destinations/tanzania/northern-circuit/serengeti-national-park/serengeti-month-by-month-guide",
+     "shows": "herds and rain in May and June"
+    }
+   ],
+   "note": "Last round finished."
+  },
+  {
+   "name": "Ngorongoro",
+   "words": [
+    "ngorongoro",
+    "olduvai",
+    "empakaai"
+   ],
+   "state": "done",
+   "about": "A huge volcanic crater with dense wildlife, inside a conservation area that also holds Olduvai Gorge and smaller craters.",
+   "tips": [
+    "June falls in the dry season, when shorter grass makes smaller animals easier to see. May is counted in the wet season, so pack a rain jacket.",
+    "A parent reported in January 2024 that guide and lodges handled their celiac teenager's food well on a route including Tarangire, Ngorongoro and central Serengeti, arranged ahead with the operator. One account only."
+   ],
+   "sources": [
+    {
+     "url": "https://safaribookings.com/ngorongoro",
+     "shows": "ratings, seasons, Olduvai and Empakaai",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "shows": "crater floor, museum and crater hikes",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://celiac.com/forums/topic/159005-traveling-to-tanzania-on-safari",
+     "shows": "a parent's account of a safari with a celiac teenager",
+     "date": "2024-01"
+    }
+   ],
+   "note": "Last round finished."
+  },
+  {
+   "name": "Tarangire",
+   "words": [
+    "tarangire"
+   ],
+   "state": "done",
+   "about": "A park of baobabs and elephants along the Tarangire River.",
+   "tips": [
+    "The June to November dry season draws large herds to the river, so June should be better for animals than May."
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tarangire_National_Park",
+     "shows": "position and dry season wildlife"
+    },
+    {
+     "url": "https://www.safaribookings.com/tarangire/user-reviews",
+     "shows": "visitor rating and late 2026 reviews",
+     "date": "2026-11"
+    }
+   ],
+   "note": "Last round finished. Nothing new found for May."
+  },
+  {
+   "name": "Karatu and Lake Manyara",
+   "words": [
+    "karatu",
+    "manyara",
+    "mto wa mbu"
+   ],
+   "state": "done",
+   "about": "Highland town and lakeside village on the road to Ngorongoro, with cafes, farm visits and Lake Manyara park.",
+   "tips": [
+    "At Lake Manyara, May is still in the wet season and June starts the dry months that are better for spotting animals. High water has removed the lake shore game-drive track."
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/manyara",
+     "shows": "wet and dry seasons, shore track, visitor score"
+    }
+   ],
+   "note": "Last round finished. No TripAdvisor gluten-free list for Karatu turned up."
+  },
+  {
+   "name": "Lake Natron",
+   "words": [
+    "natron",
+    "lengai"
+   ],
+   "state": "done",
+   "about": "A remote, very hot soda lake below Ol Doinyo Lengai, known for flamingos, a gorge walk and ancient footprints.",
+   "tips": [
+    "May still has the long rains, with hard roads early in the month and few flamingos. June is drier, the roads firm up and flamingos start to build.",
+    "It is very hot: one guide gives low to mid 30s C in the dry season, another says midday can pass 40C. Go out early or near sunset. The drive from Arusha takes up to 5 hours."
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/blog/guide-to-visiting-lake-natron",
+     "shows": "waterfall walk, footprints, roads, heat",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://www.journeyera.com/ngare-sero-waterfall/",
+     "shows": "trip report on the walk",
+     "date": "2025-09"
+    },
+    {
+     "url": "https://footslopestours.com/lake-natron/best-time-to-visit",
+     "shows": "May and June rain, roads, heat and flamingos"
+    }
+   ],
+   "note": "Last round finished."
+  },
+  {
+   "name": "Lake Eyasi",
+   "words": [
+    "eyasi"
+   ],
+   "state": "done",
+   "note": "Skipped: visits there are built around hunting."
+  }
+ ],
+ "places": [
+  {
+   "name": "Hot air balloon safari",
+   "area": "Serengeti",
+   "kind": "todo",
+   "icon": "balloon",
+   "what": "A one hour sunrise balloon flight over the plains followed by a bush breakfast.",
+   "why": "Both main operators are rated 4.9 and 5.0 from thousands of Tripadvisor reviews, with reviews from late 2026. The obvious splurge of the park.",
+   "mayJune": "Central Serengeti flies all year; Ndutu does not fly April or May. Western Corridor start is given as mid-May or June. Long rains can run to early June; weather can cancel.",
+   "price": "About US$599 per person in 2026; one guide says US$660 from January 2027",
+   "splurge": true,
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -2.333,
+    34.833
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.9,
+    "count": 3740,
+    "where": "Tripadvisor (one operator listing)"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found about the bush breakfast. Ask the operator ahead.",
+    "source": "https://www.dumaexplorer.com/blog/serengeti-balloon-safari-cost"
+   },
+   "caution": "Minimum age is 6 or 7, depending on the source. Flights are at dawn and need a transfer in the dark.",
+   "sure": [
+    "Operating: reviews dated November and December 2026",
+    "Two operators: Serengeti Balloon Safaris and Miracle Experience",
+    "Serengeti Balloon Safaris flies central Serengeti all year and refunds flights it cancels for weather"
+   ],
+   "unsure": [
+    "Exact launch site, which varies with the season; the map point is approximate and not taken from a source",
+    "Visitor praise was checked on Tripadvisor only; the second source is a safari company's price guide",
+    "Which launch site flies in May 2027"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.ca/Attractions-g293751-Activities-c61-t213-Serengeti_National_Park.html",
+     "shows": "ratings and recent review dates",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/serengeti-balloon-safari-cost",
+     "shows": "2026 price, operators, inclusions, age limit"
+    },
+    {
+     "url": "https://www.balloonsafaris.com/faqs",
+     "shows": "operator: seasons, price, age, cancellation"
+    }
+   ],
+   "checked": "2026-12-30",
+   "start": "05:00",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Balloon_Safari_2012_06_01_3085_%287522686414%29.jpg/960px-Balloon_Safari_2012_06_01_3085_%287522686414%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Balloon_Safari_2012_06_01_3085_(7522686414).jpg",
+    "shows": "A balloon about to lift off in the Serengeti in June",
+    "credit": "Harvey Barrison, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Ngorongoro Crater floor game drive",
+   "area": "Ngorongoro",
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "A full day game drive on the crater floor, reached by steep winding roads, taking in Lake Magadi and Lerai Forest.",
+   "why": "The area is rated 4.8 out of 5 by visitors and the crater is the main reason people come.",
+   "mayJune": "May can still be rainy; June is in the dry season, with shorter grass.",
+   "price": "US$70.80 an adult, US$23.60 age 5 to 15, per 24h; US$295 a vehicle per descent",
+   "splurge": false,
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -3.17,
+    35.59
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 649,
+    "where": "SafariBookings (whole Ngorongoro area)"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Lunch is usually a packed picnic. Arrange gluten-free food with the lodge or operator beforehand."
+   },
+   "caution": "Stay with your vehicle except at permitted stops. Birds at the picnic spot snatch food.",
+   "sure": [
+    "Open: visitor review dated December 2026",
+    "Picnic spot at a hippo pool on the floor",
+    "Two 2026 guides give US$70.80 adult entry and US$295 a vehicle; one says VAT is included",
+    "The crater floor allowance is 6 hours; guides say it is loosely enforced"
+   ],
+   "unsure": [
+    "Map point is approximate and not taken from a source",
+    "The visitor rating covers the whole area, and the second source is a tour company's guide rather than visitor reviews",
+    "The official Ngorongoro tariff page was empty (new site due January 2027); 2027 fees not seen",
+    "Exact gate hours come from one company's guide"
+   ],
+   "sources": [
+    {
+     "url": "https://safaribookings.com/ngorongoro",
+     "shows": "visitor rating and December 2026 review",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "shows": "what the drive involves",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania",
+     "shows": "same fees with 18% VAT; Ngorongoro entry and crater fee",
+     "date": "2026-03"
+    },
+    {
+     "url": "https://www.safaribookings.com/blog/guide-to-visiting-ngorongoro-crater-all-you-need-to-know",
+     "shows": "fees, sunrise opening, 6-hour crater limit",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/ngorongoro-crater-safari-planning-guide",
+     "shows": "descent gate hours and 6-hour limit",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-31",
+   "hours": "Descent from 6 am, last entry 4 pm, out by 6 pm (one guide)",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/In_the_Ngorongoro_Crater_%282405537004%29.jpg/960px-In_the_Ngorongoro_Crater_%282405537004%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:In_the_Ngorongoro_Crater_(2405537004).jpg",
+    "shows": "Looking across the Ngorongoro Crater",
+    "credit": "William Warby, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Lilac Cafe",
+   "area": "Karatu and Lake Manyara",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Cafe in central Karatu, next to Exim Bank on the main road, with coffee, juices, pizza, burgers and local rice dishes.",
+   "why": "Rated 4.9 from 139 Tripadvisor reviews, with one from December 2026, and ranked first for restaurants in Karatu.",
+   "mayJune": "A town cafe, so an easy stop between the crater and Lake Manyara. Nothing found about May or June closures.",
+   "price": "Budget; one visitor put a large main and a drink at about GBP 12",
+   "splurge": false,
+   "hours": "Sunday to Wednesday 8 am to 7 pm, Thursday to Saturday 8 am to 10 pm",
+   "best": [
+    "afternoon"
+   ],
+   "at": [
+    -3.34,
+    35.67
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.9,
+    "count": 139,
+    "where": "Tripadvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen describes them. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html"
+   },
+   "sure": [
+    "Open: reviewed in December 2026",
+    "TripAdvisor tags it for gluten-free options (a tag only)"
+   ],
+   "unsure": [
+    "How gluten-free food is prepared",
+    "Map point is only the town",
+    "Only Tripadvisor was checked"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html",
+     "shows": "score, gluten-free option, hours",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/293017/best-coffee-shops-and-best-cafes-in-arusha-region",
+     "shows": "4.4 from 306 Google reviews"
+    }
+   ],
+   "checked": "2026-12-31",
+   "website": "http://www.lilactanzania.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Card%C3%A1pio_Natural.jpg/960px-Card%C3%A1pio_Natural.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Card%C3%A1pio_Natural.jpg",
+    "shows": "Fresh juice",
+    "credit": "MMRSV, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Olduvai Gorge museum",
+   "area": "Ngorongoro",
+   "kind": "todo",
+   "icon": "info",
+   "what": "A museum on the rim of the gorge with fossils and exhibits on early human finds.",
+   "why": "One of the key sites for human origins; two guides describe the museum as modern and very good.",
+   "mayJune": "We found no May or June closure. The museum is a short stop on the way between the crater and the Serengeti side.",
+   "price": "Not found",
+   "splurge": false,
+   "at": [
+    -2.9936,
+    35.3512
+   ],
+   "rough": true,
+   "sure": [
+    "Described in a November 2026 guide",
+    "On the gorge rim at the junction with the side gorge"
+   ],
+   "unsure": [
+    "Hours and entry fee",
+    "Map point is for the gorge, not the museum door",
+    "No visitor score was checked"
+   ],
+   "sources": [
+    {
+     "url": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "shows": "what the visit involves",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://safaribookings.com/ngorongoro",
+     "shows": "praise for Olduvai, Empakaai and Olmoti",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Olduvai_Gorge",
+     "shows": "position and museum site"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Olduvai_gorge_museum.jpg/960px-Olduvai_gorge_museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Olduvai_gorge_museum.jpg",
+    "shows": "The front of the Olduvai Gorge Museum",
+    "credit": "Kufundisha, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Empakaai crater hike",
+   "area": "Ngorongoro",
+   "kind": "todo",
+   "icon": "mountain",
+   "what": "A full day outing to walk down into a smaller crater with a lake, with an armed ranger and a Maasai guide.",
+   "why": "A real hike in the highlands that few day visitors make; guides call it scenic and good for walking.",
+   "mayJune": "No month-specific report found. The road in can take hours and May may still be wet, so bring boots and a rain jacket.",
+   "price": "Not found",
+   "splurge": false,
+   "best": [
+    "morning"
+   ],
+   "sure": [
+    "About 30 minutes down; the climb back takes longer",
+    "Ranger and guide go with the group"
+   ],
+   "unsure": [
+    "Fees",
+    "Road state in May",
+    "No visitor score was checked"
+   ],
+   "caution": "Steep path at altitude. Wear hiking boots.",
+   "sources": [
+    {
+     "url": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "shows": "what the visit involves",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://safaribookings.com/ngorongoro",
+     "shows": "praise for Olduvai, Empakaai and Olmoti",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Empakaai_Crater",
+     "shows": "position"
+    }
+   ],
+   "at": [
+    -2.9126,
+    35.7871
+   ],
+   "rough": true,
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Empakaai_view_point%2C_Ngorongoro_District.jpg/960px-Empakaai_view_point%2C_Ngorongoro_District.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Empakaai_view_point%2C_Ngorongoro_District.jpg",
+    "shows": "The view into Empakaai crater",
+    "credit": "Halidtz, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Olmoti crater walk",
+   "area": "Ngorongoro",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "A one to two hour walk with a Maasai guide and armed ranger, less than 20 km from the main crater.",
+   "why": "An easier highland walk than Empakaai that fits around a crater visit.",
+   "mayJune": "No month-specific report found. Expect mud if the rains run late.",
+   "price": "Not found",
+   "splurge": false,
+   "sure": [
+    "One to two hours, easier than Empakaai",
+    "Ranger and guide go with the group"
+   ],
+   "unsure": [
+    "Fees",
+    "Exact position",
+    "Map point is approximate and not taken from a source for this spot"
+   ],
+   "sources": [
+    {
+     "url": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "shows": "what the visit involves",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://safaribookings.com/ngorongoro",
+     "shows": "praise for Olduvai, Empakaai and Olmoti",
+     "date": "2026-12"
+    }
+   ],
+   "at": [
+    -3.01,
+    35.65
+   ],
+   "rough": true,
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/2024-06-08_Ngorongoro_trees_1000354.jpg/960px-2024-06-08_Ngorongoro_trees_1000354.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-06-08_Ngorongoro_trees_1000354.jpg",
+    "shows": "Misty highland forest at Ngorongoro",
+    "credit": "Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Ngare Sero waterfall walk",
+   "area": "Lake Natron",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "A guided walk of about 5 km return up a narrow river gorge to waterfalls, wading the river several times.",
+   "why": "A recent trip report and a July 2026 guide both describe a rewarding walk to a natural pool below the falls.",
+   "mayJune": "June is drier and roads firm up. In early May the long rains can make the road hard; we found nothing on the river level.",
+   "price": "Not found; park fees and a permit apply",
+   "splurge": false,
+   "best": [
+    "morning"
+   ],
+   "sure": [
+    "A guide is required",
+    "About two hours, with slippery rocks",
+    "Reached by 4x4, up to 5 hours from Arusha"
+   ],
+   "unsure": [
+    "Conditions in May",
+    "Exact position",
+    "Fees",
+    "Map point is approximate and not taken from a source for this spot"
+   ],
+   "caution": "Very hot at midday. Slippery rocks and strong flow under the upper falls. Fresh water can carry schistosomiasis. Never swim in the lake itself, which is caustic and can be scalding.",
+   "sources": [
+    {
+     "url": "https://www.journeyera.com/ngare-sero-waterfall/",
+     "shows": "trip report on the walk",
+     "date": "2025-09"
+    },
+    {
+     "url": "https://www.safaribookings.com/blog/guide-to-visiting-lake-natron",
+     "shows": "waterfall walk, footprints, roads, heat",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://footslopestours.com/lake-natron/best-time-to-visit",
+     "shows": "May and June rain, roads, heat and flamingos"
+    }
+   ],
+   "at": [
+    -2.417,
+    36.0
+   ],
+   "rough": true,
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/IMGA12.jpg/960px-IMGA12.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IMGA12.jpg",
+    "shows": "A waterfall near Lake Natron",
+    "credit": "Bajcetic, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Western Corridor game drive",
+   "area": "Serengeti",
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "Game drives along the Grumeti River in the west of the park.",
+   "why": "This is where the migration usually is in June, and the Serengeti is rated 4.9 from 596 visitor reviews.",
+   "mayJune": "Herds arrive in May and most gather here in June, with first river crossings possible. Black soil tracks can be muddy in May.",
+   "price": "Adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h; lodging fee extra",
+   "splurge": false,
+   "rating": {
+    "score": 4.9,
+    "count": 596,
+    "where": "SafariBookings (whole Serengeti)"
+   },
+   "caution": "Tsetse flies occur in wooded western areas; avoid dark blue and black clothes.",
+   "sure": [
+    "Grumeti crossings usually fall in June to early July",
+    "Official park fee before VAT: US$60 to 15 May, US$70 from 16 May (age 16 up); US$20 age 5 to 15",
+    "A hotel concession fee of US$50 an adult plus VAT a night applies in May and June when staying inside the park"
+   ],
+   "unsure": [
+    "Herd timing shifts with the rains",
+    "The rating covers the whole park",
+    "Exact position",
+    "Map point is approximate and not taken from a source for this spot",
+    "The park fee list found is for July 2023 to June 2024; no 2027 list seen"
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc",
+     "shows": "park rating, reviews from late 2026",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://footslopestours.com/when-to-go/serengeti-in-may",
+     "shows": "May herds, roads, tsetse"
+    },
+    {
+     "url": "https://travel.africageographic.com/destinations/tanzania/serengeti-national-park/serengeti-month-by-month-guide",
+     "shows": "June herds and crossings"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees 2023/24, before VAT; low season 15 Mar to 15 May",
+     "date": "2023-07"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania",
+     "shows": "same fees with 18% VAT; Ngorongoro entry and crater fee",
+     "date": "2026-03"
+    }
+   ],
+   "at": [
+    -2.2,
+    34.2
+   ],
+   "rough": true,
+   "checked": "2026-12-30",
+   "start": "06:30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg/960px-Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg",
+    "shows": "The Grumeti River in the western Serengeti",
+    "credit": "Harvey Barrison from Massapequa, NY, USA, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Tarangire game drive",
+   "area": "Tarangire",
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "Game drives among baobab trees, known for large numbers of elephants.",
+   "why": "Rated 4.6 from 415 visitor reviews, with many praising the elephants and baobabs.",
+   "mayJune": "June starts the dry season, when animals gather toward the river. May is at the end of the rains, so wildlife may be more spread out.",
+   "price": "Adult park fee US$53.10 to 15 May, US$59 from 16 May, per 24h; tour extra",
+   "splurge": false,
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -3.833,
+    36.0
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 415,
+    "where": "SafariBookings"
+   },
+   "sure": [
+    "Reviews from visits in late 2026",
+    "Official fee before VAT: US$45 to 15 May, US$50 from 16 May (age 16 up); US$15 age 5 to 15"
+   ],
+   "unsure": [
+    "What May is like on the ground",
+    "No May or June reviews were seen",
+    "The park fee list found is for July 2023 to June 2024; no 2027 list seen"
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/tarangire/user-reviews",
+     "shows": "visitor rating and late 2026 reviews",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tarangire_National_Park",
+     "shows": "position and dry season wildlife"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees 2023/24, before VAT; low season 15 Mar to 15 May",
+     "date": "2023-07"
+    },
+    {
+     "url": "https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania",
+     "shows": "same fees with 18% VAT; Ngorongoro entry and crater fee",
+     "date": "2026-03"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/2024-06-06_Tarangire_landscape_0095.jpg/960px-2024-06-06_Tarangire_landscape_0095.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-06-06_Tarangire_landscape_0095.jpg",
+    "shows": "The Tarangire River in June",
+    "credit": "Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Cafe Kabisa",
+   "area": "Karatu and Lake Manyara",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Coffee stop on the main road in Mto wa Mbu, serving espresso drinks and iced coffee and selling beans.",
+   "why": "Rated 4.9 from 91 Tripadvisor reviews and 4.5 from 162 on Google, a handy stop on the Manyara road.",
+   "mayJune": "A village cafe on the main road. Nothing found about May or June closures.",
+   "price": "Not found",
+   "splurge": false,
+   "at": [
+    -3.37,
+    35.85
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.9,
+    "count": 91,
+    "where": "Tripadvisor"
+   },
+   "gluten": {
+    "level": "none"
+   },
+   "website": "http://www.cafekabisa.com/",
+   "sure": [
+    "Listed and not marked closed on Wanderlog",
+    "On the south side of the B144 road in Mto wa Mbu"
+   ],
+   "unsure": [
+    "No review dates seen",
+    "Hours, prices and food menu",
+    "Map point is only the village and is not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/293017/best-coffee-shops-and-best-cafes-in-arusha-region",
+     "shows": "Google and Tripadvisor scores and address"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Cappuccino_in_original.jpg/960px-Cappuccino_in_original.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cappuccino_in_original.jpg",
+    "shows": "A cappuccino",
+    "credit": "Vee Satayamas, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Gibbs Farm coffee tour and lunch",
+   "area": "Karatu and Lake Manyara",
+   "kind": "food",
+   "icon": "leaf",
+   "what": "Working farm and lodge near Karatu where day visitors can have a buffet lunch from the garden and tour the farm and coffee.",
+   "why": "Rated 4.8 from 1,033 Tripadvisor reviews, and visitors in August and September 2026 who only came for the day praised the lunch and tours.",
+   "mayJune": "Lodge rates cover the whole year with no closed season. Expect possible rain in early May on the farm walk.",
+   "price": "Not found",
+   "splurge": true,
+   "best": [
+    "afternoon"
+   ],
+   "at": [
+    -3.31,
+    35.64
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 1033,
+    "where": "Tripadvisor (whole property)"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing names gluten. One review says a restrictive diet was handled, which shows nothing about gluten. Ask ahead, especially for the buffet."
+   },
+   "caution": "Lunch is a buffet, so ask about shared serving spoons and flour before going.",
+   "website": "https://www.gibbsfarm.com",
+   "sure": [
+    "Open: reviewed in September and October 2026",
+    "Visitors not staying have had lunch and a coffee tour"
+   ],
+   "unsure": [
+    "Lunch and tour prices, and whether booking is needed",
+    "Gluten handling",
+    "Map point is approximate and not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317085-d597670-Reviews-Gibb_s_Farm-Ngorongoro_Conservation_Area_Arusha_Region.html",
+     "shows": "score and day visitor reviews",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://www.gibbsfarm.com/wp-content/uploads/Rack_Rates_2026.pdf",
+     "shows": "year-round seasons",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Coffee_Bean_Drying_Table_-_Tanzania.jpg/960px-Coffee_Bean_Drying_Table_-_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Coffee_Bean_Drying_Table_-_Tanzania.jpg",
+    "shows": "Coffee beans drying on a farm in Tanzania",
+    "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   },
+   "websitePicture": true
+  },
+  {
+   "name": "Retina Hippo Pool",
+   "area": "Serengeti",
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "A pool in the Serengeti where crowds of hippos can be watched from the bank on a game drive.",
+   "why": "Tripadvisor's Serengeti hippo pool listing scores 4.6 from 1,299 reviews, and a 2026-updated guide praises Retina pool.",
+   "mayJune": "A stop on a game drive. Nothing found about May or June access; black soil tracks can be muddy in early May.",
+   "price": "Not found",
+   "splurge": false,
+   "at": [
+    -2.43,
+    34.86
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 1299,
+    "where": "Tripadvisor (listed as Serengeti Hippo Pool)"
+   },
+   "caution": "Hippos are dangerous. Stay where your guide tells you.",
+   "sure": [
+    "The Serengeti hippo pool listing is scored 4.6 from 1,299 reviews"
+   ],
+   "unsure": [
+    "That the Tripadvisor listing is the same pool as Retina",
+    "Map point is approximate and not from a source",
+    "Fees beyond park entry"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html",
+     "shows": "hippo pool score"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Western_Serengeti_2012_06_03_3771_%287557809160%29.jpg/960px-Western_Serengeti_2012_06_03_3771_%287557809160%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Western_Serengeti_2012_06_03_3771_(7557809160).jpg",
+    "shows": "Hippos in the Grumeti River, further west in the Serengeti",
+    "credit": "Harvey Barrison, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Engare Sero footprints",
+   "area": "Lake Natron",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "A site near Lake Natron with hundreds of ancient human footprints preserved in hardened volcanic ash.",
+   "why": "A rare piece of human history beside the waterfall walk, described in a 2026 guide and scored 4.2 on Tripadvisor.",
+   "mayJune": "June is drier with firmer roads; early May can have heavy rain. Go early or late in the day.",
+   "price": "Not found",
+   "splurge": false,
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "at": [
+    -2.45,
+    35.89
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.2,
+    "count": 16,
+    "where": "Tripadvisor"
+   },
+   "caution": "Very hot and exposed. Carry water. The exposed prints are eroding, so keep to where the guide allows.",
+   "sure": [
+    "Over 400 footprints, according to a July 2026 guide",
+    "Listed on Tripadvisor at 4.2 from 16 reviews"
+   ],
+   "unsure": [
+    "Fee, guide rules and the road in May",
+    "Few reviews, with dates not seen",
+    "Map point is approximate and not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/blog/guide-to-visiting-lake-natron",
+     "shows": "footprints, roads, heat",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html",
+     "shows": "score"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7224389",
+     "shows": "site just south of the lake; exposed prints are eroding"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Gelai_from_Natron%2C_Longido_District.jpg/960px-Gelai_from_Natron%2C_Longido_District.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gelai_from_Natron,_Longido_District.jpg",
+    "shows": "Gelai volcano, seen from Lake Natron",
+    "credit": "Halidtz, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Mto wa Mbu village and market walk",
+   "area": "Karatu and Lake Manyara",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Guided walk in Mto wa Mbu village, taking in banana farms, woodcarvers and the local market.",
+   "why": "Travellers on Expert Africa rated it 90% positive from 10 reviews, and a trip report posted in December 2025 found it really interesting.",
+   "mayJune": "No May or June information found for this walk. The long rains often last into May.",
+   "price": "About €17 per person, from a tour company's 2025 listing",
+   "at": [
+    -3.37,
+    35.85
+   ],
+   "rough": true,
+   "sure": [
+    "About 2 to 3 hours",
+    "Banana farm, woodcarver and street market described in a trip report posted December 2025",
+    "A September 2026 article says village walks are offered by a community tourism initiative"
+   ],
+   "unsure": [
+    "May and June conditions",
+    "The trip report does not state the year of the September visit",
+    "Price is in euros, from one seller; inclusions not listed",
+    "Map point is only the village and is not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://missknikki.blogspot.com/2025/12/tanzania-part-four-lake-manyara-arusha.html",
+     "shows": "independent visitor's account of the guided walk",
+     "date": "2025-12"
+    },
+    {
+     "url": "https://africa.com/top-10-news/tanzanian-town-offers-closer-look-at-local-life",
+     "shows": "village walks offered in Mto wa Mbu",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://www.expertafrica.com/tanzania/excursions/mto-wa-mbu-village-walk",
+     "shows": "traveller reviews, length and what is seen (the company books the walk)",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://paradise-wilderness.com/excursion/village-walk-market-tour-in-mto-wa-mbu/",
+     "shows": "price and length (seller)",
+     "date": "2025-05"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/L%C3%A9gumes_et_friture_Mto_Wa_Mbu.jpg/960px-L%C3%A9gumes_et_friture_Mto_Wa_Mbu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:L%C3%A9gumes_et_friture_Mto_Wa_Mbu.jpg",
+    "shows": "The market in Mto wa Mbu",
+    "credit": "lecucurbitacee, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Naabi Hill viewpoint",
+   "area": "Serengeti",
+   "icon": "view",
+   "at": [
+    -2.83,
+    34.99
+   ],
+   "what": "Rocky hill at the entrance from Ngorongoro, with views over the plains, picnic tables and toilets.",
+   "why": "Scored 4.1 from 199 Tripadvisor reviews, and it is an easy stop on the way in from Ngorongoro.",
+   "mayJune": "No May or June information found for the hill itself.",
+   "rating": {
+    "score": 4.1,
+    "count": 199,
+    "where": "Tripadvisor"
+   },
+   "sure": [
+    "Scored 4.1 from 199 reviews",
+    "Visitors describe it as the main entrance from Ngorongoro, with parking, picnic tables, toilets, a small refreshment stall and viewpoints"
+   ],
+   "unsure": [
+    "No review dates seen",
+    "Waiting time at the gate",
+    "Map point is approximate and not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html",
+     "shows": "score and visitor descriptions"
+    }
+   ],
+   "kind": "todo",
+   "rough": true,
+   "price": "Not found",
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Naabi_Hill_-_panoramio.jpg/960px-Naabi_Hill_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Naabi_Hill_-_panoramio.jpg",
+    "shows": "Naabi Hill in the Serengeti",
+    "credit": "Banja-Frans Mulder, CC BY 3.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Lake Manyara game drive",
+   "area": "Karatu and Lake Manyara",
+   "icon": "wildlife",
+   "at": [
+    -3.4,
+    35.83
+   ],
+   "what": "Game drive in a compact, green park beside Lake Manyara, with monkeys, baboons, elephants and many birds.",
+   "why": "Praised in a 2025 trip report and a December 2026 review; SafariBookings visitors average 3.97 from 323.",
+   "mayJune": "SafariBookings puts March to May in the rains, with March and April very wet. June is dry, with cool early mornings.",
+   "rating": {
+    "score": 3.97,
+    "count": 323,
+    "where": "SafariBookings"
+   },
+   "caution": "Expect less than in bigger parks: high water removed the shore track, there are no rhinos, and it can be crowded in the afternoon.",
+   "sure": [
+    "SafariBookings visitors average 3.97 from 323 reviews, and its newest is a 5 out of 5 from December 2026",
+    "A trip report posted December 2025 describes elephants, giraffes, hippos, baboons and blue monkeys and is mostly delighted",
+    "High lake water has removed the shore track, which hurts wildlife and bird viewing"
+   ],
+   "unsure": [
+    "The score is a shade under 4.0",
+    "The trip report does not state the year of the September visit",
+    "Park fees for 2027",
+    "Map point is approximate and not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/manyara",
+     "shows": "visitor score, seasons, drawbacks",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://missknikki.blogspot.com/2025/12/tanzania-part-four-lake-manyara-arusha.html",
+     "shows": "independent visitor account of a game drive",
+     "date": "2025-12"
+    }
+   ],
+   "kind": "todo",
+   "rough": true,
+   "price": "Not found",
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_%281%29_%2828581222315%29.jpg/960px-Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_%281%29_%2828581222315%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_(1)_(28581222315).jpg",
+    "shows": "Lake Manyara National Park from the escarpment",
+    "credit": "Richard Mortel, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  }
+ ],
+ "leftOut": [
+  {
+   "name": "Madiba Cafe",
+   "area": "Karatu and Lake Manyara",
+   "why": "Wanderlog shows it as temporarily closed"
+  },
+  {
+   "name": "Bougainvillea Safari Lodge restaurant",
+   "area": "Karatu and Lake Manyara",
+   "why": "4.1 from 17 Tripadvisor reviews, under the bar"
+  },
+  {
+   "name": "Seronera Visitor Centre",
+   "area": "Serengeti",
+   "why": "Only one guide found, and no visitor score for the centre"
+  },
+  {
+   "name": "Lake Manyara treetop walkway",
+   "area": "Karatu and Lake Manyara",
+   "why": "Nothing recent checked"
+  },
+  {
+   "name": "Five Chutneys - Mambo Cafe",
+   "area": "Karatu and Lake Manyara",
+   "why": "Only 24 Tripadvisor reviews, and no dated praise found"
+  },
+  {
+   "name": "Rhotia Valley Coffee Corner",
+   "area": "Karatu and Lake Manyara",
+   "why": "Too few reviews and no second source"
+  },
+  {
+   "name": "Happy Days Lounge",
+   "area": "Karatu and Lake Manyara",
+   "why": "Only 22 Tripadvisor reviews and no second source"
+  },
+  {
+   "name": "Elephant caves hike",
+   "area": "Karatu and Lake Manyara",
+   "why": "No visitor report with length and fee found; one tour ad lists US$90 per person for a half day"
+  },
+  {
+   "name": "Ngorongoro Farm House restaurant",
+   "area": "Karatu and Lake Manyara",
+   "why": "No score, and unclear whether non-guests can eat"
+  }
+ ],
+ "recheck": [],
+ "next": [
+  "Before booking, ask Karatu kitchens how they handle gluten, and ask the walk operator about May conditions"
+ ],
+ "maybe": []
+}

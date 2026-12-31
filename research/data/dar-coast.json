@@ -1,0 +1,1984 @@
+{
+ "id": "dar-coast",
+ "title": "Dar es Salaam and the coast near it",
+ "covers": "Dar es Salaam, Bagamoyo, Saadani, Pangani, Tanga and the Usambara Mountains",
+ "state": "finished",
+ "now": "Made gluten notes say only what their source shows",
+ "areas": [
+  {
+   "name": "Dar es Salaam",
+   "words": [
+    "dar es salaam",
+    "kigamboni"
+   ],
+   "state": "done",
+   "note": "Gluten notes updated from TripAdvisor's list. Kitchen handling is still unknown everywhere.",
+   "about": "Tanzania's biggest city, hot and busy, with markets, historic buildings, museums and boat trips to island beaches.",
+   "tips": [
+    "Use a ride app or a well-known cab firm and check the number plate. Never hail a taxi on the street or share one with a stranger.",
+    "Do not walk after dark. By day, walk facing traffic and carry no bag strapped across your body, because thieves snatch bags from passing vehicles."
+   ],
+   "sources": [
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "what the city offers"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "museums and markets",
+     "date": "2026"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "taxi, walking and bag-snatching advice",
+     "date": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "name": "Bagamoyo",
+   "words": [
+    "bagamoyo"
+   ],
+   "state": "done",
+   "note": "Kaole and two places to eat added.",
+   "about": "An old Swahili town on the coast, visited for its history as the end of the slave and ivory caravan route and for the Kaole ruins.",
+   "tips": [
+    "For the ruins, about 6 km out, take a bajaji (tuk-tuk) or motorbike taxi and agree the price first.",
+    "Long rains run to May and can turn the track to the ruins muddy, with more mosquitoes by the mangroves."
+   ],
+   "sources": [
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/",
+     "shows": "history and sights"
+    },
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-kaole-ruins/",
+     "shows": "transport to the ruins and rainy season",
+     "date": "2026-12"
+    }
+   ]
+  },
+  {
+   "name": "Saadani and Pangani",
+   "words": [
+    "saadani",
+    "pangani",
+    "ushongo"
+   ],
+   "state": "done",
+   "about": "Quiet beaches, an old river town and a national park that meets the sea.",
+   "tips": [
+    "One guide advises against the coast road through Saadani park, even if a map app suggests it."
+   ],
+   "sources": [
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/pangani-ushongo/",
+     "shows": "activities and roads"
+    }
+   ],
+   "note": "Stopped at the round limit. No new scores for places to eat."
+  },
+  {
+   "name": "Usambara Mountains",
+   "words": [
+    "usambara",
+    "lushoto",
+    "amani",
+    "mambo"
+   ],
+   "state": "done",
+   "about": "Cool, green highlands above the coast, best known for walking between villages, forests and cliff-edge viewpoints.",
+   "tips": [
+    "The long rains run from March into May and bring heavy downpours and mud, so ask locally about trails before a May hike.",
+    "Hire a guide for forest walks, since paths branch and mist comes in fast, and agree the price first."
+   ],
+   "sources": [
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-lushoto/",
+     "shows": "hikes, seasons and safety in Lushoto",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://safarani.co.tz/guides/usambara",
+     "shows": "hike lengths and seasons",
+     "date": "2026-12-30"
+    }
+   ],
+   "note": "Stopped at the round limit. No new scores for places to eat."
+  },
+  {
+   "name": "Tanga",
+   "words": [
+    "tanga",
+    "amboni"
+   ],
+   "state": "done",
+   "about": "A quiet port city with caves, ruins and boat trips nearby.",
+   "sources": [
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-tanga/",
+     "shows": "sights and seasons",
+     "date": "2026-12"
+    }
+   ],
+   "note": "Stopped at the round limit. No new scores for places to eat."
+  }
+ ],
+ "places": [
+  {
+   "name": "Shambaa Eco Tours",
+   "area": "Usambara Mountains",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Lushoto guiding outfit for day walks to waterfalls, forest and viewpoints, and longer village-to-village hikes towards Mambo.",
+   "why": "Recent walkers rate it very highly and praise what the guides know about plants and birds.",
+   "mayJune": "May can be very muddy. June is in the dry season and a better bet.",
+   "price": "Not found",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -4.7951,
+    38.2905
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.9,
+    "count": 41,
+    "where": "TripAdvisor"
+   },
+   "caution": "Some routes are steep. One 2024 review reported trouble arranging meals, so settle food before setting out, especially for a gluten-free diet.",
+   "sure": [
+    "Open: reviewed in February 2026",
+    "A guide page places its office next to the Lawns Hotel"
+   ],
+   "unsure": [
+    "Current prices",
+    "Whether it can pack a gluten-free lunch",
+    "Map pin is only Lushoto town"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g1152711-d20065765-Reviews-Shambaa_Eco_Tours-Lushoto_Tanga_Region.html",
+     "shows": "rating and recent reviews",
+     "date": "2026-02"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/lushoto/",
+     "shows": "office location and guided hikes",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Usambara_Mountains%2C_Tanzania_%282392821517%29.jpg/960px-Usambara_Mountains%2C_Tanzania_%282392821517%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Usambara_Mountains,_Tanzania_(2392821517).jpg",
+    "shows": "The Usambara Mountains above the clouds",
+    "credit": "Joachim Huber, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Irente Viewpoint walk",
+   "area": "Usambara Mountains",
+   "kind": "todo",
+   "icon": "view",
+   "what": "Walk from Lushoto to a cliff edge looking far down over the Maasai plains, about 3 to 4 hours there and back.",
+   "why": "The easiest big view in the area, and all three Lushoto guides checked include it.",
+   "mayJune": "Go early, as cloud often hides the view later in the day. Expect mud in May.",
+   "price": "Entry about US$2 to 4; a guide US$10 to 15",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -4.7951,
+    38.2905
+   ],
+   "rough": true,
+   "caution": "There is a steep drop at the viewpoint.",
+   "sure": [
+    "Listed in a guide updated December 2026",
+    "About 7 km return from Lushoto, according to one guide"
+   ],
+   "unsure": [
+    "Entry fee may have changed",
+    "Map pin is Lushoto town, not the viewpoint"
+   ],
+   "sources": [
+    {
+     "url": "https://safarani.co.tz/guides/usambara",
+     "shows": "distance, time and guide cost",
+     "date": "2026-12-30"
+    },
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-lushoto/",
+     "shows": "entry fee and cloud timing",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Hotel_Review-g1152711-d3701228-Reviews-Irente_Farm_Lodge_Biodiversity_Reserve-Lushoto_Tanga_Region.html",
+     "shows": "visitors calling it an easy short walk from the farm",
+     "date": "2025-04"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Usambara_Mountains%2C_Tanzania_%282392812729%29.jpg/960px-Usambara_Mountains%2C_Tanzania_%282392812729%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Usambara_Mountains,_Tanzania_(2392812729).jpg",
+    "shows": "Looking down from the Usambara Mountains",
+    "credit": "Joachim Huber, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Irente Farm",
+   "area": "Usambara Mountains",
+   "kind": "food",
+   "icon": "food",
+   "what": "Working farm and lodge near the viewpoint, serving lunches built on its own cheese, bread, jam and juice.",
+   "why": "A natural lunch stop on the viewpoint walk, with good marks for the cheese. Reviews of the rest of the food are mixed.",
+   "mayJune": "The walk there can be muddy in May.",
+   "price": "About US$5 to 10 a lunch",
+   "hours": "Book lunch ahead, especially at weekends",
+   "best": [
+    "afternoon"
+   ],
+   "at": [
+    -4.7951,
+    38.2905
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 138,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "No gluten information found. The farm is known for its own bread. One reviewer found staff aware of allergies, which does not settle anything about gluten.",
+    "source": "https://www.tripadvisor.com/Hotel_Review-g1152711-d3701228-Reviews-Irente_Farm_Lodge_Biodiversity_Reserve-Lushoto_Tanga_Region.html"
+   },
+   "sure": [
+    "Reviewed in April 2025 and listed in a guide updated December 2026"
+   ],
+   "unsure": [
+    "Whether lunch is served daily to people not staying",
+    "Whether there is a gluten-free option",
+    "Map pin is Lushoto town, not the farm"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Hotel_Review-g1152711-d3701228-Reviews-Irente_Farm_Lodge_Biodiversity_Reserve-Lushoto_Tanga_Region.html",
+     "shows": "rating and recent reviews",
+     "date": "2025-04"
+    },
+    {
+     "url": "https://safarani.co.tz/guides/usambara",
+     "shows": "lunch price and booking ahead",
+     "date": "2026-12-30"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Lushoto_%282012%29.JPG/960px-Lushoto_%282012%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Lushoto_(2012).JPG",
+    "shows": "The hills around Lushoto",
+    "credit": "Pequod76, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Amani Nature Forest Reserve",
+   "area": "Usambara Mountains",
+   "kind": "todo",
+   "icon": "leaf",
+   "what": "Rainforest reserve in the East Usambaras with short forest paths, night walks, waterfalls, a botanical garden and hundreds of bird species.",
+   "why": "Chameleons, rare plants and birds in an old forest, with visitor numbers rising in 2025 and 2026.",
+   "mayJune": "The East Usambaras are wet. Expect mud and slow roads in May; June should be easier.",
+   "price": "Not found",
+   "best": [
+    "morning",
+    "evening"
+   ],
+   "at": [
+    -5.083,
+    38.667
+   ],
+   "rough": false,
+   "caution": "Swimming at the waterfalls is in fresh water, which can carry schistosomiasis.",
+   "sure": [
+    "Open: a national newspaper reported 2026 visitor numbers",
+    "Day and night forest walks are offered"
+   ],
+   "unsure": [
+    "Entry and guide fees",
+    "Road conditions in May",
+    "No recent individual visitor reviews were checked"
+   ],
+   "sources": [
+    {
+     "url": "https://www.thecitizen.co.tz/tanzania/news/national/amani-emerges-as-global-eco-tourism-gem-as-visitor-numbers-rise-5467770",
+     "shows": "visitor numbers and activities",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.lonelyplanet.com/tanzania/amani-nature-reserve/attractions/amani-nature-reserve/a/poi-sig/1497179/1331823",
+     "shows": "short walking trails"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Amani_Nature_Reserve",
+     "shows": "position"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Amani_Nature_Reserve_%2851542866581%29.jpg/960px-Amani_Nature_Reserve_%2851542866581%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amani_Nature_Reserve_(51542866581).jpg",
+    "shows": "A waterfall at Amani Nature Reserve",
+    "credit": "Nina R, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Ushongo Beach",
+   "area": "Saadani and Pangani",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "Long, quiet white-sand beach with coconut palms near Pangani, reached over the Pangani River ferry.",
+   "why": "A calm beach stop, far less busy than Zanzibar's.",
+   "mayJune": "May is in the long rains. June starts the dry season.",
+   "price": "Free; the ferry is about US$3 a car and US$0.15 a person",
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "at": [
+    -5.52,
+    38.99
+   ],
+   "rough": true,
+   "caution": "Canada warns of strong currents along the coast. The last ferry leaves around 6:00 to 6:30 pm. Avoid walking alone at night.",
+   "sure": [
+    "Described in a 2026 guide"
+   ],
+   "unsure": [
+    "Swimming conditions and tides",
+    "No recent individual visitor reviews were checked",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.dumaexplorer.com/blog/pangani-tanzania-beaches-history-saadani-guide",
+     "shows": "beach, ferry and seasons",
+     "date": "2026"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/pangani-ushongo/",
+     "shows": "road access and beach restaurants"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Beach_on_Funguni_Island%2C_Mwera_ward%2C_Pangani_District.jpg/960px-Beach_on_Funguni_Island%2C_Mwera_ward%2C_Pangani_District.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach_on_Funguni_Island,_Mwera_ward,_Pangani_District.jpg",
+    "shows": "A beach near Pangani",
+    "credit": "Mnazini, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Maziwe Island boat trip",
+   "area": "Saadani and Pangani",
+   "kind": "todo",
+   "icon": "boat",
+   "what": "Boat trip of about an hour from Pangani to a small sandbar in a marine reserve, for snorkelling and swimming.",
+   "why": "Clear-water snorkelling off a bare sandbank, with a chance of dolphins.",
+   "mayJune": "One guide says long rains cut some boat trips in April and May. June is a better bet.",
+   "price": "Not found",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -5.5,
+    39.0667
+   ],
+   "rough": false,
+   "caution": "Ask about life jackets. Do not let the boat chase dolphins. A bare sandbank has little shade.",
+   "sure": [
+    "Described in a 2026 guide as a marine reserve reached by boat"
+   ],
+   "unsure": [
+    "Price, park fee and tide timing",
+    "No recent individual visitor reviews were checked"
+   ],
+   "sources": [
+    {
+     "url": "https://www.dumaexplorer.com/blog/pangani-tanzania-beaches-history-saadani-guide",
+     "shows": "reserve and boat trip",
+     "date": "2026"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/pangani-ushongo/",
+     "shows": "snorkelling and dolphin sightings"
+    },
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-tanga/",
+     "shows": "rain and boat trips",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://latitude.to/articles-by-country/tz/tanzania/200201/maziwi-island",
+     "shows": "position"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Maziwi_Island_Sands.jpg/960px-Maziwi_Island_Sands.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Maziwi_Island_Sands.jpg",
+    "shows": "The sands of Maziwe Island",
+    "credit": "Halidtz, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Mbudya Island",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "Uninhabited island off Dar with sandy beaches, snorkelling and grilled seafood, about half an hour by boat.",
+   "why": "Scores 4.5 on Google and 4.3 from about 500 TripAdvisor reviews: the best-reviewed easy beach day from the city.",
+   "mayJune": "Boats may be rough or cancelled on rainy May days. June is a better bet.",
+   "price": "Reserve entry about US$17 (one undated guide); boat extra",
+   "at": [
+    -6.67,
+    39.25
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 242,
+    "where": "Google"
+   },
+   "sure": [
+    "Recommended by a guide and listed with both scores"
+   ],
+   "unsure": [
+    "No dated recent review seen",
+    "Map pin is a rough placement, not taken from a source",
+    "The US$17 entry fee is from one undated travel site, not the reserve",
+    "Boat fare and May boat running"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "independent guide"
+    },
+    {
+     "url": "https://safarifind.com/destinations/mbudya-island",
+     "shows": "entry fee only; page is undated",
+     "date": "2026-12"
+    }
+   ],
+   "best": [
+    "morning"
+   ],
+   "caution": "At low tide you may wade barefoot to the boat. Ask for life jackets. Canada warns of strong currents along the coast.",
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Mbudya.jpg/960px-Mbudya.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mbudya.jpg",
+    "shows": "A beach on Mbudya Island",
+    "credit": "Robert E Mawere, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Bongoyo Island",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "beach",
+   "what": "Small uninhabited island with a white sand beach and clear water, reached by boat from the Slipway.",
+   "why": "Scores 4.5 on Google, and a guide recommends it for a simple swim and seafood lunch away from the city.",
+   "mayJune": "Check that boats are running on rainy May days. June is a better bet.",
+   "price": "Reviews mention about US$10 to 18 for boat and entry",
+   "at": [
+    -6.7,
+    39.27
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 96,
+    "where": "Google"
+   },
+   "sure": [
+    "Boats leave from the Slipway"
+   ],
+   "unsure": [
+    "Current fares",
+    "No dated recent review seen",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "independent guide"
+    }
+   ],
+   "best": [
+    "morning"
+   ],
+   "caution": "Ask for life jackets. Canada warns of strong currents along the coast.",
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Bongoyo_3.jpg/960px-Bongoyo_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bongoyo_3.jpg",
+    "shows": "A beach on Bongoyo Island",
+    "credit": "Robert E Mawere, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Village Museum",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Open-air museum of traditional homesteads from many Tanzanian peoples, with traditional dance.",
+   "why": "Scores 4.4 from over 2,400 Google reviews, and gives a quick, lively view of the country's cultures.",
+   "mayJune": "Mostly outdoors, so bring rain cover in May.",
+   "price": "A review cites about 46,000 shillings (about US$18) with a guide",
+   "at": [
+    -6.775188,
+    39.246313
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.4,
+    "count": 2427,
+    "where": "Google"
+   },
+   "sure": [
+    "TripAdvisor describes dance and homestead displays"
+   ],
+   "unsure": [
+    "Dance show times",
+    "Current fee",
+    "No dated recent review seen"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    }
+   ],
+   "best": [
+    "afternoon"
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Baraza_of_Mwera_House%2C_at_Kijiji_Cha_Makumbusho%2C_Mikocheni%2C_Kinondoni_MC%2C_Dar_es_Salaam.jpg/960px-Baraza_of_Mwera_House%2C_at_Kijiji_Cha_Makumbusho%2C_Mikocheni%2C_Kinondoni_MC%2C_Dar_es_Salaam.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Baraza_of_Mwera_House%2C_at_Kijiji_Cha_Makumbusho%2C_Mikocheni%2C_Kinondoni_MC%2C_Dar_es_Salaam.jpg",
+    "shows": "A traditional house at the Village Museum",
+    "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "National Museum and House of Culture",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Central museum covering human origins, colonial and independence history, and Tanzanian art.",
+   "why": "Scores 4.3 from about 2,000 Google reviews and was recommended in a December 2026 review. TripAdvisor is cooler at 3.3.",
+   "mayJune": "Mostly a good rainy-day choice.",
+   "price": "Foreigners about US$6 or 16,000 shillings, cash only",
+   "at": [
+    -6.815,
+    39.291
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.3,
+    "count": 2078,
+    "where": "Google"
+   },
+   "sure": [
+    "Recommended in a December 2026 TripAdvisor review",
+    "A guide updated October 2025 gives US$6 or 16,000 shillings, cash"
+   ],
+   "unsure": [
+    "Map pin is a rough placement, not taken from a source",
+    "Fee and hours come from one guide, not the museum"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.cestee.com/destination/tanzania/dar-es-salaam/national-museum",
+     "shows": "fee, cash only, hours",
+     "date": "2025-10"
+    }
+   ],
+   "best": [
+    "morning"
+   ],
+   "checked": "2026-12-31",
+   "hours": "Daily, 9:30 am to 6 pm (one guide)",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/AM11.jpg/960px-AM11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:AM11.jpg",
+    "shows": "An old print of Kilwa at the National Museum",
+    "credit": "O.Mustafin, CC0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Nafasi Art Space",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "todo",
+   "what": "Contemporary art centre in Mikocheni with studios, exhibitions and concerts.",
+   "why": "Scores 4.7 on Google and 4.6 on TripAdvisor, praised in November 2026, and it is a non-club place to hear music.",
+   "mayJune": "Check what is on before going; rain may affect outdoor events.",
+   "price": "Not found",
+   "at": [
+    -6.766,
+    39.245
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.7,
+    "count": 92,
+    "where": "Google"
+   },
+   "sure": [
+    "Hosts concerts and performances",
+    "Praised in a November 2026 review"
+   ],
+   "unsure": [
+    "Concert dates in May and June 2027",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    }
+   ],
+   "best": [
+    "evening"
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Punda_Milia_Baba_na_Mama.jpg/960px-Punda_Milia_Baba_na_Mama.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Punda_Milia_Baba_na_Mama.jpg",
+    "shows": "A Tingatinga painting of zebras",
+    "credit": "Ingo Koll, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Mzizima (Kivukoni) Fish Market",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "todo",
+   "what": "Busy waterfront fish market with daily auctions.",
+   "why": "Scores 4.2 from over 1,100 Google reviews: a real working market, close to the old city centre.",
+   "mayJune": "Works as a short visit between showers. Wear shoes that can get wet.",
+   "price": "Free to look",
+   "at": [
+    -6.817813,
+    39.292813
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.2,
+    "count": 1144,
+    "where": "Google"
+   },
+   "sure": [
+    "Daily auctions, per the listing"
+   ],
+   "unsure": [
+    "Best time of day",
+    "Pin is the nearby Ferry Fish Market listing"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    }
+   ],
+   "best": [
+    "morning"
+   ],
+   "caution": "Watch belongings, especially after dark. Strong smell.",
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/A_young_man_preparing_fish_at_Kivukoni_Fish_Market%2C_Dar_es_salaam_01.jpg/960px-A_young_man_preparing_fish_at_Kivukoni_Fish_Market%2C_Dar_es_salaam_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_young_man_preparing_fish_at_Kivukoni_Fish_Market,_Dar_es_salaam_01.jpg",
+    "shows": "Preparing fish at Kivukoni fish market",
+    "credit": "Rwebogora, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Pugu Hills Forest Reserve",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Old coastal forest about 20 km from the city, with walks, birds, monkeys and a city viewpoint.",
+   "why": "A guide recommends it, it scores 4.4 on Google and 4.8 on TripAdvisor, and it is a real hike near Dar.",
+   "mayJune": "Trails are likely muddy in May. June should be easier.",
+   "price": "Entry fee not found; a guided day tour is listed from US$99 per adult",
+   "at": [
+    -6.910313,
+    39.093688
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.4,
+    "count": 59,
+    "where": "Google"
+   },
+   "sure": [
+    "TripAdvisor reviews describe a hike ending in lunch"
+   ],
+   "unsure": [
+    "Entry fee",
+    "Trail conditions",
+    "No dated recent review seen"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593868/attractions",
+     "shows": "Google and TripAdvisor scores",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g293748.html",
+     "shows": "TripAdvisor score and comments",
+     "date": "2026"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "independent guide"
+    }
+   ],
+   "best": [
+    "morning"
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Amani_Forest%2C_Tanzania_%2851531264333%29.jpg/960px-Amani_Forest%2C_Tanzania_%2851531264333%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amani_Forest,_Tanzania_(51531264333).jpg",
+    "shows": "A forest path at Amani, further north",
+    "credit": "Nina R, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Addis in Dar",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Ethiopian restaurant on Ursino Street serving injera, tibs, vegetable dishes and coffee.",
+   "why": "Scores 4.5 on Google and 4.4 on TripAdvisor, each from hundreds of reviews.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "splurge": false,
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.77,
+    39.25
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 634,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Two reviewers in early 2022 said the injera was made with rice, not teff. That is old and says nothing about wheat or cross-contact. Ask what flour is used that day.",
+    "source": "https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html"
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026",
+    "Also named by an independent guide"
+   ],
+   "unsure": [
+    "Map pin is a rough placement, not taken from a source",
+    "How the kitchen handles gluten: nothing found",
+    "Whether the injera is pure teff, rice or mixed with wheat today",
+    "Sources give the street number as 17 or 35 Ursino Street",
+    "TripAdvisor shows it closed on Tuesdays"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "Google and TripAdvisor scores, address",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "recommended restaurants"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
+    },
+    {
+     "url": "https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html",
+     "shows": "injera comments, gluten-free options, recent reviews",
+     "date": "2025-10"
+    }
+   ],
+   "checked": "2026-12-31",
+   "website": "http://www.addisindar.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Ethiopian_vegetarian_food_plate_at_a_restaurant%2C_Paris%2C_December_2024.jpg/960px-Ethiopian_vegetarian_food_plate_at_a_restaurant%2C_Paris%2C_December_2024.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ethiopian_vegetarian_food_plate_at_a_restaurant,_Paris,_December_2024.jpg",
+    "shows": "An Ethiopian vegetarian plate",
+    "credit": "Suyash Dwivedi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Karambezi Cafe",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Cafe-restaurant at the Sea Cliff Hotel on Toure Drive in Masaki, with a broad menu.",
+   "why": "Scores 4.5 on Google from over 4,000 reviews and 4.3 on TripAdvisor from about 1,000.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "splurge": false,
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.74,
+    39.28
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 4240,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026",
+    "Also named by an independent guide"
+   ],
+   "unsure": [
+    "Prices",
+    "Map pin is a rough placement, not taken from a source",
+    "How the kitchen handles gluten: nothing found"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "Google and TripAdvisor scores, address",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "recommended restaurants"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
+    }
+   ],
+   "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
+   "checked": "2026-12-31",
+   "website": "http://karambezicafe.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/DSC_1086_copy.jpg/960px-DSC_1086_copy.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC_1086_copy.jpg",
+    "shows": "Prawns and rice",
+    "credit": "Amal Aglan, CC0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "The Waterfront",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Seafood restaurant by the water at the Slipway.",
+   "why": "Scores 4.3 on Google and 4.0 on TripAdvisor, and sits where the Bongoyo boats leave.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "splurge": false,
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.752437,
+    39.272813
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.3,
+    "count": 1839,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026",
+    "Also named by an independent guide"
+   ],
+   "unsure": [
+    "Prices",
+    "Pin is the Slipway",
+    "Gluten-free options and kitchen handling: nothing found"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "Google and TripAdvisor scores, address",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "recommended restaurants"
+    }
+   ],
+   "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
+   "checked": "2026-12-31",
+   "website": "https://www.hotelslipway.com/waterfront/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Grilled_Lobster_%288558909573%29.jpg/960px-Grilled_Lobster_%288558909573%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_Lobster_(8558909573).jpg",
+    "shows": "Grilled lobster",
+    "credit": "Prayitno / Thank you for (12 millions +) view, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Bagamoyo old town and museums",
+   "area": "Bagamoyo",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Old Swahili and German-era streets with carved doors, the Caravan Serai museum and the Catholic mission museum.",
+   "why": "Two independent guides recommend it for the history of the caravan and slave trade on this coast.",
+   "mayJune": "Long rains can last into May and leave lanes muddy. June is easier.",
+   "price": "Not found",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -6.44,
+    38.9
+   ],
+   "rough": true,
+   "sure": [
+    "Sights listed in two guides"
+   ],
+   "unsure": [
+    "Opening hours and fees",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "caution": "Arrange transport after dark.",
+   "sources": [
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/",
+     "shows": "sights"
+    },
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-kaole-ruins/",
+     "shows": "old town, museums and safety",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg/960px-Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg",
+    "shows": "The old German Boma in Bagamoyo",
+    "credit": "Janetmpurdy, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Magamba Forest Reserve",
+   "area": "Usambara Mountains",
+   "kind": "todo",
+   "icon": "leaf",
+   "what": "Cool mountain forest near Lushoto with trails, colobus monkeys and chameleons, about half a day.",
+   "why": "Two guides recommend it as the forest walk near Lushoto.",
+   "mayJune": "Trails are muddy in the long rains; June is better.",
+   "price": "A guide is about US$10 to 20, plus the reserve fee",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -4.7951,
+    38.2905
+   ],
+   "rough": true,
+   "caution": "Take a guide: trails branch and mist comes in fast.",
+   "sure": [
+    "Described in two guides"
+   ],
+   "unsure": [
+    "Reserve fee",
+    "No visitor reviews checked",
+    "Map pin is Lushoto town"
+   ],
+   "sources": [
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/lushoto/",
+     "shows": "forest and wildlife",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-lushoto/",
+     "shows": "trails and guide cost",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Usambara_Mountains%2C_Tanzania_%282392824133%29.jpg/960px-Usambara_Mountains%2C_Tanzania_%282392824133%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Usambara_Mountains,_Tanzania_(2392824133).jpg",
+    "shows": "The Usambara Mountains near Magamba",
+    "credit": "Joachim Huber, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Epi d'or",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Cafe and bakery on Haile Selassie Road, Masaki, serving breakfast and light meals.",
+   "why": "Scores 4.5 on Google from about 2,700 reviews and 4.1 on TripAdvisor.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -6.755,
+    39.28
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 2666,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "unsafe",
+    "note": "TripAdvisor tags it for gluten-free options, but that is only a tag. It is a bakery, so expect wheat flour in the same space.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+   },
+   "caution": "Canada advises a high degree of caution in Masaki. Take a taxi door to door.",
+   "sure": [
+    "Listed as not closed on a list updated July 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Map pin is a rough placement, not taken from a source",
+    "How the kitchen handles gluten: nothing found"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, bakery, not marked closed",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
+    }
+   ],
+   "checked": "2026-12-31",
+   "website": "https://epidor.co.tz/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/APileOfCroissants2.jpg/960px-APileOfCroissants2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:APileOfCroissants2.jpg",
+    "shows": "Fresh croissants",
+    "credit": "Raysonho @ Open Grid Scheduler / Grid Engine, CC0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Grand Restaurant",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Indian and Chinese restaurant on Samora Avenue in the city centre.",
+   "why": "Scores 4.5 on Google from about 1,750 reviews and 4.4 on TripAdvisor, and is handy for the National Museum.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "best": [
+    "afternoon",
+    "evening"
+   ],
+   "at": [
+    -6.816,
+    39.288
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 1749,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Map pin is a rough placement, not taken from a source",
+    "How the kitchen handles gluten: nothing found"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, address, not marked closed",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
+    }
+   ],
+   "checked": "2026-12-31",
+   "website": "http://www.grand.co.tz/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Butter_Chicken%2C_Beef_Masala%2C_Spinach%2BPotato%2C_rice%2C_roti_-_Zam_Zam_AUD8.50_%284833724931%29.jpg/960px-Butter_Chicken%2C_Beef_Masala%2C_Spinach%2BPotato%2C_rice%2C_roti_-_Zam_Zam_AUD8.50_%284833724931%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Butter_Chicken,_Beef_Masala,_Spinach+Potato,_rice,_roti_-_Zam_Zam_AUD8.50_(4833724931).jpg",
+    "shows": "Butter chicken and beef masala",
+    "credit": "Alpha, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Chili and Lime",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Street-food style restaurant with local flavours on Kisutu Street in the city centre.",
+   "why": "Scores 4.5 on Google from about 300 reviews and 4.6 on TripAdvisor.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.815,
+    39.284
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 302,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Gluten-free options and kitchen handling: nothing found",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, address, not marked closed",
+     "date": "2026-07"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Chipsi_mayai_en_Morogoro_20251201_203826.jpg/960px-Chipsi_mayai_en_Morogoro_20251201_203826.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chipsi_mayai_en_Morogoro_20251201_203826.jpg",
+    "shows": "Chipsi mayai, an omelette with chips, in Morogoro",
+    "credit": "Josefito123, CC0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Chef's Pride Restaurant",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Budget East African eatery on Chagga Street in the city centre, good for breakfast and brunch.",
+   "why": "A cheap central stop scoring 4.4 on Google from about 2,500 reviews, though TripAdvisor is lower at 3.8.",
+   "mayJune": "No seasonal closure found. Ask for an indoor table on rainy May days.",
+   "price": "Budget",
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "at": [
+    -6.815,
+    39.283
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 2520,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": ""
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Gluten-free options and kitchen handling: nothing found",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, address, not marked closed",
+     "date": "2026-07"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg",
+    "shows": "Ugali with tilapia",
+    "credit": "Paul Masua, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "305 Karafuu Restaurant",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Indian restaurant on Zambia Road serving vegetarian and meat thalis.",
+   "why": "A strong Indian dinner choice: 4.4 on Google from about 600 reviews and 4.6 on TripAdvisor from about 340.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.757,
+    39.263
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 618,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Map pin is a rough placement, not taken from a source",
+    "How the kitchen handles gluten: nothing found"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, address, not marked closed",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
+    }
+   ],
+   "checked": "2026-12-31",
+   "website": "http://www.305karafuu.co.tz/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Chitpavan_Brahmin_Thali.jpg/960px-Chitpavan_Brahmin_Thali.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chitpavan_Brahmin_Thali.jpg",
+    "shows": "A vegetarian thali on a banana leaf",
+    "credit": "Kashmira3091, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Cape Town Fish Market",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Seafood restaurant by the sea on Msasani Bay with a South African style menu, suited to families.",
+   "why": "Scores 4.4 on Google from about 6,800 reviews and 4.1 on TripAdvisor, and an independent guide names it.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.75,
+    39.272
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 6806,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+   },
+   "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay. Take a taxi door to door.",
+   "sure": [
+    "Listed as not closed on a list updated July 2026",
+    "Also named by an independent guide",
+    "One list names it as Dar Fish Market (Cape Town Fish Market), so they are one place"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Map pin is a rough placement, not taken from a source",
+    "How the kitchen handles gluten: nothing found"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, address, not marked closed",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "shows": "independent guide naming it"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
+    }
+   ],
+   "checked": "2026-12-31",
+   "website": "",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/CFC_Grilled_Fish.jpg/960px-CFC_Grilled_Fish.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:CFC_Grilled_Fish.jpg",
+    "shows": "Grilled fish with vegetables",
+    "credit": "SDL Anurudda, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Mediterraneo Hotel and Restaurant",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Hotel restaurant on Tuari Road with Mediterranean food in a Swahili coast setting.",
+   "why": "A coastal dinner spot scoring 4.4 on Google from about 2,600 reviews and 4.0 on TripAdvisor.",
+   "mayJune": "No seasonal closure found. Ask for a covered table on rainy May days.",
+   "price": "Not found",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.73,
+    39.235
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 2583,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+   },
+   "sure": [
+    "Listed as not closed on a list updated July 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Whether it is right on the water",
+    "Map pin is a rough placement, not taken from a source",
+    "How the kitchen handles gluten: nothing found"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205431/",
+     "shows": "scores, address, not marked closed",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
+    }
+   ],
+   "checked": "2026-12-31",
+   "website": "http://www.mediterraneotanzania.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Ath%C3%A8nes_-_Gr%C3%A8ce_2008_23.jpg/960px-Ath%C3%A8nes_-_Gr%C3%A8ce_2008_23.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ath%C3%A8nes_-_Gr%C3%A8ce_2008_23.jpg",
+    "shows": "A salad in Greece",
+    "credit": "Alacoolwiki, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   },
+   "websitePicture": true
+  },
+  {
+   "name": "Jumatano Groove at Alliance Française",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "todo",
+   "what": "Weekly Wednesday evening concert with musicians from the region, held at the French cultural centre.",
+   "why": "A regular, relaxed, non-club music night, still running in March 2026.",
+   "mayJune": "Held in the centre's garden in March 2026, so ask what happens if it rains in May.",
+   "price": "Free for the March 2026 concert; usual price not found",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.812,
+    39.285
+   ],
+   "rough": true,
+   "sure": [
+    "A music site describes it as weekly",
+    "A Wednesday concert at the centre was listed for March 2026, 7:30 to 9 pm"
+   ],
+   "unsure": [
+    "Whether it runs every week in May and June 2027",
+    "Current start time and price",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.musicinafrica.net/node/322146",
+     "shows": "weekly concert and venue",
+     "date": "2024-04"
+    },
+    {
+     "url": "https://20mars.francophonie.org/events/music-jumatano-groove-170-tyson-meya-drc-congolese-jazz",
+     "shows": "Wednesday concert in 2026",
+     "date": "2026-03"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Sweet_Serenade.jpg/960px-Sweet_Serenade.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sweet_Serenade.jpg",
+    "shows": "A singer with his guitar on a stage in Tanzania",
+    "credit": "Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Level 8 Rooftop Bar",
+   "area": "Dar es Salaam",
+   "kind": "todo",
+   "icon": "view",
+   "what": "Rooftop bar at the Hyatt Regency on Kivukoni Road, with live music and a harbour-side city setting.",
+   "why": "Scores 4.5 on Google from 122 reviews and is listed as having live music through the week.",
+   "mayJune": "An open rooftop, so go on a dry evening.",
+   "price": "Not found; expect hotel prices",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -6.815,
+    39.292
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 122,
+    "where": "Google"
+   },
+   "sure": [
+    "Listed as not closed on a list updated September 2026"
+   ],
+   "unsure": [
+    "Which nights have live music",
+    "Age rules",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1710214/best-nightlife-in-dar-es-salaam",
+     "shows": "scores, live music, not marked closed",
+     "date": "2026-09"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Big_sun_set.jpg/960px-Big_sun_set.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Big_sun_set.jpg",
+    "shows": "Sunset in Dar es Salaam",
+    "credit": "Mo son, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Amboni Caves",
+   "area": "Tanga",
+   "kind": "todo",
+   "icon": "mountain",
+   "what": "Large limestone cave system a few kilometres north of Tanga, seen on a guided torch-lit tour.",
+   "why": "Scores 4.4 on Google from about 400 reviews, and a guide recommends it.",
+   "mayJune": "Expect mud and slippery ground after May rain; June should be easier.",
+   "price": "Not found",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -5.0,
+    39.05
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.4,
+    "count": 411,
+    "where": "Google"
+   },
+   "caution": "Cave floors can be slippery. Wear shoes with grip and stay with the guide.",
+   "sure": [
+    "Guided torch-lit tours are described by a guide"
+   ],
+   "unsure": [
+    "Fee and hours",
+    "Whether tours run after heavy rain",
+    "No dated recent review seen",
+    "Map pin is only approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/tp/90895/tanga-region-trip-planner",
+     "shows": "Google score"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/tanga/",
+     "shows": "guided cave tours"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Amboni_Caves",
+     "shows": "position"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Cave_on_Bongoyo_island_%283190813396%29.jpg/960px-Cave_on_Bongoyo_island_%283190813396%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cave_on_Bongoyo_island_(3190813396).jpg",
+    "shows": "A cave on Bongoyo Island, further south",
+    "credit": "mwanasimba, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Tanga town and Ndumi Village Market",
+   "area": "Tanga",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "A quiet port city to stroll, with a local market for spices, baskets, fresh juice and grilled meat skewers.",
+   "why": "Two independent guides describe it as a relaxed stop, and it has the local market the area otherwise lacks.",
+   "mayJune": "Long rains can last into May. June is easier for walking.",
+   "price": "Free to walk around",
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "at": [
+    -5.07,
+    39.1
+   ],
+   "rough": true,
+   "sure": [
+    "Sights and market described by two guides"
+   ],
+   "unsure": [
+    "Market days and hours",
+    "Whether market food is safe for a gluten-free diet",
+    "Map pin is a rough placement, not taken from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-tanga/",
+     "shows": "town and seasons",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/tanga/",
+     "shows": "market and sights"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Historic_Street_Pangani%2C_Pangani_District%2C_Tanga_Region.jpg/960px-Historic_Street_Pangani%2C_Pangani_District%2C_Tanga_Region.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Historic_Street_Pangani,_Pangani_District,_Tanga_Region.jpg",
+    "shows": "An old street in Pangani, the next town along",
+    "credit": "Mnazini, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Kind Earth Eatery",
+   "area": "Dar es Salaam",
+   "kind": "food",
+   "icon": "food",
+   "what": "Plant-leaning eatery on Kahama Road.",
+   "why": "Scores very highly on TripAdvisor.",
+   "mayJune": "No seasonal closure seen. Check hours before going in the long rains.",
+   "price": "Not found",
+   "hours": "Monday to Saturday, 1 to 10 pm; closed Sunday",
+   "at": [
+    -6.753993,
+    39.277781
+   ],
+   "rating": {
+    "score": 4.9,
+    "count": 43,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html"
+   },
+   "sure": [
+    "4.9 from 43 on TripAdvisor and 4.5 from 136 on Google"
+   ],
+   "unsure": [
+    "No dated recent review seen",
+    "How the kitchen handles gluten: nothing found",
+    "Prices"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/place/details/2800853",
+     "shows": "scores, address, hours, position"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html",
+     "shows": "listed under gluten-free options"
+    }
+   ],
+   "rough": false,
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Acai_Smoothie_Bowls_%28Unsplash%29.jpg/960px-Acai_Smoothie_Bowls_%28Unsplash%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Acai_Smoothie_Bowls_(Unsplash).jpg",
+    "shows": "Smoothie bowls with fruit",
+    "credit": "Brenda Godinez cravethebenefits, CC0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Poa Poa Restaurant",
+   "area": "Bagamoyo",
+   "kind": "food",
+   "icon": "food",
+   "what": "Swahili and continental food in a garden setting in Bagamoyo.",
+   "why": "Well scored on both Google and TripAdvisor from plenty of visitors.",
+   "mayJune": "No seasonal closure seen. Ask locally in the long rains, which can last into May.",
+   "price": "Not found",
+   "at": [
+    -6.44,
+    38.9
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 317,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found about gluten-free food or kitchen handling.",
+    "source": "https://wanderlog.com/list/geoCategory/208593/"
+   },
+   "sure": [
+    "4.5 from 317 on Google and 4.4 from 126 on TripAdvisor",
+    "Not marked closed on a list retrieved in December 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Map pin is only Bagamoyo town"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/208593/",
+     "shows": "scores and open status",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg",
+    "shows": "Chapati and beans",
+    "credit": "Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Nashe's Café",
+   "area": "Bagamoyo",
+   "kind": "food",
+   "icon": "food",
+   "what": "Cafe with coffee and rooftop seating in Bagamoyo.",
+   "why": "One of the best scored places to eat in town on both Google and TripAdvisor.",
+   "mayJune": "No seasonal closure seen. Ask locally in the long rains, which can last into May.",
+   "price": "Not found",
+   "at": [
+    -6.44,
+    38.9
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 231,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found about gluten-free food or kitchen handling.",
+    "source": "https://wanderlog.com/list/geoCategory/208593/"
+   },
+   "sure": [
+    "4.6 from 231 on Google and 4.6 from 83 on TripAdvisor",
+    "Not marked closed on a list retrieved in December 2026"
+   ],
+   "unsure": [
+    "Prices and hours",
+    "Map pin is only Bagamoyo town"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/208593/",
+     "shows": "scores and open status",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Cappuccino_in_cafe_shop.jpg/960px-Cappuccino_in_cafe_shop.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cappuccino_in_cafe_shop.jpg",
+    "shows": "A cappuccino",
+    "credit": "Alex Chan, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Kaole Ruins",
+   "area": "Bagamoyo",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Remains of two 13th-century mosques and a group of pillar tombs near Bagamoyo, with a small museum.",
+   "why": "Two guides recommend it, and it adds much older coastal history to a day in Bagamoyo.",
+   "mayJune": "Go in the morning. Expect wet ground if the long rains run into May.",
+   "price": "Entry about US$3 to 10 (the guide gives two ranges)",
+   "best": [
+    "morning"
+   ],
+   "at": [
+    -6.4634,
+    38.9468
+   ],
+   "rough": false,
+   "sure": [
+    "Recommended in a guide updated December 2026"
+   ],
+   "unsure": [
+    "Exact entry fee",
+    "Opening hours",
+    "No visitor score found"
+   ],
+   "sources": [
+    {
+     "url": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-bagamoyo/",
+     "shows": "recommendation, fee, timing",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kaole_Ruins",
+     "shows": "position"
+    },
+    {
+     "url": "https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/",
+     "shows": "recommends the ruins"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/13th_century_Kaole_mosque.jpg/960px-13th_century_Kaole_mosque.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:13th_century_Kaole_mosque.jpg",
+    "shows": "The 13th century mosque at Kaole",
+    "credit": "Vero.Lova, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  }
+ ],
+ "leftOut": [
+  {
+   "name": "Lushoto to Mtae trek",
+   "area": "Usambara Mountains",
+   "why": "Takes three to four days"
+  },
+  {
+   "name": "Kariakoo Market",
+   "area": "Dar es Salaam",
+   "why": "Canada advises a high degree of caution around this market area"
+  },
+  {
+   "name": "Coco Beach",
+   "area": "Dar es Salaam",
+   "why": "TripAdvisor 3.5, and Canada advises a high degree of caution there"
+  },
+  {
+   "name": "Botanical Garden",
+   "area": "Dar es Salaam",
+   "why": "Weak scores (3.9 Google, 2.9 TripAdvisor) and described as neglected"
+  }
+ ],
+ "recheck": [],
+ "next": [
+  "Ask Dar restaurants directly about flour, shared fryers and injera",
+  "Find a second source for Soni Falls and Lushoto market",
+  "Scores for Tanga, Pangani and Lushoto places to eat, if wanted",
+  "Better pins for places still marked rough"
+ ],
+ "maybe": [
+  {
+   "name": "Soni Falls",
+   "area": "Usambara Mountains",
+   "why": "Still one source and no score; no web calls were left to read a second guide"
+  },
+  {
+   "name": "Lushoto market",
+   "area": "Usambara Mountains",
+   "why": "Still one source, which warns of petty theft; no web calls were left to read a second guide"
+  },
+  {
+   "name": "Mambo View Point Eco Lodge",
+   "area": "Usambara Mountains",
+   "why": "No recent reviews or rating of the lodge itself found."
+  },
+  {
+   "name": "Saadani National Park",
+   "area": "Saadani and Pangani",
+   "why": "SafariBookings 3.7 from 13, few recent reports, sparse wildlife and high grass in rains"
+  },
+  {
+   "name": "Mike's Beach Restaurant",
+   "area": "Saadani and Pangani",
+   "why": "Only one source; no recent reviews checked."
+  },
+  {
+   "name": "Kitambaa Cheupe Sinza",
+   "area": "Dar es Salaam",
+   "why": "Local bar with live performances, 4.3 on Google from about 1,100, but the night and type of music are not known"
+  },
+  {
+   "name": "The Kitchen Café",
+   "area": "Tanga",
+   "why": "Indian and mixed menu on Mkwakwani Road; one guide only, no score. It serves pastries, so ask about flour"
+  },
+  {
+   "name": "D'Amour Bar and Grill",
+   "area": "Tanga",
+   "why": "Beach bar with seafood and Italian food; one guide only, no score"
+  },
+  {
+   "name": "The Funky Squids Beach Bar and Grill",
+   "area": "Bagamoyo",
+   "why": "Beachfront seafood; one guide only, no score"
+  },
+  {
+   "name": "The Lawns Hotel restaurant",
+   "area": "Usambara Mountains",
+   "why": "Historic Lushoto hotel serving hearty meals; one guide only, no score"
+  },
+  {
+   "name": "Capricorn Beach Cottages",
+   "area": "Saadani and Pangani",
+   "why": "Pizza under baobabs near Pangani; one guide only, and unclear if non-guests can eat. Pizza means flour"
+  },
+  {
+   "name": "Moyo Kitchen & Bar",
+   "area": "Dar es Salaam",
+   "why": "TripAdvisor 4.8 from 152 and on its gluten-free list, but no address or open status checked"
+  }
+ ]
+}

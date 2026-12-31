@@ -1,0 +1,104 @@
+{
+ "places-manager": {
+  "title": "Places",
+  "boss": "coordinator",
+  "state": "finished"
+ },
+ "checks-manager": {
+  "title": "Checks",
+  "boss": "coordinator",
+  "state": "finished"
+ },
+ "photos-manager": {
+  "title": "Photos",
+  "boss": "coordinator",
+  "state": "finished"
+ },
+ "app-manager": {
+  "title": "App",
+  "boss": "coordinator",
+  "state": "finished"
+ },
+ "arusha-kilimanjaro": {
+  "title": "Arusha and Kilimanjaro",
+  "boss": "places-manager"
+ },
+ "northern-parks": {
+  "title": "Northern parks",
+  "boss": "places-manager"
+ },
+ "stone-town": {
+  "title": "Stone Town",
+  "boss": "places-manager"
+ },
+ "zanzibar-beaches": {
+  "title": "Zanzibar's beaches",
+  "boss": "places-manager"
+ },
+ "dar-coast": {
+  "title": "Dar es Salaam and the coast",
+  "boss": "places-manager"
+ },
+ "southern-parks": {
+  "title": "Southern parks",
+  "boss": "places-manager"
+ },
+ "islands-south": {
+  "title": "Mafia, Pemba and Kilwa",
+  "boss": "places-manager"
+ },
+ "west-lake-victoria": {
+  "title": "The west",
+  "boss": "places-manager"
+ },
+ "photo-finder": {
+  "title": "Photo finder",
+  "boss": "photos-manager",
+  "state": "finished"
+ },
+ "website-finder": {
+  "title": "Website finder",
+  "boss": "photos-manager",
+  "state": "finished"
+ },
+ "gluten-checker": {
+  "title": "Gluten sources",
+  "boss": "checks-manager",
+  "state": "finished"
+ },
+ "pin-checker": {
+  "title": "Map positions",
+  "boss": "checks-manager",
+  "state": "finished"
+ },
+ "fact-checker": {
+  "title": "Fact checking",
+  "boss": "checks-manager",
+  "state": "finished"
+ },
+ "near-misses": {
+  "title": "Near misses",
+  "boss": "places-manager",
+  "state": "finished"
+ },
+ "facts-mainland": {
+  "title": "Mainland facts",
+  "boss": "checks-manager",
+  "state": "finished"
+ },
+ "facts-zanzibar": {
+  "title": "Zanzibar facts",
+  "boss": "checks-manager",
+  "state": "finished"
+ },
+ "area-guides": {
+  "title": "Area introductions",
+  "boss": "places-manager",
+  "state": "finished"
+ },
+ "photo-picker": {
+  "title": "Photo picker",
+  "boss": "photos-manager",
+  "state": "finished"
+ }
+}

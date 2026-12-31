@@ -1,0 +1,463 @@
+{
+ "id": "west-lake-victoria",
+ "title": "The west and Lake Victoria",
+ "covers": "Mwanza, Rubondo, Bukoba, Gombe, Mahale and Katavi",
+ "state": "finished",
+ "now": "Closed the west",
+ "areas": [
+  {
+   "name": "Mwanza",
+   "words": [
+    "mwanza",
+    "saanane",
+    "bujora",
+    "ukerewe",
+    "musoma"
+   ],
+   "state": "done",
+   "about": "Lake Victoria city with granite rocks, a small island national park and the Sukuma cultural centre at Bujora nearby.",
+   "tips": [
+    "The Bulabo Sukuma dance festival at Bujora is listed for June around Corpus Christi; confirm the 2027 dates before planning around it.",
+    "Canada warns that ferries away from the Zanzibar route are less reliable and often overcrowded; check for life jackets."
+   ],
+   "sources": [
+    {
+     "url": "https://www.safiritanzania.com/destinations/lake-western/mwanza/events",
+     "shows": "Bulabo festival held in June at Bujora",
+     "date": "2026"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "boat and ferry safety advice",
+     "date": "2026-10"
+    }
+   ],
+   "note": "Two places to eat listed. Saanane Island and the Bujora festival are unproven."
+  },
+  {
+   "name": "Rubondo Island",
+   "words": [
+    "rubondo"
+   ],
+   "state": "done",
+   "about": "Forested island park in southwestern Lake Victoria with chimpanzee tracking, forest walks and boat safaris.",
+   "tips": [
+    "Rubondo Island Camp shuts in April and May and reopens in June.",
+    "The camp asks chimp trekkers to be 12 or older and to stay at least two nights; the park permit is extra."
+   ],
+   "sources": [
+    {
+     "url": "https://asiliaafrica.com/camps-lodges/rubondo-island-camp/",
+     "shows": "season, age limit, stay rule",
+     "date": "2026"
+    },
+    {
+     "url": "https://travel.africageographic.com/destinations/tanzania/western-circuit/rubondo-island-national-park",
+     "shows": "activities and scheduled flights",
+     "date": "2026"
+    }
+   ],
+   "note": "The chimp and forest walks are the reason to come and are listed."
+  },
+  {
+   "name": "Gombe and Kigoma",
+   "words": [
+    "gombe",
+    "kigoma",
+    "ujiji"
+   ],
+   "state": "done",
+   "about": "Chimpanzee forest on Lake Tanganyika, reached by flying to Kigoma and then taking a boat.",
+   "tips": [
+    "Trekkers must be 15 or older. A lake taxi takes about four hours and a private speedboat one to two.",
+    "Canada advises a high degree of caution near refugee camps around Kigoma, and caution near the lake's Congo border because of a kidnapping risk."
+   ],
+   "sources": [
+    {
+     "url": "https://travel.africageographic.com/destinations/tanzania/western-circuit/gombe-stream-national-park",
+     "shows": "age limit, permit, boat access"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "safety advice",
+     "date": "2026-10"
+    }
+   ],
+   "note": "Gombe and Ujiji still lack recent visitor opinion."
+  },
+  {
+   "name": "Mahale",
+   "words": [
+    "mahale"
+   ],
+   "state": "done",
+   "about": "Remote mountain park on Lake Tanganyika known for chimpanzee treks.",
+   "tips": [
+    "One lodge checked is closed from March to May and opens 1 June, with flights only on Mondays and Thursdays.",
+    "Treks can be long, hot and steep; the lodge asks trekkers to be 12 or older."
+   ],
+   "sources": [
+    {
+     "url": "https://expertafrica.com/tanzania/mahale-mountains-national-park/mbali-mbali-mahale",
+     "shows": "lodge season, flights, trek demands"
+    }
+   ],
+   "note": "The chimp trek is the reason to come and is listed; nothing else here looked worth a separate detour."
+  },
+  {
+   "name": "Katavi and Kipili",
+   "words": [
+    "katavi",
+    "mpanda",
+    "kipili"
+   ],
+   "state": "done",
+   "about": "Very remote safari park in the far southwest with few camps and few visitors.",
+   "tips": [
+    "Visitors report bush flights only twice a week and three camps, so plan the dates around the flights."
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/katavi/user-reviews",
+     "shows": "recent visitor reports on access and wildlife",
+     "date": "2026-09"
+    }
+   ],
+   "note": "Katavi is listed. Kipili was not researched."
+  },
+  {
+   "name": "Bukoba",
+   "words": [
+    "bukoba",
+    "kagera",
+    "burigi"
+   ],
+   "state": "done",
+   "note": "The guide page checked named no sight worth a detour."
+  }
+ ],
+ "places": [
+  {
+   "name": "Mahale chimpanzee trek",
+   "area": "Mahale",
+   "at": [
+    -6.267,
+    29.933
+   ],
+   "rough": true,
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "Guided forest treks to see wild chimpanzees in a remote mountain park on Lake Tanganyika, with boat outings on the lake.",
+   "why": "Visitors in April, September and November 2025 rated it highly, with time near the chimpanzees the main draw.",
+   "mayJune": "Closed in May at the lodge checked: shut March to May, opens 1 June. Plan for June.",
+   "price": "Not found",
+   "splurge": true,
+   "best": [
+    "morning"
+   ],
+   "caution": "Canada advises caution around Lake Tanganyika near the Congo border because of a kidnapping risk. Treks can be long, hot and steep. The lake is fresh water, so swimming carries a schistosomiasis risk.",
+   "sure": [
+    "Recent visits: April 2025 reviews on SafariBookings and September and November 2025 reviews on Expert Africa",
+    "One lodge is open 1 June to 28 February, with flights Mondays and Thursdays and stays of 3, 4 or 7 nights",
+    "The lodge asks trekkers to be 12 or older"
+   ],
+   "unsure": [
+    "2027 flight days, park and permit fees, and whether masks are required",
+    "The same source also says lodges reopen toward the end of May"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mahale_Mountains_National_Park",
+     "shows": "park position"
+    },
+    {
+     "url": "https://www.safaribookings.com/mahale/user-reviews",
+     "shows": "4.3 from 13 reviews, visits in April 2025",
+     "date": "2025-04"
+    },
+    {
+     "url": "https://expertafrica.com/tanzania/mahale-mountains-national-park/reviews/1",
+     "shows": "traveller reviews from 2025",
+     "date": "2025-11"
+    },
+    {
+     "url": "https://expertafrica.com/tanzania/mahale-mountains-national-park/mbali-mbali-mahale",
+     "shows": "season, flights, age limit, trek demands"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "safety advice",
+     "date": "2026-10"
+    }
+   ],
+   "rating": {
+    "score": 4.3,
+    "count": 13,
+    "where": "SafariBookings"
+   },
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Adult_male_chimps_in_mahale.jpg/960px-Adult_male_chimps_in_mahale.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Adult_male_chimps_in_mahale.jpg",
+    "shows": "Chimpanzees in Mahale",
+    "credit": "Caelio, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Katavi National Park safari",
+   "area": "Katavi and Kipili",
+   "at": [
+    -6.833,
+    31.25
+   ],
+   "rough": true,
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "Game viewing in a large, remote and little visited national park.",
+   "why": "Recent visitors praised the wild, uncrowded feel, in reviews from 2025 and September 2026.",
+   "mayJune": "Aim for June. No recent June visit was found; older visitor reviews include June trips. May is unconfirmed.",
+   "price": "Not found; a recent visitor calls it expensive",
+   "splurge": true,
+   "caution": "One September 2026 visitor reports fewer lion sightings, which they put down to illegal fishing pushing lions into remote areas.",
+   "sure": [
+    "Visited in September 2026 and April 2025 (SafariBookings) and September to October 2025 (Expert Africa)",
+    "A recent visitor reports flights twice a week and three camps"
+   ],
+   "unsure": [
+    "Which camps are open in May and June 2027",
+    "Park fees and flight costs"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 27,
+    "where": "SafariBookings"
+   },
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/katavi/user-reviews",
+     "shows": "rating, recent and June visits",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://expertafrica.com/tanzania/katavi-national-park/reviews/1",
+     "shows": "traveller reviews",
+     "date": "2025-10"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Katavi_National_Park",
+     "shows": "park position"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Katavi.jpg/960px-Katavi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Katavi.jpg",
+    "shows": "Grassland and forest in Katavi National Park",
+    "credit": "Calle v H, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Salma Cone",
+   "area": "Mwanza",
+   "kind": "food",
+   "icon": "food",
+   "at": [
+    -2.517938,
+    32.900563
+   ],
+   "rough": false,
+   "what": "Casual Italian and American food on Bantu Street in central Mwanza.",
+   "why": "Scores 4.8 from 67 Tripadvisor reviews and 4.0 from 1,010 in a business directory, with nothing seen suggesting it has closed.",
+   "mayJune": "Nothing seen suggests a seasonal closure.",
+   "price": "Mid-range",
+   "splurge": false,
+   "rating": {
+    "score": 4.8,
+    "count": 67,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found either way."
+   },
+   "sure": [
+    "Listed on Tripadvisor's Mwanza restaurant page",
+    "Address on Bantu Street with a map code"
+   ],
+   "unsure": [
+    "No dated recent review was seen",
+    "Opening hours and prices"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com.my/Restaurants-g678707-Mwanza_Mwanza_Region.html",
+     "shows": "score and cuisine",
+     "date": "2026"
+    },
+    {
+     "url": "https://synara.ar/en/business-directory/company/salma-cone-60965166",
+     "shows": "address and second score"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Margherita_-_Five50_Aria.jpg/960px-Margherita_-_Five50_Aria.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Margherita_-_Five50_Aria.jpg",
+    "shows": "A margherita pizza",
+    "credit": "pelican, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Mo & Pragz Kitchen",
+   "area": "Mwanza",
+   "kind": "food",
+   "icon": "food",
+   "at": [
+    -2.52,
+    32.9
+   ],
+   "rough": true,
+   "what": "Lakeside restaurant by the yacht club with a long menu including Chinese, Indian and Italian dishes.",
+   "why": "Scores 4.9 from 54 Tripadvisor reviews, and travellers on iOverlander like the lake view and food, with mixed word on prawns.",
+   "mayJune": "Nothing seen suggests a seasonal closure.",
+   "price": "Mid-range",
+   "splurge": false,
+   "rating": {
+    "score": 4.9,
+    "count": 54,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found either way."
+   },
+   "sure": [
+    "Listed on Tripadvisor's Mwanza restaurant page",
+    "Traveller comments place it on the lake next to a yacht club"
+   ],
+   "unsure": [
+    "The map pin marks Mwanza only, not the restaurant",
+    "No dated recent review was seen",
+    "Opening hours and prices"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com.my/Restaurants-g678707-Mwanza_Mwanza_Region.html",
+     "shows": "score and cuisine",
+     "date": "2026"
+    },
+    {
+     "url": "https://app.ioverlander.com/places/158589-mo-pragz-kitchen",
+     "shows": "traveller comments"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+    "shows": "Grilled meat and fish",
+    "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Rubondo Island chimpanzee and forest walks",
+   "area": "Rubondo Island",
+   "kind": "todo",
+   "icon": "wildlife",
+   "at": [
+    -2.338,
+    31.859
+   ],
+   "rough": true,
+   "what": "Guided chimpanzee tracking and forest walks on a forested island in Lake Victoria, with boat safaris.",
+   "why": "Guidebook writers rate the island 4, 4 and 3 out of 5, and an April 2025 visitor gave 5, though the chimps can be wary.",
+   "mayJune": "Closed in May: the main camp shuts in April and May. June works.",
+   "price": "Camp about US$690 to 940 a person a night; permit, park fees, flights extra",
+   "splurge": true,
+   "best": [
+    "morning"
+   ],
+   "caution": "Tracking can mean pushing through dense undergrowth. The lake is fresh water, so swimming carries a schistosomiasis risk.",
+   "sure": [
+    "Camp open June to March",
+    "Chimp trekking is for ages 12 and up, with at least two nights at the camp",
+    "Visitor review from April 2025"
+   ],
+   "unsure": [
+    "Whether you will get a clear view of chimps",
+    "Chimp permit price"
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/rubondo-island/user-reviews",
+     "shows": "recent visitor praise",
+     "date": "2025-04"
+    },
+    {
+     "url": "https://www.safaribookings.com/rubondo-island/expert-reviews",
+     "shows": "guidebook writers' ratings and chimp viewing"
+    },
+    {
+     "url": "https://asiliaafrica.com/camps-lodges/rubondo-island-camp/",
+     "shows": "season, age limit, rates",
+     "date": "2026"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rubondo_Island_National_Park",
+     "shows": "position"
+    }
+   ],
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Rubondo_National_Park.jpg/960px-Rubondo_National_Park.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rubondo_National_Park.jpg",
+    "shows": "Rubondo Island and Lake Victoria",
+    "credit": "Asterlegorch367, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  }
+ ],
+ "leftOut": [
+  {
+   "name": "Saanane Island National Park",
+   "area": "Mwanza",
+   "why": "Not listed yet: the visitor reviews read are from 2017 and 2018, some upset by caged lions; the one newer guide has inconsistent dates."
+  },
+  {
+   "name": "Hotel Tilapia restaurant",
+   "area": "Mwanza",
+   "why": "Scores 4.0 from 222 Tripadvisor reviews, under the bar, with a split between recent reviews."
+  },
+  {
+   "name": "New Rose Cafe",
+   "area": "Bukoba",
+   "why": "One guide listing, with no score or recent review."
+  }
+ ],
+ "recheck": [],
+ "next": [
+  "Settle Gombe, Bujora and Ujiji.",
+  "Kipili and Ukerewe are still unresearched."
+ ],
+ "maybe": [
+  {
+   "name": "Gombe chimpanzee trek",
+   "area": "Gombe and Kigoma",
+   "why": "Needs a second good recent account: visits seen scored 4 of 5 (December 2026) and 1 of 5 (February 2026, mostly about lodging)."
+  },
+  {
+   "name": "Bulabo Sukuma dance festival, Bujora",
+   "area": "Mwanza",
+   "why": "Lonely Planet describes the Sukuma museum, 18 km east of Mwanza, and its June festival. Needs visitor opinion, a position and 2027 dates."
+  },
+  {
+   "name": "Livingstone memorial, Ujiji",
+   "area": "Gombe and Kigoma",
+   "why": "Needs recent visitor opinion and an exact position."
+  }
+ ]
+}

@@ -1,0 +1,2237 @@
+{
+ "id": "arusha-kilimanjaro",
+ "title": "Arusha and Kilimanjaro",
+ "covers": "Arusha, Arusha National Park, Moshi and the lower slopes of Kilimanjaro",
+ "state": "finished",
+ "now": "Noted the park walk's earlier name in the app",
+ "areas": [
+  {
+   "name": "Arusha",
+   "words": [
+    "arusha"
+   ],
+   "state": "done",
+   "note": "Restaurants and live music covered; no coffee farm met the bar",
+   "about": "A large, busy city and the main base for northern safaris, where people stop for its food, markets and museums.",
+   "tips": [
+    "Greet people before you ask for anything: a handshake and \"habari\" go down well.",
+    "The city is spread out, so plan on a taxi, tuk-tuk or motorbike taxi between places, and do not walk after dark."
+   ],
+   "sources": [
+    {
+     "url": "https://wearetanzania.nuxt.dev/plan/safety-practical-info/moshi-vs-arusha-tanzania-base",
+     "shows": "city size, safari base, getting around"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "museums and market",
+     "date": "2025-06"
+    },
+    {
+     "url": "https://www.milehacker.com/travel/tanzania/arusha/arusha-travel-tips-money-safety-culture/",
+     "shows": "greeting customs",
+     "date": "2026"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "avoid walking outside after dark",
+     "date": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "name": "Arusha National Park",
+   "words": [
+    "arusha national park",
+    "momella",
+    "meru"
+   ],
+   "state": "done",
+   "note": "Walk and canoeing listed; May canoeing and fees unconfirmed",
+   "about": "A park near Arusha where you can walk with a ranger and canoe, with giraffe, zebra and buffalo to see.",
+   "tips": [
+    "Park fees rise on 16 May: on the official 2023/24 list, with VAT added, an adult pays US$59 instead of US$53.10."
+   ],
+   "sources": [
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "walking with a ranger and wildlife",
+     "date": "2025-06"
+    },
+    {
+     "url": "https://kilimania.co.tz/arusha-national-park-day-trip-guide/",
+     "shows": "canoeing and ranger",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees and low season to 15 May, before VAT",
+     "date": "2023-07"
+    }
+   ]
+  },
+  {
+   "name": "Moshi",
+   "words": [
+    "moshi"
+   ],
+   "state": "done",
+   "note": "Restaurants well covered; no market met the bar",
+   "about": "A small, relaxed town near Kilimanjaro that people use as a base for the mountain and its foothills.",
+   "tips": [
+    "Look for Kilimanjaro on a clear morning. Cloud and rain make views less reliable in May, and the dry season starts in late June.",
+    "The town is easy to walk by day. After dark, take a taxi."
+   ],
+   "sources": [
+    {
+     "url": "https://wearetanzania.nuxt.dev/plan/safety-practical-info/moshi-vs-arusha-tanzania-base",
+     "shows": "town, mountain views, May and June, walkability"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "avoid walking outside after dark",
+     "date": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "name": "Kilimanjaro foothills",
+   "words": [
+    "kilimanjaro",
+    "marangu",
+    "machame",
+    "materuni",
+    "chala"
+   ],
+   "state": "done",
+   "note": "Materuni, Mandara Hut and Ndoro waterfall listed; no score found for the Chagga caves",
+   "about": "The green lower slopes of the mountain, where people go on day walks to waterfalls, coffee farms and the first hut on the Marangu route.",
+   "tips": [
+    "Paths get slippery and muddy after rain, so wear hiking boots, especially in May.",
+    "Ask before you photograph anyone."
+   ],
+   "sources": [
+    {
+     "url": "https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania",
+     "shows": "waterfall and coffee day",
+     "date": "2024-04"
+    },
+    {
+     "url": "https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/",
+     "shows": "day walk to Mandara Hut",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://kilimania.co.tz/waterfalls-near-moshi/",
+     "shows": "walks and rain conditions",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317084-d19449068-Reviews-Materuni_Coffee_Waterfalls_Trail-Moshi_Kilimanjaro_Region.html",
+     "shows": "mud on the path, May 2026 reviews",
+     "date": "2026-07"
+    },
+    {
+     "url": "https://travel.gc.ca/destinations/tanzania",
+     "shows": "ask permission before photographing people",
+     "date": "2026-10-30"
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "The Blue Heron",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Garden restaurant known for pizza, with a small workshop and clothes boutique on site.",
+   "why": "Well rated on TripAdvisor and Google, with reviews through late 2026. A relaxed garden meal in town.",
+   "mayJune": "No May or June closure found, and it was reviewed in both months of 2026. Ask for a covered table if it rains.",
+   "price": "Not found",
+   "hours": "Sunday to Friday 10 am to 10 pm, Saturday 9 am to 10 pm",
+   "best": [
+    "afternoon",
+    "evening"
+   ],
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.3,
+    "count": 486,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "TripAdvisor tags it for gluten-free options (a tag only)",
+    "Listed with live music"
+   ],
+   "unsure": [
+    "Which nights have live music: a guide says evenings",
+    "Prices",
+    "The pin marks only Arusha town, not the restaurant"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html",
+     "shows": "rating, hours, recent reviews, gluten-free and live music listing",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557572",
+     "shows": "Google rating",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://thebeastofafrica.co.tz/guides/arusha-nightlife-bars/",
+     "shows": "evening live music",
+     "date": "2026-09"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/European_Margaretha_pizza.jpg/960px-European_Margaretha_pizza.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:European_Margaretha_pizza.jpg",
+    "shows": "A margherita pizza",
+    "credit": "The Pizza Bike, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "George's Tavern",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.",
+   "why": "Highly rated on TripAdvisor and Google, with reviews as recent as November 2026.",
+   "mayJune": "No seasonal closure found. An indoor or covered table is worth asking for on a wet evening.",
+   "price": "Not found",
+   "hours": "Closed Monday. Tuesday to Sunday, about 10 or 11 am to 11 pm",
+   "best": [
+    "afternoon",
+    "evening"
+   ],
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.7,
+    "count": 799,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "unsafe",
+    "note": "A 2019 report of flour beside the gluten-free pizza was found in an earlier check. It stands, though nobody could open the review again. An undated Wanderlog listing mentions rice-flour pizza, and TripAdvisor tags gluten-free options.",
+    "source": "https://wanderlog.com/list/geoCategory/557572"
+   },
+   "caution": "Not safe for a strict gluten-free diet: a 2019 report put flour beside the gluten-free pizza.",
+   "sure": [
+    "Open: reviewed in November 2026",
+    "A listing reports gluten-free options",
+    "A 2026 guide lists live bands, best on Friday and Saturday"
+   ],
+   "unsure": [
+    "Opening time: one site says 10 am, another 11 am",
+    "A smaller vegetarian site rates it only 3 out of 5",
+    "The pin marks only Arusha town, not the restaurant",
+    "A 2024 visitor account of gluten-free catering was not reopened",
+    "The 2019 flour report could not be reopened"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-Georges_Tavern-Arusha_Arusha_Region.html",
+     "shows": "rating, hours, recent reviews, gluten-free listing",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557572",
+     "shows": "Google rating 4.5 from 1,100 and rice-flour pizza",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-or105-Georges_Tavern-Arusha_Arusha_Region.html",
+     "shows": "2024 review mentioning gluten-free catering",
+     "date": "2024-10"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/arusha/print",
+     "shows": "hours and a lower rating",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://www.gnadesafaris.com/post/nightlife-in-arusha",
+     "shows": "live bands on Friday and Saturday",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-31",
+   "website": "http://www.georges.co.tz/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Chicken_Khana.jpg/960px-Chicken_Khana.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_Khana.jpg",
+    "shows": "A Nepali set meal",
+    "credit": "Gaurav Dhwaj Khadka, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   },
+   "websitePicture": true
+  },
+  {
+   "name": "Khan's Barbeque",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Street barbecue on Mosque Street, a motor-parts shop by day, serving chicken, kebabs and salads in the evening.",
+   "why": "Scores 4.6 from over 1,000 TripAdvisor reviews and 4.4 to 4.5 on Google; a lively, cheap taste of Arusha street barbecue.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 1075,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "On Mosque Street",
+    "Cheap price band"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Opening time: said to start around sunset",
+    "The pin marks only the town, not the spot"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html",
+     "shows": "TripAdvisor score and price band",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557572",
+     "shows": "Google score, address and what it is",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "best": [
+    "evening"
+   ],
+   "website": "https://khansbbq.com",
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Grill_time.jpg/960px-Grill_time.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grill_time.jpg",
+    "shows": "Skewers on a charcoal grill in Tanzania",
+    "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Five Chutneys",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Small vegetarian and vegan Indian eatery on Azimio Street with dosas and other street food.",
+   "why": "Scores 4.8 from about 300 TripAdvisor reviews and 4.7 from 642 on Google, and it is cheap.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 302,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "Cash only",
+    "Vegetarian and vegan"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Wednesday hours not listed",
+    "The pin marks only the town, not the spot"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html",
+     "shows": "TripAdvisor score and price band",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557572",
+     "shows": "Google score and address",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/arusha/print",
+     "shows": "hours and cash only",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "hours": "About 8:30 am to 8:30 pm, Sunday 9 am to 5 pm",
+   "best": [
+    "afternoon"
+   ],
+   "website": "https://fivechutneys.com",
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/%275%27_A_vegetarian_thali%2C_traditional_style_of_serving_a_meal_in_India.jpg/960px-%275%27_A_vegetarian_thali%2C_traditional_style_of_serving_a_meal_in_India.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:'5'_A_vegetarian_thali,_traditional_style_of_serving_a_meal_in_India.jpg",
+    "shows": "A vegetarian thali",
+    "credit": "Ankur P, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Chinese Whispers",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Chinese and international restaurant upstairs at Njiro Complex.",
+   "why": "Scores 4.8 from 710 TripAdvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 710,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "Mid to upper price band",
+    "First floor of Njiro Complex, Njiro Road"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "The pin marks only the town, not the spot"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html",
+     "shows": "TripAdvisor score and price band",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/557572",
+     "shows": "Google score and address",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "best": [
+    "evening"
+   ],
+   "website": "https://chinesewhispers.co.tz",
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Fried_rice_with_seafood.jpg/960px-Fried_rice_with_seafood.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fried_rice_with_seafood.jpg",
+    "shows": "Fried rice with seafood",
+    "credit": "Geoffreyrabbit, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Kuonana",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "food",
+   "what": "African and European restaurant on Kibongoto Road.",
+   "why": "Scores 4.8 from about 350 TripAdvisor reviews and 4.4 from 422 on Google.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 353,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "sure": [
+    "Listed as open in December 2026"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "The pin marks only the town, not the spot"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html",
+     "shows": "TripAdvisor score",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score and address",
+     "date": "2026-12"
+    }
+   ],
+   "best": [
+    "evening"
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
+    "shows": "Steak and mashed potatoes in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Jackfruit Cafe",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Cafe on Peter's Road known for Italian food and pizza.",
+   "why": "Scores 4.9 on TripAdvisor and 4.7 from 459 on Google, one of the best liked in Moshi.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.336813,
+    37.317313
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.9,
+    "count": 113,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "sure": [
+    "Listed as open in December 2026"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "Whether pizza flour is shared with other dishes"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html",
+     "shows": "TripAdvisor score",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score and address",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/moshi/print",
+     "shows": "map code",
+     "date": "2026-10"
+    }
+   ],
+   "best": [
+    "afternoon"
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/L%27Oro_di_Napoli_-_January_2025_-_Sarah_Stierch_17.jpg/960px-L%27Oro_di_Napoli_-_January_2025_-_Sarah_Stierch_17.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:L'Oro_di_Napoli_-_January_2025_-_Sarah_Stierch_17.jpg",
+    "shows": "A Neapolitan pizza",
+    "credit": "Missvain, CC0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Milan's",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Cheap Indian restaurant on Mawenzi Road that also does pizza.",
+   "why": "Scores 4.7 from over 700 TripAdvisor reviews and 4.3 on Google, at low prices.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.7,
+    "count": 765,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
+   },
+   "sure": [
+    "Cheap price band",
+    "Listed as open in December 2026"
+   ],
+   "unsure": [
+    "Hours",
+    "The pin marks only the town, not the spot"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html",
+     "shows": "TripAdvisor score and price band",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score and address",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
+     "shows": "gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "best": [
+    "evening"
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Classic_Thali.jpg/960px-Classic_Thali.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Classic_Thali.jpg",
+    "shows": "An Indian thali",
+    "credit": "Vishluck007, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Union Coffee",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Coffee house linked to the local coffee growers' cooperative, on Arusha Road.",
+   "why": "Scores 4.2 from about 1,500 Google and 600 TripAdvisor reviews; an easy coffee stop with a local story.",
+   "price": "Not found",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "at": [
+    -3.354187,
+    37.339063
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.2,
+    "count": 1485,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "none",
+    "note": "Nothing found. Ask before ordering."
+   },
+   "sure": [
+    "Listed as open"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "The cooperative link rests on its website address, kncutanzania.com"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "scores and address",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://wanderlog.com/explore/79312/moshi",
+     "shows": "address code and open status",
+     "date": "2026-10"
+    }
+   ],
+   "best": [
+    "morning",
+    "afternoon"
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "shows": "Coffee beans from a farm in Tanzania",
+    "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Africafe",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Cafe and restaurant on Boma Road with a mixed menu.",
+   "why": "Scores 4.2 from about 500 TripAdvisor reviews and 4.3 from over 800 on Google; handy near the museums.",
+   "mayJune": "No May or June closure found.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html",
+     "shows": "TripAdvisor score",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
+     "shows": "Google score and address",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "sure": [
+    "On Boma Road"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.2,
+    "count": 521,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "checked": "2026-12-31",
+   "website": "http://africafecoffee.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "shows": "A cappuccino in Dar es Salaam",
+    "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Jay's Kitchen",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Korean and Asian food with a coffee shop, on Boma Road.",
+   "why": "Scores 4.7 from about 160 TripAdvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.",
+   "mayJune": "No May or June closure found.",
+   "price": "Not found",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html",
+     "shows": "TripAdvisor score",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score and address",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
+     "shows": "gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "sure": [
+    "Listed as open in December 2026"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.7,
+    "count": 161,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
+   },
+   "checked": "2026-12-31",
+   "website": "https://www.jaystz.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Bibimbap_%40_Oh_Geul_Boh_Geul_Restaurant_%286652242149%29.jpg/960px-Bibimbap_%40_Oh_Geul_Boh_Geul_Restaurant_%286652242149%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_@_Oh_Geul_Boh_Geul_Restaurant_(6652242149).jpg",
+    "shows": "Bibimbap, a Korean rice dish",
+    "credit": "andrewarchy, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Moshi Delight",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Italian and Indian restaurant on Boma Road.",
+   "why": "Scores 4.9 on TripAdvisor and 4.6 from 268 on Google.",
+   "mayJune": "No May or June closure found.",
+   "price": "Not found",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html",
+     "shows": "TripAdvisor score",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score and address",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/moshi/print",
+     "shows": "gluten-free tag",
+     "date": "2026"
+    }
+   ],
+   "sure": [
+    "Listed as open in December 2026"
+   ],
+   "unsure": [
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 268,
+    "where": "Google"
+   },
+   "website": "https://moshidelightrestaurant.com",
+   "gluten": {
+    "level": "food",
+    "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.happycow.net/africa/tanzania/moshi/print"
+   },
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Margherita_Originale.JPG/960px-Margherita_Originale.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Margherita_Originale.JPG",
+    "shows": "A margherita pizza",
+    "credit": "Mario56, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Cultural Heritage Centre",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Large privately owned gallery of African art and crafts, with a cafe.",
+   "why": "Scores 4.5 from over 3,000 Google reviews and 4.2 from 1,200 on TripAdvisor; good for an hour or two of art.",
+   "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
+   "price": "Not found",
+   "at": [
+    -3.376312,
+    36.659813
+   ],
+   "rough": false,
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
+     "shows": "scores and map code",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "what is there",
+     "date": "2025-06"
+    }
+   ],
+   "sure": [
+    "Art, carvings, paintings and beadwork"
+   ],
+   "unsure": [
+    "Hours and entry cost",
+    "Much of it is also a shop"
+   ],
+   "rating": {
+    "score": 4.5,
+    "count": 3406,
+    "where": "Google"
+   },
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Stone_Town%2C_Zanzibar%2C_afri%C4%8Dke_maske.jpg/960px-Stone_Town%2C_Zanzibar%2C_afri%C4%8Dke_maske.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stone_Town,_Zanzibar,_afri%C4%8Dke_maske.jpg",
+    "shows": "Carved masks for sale in Stone Town",
+    "credit": "DjordjeMarkovic, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Shanga workshop",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "shop",
+   "what": "Craft workshop that employs people with disabilities and uses recycled materials.",
+   "why": "Scores 4.6 from 179 Google reviews; you can see things being made, with a social purpose.",
+   "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
+   "price": "Not found",
+   "at": [
+    -3.374313,
+    36.644063
+   ],
+   "rough": false,
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
+     "shows": "score, map code and description",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "listed as worth a visit",
+     "date": "2025-06"
+    }
+   ],
+   "sure": [
+    "Listed as open"
+   ],
+   "unsure": [
+    "Hours and visit times"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 179,
+    "where": "Google"
+   },
+   "website": "https://shanga.org",
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg/960px-Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kanga_and_kitenge_in_Tengeru_Market,_Arusha,_Tanzania.jpg",
+    "shows": "Printed cloth at Tengeru market near Arusha",
+    "credit": "Fanny Schertzer, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "National Natural History Museum",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Museum in the old German fort, with human origins exhibits.",
+   "why": "Scores 4.2 from 284 Google reviews; the best short history stop in town.",
+   "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
+   "price": "Not found",
+   "at": [
+    -3.369563,
+    36.696063
+   ],
+   "rough": false,
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
+     "shows": "score and map code",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "building and exhibits",
+     "date": "2025-06"
+    }
+   ],
+   "sure": [
+    "In a former German colonial fort",
+    "Has human evolution exhibits"
+   ],
+   "unsure": [
+    "Hours and fee",
+    "TripAdvisor lists the Old Boma at only 3.8"
+   ],
+   "rating": {
+    "score": 4.2,
+    "count": 284,
+    "where": "Google"
+   },
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Olduvai_Museum.jpg/960px-Olduvai_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Olduvai_Museum.jpg",
+    "shows": "Inside the museum at Olduvai Gorge",
+    "credit": "David Berkowitz, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Arusha Declaration Museum",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "info",
+   "what": "Small museum on independence and the 1967 Arusha Declaration.",
+   "why": "Scores 4.2 from 128 Google reviews; adds the modern political history of Tanzania.",
+   "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
+   "price": "Not found",
+   "at": [
+    -3.368938,
+    36.687938
+   ],
+   "rough": false,
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
+     "shows": "score and map code",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "what it covers",
+     "date": "2025-06"
+    }
+   ],
+   "sure": [
+    "Covers the 1967 Arusha Declaration"
+   ],
+   "unsure": [
+    "Hours and fee"
+   ],
+   "rating": {
+    "score": 4.2,
+    "count": 128,
+    "where": "Google"
+   },
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Arusha_Declaration_Monument_by_Jaba1977_02.jpg/960px-Arusha_Declaration_Monument_by_Jaba1977_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Arusha_Declaration_Monument_by_Jaba1977_02.jpg",
+    "shows": "The Arusha Declaration Monument",
+    "credit": "Jaba1977, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Arusha Central Market",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "shop",
+   "what": "Large, busy public market for produce, spices and household goods.",
+   "why": "A real local market rather than a souvenir one; scores 4.2 on Google and is in an independent guide.",
+   "mayJune": "Open-air parts can be muddy in May.",
+   "price": "Not found",
+   "at": [
+    -3.370937,
+    36.687438
+   ],
+   "rough": false,
+   "sources": [
+    {
+     "url": "https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha",
+     "shows": "score and address",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "what it is like",
+     "date": "2025-06"
+    }
+   ],
+   "sure": [
+    "Sells food, spices and clothing",
+    "Busy and loosely organised"
+   ],
+   "unsure": [
+    "Hours",
+    "Other listings score it 3.8 to 3.9"
+   ],
+   "rating": {
+    "score": 4.2,
+    "count": 193,
+    "where": "Google"
+   },
+   "caution": "Busy and crowded: keep valuables out of sight.",
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Mtaa_wa_Arusha_Sokoni.jpg/960px-Mtaa_wa_Arusha_Sokoni.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mtaa_wa_Arusha_Sokoni.jpg",
+    "shows": "A busy local market in the Arusha region",
+    "credit": "Garnacite, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Arusha National Park walk and canoeing",
+   "area": "Arusha National Park",
+   "kind": "todo",
+   "icon": "wildlife",
+   "what": "Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or so from Arusha.",
+   "why": "One of the few parks where you can walk and paddle among wildlife; Momella Lakes score 4.8 on TripAdvisor.",
+   "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
+   "price": "Tours US$215 to 340; park fee US$53.10 to 15 May, US$59 from 16 May",
+   "at": [
+    -3.23,
+    36.88
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html",
+     "shows": "Momella Lakes score",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "walking with a ranger and wildlife",
+     "date": "2025-06"
+    },
+    {
+     "url": "https://kilimania.co.tz/arusha-national-park-day-trip-guide/",
+     "shows": "canoeing, armed ranger and tour price",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees 2023/24, before VAT; low season 15 Mar to 15 May",
+     "date": "2023-07"
+    }
+   ],
+   "sure": [
+    "Walks are led by a ranger",
+    "Giraffe, zebra and buffalo can be seen",
+    "Official adult park fee with 18% VAT added: US$53.10 to 15 May, US$59 from 16 May",
+    "With VAT, a 1 to 4 hour walk is US$23.60 and 2 hours of canoeing US$23.60 an adult"
+   ],
+   "unsure": [
+    "Whether canoeing runs in May",
+    "The pin is approximate",
+    "The park fee list found is for July 2023 to June 2024; no 2027 list seen",
+    "Whether tour prices include the park fees"
+   ],
+   "rating": {
+    "score": 4.8,
+    "count": 19,
+    "where": "TripAdvisor"
+   },
+   "splurge": true,
+   "caution": "Hippos live in the lakes: canoe only with a guide.",
+   "checked": "2026-12-30",
+   "formerly": [
+    "Arusha National Park"
+   ],
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arusha_National_Park_Landscape.jpg/960px-Arusha_National_Park_Landscape.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Arusha_National_Park_Landscape.jpg",
+    "shows": "Arusha National Park",
+    "credit": "Roman Boed, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Lake Duluti canoeing",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "boat",
+   "what": "Paddling on a small crater lake just east of Arusha.",
+   "why": "A calm half day with birdlife, scoring 4.3 on TripAdvisor and listed by Rough Guides.",
+   "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
+   "price": "Not found",
+   "at": [
+    -3.39,
+    36.79
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html",
+     "shows": "score",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "shows": "canoeing and birds",
+     "date": "2025-06"
+    }
+   ],
+   "sure": [
+    "No paddling experience needed"
+   ],
+   "unsure": [
+    "Price and booking",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.3,
+    "count": 77,
+    "where": "TripAdvisor"
+   },
+   "caution": "Fresh water can carry schistosomiasis.",
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Lake_Duluti_View.jpg/960px-Lake_Duluti_View.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Duluti_View.jpg",
+    "shows": "Lake Duluti",
+    "credit": "Timz art (T.Mbilinyi), CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Materuni waterfall and coffee",
+   "area": "Kilimanjaro foothills",
+   "kind": "todo",
+   "icon": "walk",
+   "what": "Village walk on Kilimanjaro's slopes to a tall waterfall, with coffee making and lunch.",
+   "why": "Very well reviewed: a combined tour scores 5.0 from over 800 TripAdvisor reviews.",
+   "mayJune": "Reviewed in May 2026. The path can be muddy, so bring hiking boots.",
+   "price": "Private tours from about US$85 to 130 a person",
+   "at": [
+    -3.25,
+    37.4
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g3532482-Activities-c57-t162-Kilimanjaro_Region.html",
+     "shows": "tour score and price",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania",
+     "shows": "what the day includes",
+     "date": "2024-04"
+    },
+    {
+     "url": "https://kilimania.co.tz/waterfalls-near-moshi/",
+     "shows": "walk time and rain conditions",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317084-d19449068-Reviews-Materuni_Coffee_Waterfalls_Trail-Moshi_Kilimanjaro_Region.html",
+     "shows": "score, May and July 2026 reviews, mud on the path",
+     "date": "2026-07"
+    }
+   ],
+   "sure": [
+    "About 45 to 60 minutes' walk each way",
+    "Path gets slippery after rain",
+    "Reviewed in May and July 2026"
+   ],
+   "unsure": [
+    "The score is for a tour, not the waterfall",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.8,
+    "count": 33,
+    "where": "TripAdvisor"
+   },
+   "caution": "Slick rocks. Fresh water can carry schistosomiasis.",
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Materuni1.jpg/960px-Materuni1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Materuni1.jpg",
+    "shows": "Materuni waterfall",
+    "credit": "Czeus25 Masele, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Kikuletwa hot springs",
+   "area": "Moshi",
+   "kind": "todo",
+   "icon": "leaf",
+   "what": "Clear, warm spring pools under trees, about an hour from Moshi, also called Chemka.",
+   "why": "Scores 4.6 from 517 TripAdvisor reviews; an easy swim day.",
+   "mayJune": "Rain can make paths slippery, and May water may be less clear.",
+   "price": "Entry about US$15 (one undated guide)",
+   "at": [
+    -3.44,
+    37.19
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317084-d3860235-Reviews-Kikuletwa_Hotsprings-Moshi_Kilimanjaro_Region.html",
+     "shows": "score and recent reviews",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania",
+     "shows": "what it is like",
+     "date": "2024-04"
+    },
+    {
+     "url": "https://safarifind.com/destinations/kikuletwa-chemka-hot-springs-maji-moto",
+     "shows": "entry fee only; page is undated",
+     "date": "2026-10"
+    }
+   ],
+   "sure": [
+    "Reviewed in November 2026",
+    "No official lifeguards"
+   ],
+   "unsure": [
+    "Rainy season water clarity",
+    "The pin is approximate",
+    "The US$15 entry fee is from one undated travel site"
+   ],
+   "rating": {
+    "score": 4.6,
+    "count": 517,
+    "where": "TripAdvisor"
+   },
+   "caution": "Current and deep spots, no lifeguards, reports of pushy sellers. Fresh water can carry schistosomiasis.",
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Kikuletwa_Hotspring.jpg/960px-Kikuletwa_Hotspring.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kikuletwa_Hotspring.jpg",
+    "shows": "Kikuletwa (Chemka) hot springs",
+    "credit": "Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Lake Chala",
+   "area": "Moshi",
+   "kind": "todo",
+   "icon": "view",
+   "what": "Deep crater lake on the Kenya border, for rim walks and views.",
+   "why": "Scores 4.4 from 196 TripAdvisor reviews and appears in an independent guide.",
+   "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
+   "price": "Not found",
+   "at": [
+    -3.32,
+    37.7
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/Attractions-g3532482-Activities-c57-t162-Kilimanjaro_Region.html",
+     "shows": "score",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania",
+     "shows": "description and swimming warning",
+     "date": "2024-04"
+    }
+   ],
+   "sure": [
+    "A guide warns of possible crocodiles"
+   ],
+   "unsure": [
+    "Entry fee and canoe rules",
+    "The pin is approximate"
+   ],
+   "rating": {
+    "score": 4.4,
+    "count": 196,
+    "where": "TripAdvisor"
+   },
+   "caution": "Do not swim: crocodiles may be present. Fresh water can carry schistosomiasis.",
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Lake_Chala_2.jpg/960px-Lake_Chala_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Chala_2.jpg",
+    "shows": "Lake Chala",
+    "credit": "Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
+  },
+  {
+   "name": "Mandara Hut day walk",
+   "area": "Kilimanjaro foothills",
+   "kind": "todo",
+   "icon": "mountain",
+   "what": "Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi Crater.",
+   "why": "A real taste of Kilimanjaro in one day; day-hike tours score 5.0 from about 90 reviews.",
+   "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier. Take a rain jacket.",
+   "price": "Tours about US$100 to 275; park fee US$82.60 an adult (check if included)",
+   "at": [
+    -3.23,
+    37.52
+   ],
+   "rough": true,
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.com/AttractionProductReview-g317084-d26723541-6_Hours_Kilimanjaro_Day_Hike_to_Mandara_Hut_and_Maundi_Crater-Moshi_Kilimanjaro_Re.html",
+     "shows": "tour scores and prices",
+     "date": "2026"
+    },
+    {
+     "url": "https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/",
+     "shows": "distance and time",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+     "shows": "official park fees 2023/24, before VAT; low season 15 Mar to 15 May",
+     "date": "2023-07"
+    }
+   ],
+   "sure": [
+    "About 8 km each way, 5 to 7 hours",
+    "Official Kilimanjaro fee is US$70 an adult plus 18% VAT (US$82.60); US$23.60 age 5 to 15"
+   ],
+   "unsure": [
+    "The score is for one company's tour",
+    "The pin is approximate",
+    "The park fee list found is for July 2023 to June 2024; no 2027 list seen",
+    "Whether a US$20 plus VAT rescue fee also applies to a day walk"
+   ],
+   "rating": {
+    "score": 5.0,
+    "count": 90,
+    "where": "TripAdvisor"
+   },
+   "caution": "Tell the guide at once if you feel unwell at height.",
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg/960px-Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg",
+    "shows": "Kilimanjaro seen from the Marangu route",
+    "credit": "Christoph Strässler from Oberdorf BL, Schweiz, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Themi Living Garden",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "leaf",
+   "what": "Daytime garden restaurant with an outdoor gallery on Old Moshi Road, by the Themi bridge.",
+   "why": "Scores 4.5 from 232 Google reviews and 4.7 from 19 on TripAdvisor, and HappyCow tags it gluten-free.",
+   "mayJune": "No seasonal closure found. It is a garden spot, so expect to want cover on a wet day.",
+   "price": "Not found",
+   "hours": "Monday to Saturday about 9 am to 4 pm, closed Sunday",
+   "best": [
+    "afternoon"
+   ],
+   "at": [
+    -3.37389,
+    36.696093
+   ],
+   "rough": false,
+   "rating": {
+    "score": 4.5,
+    "count": 232,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.happycow.net/africa/tanzania/arusha/print"
+   },
+   "sure": [
+    "Reviewed on Google in August 2026",
+    "Tagged gluten-free on HappyCow"
+   ],
+   "unsure": [
+    "Lunch may only be served about 1 to 3 pm",
+    "No live music night found",
+    "Prices"
+   ],
+   "sources": [
+    {
+     "url": "https://wanderlog.com/place/details/3228553/themi-living-garden",
+     "shows": "scores, hours, map position, 2026 review",
+     "date": "2026-08"
+    },
+    {
+     "url": "https://www.happycow.net/africa/tanzania/arusha/print",
+     "shows": "gluten-free tag",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Makande.jpg/960px-Makande.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Makande.jpg",
+    "shows": "Makande, a Tanzanian dish of maize and beans",
+    "credit": "Pare Editor, CC BY 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Rivertrees Restaurant",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "leaf",
+   "what": "Restaurant at Usa River, east of Arusha.",
+   "why": "Scores 4.6 from 333 TripAdvisor reviews; a lunch stop on the way to Arusha National Park.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.85
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 333,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "TripAdvisor tags it for gluten-free options (a tag only)"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The garden and riverside setting was not confirmed by a page read",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-31",
+   "website": "http://rivertrees.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Cooked_bananas_with_meat_and_vegetables.JPG/960px-Cooked_bananas_with_meat_and_vegetables.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Cooked_bananas_with_meat_and_vegetables.JPG",
+    "shows": "Bananas cooked with meat and vegetables in Tanzania",
+    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "More Than A Drop",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant and small hotel in Moshi.",
+   "why": "Scores 4.8 from 170 TripAdvisor reviews and 4.7 from 160 on Google.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.8,
+    "count": 170,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
+   },
+   "sure": [
+    "TripAdvisor tags it for gluten-free options (a tag only)"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score, address, not marked closed",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-31",
+   "website": "http://bnb.morethanadrop.org/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/10_minute_Recipe_for_a_Healthy_Garden_Salad.jpg/960px-10_minute_Recipe_for_a_Healthy_Garden_Salad.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:10_minute_Recipe_for_a_Healthy_Garden_Salad.jpg",
+    "shows": "A garden salad",
+    "credit": "FitTasteTic, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Courage Cafe",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Cafe on Lema Road in Moshi.",
+   "why": "Scores 4.6 from 322 Google reviews and 4.7 from 68 on TripAdvisor.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 322,
+    "where": "Google"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
+   },
+   "sure": [
+    "TripAdvisor tags it for gluten-free options (a tag only)"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score, address, not marked closed",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/A_Cappuccino_at_Amante.jpg/960px-A_Cappuccino_at_Amante.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Cappuccino_at_Amante.jpg",
+    "shows": "A cappuccino",
+    "credit": "Peachyeung316, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Indoitaliano",
+   "area": "Moshi",
+   "kind": "food",
+   "icon": "food",
+   "what": "Indian and Italian restaurant on Lindi Street in Moshi.",
+   "why": "Scores 4.2 from 616 TripAdvisor reviews.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.35,
+    37.34
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.2,
+    "count": 616,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
+   },
+   "sure": [
+    "TripAdvisor tags it for gluten-free options (a tag only)"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/list/geoCategory/205426",
+     "shows": "Google score, address, not marked closed",
+     "date": "2026-12"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Butter_chicken_curry%2C_chana_masala%2C_garlic_naan%2C_samosa_%2824532684364%29.jpg/960px-Butter_chicken_curry%2C_chana_masala%2C_garlic_naan%2C_samosa_%2824532684364%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Butter_chicken_curry,_chana_masala,_garlic_naan,_samosa_(24532684364).jpg",
+    "shows": "Butter chicken, chickpeas, naan and a samosa",
+    "credit": "T.Tseng, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "The Baobab Restaurant",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Restaurant at the African Tulip hotel on Serengeti Road.",
+   "why": "Scores 4.5 from 171 TripAdvisor reviews.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 171,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "TripAdvisor tags it for gluten-free options (a tag only)"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    },
+    {
+     "url": "https://www.atly.com/best/gluten-free/unverified-tanzania",
+     "shows": "address; listed as gluten-free but unverified",
+     "date": "2026"
+    }
+   ],
+   "splurge": false,
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/A_plate_of_beef_and_chips_at_a_restaurant_in_Palapye.jpg/960px-A_plate_of_beef_and_chips_at_a_restaurant_in_Palapye.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_plate_of_beef_and_chips_at_a_restaurant_in_Palapye.jpg",
+    "shows": "Beef and chips in Botswana",
+    "credit": "Olgatladi2020, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Artisan Coffee and Patissier",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Coffee and pastry shop in Arusha.",
+   "why": "Scores 4.9 from 155 TripAdvisor reviews.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.9,
+    "count": 155,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "unsafe",
+    "note": "TripAdvisor tags it for gluten-free options, but that is only a tag. It is a pastry shop, so expect wheat flour in the kitchen. Nothing found on how food is kept apart.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "TripAdvisor tags it for gluten-free options (a tag only)"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "caution": "A pastry shop. Ask about flour before eating here on a gluten-free diet.",
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/A_Chocolate_Milk_and_Almond_Croissant.jpg/960px-A_Chocolate_Milk_and_Almond_Croissant.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Chocolate_Milk_and_Almond_Croissant.jpg",
+    "shows": "A croissant and hot chocolate",
+    "credit": "Peachyeung316, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Kitamu Picasso",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Cafe and restaurant in Arusha.",
+   "why": "Scores 4.5 from 353 TripAdvisor reviews.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.5,
+    "count": 353,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "TripAdvisor tags it for gluten-free options (a tag only)"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Cappuccino_and_cookie.jpg/960px-Cappuccino_and_cookie.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cappuccino_and_cookie.jpg",
+    "shows": "A cappuccino and something sweet",
+    "credit": "TricksterWildcat, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Machweo Fine Dining at Onsea House",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Fine dining restaurant at Onsea House, Arusha.",
+   "why": "Scores 4.6 from 232 TripAdvisor reviews; one for a special dinner.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 232,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "TripAdvisor tags it for gluten-free options (a tag only)"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate",
+    "Whether diners not staying there need to book"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "splurge": true,
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Award_Winning_Scallops.jpg/960px-Award_Winning_Scallops.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Award_Winning_Scallops.jpg",
+    "shows": "A plate of scallops",
+    "credit": "Fantinisapizza, CC0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Tandoori Bites",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "food",
+   "what": "Indian restaurant in Arusha.",
+   "why": "Scores 4.7 from 77 TripAdvisor reviews.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.7,
+    "count": 77,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "TripAdvisor tags it for gluten-free options (a tag only)"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Authentic_tandoori_chicken.JPG/960px-Authentic_tandoori_chicken.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Authentic_tandoori_chicken.JPG",
+    "shows": "Tandoori chicken",
+    "credit": "Djdanish008, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Kitamu Coffee",
+   "area": "Arusha",
+   "kind": "food",
+   "icon": "coffee",
+   "what": "Coffee shop on Goliondoi Avenue.",
+   "why": "Scores 4.6 from 163 TripAdvisor reviews.",
+   "mayJune": "No May or June closure found. Ask for a covered table if the rains are still going.",
+   "price": "Not found",
+   "at": [
+    -3.37,
+    36.69
+   ],
+   "rough": true,
+   "rating": {
+    "score": 4.6,
+    "count": 163,
+    "where": "TripAdvisor"
+   },
+   "gluten": {
+    "level": "food",
+    "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
+    "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
+   },
+   "sure": [
+    "TripAdvisor tags it for gluten-free options (a tag only)"
+   ],
+   "unsure": [
+    "No date seen for the latest review",
+    "Hours and prices",
+    "The pin is approximate",
+    "HappyCow rates it only 3 out of 5"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html",
+     "shows": "score and gluten-free options listing",
+     "date": "2026"
+    }
+   ],
+   "checked": "2026-12-31",
+   "website": "http://www.kitamucafe.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/COFEE_BREAK.jpg/960px-COFEE_BREAK.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:COFEE_BREAK.jpg",
+    "shows": "A cup of coffee in Tanzania",
+    "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Via Via Cultural Cafe",
+   "area": "Arusha",
+   "kind": "todo",
+   "icon": "todo",
+   "what": "Cultural cafe beside the history museum in the old German fort, with live Tanzanian music.",
+   "why": "Two 2026 guides single it out for live music; Thursday is the main night.",
+   "mayJune": "No seasonal closure found. Evenings can be wet in May, so ask about covered seating.",
+   "price": "Not found",
+   "best": [
+    "evening"
+   ],
+   "at": [
+    -3.3696,
+    36.6961
+   ],
+   "rough": true,
+   "sure": [
+    "A guide checked in September 2026 gives Thursday as the main live music night",
+    "A second 2026 guide praises it and lists acoustic nights"
+   ],
+   "unsure": [
+    "Nights vary: one guide also lists acoustic music on Tuesdays",
+    "Thursday turns into a late dancing night",
+    "Start time and cover charge",
+    "Sources give Boma Road and Old Moshi Road; the pin is for the museum"
+   ],
+   "caution": "Arrange a taxi both ways after dark.",
+   "sources": [
+    {
+     "url": "https://thebeastofafrica.co.tz/guides/arusha-nightlife-bars/",
+     "shows": "Thursday live music and where it is",
+     "date": "2026-09"
+    },
+    {
+     "url": "https://www.gnadesafaris.com/post/nightlife-in-arusha",
+     "shows": "praise and acoustic nights",
+     "date": "2026-10"
+    }
+   ],
+   "checked": "2026-12-31",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Warrior_From_the_East.jpg/960px-Warrior_From_the_East.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Warrior_From_the_East.jpg",
+    "shows": "A saxophonist from an Arusha band",
+    "credit": "Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Tengeru Cultural Tourism Programme",
+   "area": "Arusha",
+   "icon": "walk",
+   "at": [
+    -3.367,
+    36.7808
+   ],
+   "what": "Village walk with Meru guides, coffee made from bean to cup, a hike to Songota waterfall and a local lunch.",
+   "why": "Scored 4.4 from 93 reviews, and combines coffee, village life and a short hike in one outing.",
+   "mayJune": "No May or June information found. The long rains often last into May, so paths may be muddy.",
+   "rating": {
+    "score": 4.4,
+    "count": 93,
+    "where": "Airial"
+   },
+   "caution": "Do not swim or wade at the waterfall without checking: fresh water can carry schistosomiasis. Lunch is included, so ask about gluten first.",
+   "sure": [
+    "Scored 4.4 from 93 reviews",
+    "Includes coffee making, a village walk with Meru guides, a hike to Songota waterfall and a lunch with ugali",
+    "In Patandi, near Arusha"
+   ],
+   "unsure": [
+    "The reviews are undated, so nothing confirms it is still running",
+    "Price not listed",
+    "May and June conditions",
+    "Map point is the listing's, for the village"
+   ],
+   "sources": [
+    {
+     "url": "https://airial.travel/attractions/tanzania/arusha/tengeru-cultural-tourism-3i1s8RXF",
+     "shows": "score, what is included, position"
+    }
+   ],
+   "kind": "todo",
+   "rough": true,
+   "price": "Not found",
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Pousse_de_riz_Mto_Wa_Mbu.jpg/960px-Pousse_de_riz_Mto_Wa_Mbu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pousse_de_riz_Mto_Wa_Mbu.jpg",
+    "shows": "Banana plants and rice fields at Mto wa Mbu",
+    "credit": "lecucurbitacee, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  },
+  {
+   "name": "Ndoro waterfall",
+   "area": "Kilimanjaro foothills",
+   "icon": "walk",
+   "at": [
+    -3.29,
+    37.52
+   ],
+   "what": "A waterfall at Marangu, on the lower slopes of Kilimanjaro, that can be part of a village day.",
+   "why": "Scored 4.0 from 55 Tripadvisor reviews, which just meets the bar for things to do.",
+   "mayJune": "No May or June information found. The long rains often last into May, so paths may be slippery.",
+   "rating": {
+    "score": 4.0,
+    "count": 55,
+    "where": "Tripadvisor"
+   },
+   "caution": "Fresh water can carry schistosomiasis, so think twice before swimming or wading.",
+   "sure": [
+    "Tripadvisor lists Ndoro Waterfall at Marangu with 4.0 from 55 reviews"
+   ],
+   "unsure": [
+    "Score seen only in the nearby list on the Marangu Falls page; the waterfall's own page was not read",
+    "No review dates seen",
+    "Entry price",
+    "Map point is only Marangu village and is not from a source"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tripadvisor.in/Attraction_Review-g1155109-d15748285-Reviews-Marangu_Falls-Marangu_Kilimanjaro_Region.html",
+     "shows": "Ndoro Waterfall score in the nearby list"
+    }
+   ],
+   "kind": "todo",
+   "rough": true,
+   "price": "Not found",
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/IMGA17.jpg/960px-IMGA17.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IMGA17.jpg",
+    "shows": "A waterfall near Lake Natron",
+    "credit": "Bajcetic, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
+  }
+ ],
+ "leftOut": [
+  {
+   "name": "SJ's Jikoni",
+   "area": "Arusha",
+   "why": "Listed as permanently closed"
+  },
+  {
+   "name": "Mimosa",
+   "area": "Moshi",
+   "why": "Listed as permanently closed"
+  },
+  {
+   "name": "El Rancho",
+   "area": "Moshi",
+   "why": "Listed as temporarily closed"
+  },
+  {
+   "name": "The Pillars Bar and Lounge",
+   "area": "Arusha",
+   "why": "Guides disagree on whether it has a live band, and no regular night or score was found"
+  },
+  {
+   "name": "Coffee farm tour",
+   "area": "Arusha",
+   "why": "No farm with a named host met the bar; the Materuni day already includes coffee making"
+  },
+  {
+   "name": "Arusha Coffee Lodge",
+   "area": "Arusha",
+   "why": "Coffee tour in one guide; no score or second recent source"
+  },
+  {
+   "name": "Marangu waterfalls and Chagga caves",
+   "area": "Kilimanjaro foothills",
+   "why": "No score for the caves or the full day; the village tour page has 7 reviews, newest 2022. Ndoro waterfall is listed on its own"
+  },
+  {
+   "name": "Mbuyuni market",
+   "area": "Moshi",
+   "why": "No dated review or score found"
+  },
+  {
+   "name": "Niyara",
+   "area": "Arusha",
+   "why": "Review count and gluten details never confirmed"
+  },
+  {
+   "name": "Rachy's Cafe",
+   "area": "Arusha",
+   "why": "No review count found"
+  },
+  {
+   "name": "Brubru Lodge",
+   "area": "Moshi",
+   "why": "Rated only 3.5 on HappyCow"
+  },
+  {
+   "name": "Legendary Lodge",
+   "area": "Arusha",
+   "why": "Gluten-free listing unverified and no score found"
+  },
+  {
+   "name": "The Kitchen Flavour",
+   "area": "Moshi",
+   "why": "4.4 from 55 reviews is just short of the bar"
+  }
+ ],
+ "recheck": [
+  "Arusha National Park"
+ ],
+ "next": [
+  "Before booking, confirm Via Via's music night, May canoeing at Lake Duluti and Arusha National Park, and that Tengeru's programme still runs",
+  "If more work is wanted: a dated score for the Chagga caves, and a gluten-free trip report about kitchens"
+ ],
+ "maybe": []
+}
