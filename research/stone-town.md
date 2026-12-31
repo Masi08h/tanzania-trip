@@ -47,7 +47,7 @@ Restaurant on Shangani Street in the old town's waterfront quarter.
 - **Hours:** Not found
 - **Price:** Not found
 - **Reviews:** 4.4 from 1689 on Google, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. A March 2026 gluten-free guide, which reports no visit of its own, says choices are labelled and staff are trained on cross-contamination. TripAdvisor also lists it under gluten-free options. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering. [Source](https://globallysauced.com/gluten-free-zanzibar/)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. A March 2026 gluten-free guide, which reports no visit of its own, says choices are labelled and staff are trained on cross-contamination. Tripadvisor also lists it under gluten-free options. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering. [Source](https://globallysauced.com/gluten-free-zanzibar/)
 - **Sure of:** Shangani Street; Rated 4.4 on Google (1,689) and 4.5 on Tripadvisor (904), seen October 2026; Named in a gluten-free guide published March 2026
 - **Not sure of:** Gluten handling rests on one guide; Menu, prices and hours not checked; Map point marks the neighbourhood only and did not come from a source
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (ratings and address, 2026-10), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten-free options and staff training, 2026-03)
@@ -66,7 +66,7 @@ Waterfront restaurant at Shangani serving Zanzibari dishes with a modern turn, p
 - **Hours:** Noon to midnight
 - **Price:** Higher than local eateries; no figures found
 - **Reviews:** 4.3 from 2028 on Google, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Plot 60, Shangani waterfront; Rated 4.3 on Google (2,028) and 4.3 on Tripadvisor (1,764), seen October 2026; Listed in a guide revised May 2026
 - **Not sure of:** Hours come from one source; No prices found; Map point marks the neighbourhood only and did not come from a source
 - **Website:** http://www.6degreessouth.co.tz/
@@ -86,7 +86,7 @@ Zanzibari and Arabic food at the Spice Tree Hotel in Shangani, with live taarab 
 - **Hours:** 7 am to 10:30 pm, per a tour company's guide
 - **Price:** Not found
 - **Reviews:** 4.5 from 811 on Tripadvisor, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Rated 4.5 on Tripadvisor (811) and 4.2 on Google (201), seen October 2026; A guide revised May 2026 lists it with live taarab
 - **Not sure of:** Which nights and times there is music; Prices not found
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (ratings, 2026-10), [altezzatravel.com](https://altezzatravel.com/articles/restaurants-in-zanzibar) (address, hours, live music, 2026-05)
@@ -105,7 +105,7 @@ Rooftop dinner in an old merchant house, with Persian, Omani and East African di
 - **Hours:** Lunch 12 to 4 pm; dinner seating from 6 pm, meal at 7 pm
 - **Price:** Set three-course dinner; price not found
 - **Reviews:** 4.6 from 648 on Tripadvisor, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A 2026 guide advises naming dietary needs when booking. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A 2026 guide advises naming dietary needs when booking. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** 236 Hurumzi; Google 4.5 (764) and Tripadvisor 4.6 (648); Google reviews dated up to September 2026
 - **Not sure of:** Price; Recent views on food and service are mixed; One review mentions refurbishment work
 - **Website:** https://www.emerson-on-hurumzi.com/
@@ -181,7 +181,7 @@ Cafe on Shangani Street in the old town.
 - **May and June:** No May or June closure found.
 - **Price:** Not found
 - **Reviews:** 4.6 from 286 on Google, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.6 (286), Tripadvisor 4.4 (424); Not marked closed in a list updated June 2026
 - **Not sure of:** Hours, menu and prices
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores and map code, 2026-06)
@@ -200,7 +200,7 @@ Japanese restaurant on the first floor of the Shangani Post Office building.
 - **Careful:** Japanese sauces often contain wheat: ask about soy sauce.
 - **Price:** Not found
 - **Reviews:** 4.6 from 578 on Google, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Soy sauce often contains wheat, and nothing was found about it here. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Soy sauce often contains wheat, and nothing was found about it here. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.6 (578), Tripadvisor 4.5 (170); Not marked closed in a list updated June 2026
 - **Not sure of:** Hours and prices; Map point marks the Shangani area only
 - **Website:** http://www.masazanzibar.com/
@@ -219,7 +219,7 @@ Indian restaurant by Chili and Lime on Soko Muhogo Street.
 - **May and June:** No May or June closure found.
 - **Price:** Not found
 - **Reviews:** 4.6 from 587 on Google, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.6 (587), Tripadvisor 4.5 (47); Not marked closed in a list updated June 2026
 - **Not sure of:** Hours and prices; Map point is approximate and not from a source
 - **Website:** https://www.harbourkitchen.co.tz/
@@ -240,7 +240,7 @@ Ethiopian restaurant at the Vuga roundabout, next to the High Court.
 - **Hours:** 12 to 3 pm and 6 to 10 pm, closed Tuesdays
 - **Price:** Not found
 - **Reviews:** 4.4 from 420 on Google, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen says whether the injera is pure teff or mixed with wheat. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurant_Review-g488129-d3264221-Reviews-or15-Abyssinian_Maritim_Ethiopian_Traditional_Restaurant-Stone_Town_Zanzibar_City.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen says whether the injera is pure teff or mixed with wheat. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurant_Review-g488129-d3264221-Reviews-or15-Abyssinian_Maritim_Ethiopian_Traditional_Restaurant-Stone_Town_Zanzibar_City.html)
 - **Sure of:** Tripadvisor 4.2 (357), reviews up to July 2026; Google 4.4 (420)
 - **Not sure of:** What flour the injera uses; Prices; Map point is approximate and not from a source
 - **Website:** https://abyssinianmaritim1.wixsite.com/amer
@@ -259,7 +259,7 @@ Waterfront cafe-restaurant on Shangani Street.
 - **May and June:** No May or June closure found.
 - **Price:** Not found
 - **Reviews:** 4.4 from 692 on Google, shown on Wanderlog
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g8055401-zfz10992-Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.4 (692), Tripadvisor 4.0 (431); Not marked closed in a list updated June 2026
 - **Not sure of:** Hours and prices; Map point marks the Shangani area only
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores and address, 2026-06)

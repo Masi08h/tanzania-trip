@@ -26,8 +26,8 @@ Beach restaurant on Aluna Road serving seafood and cocktails with sunset views.
 - **Why it made the list:** Seafood with a sunset view: 4.9 on Tripadvisor from 560 reviews and 4.6 on Google from 501.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
-- **Reviews:** 4.9 from 560 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An unverified coeliac map says staff help with gluten-free needs. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Reviews:** 4.9 from 560 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An unverified coeliac map says staff help with gluten-free needs. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Not marked closed on a review list read in late 2026; Google 4.6 from 501 reviews
 - **Not sure of:** No recent review dates seen; Prices and hours not found; Map pin is only for Nungwi village
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings and open status, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10)
@@ -45,8 +45,8 @@ Beachfront seafood and sushi restaurant mixing African and European cooking.
 - **May and June:** Expect it closed in May: its hotel shut its restaurants 1 April to 31 May 2026. 2027 dates not posted. Plan on June.
 - **Hours:** Daily, 12 to 3 pm and 6:30 to 10:30 pm, when not closed for the rains
 - **Price:** Not found
-- **Reviews:** 4.8 from 1740 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Sushi sauces often contain wheat. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Reviews:** 4.8 from 1740 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Sushi sauces often contain wheat. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.2 from 400 reviews; Not marked closed on a list read in late 2026; The Z Hotel's own site: its restaurants closed 1 April to 31 May 2026; Hotel lists daily lunch and dinner; booking advised
 - **Not sure of:** No recent review dates seen; Prices not found; 2027 closure dates, and whether non-guests can book
 - **Website:** https://www.thezhotel.com/facilities/restaurants#Sexy-Fish
@@ -65,7 +65,7 @@ Small casual spot near Nungwi House for local street food, coffee and sandwiches
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.8 from 448 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists it under gluten-free options, and an unverified coeliac map speaks well of it. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.atly.com/best/gluten-free/unverified-tanzania)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor lists it under gluten-free options, and an unverified coeliac map speaks well of it. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.atly.com/best/gluten-free/unverified-tanzania)
 - **Sure of:** Tripadvisor 4.9 from 107 reviews; Not marked closed on a list read in late 2026
 - **Not sure of:** No recent review dates seen; Prices and hours not found; Map pin is only for Nungwi village
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings and open status, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10)
@@ -82,8 +82,8 @@ Seafood and grill restaurant in Nungwi.
 - **Why it made the list:** A seafood dinner in Nungwi, scoring 4.9 on Tripadvisor from 2,885 reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
-- **Reviews:** 4.9 from 2885 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Reviews:** 4.9 from 2885 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Tripadvisor 4.9 from 2,885 reviews
 - **Not sure of:** No review dates seen; Prices and hours not found; Pin is for Nungwi village
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
@@ -100,8 +100,8 @@ Rooftop restaurant in Nungwi.
 - **Why it made the list:** Very highly rated by nearly 1,900 people.
 - **May and June:** No May closure found. Cover from rain not checked.
 - **Price:** Not found
-- **Reviews:** 4.7 from 1888 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. One review shown on TripAdvisor mentions gluten-free options. That is not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Reviews:** 4.7 from 1888 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. One review shown on Tripadvisor mentions gluten-free options. That is not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Tripadvisor 4.7 from 1,888 reviews
 - **Not sure of:** No review dates seen; Prices and hours not found; Pin is for Nungwi village
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free mention, 2026)
@@ -139,7 +139,7 @@ North-coast beach known for calm swimming.
 - **May and June:** Tides barely matter and seaweed is slight. June is drier than May; no June wind report found.
 - **Careful:** Visitors mention pushy sellers and some jellyfish.
 - **Price:** Free
-- **Reviews:** 4.6 from 845 on TripAdvisor
+- **Reviews:** 4.6 from 845 on Tripadvisor
 - **Sure of:** Google 4.5 from 212 ratings
 - **Not sure of:** No June wind report found
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tide, 2026)
@@ -168,8 +168,8 @@ Beach-side African and seafood cooking with large portions.
 - **Why it made the list:** 4.8 on Tripadvisor from 343 reviews, the most reviewed local table found in Matemwe.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
-- **Reviews:** 4.8 from 343 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Reviews:** 4.8 from 343 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.7 from 228 ratings
 - **Not sure of:** Pin is only for Matemwe; Prices and hours not checked
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings and open status, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (ratings and food, 2026-10)
@@ -222,7 +222,7 @@ Low-cost local food at Kinazini; no alcohol served.
 - **Why it made the list:** 4.8 on Tripadvisor from 144 reviews at local prices.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Low-cost
-- **Reviews:** 4.8 from 144 on TripAdvisor
+- **Reviews:** 4.8 from 144 on Tripadvisor
 - **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe)
 - **Sure of:** Google 4.6 from 178 ratings
 - **Not sure of:** Pin is only for Matemwe; Hours not checked
@@ -309,8 +309,8 @@ Restaurant at Pongwe.
 - **Why it made the list:** The most reviewed well-scored meal found at Pongwe: 4.8 on Tripadvisor from 504 reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
-- **Reviews:** 4.8 from 504 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Reviews:** 4.8 from 504 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Tripadvisor 4.8 from 504 reviews
 - **Not sure of:** How to get there and whether booking is needed; No review dates seen; Pin is for Pongwe beach
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
@@ -327,7 +327,7 @@ Restaurant at the Lapili residence in Kairo village, Kiwengwa.
 - **Why it made the list:** A Kiwengwa meal scoring 5.0 on Tripadvisor from 205 reviews and 4.9 on Google from 264.
 - **May and June:** Listed as open in late 2026; May opening not confirmed.
 - **Price:** Not found
-- **Reviews:** 5.0 from 205 on TripAdvisor
+- **Reviews:** 5.0 from 205 on Tripadvisor
 - **Gluten:** Nothing found
 - **Sure of:** Google 4.9 from 264 reviews on the list read; Not marked closed
 - **Not sure of:** Prices and hours not found; Pin is for Kiwengwa beach
@@ -383,7 +383,7 @@ Local restaurant in Kiwengwa.
 - **Why it made the list:** A local table in Kiwengwa: 4.7 on Tripadvisor from 62 reviews and 4.4 on Google from 98.
 - **May and June:** Listed as open in late 2026; May opening not confirmed.
 - **Price:** Not found
-- **Reviews:** 4.7 from 62 on TripAdvisor
+- **Reviews:** 4.7 from 62 on Tripadvisor
 - **Gluten:** Nothing found
 - **Sure of:** Google 4.4 from 98 reviews; Not marked closed
 - **Not sure of:** Menu, prices and hours not found; Pin is for Kiwengwa beach
@@ -454,7 +454,7 @@ Affordable beachfront cafe with local dishes and seafood; no alcohol.
 - **Hours:** Breakfast buffet 8 to 11 am
 - **Price:** Breakfast buffet about US$10
 - **Reviews:** 4.8 from 2561 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A breakfast buffet brings a cross-contact risk. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A breakfast buffet brings a cross-contact risk. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Tripadvisor 4.8 from 218 reviews; In a Paje guide updated February 2026
 - **Not sure of:** The Thursday music night comes from a single review
 - **Website:** https://hellocapitanozanzibar.com
@@ -474,7 +474,7 @@ Beach cafe-restaurant with breakfast, juices, seafood and plenty of vegetarian d
 - **Hours:** Happy hour 5 to 7 pm
 - **Price:** Mid-range
 - **Reviews:** 4.4 from 1604 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor lists it under gluten-free options. A March 2026 gluten-free guide says such items are marked, but to ask about cross-contamination. Not confirmed with the kitchen; nothing found on flour or fryers. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor lists it under gluten-free options. A March 2026 gluten-free guide says such items are marked, but to ask about cross-contamination. Not confirmed with the kitchen; nothing found on flour or fryers. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Tripadvisor 4.4 from 743 reviews; In a Paje guide updated February 2026
 - **Not sure of:** Full opening hours not found; Map pin is only for Paje village
 - **Website:** https://mrkahawa.com
@@ -530,8 +530,8 @@ Paje restaurant with live music on some Fridays.
 - **Why it made the list:** 4.5 on Tripadvisor from 561 reviews, plus a chance of Friday music.
 - **May and June:** No May closure found. Friday music in May and June not confirmed.
 - **Price:** Not found
-- **Reviews:** 4.5 from 561 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Reviews:** 4.5 from 561 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.4 from about 400 ratings
 - **Not sure of:** Music comes from a single review
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (ratings and Friday music, and map code PGMP+9GM, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/208511/restaurants) (ratings, open status, music, 2026-11)
@@ -567,8 +567,8 @@ Restaurant at Dongwe, on the way up the Michamvi peninsula.
 - **Why it made the list:** Scores 4.9 on Tripadvisor from over 400 reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
-- **Reviews:** 4.9 from 416 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Reviews:** 4.9 from 416 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Tripadvisor 4.9 from 416 reviews
 - **Not sure of:** No review dates seen; Prices and hours not found; Pin is only approximate, near Pingwe
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
@@ -588,7 +588,7 @@ Wide south-east beach with a shallow lagoon, the island's kitesurfing spot.
 - **May and June:** Trade winds from about June bring kiting and choppier water. June is among the cleaner months for drift seaweed.
 - **Careful:** Swim near high tide; at low tide the sea is far out. Vendors are frequent. Canada advises care about petty crime in Paje.
 - **Price:** Free
-- **Reviews:** 4.5 from 1200 on TripAdvisor
+- **Reviews:** 4.5 from 1200 on Tripadvisor
 - **Sure of:** Google 4.5 from 864 ratings; Seaweed is farmed here and gathered at low tide
 - **Not sure of:** Pin is for Paje village; A tour seller says east-coast seaweed shows more in May than on the north coast
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tide, wind and seaweed, 2026), [bluegreenzanzibartours.com](https://bluegreenzanzibartours.com/zanzibar-may-travel-guide/) (May seaweed (a tour seller), 2026-08)
@@ -655,7 +655,7 @@ Open-air beach restaurant at Kibigija with local and international dishes and, s
 - **Why it made the list:** 4.9 on Tripadvisor from 147 reviews and 4.5 on Google from 220.
 - **May and June:** Open-air, so check in rainy May. No closure found.
 - **Price:** Not found
-- **Reviews:** 4.9 from 147 on TripAdvisor
+- **Reviews:** 4.9 from 147 on Tripadvisor
 - **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/list/geoCategory/205546/restaurants)
 - **Sure of:** Google 4.5 from 220 ratings; Not marked closed
 - **Not sure of:** Prices, hours and music nights not checked; Pin is only for Jambiani
@@ -692,7 +692,7 @@ Beachfront bar and restaurant with sea views, seafood and barbecue.
 - **Why it made the list:** 4.8 on Tripadvisor from 380 reviews, right on the sand.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
-- **Reviews:** 4.8 from 380 on TripAdvisor
+- **Reviews:** 4.8 from 380 on Tripadvisor
 - **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/explore/79503/jambiani)
 - **Sure of:** Google 4.7 from about 800 ratings
 - **Not sure of:** Pin is only for Jambiani; Prices and hours not checked
@@ -711,7 +711,7 @@ Swahili cooking near the beach at Kikadini, with a buffet option.
 - **Why it made the list:** 4.6 on Tripadvisor from 269 reviews for local food.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
-- **Reviews:** 4.6 from 269 on TripAdvisor
+- **Reviews:** 4.6 from 269 on Tripadvisor
 - **Gluten:** Nothing found. Nothing found. A buffet brings a cross-contact risk. [Source](https://wanderlog.com/explore/79503/jambiani)
 - **Sure of:** Google 4.2 from 83 ratings
 - **Not sure of:** Prices, hours and buffet days not checked
@@ -747,8 +747,8 @@ Italian restaurant at a beach lodge in Jambiani.
 - **Why it made the list:** Well scored from hundreds of reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
-- **Reviews:** 4.6 from 373 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An Italian kitchen may handle flour. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Reviews:** 4.6 from 373 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An Italian kitchen may handle flour. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Tripadvisor 4.6 from 373 reviews
 - **Not sure of:** Whether non-guests need to book; Pin is for Jambiani village
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
@@ -766,8 +766,8 @@ Pizza restaurant in Jambiani.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Careful:** Pizza kitchen: flour may be in the air and on surfaces.
 - **Price:** Not found
-- **Reviews:** 4.5 from 545 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. It is a pizza kitchen, so flour is likely about. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Reviews:** 4.5 from 545 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. It is a pizza kitchen, so flour is likely about. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Tripadvisor 4.5 from 545 reviews
 - **Not sure of:** How gluten-free food is prepared; Pin is for Jambiani village
 - **Website:** https://www.baharibeachbungalows.com/
@@ -788,7 +788,7 @@ Long, wide and quieter village beach with seaweed farms.
 - **May and June:** June is among the cleaner months for drift seaweed and is windier, so expect some chop.
 - **Careful:** Big tide swing: swim near high tide. Watch for sea urchins. Canada advises care about petty crime here.
 - **Price:** Free
-- **Reviews:** 4.6 from 696 on TripAdvisor
+- **Reviews:** 4.6 from 696 on Tripadvisor
 - **Sure of:** Google 4.5 from 634 ratings; Good for swimming at high tide
 - **Not sure of:** No May conditions report; A tour seller says east-coast seaweed shows more in May than on the north coast
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [safaribookings.com](https://www.safaribookings.com/zanzibar/beaches) (tide and what it suits, 2026), [bluegreenzanzibartours.com](https://bluegreenzanzibartours.com/zanzibar-may-travel-guide/) (May seaweed (a tour seller), 2026-08)

@@ -23,13 +23,13 @@ Garden restaurant known for pizza, with a small workshop and clothes boutique on
 
 <sub>A margherita pizza (a stand-in, not this place). [The Pizza Bike, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:European_Margaretha_pizza.jpg)</sub>
 
-- **Why it made the list:** Well rated on TripAdvisor and Google, with reviews through late 2026. A relaxed garden meal in town.
+- **Why it made the list:** Well rated on Tripadvisor and Google, with reviews through late 2026. A relaxed garden meal in town.
 - **May and June:** No May or June closure found, and it was reviewed in both months of 2026. Ask for a covered table if it rains.
 - **Hours:** Sunday to Friday 10 am to 10 pm, Saturday 9 am to 10 pm
 - **Price:** Not found
-- **Reviews:** 4.3 from 486 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
-- **Sure of:** TripAdvisor tags it for gluten-free options (a tag only); Listed with live music
+- **Reviews:** 4.3 from 486 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only); Listed with live music
 - **Not sure of:** Which nights have live music: a guide says evenings; Prices; The pin marks only Arusha town, not the restaurant
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html) (rating, hours, recent reviews, gluten-free and live music listing, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google rating, 2026-10), [thebeastofafrica.co.tz](https://thebeastofafrica.co.tz/guides/arusha-nightlife-bars/) (evening live music, 2026-09)
 - **Checked:** 2026-12-31
@@ -42,13 +42,13 @@ Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.
 
 <sub>A Nepali set meal (a stand-in, not this place). [Gaurav Dhwaj Khadka, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_Khana.jpg)</sub>
 
-- **Why it made the list:** Highly rated on TripAdvisor and Google, with reviews as recent as November 2026.
+- **Why it made the list:** Highly rated on Tripadvisor and Google, with reviews as recent as November 2026.
 - **May and June:** No seasonal closure found. An indoor or covered table is worth asking for on a wet evening.
 - **Careful:** Not safe for a strict gluten-free diet: a 2019 report put flour beside the gluten-free pizza.
 - **Hours:** Closed Monday. Tuesday to Sunday, about 10 or 11 am to 11 pm
 - **Price:** Not found
-- **Reviews:** 4.7 from 799 on TripAdvisor
-- **Gluten:** **Not safe**. A 2019 report of flour beside the gluten-free pizza was found in an earlier check. It stands, though nobody could open the review again. An undated Wanderlog listing mentions rice-flour pizza, and TripAdvisor tags gluten-free options. [Source](https://wanderlog.com/list/geoCategory/557572)
+- **Reviews:** 4.7 from 799 on Tripadvisor
+- **Gluten:** **Not safe**. A 2019 report of flour beside the gluten-free pizza was found in an earlier check. It stands, though nobody could open the review again. An undated Wanderlog listing mentions rice-flour pizza, and Tripadvisor tags gluten-free options. [Source](https://wanderlog.com/list/geoCategory/557572)
 - **Sure of:** Open: reviewed in November 2026; A listing reports gluten-free options; A 2026 guide lists live bands, best on Friday and Saturday
 - **Not sure of:** Opening time: one site says 10 am, another 11 am; A smaller vegetarian site rates it only 3 out of 5; The pin marks only Arusha town, not the restaurant; A 2024 visitor account of gluten-free catering was not reopened; The 2019 flour report could not be reopened
 - **Website:** http://www.georges.co.tz/
@@ -63,15 +63,15 @@ Street barbecue on Mosque Street, a motor-parts shop by day, serving chicken, ke
 
 <sub>Skewers on a charcoal grill in Tanzania (a stand-in, not this place). [Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grill_time.jpg)</sub>
 
-- **Why it made the list:** Scores 4.6 from over 1,000 TripAdvisor reviews and 4.4 to 4.5 on Google; a lively, cheap taste of Arusha street barbecue.
+- **Why it made the list:** Scores 4.6 from over 1,000 Tripadvisor reviews and 4.4 to 4.5 on Google; a lively, cheap taste of Arusha street barbecue.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.6 from 1075 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
+- **Reviews:** 4.6 from 1075 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** On Mosque Street; Cheap price band
 - **Not sure of:** No date seen for the latest review; Opening time: said to start around sunset; The pin marks only the town, not the spot
 - **Website:** https://khansbbq.com
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score, address and what it is, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (Tripadvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score, address and what it is, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
 - **Checked:** 2026-12-31
 
 #### Five Chutneys
@@ -82,16 +82,16 @@ Small vegetarian and vegan Indian eatery on Azimio Street with dosas and other s
 
 <sub>A vegetarian thali (a stand-in, not this place). [Ankur P, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:'5'_A_vegetarian_thali,_traditional_style_of_serving_a_meal_in_India.jpg)</sub>
 
-- **Why it made the list:** Scores 4.8 from about 300 TripAdvisor reviews and 4.7 from 642 on Google, and it is cheap.
+- **Why it made the list:** Scores 4.8 from about 300 Tripadvisor reviews and 4.7 from 642 on Google, and it is cheap.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Hours:** About 8:30 am to 8:30 pm, Sunday 9 am to 5 pm
 - **Price:** Not found
-- **Reviews:** 4.8 from 302 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
+- **Reviews:** 4.8 from 302 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** Cash only; Vegetarian and vegan
 - **Not sure of:** No date seen for the latest review; Wednesday hours not listed; The pin marks only the town, not the spot
 - **Website:** https://fivechutneys.com
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (hours and cash only, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (Tripadvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (hours and cash only, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
 - **Checked:** 2026-12-31
 
 #### Chinese Whispers
@@ -102,15 +102,15 @@ Chinese and international restaurant upstairs at Njiro Complex.
 
 <sub>Fried rice with seafood (a stand-in, not this place). [Geoffreyrabbit, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fried_rice_with_seafood.jpg)</sub>
 
-- **Why it made the list:** Scores 4.8 from 710 TripAdvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.
+- **Why it made the list:** Scores 4.8 from 710 Tripadvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.8 from 710 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
+- **Reviews:** 4.8 from 710 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** Mid to upper price band; First floor of Njiro Complex, Njiro Road
 - **Not sure of:** No date seen for the latest review; The pin marks only the town, not the spot
 - **Website:** https://chinesewhispers.co.tz
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (Tripadvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
 - **Checked:** 2026-12-31
 
 #### Africafe
@@ -121,15 +121,15 @@ Cafe and restaurant on Boma Road with a mixed menu.
 
 <sub>A cappuccino in Dar es Salaam (a stand-in, not this place). [Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)</sub>
 
-- **Why it made the list:** Scores 4.2 from about 500 TripAdvisor reviews and 4.3 from over 800 on Google; handy near the museums.
+- **Why it made the list:** Scores 4.2 from about 500 Tripadvisor reviews and 4.3 from over 800 on Google; handy near the museums.
 - **May and June:** No May or June closure found.
 - **Price:** Not found
-- **Reviews:** 4.2 from 521 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
+- **Reviews:** 4.2 from 521 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** On Boma Road
 - **Not sure of:** Hours and prices; The pin is approximate
 - **Website:** http://africafecoffee.com/
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (Google score and address, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (Google score and address, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
 - **Checked:** 2026-12-31
 
 #### Themi Living Garden
@@ -140,7 +140,7 @@ Daytime garden restaurant with an outdoor gallery on Old Moshi Road, by the Them
 
 <sub>Makande, a Tanzanian dish of maize and beans (a stand-in, not this place). [Pare Editor, CC BY 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Makande.jpg)</sub>
 
-- **Why it made the list:** Scores 4.5 from 232 Google reviews and 4.7 from 19 on TripAdvisor, and HappyCow tags it gluten-free.
+- **Why it made the list:** Scores 4.5 from 232 Google reviews and 4.7 from 19 on Tripadvisor, and HappyCow tags it gluten-free.
 - **May and June:** No seasonal closure found. It is a garden spot, so expect to want cover on a wet day.
 - **Hours:** Monday to Saturday about 9 am to 4 pm, closed Sunday
 - **Price:** Not found
@@ -159,12 +159,12 @@ Restaurant at Usa River, east of Arusha.
 
 <sub>Bananas cooked with meat and vegetables in Tanzania (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cooked_bananas_with_meat_and_vegetables.JPG)</sub>
 
-- **Why it made the list:** Scores 4.6 from 333 TripAdvisor reviews; a lunch stop on the way to Arusha National Park.
+- **Why it made the list:** Scores 4.6 from 333 Tripadvisor reviews; a lunch stop on the way to Arusha National Park.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.6 from 333 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
-- **Sure of:** TripAdvisor tags it for gluten-free options (a tag only)
+- **Reviews:** 4.6 from 333 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** No date seen for the latest review; Hours and prices; The garden and riverside setting was not confirmed by a page read; The pin is approximate
 - **Website:** http://rivertrees.com/
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026)
@@ -178,12 +178,12 @@ Restaurant at the African Tulip hotel on Serengeti Road.
 
 <sub>Beef and chips in Botswana (a stand-in, not this place). [Olgatladi2020, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_plate_of_beef_and_chips_at_a_restaurant_in_Palapye.jpg)</sub>
 
-- **Why it made the list:** Scores 4.5 from 171 TripAdvisor reviews.
+- **Why it made the list:** Scores 4.5 from 171 Tripadvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.5 from 171 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
-- **Sure of:** TripAdvisor tags it for gluten-free options (a tag only)
+- **Reviews:** 4.5 from 171 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania) (address; listed as gluten-free but unverified, 2026)
 - **Checked:** 2026-12-31
@@ -196,13 +196,13 @@ Coffee and pastry shop in Arusha.
 
 <sub>A croissant and hot chocolate (a stand-in, not this place). [Peachyeung316, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Chocolate_Milk_and_Almond_Croissant.jpg)</sub>
 
-- **Why it made the list:** Scores 4.9 from 155 TripAdvisor reviews.
+- **Why it made the list:** Scores 4.9 from 155 Tripadvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Careful:** A pastry shop. Ask about flour before eating here on a gluten-free diet.
 - **Price:** Not found
-- **Reviews:** 4.9 from 155 on TripAdvisor
-- **Gluten:** **Not safe**. TripAdvisor tags it for gluten-free options, but that is only a tag. It is a pastry shop, so expect wheat flour in the kitchen. Nothing found on how food is kept apart. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
-- **Sure of:** TripAdvisor tags it for gluten-free options (a tag only)
+- **Reviews:** 4.9 from 155 on Tripadvisor
+- **Gluten:** **Not safe**. Tripadvisor tags it for gluten-free options, but that is only a tag. It is a pastry shop, so expect wheat flour in the kitchen. Nothing found on how food is kept apart. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026)
 - **Checked:** 2026-12-31
@@ -215,12 +215,12 @@ Cafe and restaurant in Arusha.
 
 <sub>A cappuccino and something sweet (a stand-in, not this place). [TricksterWildcat, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cappuccino_and_cookie.jpg)</sub>
 
-- **Why it made the list:** Scores 4.5 from 353 TripAdvisor reviews.
+- **Why it made the list:** Scores 4.5 from 353 Tripadvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.5 from 353 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
-- **Sure of:** TripAdvisor tags it for gluten-free options (a tag only)
+- **Reviews:** 4.5 from 353 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026)
 - **Checked:** 2026-12-31
@@ -233,12 +233,12 @@ Fine dining restaurant at Onsea House, Arusha.
 
 <sub>A plate of scallops (a stand-in, not this place). [Fantinisapizza, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Award_Winning_Scallops.jpg)</sub>
 
-- **Why it made the list:** Scores 4.6 from 232 TripAdvisor reviews; one for a special dinner.
+- **Why it made the list:** Scores 4.6 from 232 Tripadvisor reviews; one for a special dinner.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.6 from 232 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
-- **Sure of:** TripAdvisor tags it for gluten-free options (a tag only)
+- **Reviews:** 4.6 from 232 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate; Whether diners not staying there need to book
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026)
 - **Checked:** 2026-12-31
@@ -251,12 +251,12 @@ Indian restaurant in Arusha.
 
 <sub>Tandoori chicken (a stand-in, not this place). [Djdanish008, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Authentic_tandoori_chicken.JPG)</sub>
 
-- **Why it made the list:** Scores 4.7 from 77 TripAdvisor reviews.
+- **Why it made the list:** Scores 4.7 from 77 Tripadvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.7 from 77 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
-- **Sure of:** TripAdvisor tags it for gluten-free options (a tag only)
+- **Reviews:** 4.7 from 77 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026)
 - **Checked:** 2026-12-31
@@ -269,12 +269,12 @@ Coffee shop on Goliondoi Avenue.
 
 <sub>A cup of coffee in Tanzania (a stand-in, not this place). [Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:COFEE_BREAK.jpg)</sub>
 
-- **Why it made the list:** Scores 4.6 from 163 TripAdvisor reviews.
+- **Why it made the list:** Scores 4.6 from 163 Tripadvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.6 from 163 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
-- **Sure of:** TripAdvisor tags it for gluten-free options (a tag only)
+- **Reviews:** 4.6 from 163 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate; HappyCow rates it only 3 out of 5
 - **Website:** http://www.kitamucafe.com/
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026)
@@ -290,7 +290,7 @@ Large privately owned gallery of African art and crafts, with a cafe.
 
 <sub>Carved masks for sale in Stone Town (a stand-in, not this place). [DjordjeMarkovic, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stone_Town,_Zanzibar,_afri%C4%8Dke_maske.jpg)</sub>
 
-- **Why it made the list:** Scores 4.5 from over 3,000 Google reviews and 4.2 from 1,200 on TripAdvisor; good for an hour or two of art.
+- **Why it made the list:** Scores 4.5 from over 3,000 Google reviews and 4.2 from 1,200 on Tripadvisor; good for an hour or two of art.
 - **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
 - **Price:** Not found
 - **Reviews:** 4.5 from 3406 on Google
@@ -330,7 +330,7 @@ Museum in the old German fort, with human origins exhibits.
 - **Price:** Not found
 - **Reviews:** 4.2 from 284 on Google
 - **Sure of:** In a former German colonial fort; Has human evolution exhibits
-- **Not sure of:** Hours and fee; TripAdvisor lists the Old Boma at only 3.8
+- **Not sure of:** Hours and fee; Tripadvisor lists the Old Boma at only 3.8
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (score and map code, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (building and exhibits, 2025-06)
 - **Checked:** 2026-12-30
 
@@ -377,11 +377,11 @@ Paddling on a small crater lake just east of Arusha.
 
 <sub>Lake Duluti. [Timz art (T.Mbilinyi), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_Duluti_View.jpg)</sub>
 
-- **Why it made the list:** A calm half day with birdlife, scoring 4.3 on TripAdvisor and listed by Rough Guides.
+- **Why it made the list:** A calm half day with birdlife, scoring 4.3 on Tripadvisor and listed by Rough Guides.
 - **May and June:** May can still be in the long rains: paths are slippery. June is usually drier.
 - **Careful:** Fresh water can carry schistosomiasis.
 - **Price:** Not found
-- **Reviews:** 4.3 from 77 on TripAdvisor
+- **Reviews:** 4.3 from 77 on Tripadvisor
 - **Sure of:** No paddling experience needed
 - **Not sure of:** Price and booking; The pin is approximate
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html) (score, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (canoeing and birds, 2025-06)
@@ -442,11 +442,11 @@ Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or 
 
 <sub>Arusha National Park. [Roman Boed, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arusha_National_Park_Landscape.jpg)</sub>
 
-- **Why it made the list:** One of the few parks where you can walk and paddle among wildlife; Momella Lakes score 4.8 on TripAdvisor.
+- **Why it made the list:** One of the few parks where you can walk and paddle among wildlife; Momella Lakes score 4.8 on Tripadvisor.
 - **May and June:** May can still be in the long rains: paths are slippery. June is usually drier.
 - **Careful:** Hippos live in the lakes: canoe only with a guide.
 - **Price:** Tours US$215 to 340; park fee US$53.10 to 15 May, US$59 from 16 May
-- **Reviews:** 4.8 from 19 on TripAdvisor
+- **Reviews:** 4.8 from 19 on Tripadvisor
 - **Sure of:** Walks are led by a ranger; Giraffe, zebra and buffalo can be seen; Official adult park fee with 18% VAT added: US$53.10 to 15 May, US$59 from 16 May; With VAT, a 1 to 4 hour walk is US$23.60 and 2 hours of canoeing US$23.60 an adult
 - **Not sure of:** Whether canoeing runs in May; The pin is approximate; The park fee list found is for July 2023 to June 2024; no 2027 list seen; Whether tour prices include the park fees
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g297913-Activities-Arusha_Arusha_Region.html) (Momella Lakes score, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (walking with a ranger and wildlife, 2025-06), [kilimania.co.tz](https://kilimania.co.tz/arusha-national-park-day-trip-guide/) (canoeing, armed ranger and tour price, 2026), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07)
@@ -473,14 +473,14 @@ African and European restaurant on Kibongoto Road.
 
 <sub>Steak and mashed potatoes in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG)</sub>
 
-- **Why it made the list:** Scores 4.8 from about 350 TripAdvisor reviews and 4.4 from 422 on Google.
+- **Why it made the list:** Scores 4.8 from about 350 Tripadvisor reviews and 4.4 from 422 on Google.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.8 from 353 on TripAdvisor
+- **Reviews:** 4.8 from 353 on Tripadvisor
 - **Gluten:** Nothing found
 - **Sure of:** Listed as open in December 2026
 - **Not sure of:** Hours and prices; The pin marks only the town, not the spot
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12)
 - **Checked:** 2026-12-31
 
 #### Jackfruit Cafe
@@ -491,14 +491,14 @@ Cafe on Peter's Road known for Italian food and pizza.
 
 <sub>A Neapolitan pizza (a stand-in, not this place). [Missvain, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:L'Oro_di_Napoli_-_January_2025_-_Sarah_Stierch_17.jpg)</sub>
 
-- **Why it made the list:** Scores 4.9 on TripAdvisor and 4.7 from 459 on Google, one of the best liked in Moshi.
+- **Why it made the list:** Scores 4.9 on Tripadvisor and 4.7 from 459 on Google, one of the best liked in Moshi.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.9 from 113 on TripAdvisor
+- **Reviews:** 4.9 from 113 on Tripadvisor
 - **Gluten:** Nothing found
 - **Sure of:** Listed as open in December 2026
 - **Not sure of:** Hours and prices; Whether pizza flour is shared with other dishes
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [happycow.net](https://www.happycow.net/africa/tanzania/moshi/print) (map code, 2026-10)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [happycow.net](https://www.happycow.net/africa/tanzania/moshi/print) (map code, 2026-10)
 - **Checked:** 2026-12-31
 
 #### Milan's
@@ -509,14 +509,14 @@ Cheap Indian restaurant on Mawenzi Road that also does pizza.
 
 <sub>An Indian thali (a stand-in, not this place). [Vishluck007, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Classic_Thali.jpg)</sub>
 
-- **Why it made the list:** Scores 4.7 from over 700 TripAdvisor reviews and 4.3 on Google, at low prices.
+- **Why it made the list:** Scores 4.7 from over 700 Tripadvisor reviews and 4.3 on Google, at low prices.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.7 from 765 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
+- **Reviews:** 4.7 from 765 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
 - **Sure of:** Cheap price band; Listed as open in December 2026
 - **Not sure of:** Hours; The pin marks only the town, not the spot
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (gluten-free options listing, 2026)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (gluten-free options listing, 2026)
 - **Checked:** 2026-12-31
 
 #### Union Coffee
@@ -527,7 +527,7 @@ Coffee house linked to the local coffee growers' cooperative, on Arusha Road.
 
 <sub>Coffee beans from a farm in Tanzania (a stand-in, not this place). [Harald Ulver, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)</sub>
 
-- **Why it made the list:** Scores 4.2 from about 1,500 Google and 600 TripAdvisor reviews; an easy coffee stop with a local story.
+- **Why it made the list:** Scores 4.2 from about 1,500 Google and 600 Tripadvisor reviews; an easy coffee stop with a local story.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
 - **Reviews:** 4.2 from 1485 on Google
@@ -545,15 +545,15 @@ Korean and Asian food with a coffee shop, on Boma Road.
 
 <sub>Bibimbap, a Korean rice dish (a stand-in, not this place). [andrewarchy, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bibimbap_@_Oh_Geul_Boh_Geul_Restaurant_(6652242149).jpg)</sub>
 
-- **Why it made the list:** Scores 4.7 from about 160 TripAdvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.
+- **Why it made the list:** Scores 4.7 from about 160 Tripadvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.
 - **May and June:** No May or June closure found.
 - **Price:** Not found
-- **Reviews:** 4.7 from 161 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
+- **Reviews:** 4.7 from 161 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
 - **Sure of:** Listed as open in December 2026
 - **Not sure of:** Hours and prices; The pin is approximate
 - **Website:** https://www.jaystz.com/
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (gluten-free options listing, 2026)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (gluten-free options listing, 2026)
 - **Checked:** 2026-12-31
 
 #### Moshi Delight
@@ -564,7 +564,7 @@ Italian and Indian restaurant on Boma Road.
 
 <sub>A margherita pizza (a stand-in, not this place). [Mario56, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Margherita_Originale.JPG)</sub>
 
-- **Why it made the list:** Scores 4.9 on TripAdvisor and 4.6 from 268 on Google.
+- **Why it made the list:** Scores 4.9 on Tripadvisor and 4.6 from 268 on Google.
 - **May and June:** No May or June closure found.
 - **Price:** Not found
 - **Reviews:** 4.6 from 268 on Google
@@ -572,7 +572,7 @@ Italian and Indian restaurant on Boma Road.
 - **Sure of:** Listed as open in December 2026
 - **Not sure of:** Hours and prices; The pin is approximate
 - **Website:** https://moshidelightrestaurant.com
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (TripAdvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [happycow.net](https://www.happycow.net/africa/tanzania/moshi/print) (gluten-free tag, 2026)
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g317084-Moshi_Kilimanjaro_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score and address, 2026-12), [happycow.net](https://www.happycow.net/africa/tanzania/moshi/print) (gluten-free tag, 2026)
 - **Checked:** 2026-12-31
 
 #### More Than A Drop
@@ -583,12 +583,12 @@ Restaurant and small hotel in Moshi.
 
 <sub>A garden salad (a stand-in, not this place). [FitTasteTic, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:10_minute_Recipe_for_a_Healthy_Garden_Salad.jpg)</sub>
 
-- **Why it made the list:** Scores 4.8 from 170 TripAdvisor reviews and 4.7 from 160 on Google.
+- **Why it made the list:** Scores 4.8 from 170 Tripadvisor reviews and 4.7 from 160 on Google.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.8 from 170 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
-- **Sure of:** TripAdvisor tags it for gluten-free options (a tag only)
+- **Reviews:** 4.8 from 170 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
 - **Website:** http://bnb.morethanadrop.org/
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (score and gluten-free options listing, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score, address, not marked closed, 2026-12)
@@ -602,12 +602,12 @@ Cafe on Lema Road in Moshi.
 
 <sub>A cappuccino (a stand-in, not this place). [Peachyeung316, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Cappuccino_at_Amante.jpg)</sub>
 
-- **Why it made the list:** Scores 4.6 from 322 Google reviews and 4.7 from 68 on TripAdvisor.
+- **Why it made the list:** Scores 4.6 from 322 Google reviews and 4.7 from 68 on Tripadvisor.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
 - **Reviews:** 4.6 from 322 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
-- **Sure of:** TripAdvisor tags it for gluten-free options (a tag only)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (score and gluten-free options listing, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score, address, not marked closed, 2026-12)
 - **Checked:** 2026-12-31
@@ -620,12 +620,12 @@ Indian and Italian restaurant on Lindi Street in Moshi.
 
 <sub>Butter chicken, chickpeas, naan and a samosa (a stand-in, not this place). [T.Tseng, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Butter_chicken_curry,_chana_masala,_garlic_naan,_samosa_(24532684364).jpg)</sub>
 
-- **Why it made the list:** Scores 4.2 from 616 TripAdvisor reviews.
+- **Why it made the list:** Scores 4.2 from 616 Tripadvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
-- **Reviews:** 4.2 from 616 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
-- **Sure of:** TripAdvisor tags it for gluten-free options (a tag only)
+- **Reviews:** 4.2 from 616 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html) (score and gluten-free options listing, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/205426) (Google score, address, not marked closed, 2026-12)
 - **Checked:** 2026-12-31
@@ -640,11 +640,11 @@ Clear, warm spring pools under trees, about an hour from Moshi, also called Chem
 
 <sub>Kikuletwa (Chemka) hot springs. [Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kikuletwa_Hotspring.jpg)</sub>
 
-- **Why it made the list:** Scores 4.6 from 517 TripAdvisor reviews; an easy swim day.
+- **Why it made the list:** Scores 4.6 from 517 Tripadvisor reviews; an easy swim day.
 - **May and June:** Rain can make paths slippery, and May water may be less clear.
 - **Careful:** Current and deep spots, no lifeguards, reports of pushy sellers. Fresh water can carry schistosomiasis.
 - **Price:** Entry about US$15 (one undated guide)
-- **Reviews:** 4.6 from 517 on TripAdvisor
+- **Reviews:** 4.6 from 517 on Tripadvisor
 - **Sure of:** Reviewed in November 2026; No official lifeguards
 - **Not sure of:** Rainy season water clarity; The pin is approximate; The US$15 entry fee is from one undated travel site
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g317084-d3860235-Reviews-Kikuletwa_Hotsprings-Moshi_Kilimanjaro_Region.html) (score and recent reviews, 2026-11), [safaribookings.com](https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania) (what it is like, 2024-04), [safarifind.com](https://safarifind.com/destinations/kikuletwa-chemka-hot-springs-maji-moto) (entry fee only; page is undated, 2026-10)
@@ -658,11 +658,11 @@ Deep crater lake on the Kenya border, for rim walks and views.
 
 <sub>Lake Chala. [Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_Chala_2.jpg)</sub>
 
-- **Why it made the list:** Scores 4.4 from 196 TripAdvisor reviews and appears in an independent guide.
+- **Why it made the list:** Scores 4.4 from 196 Tripadvisor reviews and appears in an independent guide.
 - **May and June:** May can still be in the long rains: paths are slippery. June is usually drier.
 - **Careful:** Do not swim: crocodiles may be present. Fresh water can carry schistosomiasis.
 - **Price:** Not found
-- **Reviews:** 4.4 from 196 on TripAdvisor
+- **Reviews:** 4.4 from 196 on Tripadvisor
 - **Sure of:** A guide warns of possible crocodiles
 - **Not sure of:** Entry fee and canoe rules; The pin is approximate
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g3532482-Activities-c57-t162-Kilimanjaro_Region.html) (score, 2026), [safaribookings.com](https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania) (description and swimming warning, 2024-04)
@@ -689,11 +689,11 @@ Village walk on Kilimanjaro's slopes to a tall waterfall, with coffee making and
 
 <sub>Materuni waterfall. [Czeus25 Masele, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Materuni1.jpg)</sub>
 
-- **Why it made the list:** Very well reviewed: a combined tour scores 5.0 from over 800 TripAdvisor reviews.
+- **Why it made the list:** Very well reviewed: a combined tour scores 5.0 from over 800 Tripadvisor reviews.
 - **May and June:** Reviewed in May 2026. The path can be muddy, so bring hiking boots.
 - **Careful:** Slick rocks. Fresh water can carry schistosomiasis.
 - **Price:** Private tours from about US$85 to 130 a person
-- **Reviews:** 4.8 from 33 on TripAdvisor
+- **Reviews:** 4.8 from 33 on Tripadvisor
 - **Sure of:** About 45 to 60 minutes' walk each way; Path gets slippery after rain; Reviewed in May and July 2026
 - **Not sure of:** The score is for a tour, not the waterfall; The pin is approximate
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attractions-g3532482-Activities-c57-t162-Kilimanjaro_Region.html) (tour score and price, 2026), [safaribookings.com](https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania) (what the day includes, 2024-04), [kilimania.co.tz](https://kilimania.co.tz/waterfalls-near-moshi/) (walk time and rain conditions, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g317084-d19449068-Reviews-Materuni_Coffee_Waterfalls_Trail-Moshi_Kilimanjaro_Region.html) (score, May and July 2026 reviews, mud on the path, 2026-07)
@@ -711,7 +711,7 @@ Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi C
 - **May and June:** May can still be in the long rains: paths are slippery. June is usually drier. Take a rain jacket.
 - **Careful:** Tell the guide at once if you feel unwell at height.
 - **Price:** Tours about US$100 to 275; park fee US$82.60 an adult (check if included)
-- **Reviews:** 5.0 from 90 on TripAdvisor
+- **Reviews:** 5.0 from 90 on Tripadvisor
 - **Sure of:** About 8 km each way, 5 to 7 hours; Official Kilimanjaro fee is US$70 an adult plus 18% VAT (US$82.60); US$23.60 age 5 to 15
 - **Not sure of:** The score is for one company's tour; The pin is approximate; The park fee list found is for July 2023 to June 2024; no 2027 list seen; Whether a US$20 plus VAT rescue fee also applies to a day walk
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/AttractionProductReview-g317084-d26723541-6_Hours_Kilimanjaro_Day_Hike_to_Mandara_Hut_and_Maundi_Crater-Moshi_Kilimanjaro_Re.html) (tour scores and prices, 2026), [kilimania.co.tz](https://kilimania.co.tz/kilimanjaro-day-hike-mandara-hut/) (distance and time, 2026-10), [tanzaniaparks.go.tz](https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf) (official park fees 2023/24, before VAT; low season 15 Mar to 15 May, 2023-07)

@@ -26,7 +26,7 @@ Casual Italian and American food on Bantu Street in central Mwanza.
 - **Why it made the list:** Scores 4.8 from 67 Tripadvisor reviews and 4.0 from 1,010 in a business directory, with nothing seen suggesting it has closed.
 - **May and June:** Nothing seen suggests a seasonal closure.
 - **Price:** Mid-range
-- **Reviews:** 4.8 from 67 on TripAdvisor
+- **Reviews:** 4.8 from 67 on Tripadvisor
 - **Gluten:** Nothing found
 - **Sure of:** Listed on Tripadvisor's Mwanza restaurant page; Address on Bantu Street with a map code
 - **Not sure of:** No dated recent review was seen; Opening hours and prices
@@ -44,7 +44,7 @@ Lakeside restaurant by the yacht club with a long menu including Chinese, Indian
 - **Why it made the list:** Scores 4.9 from 54 Tripadvisor reviews, and travellers on iOverlander like the lake view and food, with mixed word on prawns.
 - **May and June:** Nothing seen suggests a seasonal closure.
 - **Price:** Mid-range
-- **Reviews:** 4.9 from 54 on TripAdvisor
+- **Reviews:** 4.9 from 54 on Tripadvisor
 - **Gluten:** Nothing found
 - **Sure of:** Listed on Tripadvisor's Mwanza restaurant page; Traveller comments place it on the lake next to a yacht club
 - **Not sure of:** The map pin marks Mwanza only, not the restaurant; No dated recent review was seen; Opening hours and prices
