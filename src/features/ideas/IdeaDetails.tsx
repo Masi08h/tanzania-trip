@@ -1,15 +1,14 @@
-import { Dialog } from '../../components/Dialog';
 import { More } from '../../components/More';
 import type { Idea, Stop } from '../../data/types';
 import { shortDate } from '../../lib/dates';
 import { choiceOf, nameOf, plannedFor, voteSummary, withVotes, type Choice } from '../../lib/ideas';
 import { useTrip } from '../../state/TripContext';
 import { checkedPlace, checkOf } from '../../lib/gluten';
-import { howFar, researchOn, spotOf } from '../../lib/suggestions';
+import { howFar, spotOf } from '../../lib/suggestions';
 import { GlutenLabel } from '../gluten/GlutenLabel';
+import { PlaceDialog } from '../guide/PlaceDialog';
 import { PlaceCaution, PlaceFacts } from '../guide/PlaceFacts';
 import { PlaceLinks } from '../guide/PlaceLinks';
-import { PlacePicture } from '../guide/PlacePicture';
 import { useMe } from '../people/MeProvider';
 import { Answers } from './Answers';
 
@@ -39,7 +38,7 @@ export function IdeaDetails({ idea, stop, been, onVote, onGluten, onPlan, onTogg
   const gluten = checkOf(idea);
 
   return (
-    <Dialog title={idea.name} picture={researchOn(idea)?.photo && <PlacePicture place={idea} />} onClose={onClose}>
+    <PlaceDialog place={idea} closeLabel="Close" onClose={onClose}>
       {idea.note && <p>{idea.note}</p>}
       <p className="sub">{[howFar(stop, idea) || stop?.name, idea.price, addedBy && `Added by ${addedBy}`].filter(Boolean).join(' · ')}</p>
       {idea.kind === 'food' && (
@@ -67,7 +66,6 @@ export function IdeaDetails({ idea, stop, been, onVote, onGluten, onPlan, onTogg
           <button className="btn" onClick={onEdit}>Edit place</button>
         </div>
       </More>
-      <button className="btn quiet" onClick={onClose}>Close</button>
-    </Dialog>
+    </PlaceDialog>
   );
 }

@@ -32,8 +32,9 @@ Pushing to `main` puts the new version live at <https://tanzania-trip.pages.dev>
 ## Common changes
 
 - **Add a page:** make a folder in `src/features`, then add it to `src/app/pages.ts`. Give it a `tab` name to make it a tab.
-- **Add a photo:** follow the note in `src/data/photos.ts`. Stops pick up a photo by name.
-- **Add or change a place, or what an area is like:** change it in `research/data`, then run `npm run places`. It makes `src/data/suggestions.json` and `public/places`, so never edit those. `research/BRIEF.md` explains each part.
+- **Add a page's background photo:** follow the note in `src/data/photos.ts`. Stops pick up a photo by name.
+- **A place's photo** is a link to Wikimedia Commons in the research, and the app never keeps a copy of its own. If it won't load, the card looks the same as one without a photo.
+- **Add or change a place, or what an area is like:** change it in `research/data`, then run `npm run places`. It makes `src/data/suggestions.json`, so never edit that. `research/BRIEF.md` explains each part.
 - **A place got a new name:** put the old one in its `formerly` in the research. Plans saved under the old name then keep their details. A place that leaves the research is no longer suggested, but plans that have it keep its details too.
 - **Which places a stop offers:** each place goes with the closest stop on our route, up to 110 km away, and never across the sea (`src/lib/nearby.ts`). The order is in `placesFor` in `src/lib/guide.ts`.
 - **What the guide offers:** `src/lib/guide.ts` picks a different place for each open slot, that suits its time. `start` in the research says when something begins, such as 05:00 for the balloons, and is used until someone sets a time. It never puts forward somewhere with a known gluten problem, somewhere closed that month, or a restaurant more than 25 km away, and it leaves lunch open on a day trip. It doesn't affect votes.

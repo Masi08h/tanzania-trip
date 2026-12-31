@@ -4,9 +4,12 @@ import type { GlutenCheck, IdeaKind } from './types';
 
 export type PartOfDay = 'morning' | 'afternoon' | 'evening';
 
+/** A free picture on Wikimedia Commons. The app links to it and never keeps a copy of its own. */
 export interface PlacePhoto {
-  /** Its name in public/places. */
-  file: string;
+  /** The 960 pixels wide one. `photoAt` in photos.ts gives the other sizes. */
+  link: string;
+  /** The picture's own page, for the credit. */
+  page: string;
   /** What's in the picture, in a few words. */
   shows: string;
   credit: string;

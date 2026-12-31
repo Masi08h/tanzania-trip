@@ -1,5 +1,6 @@
 import { expect, test } from 'vitest';
 import { iconPath } from '../components/Icon';
+import { photoAt } from '../data/photos';
 import { sampleTrip } from '../data/sampleTrip';
 import { suggestions } from '../data/suggestions';
 import type { Idea, Stop, Trip } from '../data/types';
@@ -32,8 +33,13 @@ test('research never claims a kitchen is confirmed, and always says why', () => 
   for (const { gluten } of all) if (gluten) expect([gluten.level !== ('kitchen' as string), Boolean(gluten.note)]).toEqual([true, true]);
 });
 
-test('a photo says what it shows and who took it', () => {
-  for (const { name, photo } of all) if (photo) expect([/\.webp$/.test(photo.file), Boolean(photo.shows), Boolean(photo.credit)], name).toEqual([true, true, true]);
+test('a photo says who took it, and comes in a size for cards', () => {
+  for (const { name, photo } of all) {
+    if (!photo) continue;
+    expect(photo.shows && photo.credit, name).toBeTruthy();
+    expect(webLink(photo.page), name).toBe(photo.page);
+    expect(photoAt(photo, 500), name).toContain('/500px-');
+  }
 });
 
 test('a rough spot shows on the map, but directions go by name', () => {
