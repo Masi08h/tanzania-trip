@@ -51,7 +51,6 @@ Boat trips to reefs and sandbanks inside the protected marine park around Chole 
 - **Reviews:** 4.3 from 278 on Tripadvisor
 - **Sure of:** Open: reviewed in December 2026; A daily park fee applies
 - **Not sure of:** How good the snorkelling is: 2025 and 2026 reviews disagree; Which operators run in May; Map point marks Utende village on the Chole Bay shore, not a reef or departure point
-- **Website:** https://www.marineparks.go.tz/
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g317083-d609920-Reviews-Mafia_Marine_National_Park-Mafia_Island_Pwani_Region.html) (rating, fees, recent reviews, 2026-12), [responsibletravel.com](https://www.responsibletravel.com/holidays/safari-and-beach/travel-guide/mafia-island) (Chole Bay season, undated), [tripadvisor.com.my](https://www.tripadvisor.com.my/Restaurant_Review-g12858825-d23590982-Reviews-Swahili_Local_Restaurants-Utende_Mafia_Island_Pwani_Region.html) (Utende position, 2026-08), [marineparks.go.tz](https://www.marineparks.go.tz/uploads/documents/sw-1684767301-GN%20-%20496B%20THE%20MARINE%20PARKS%20AND%20RESERVES%20(USER%20FEES)%20(AMENDEMENT)%202021.pdf) (official marine park entry fee, 2021)
 - **Checked:** 2026-12-31
 
