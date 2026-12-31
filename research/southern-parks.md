@@ -48,9 +48,9 @@ Sources: [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-
 
 Savanna park near Morogoro with game drives, crossed by the main road; tour firms run visits using the new railway.
 
-![A giraffe in Mikumi National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Mikumi_%283_of_29%29.jpg/960px-Mikumi_%283_of_29%29.jpg)
+![Baobab trees in Mikumi National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/A_group_of_baobab_trees_in_the_Mikumi_National_Park%2C_Tanzania.jpg/960px-A_group_of_baobab_trees_in_the_Mikumi_National_Park%2C_Tanzania.jpg)
 
-<sub>A giraffe in Mikumi National Park. [Abdallah Josephat Mallya, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mikumi_(3_of_29).jpg)</sub>
+<sub>Baobab trees in Mikumi National Park. [Prof.Chen Hualin, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_group_of_baobab_trees_in_the_Mikumi_National_Park,_Tanzania.jpg)</sub>
 
 - **Why it made the list:** 4.6 from 836 TripAdvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro
 - **May and June:** Reviews include a June 2026 visit with some rain. May conditions were not checked.
@@ -60,7 +60,7 @@ Savanna park near Morogoro with game drives, crossed by the main road; tour firm
 - **Sure of:** Reviewed in November 2026
 - **Not sure of:** Track conditions in May; Train times, fees and day-trip prices
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g608449-d4790606-Reviews-Mikumi_National_Park-Mikumi_National_Park_Morogoro_Region.html) (score and recent reviews, 2026-11), [en.wikipedia.org](https://en.wikipedia.org/wiki/Mikumi_National_Park) (position and the road through the park, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Sanje Waterfall hike, Udzungwa
 
@@ -98,9 +98,9 @@ Sources: [thetanzanianguide.com](https://www.thetanzanianguide.com/destinations/
 
 Italian restaurant in a former convent courtyard about 3 km from Iringa's centre.
 
-![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG)
+![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg/960px-Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg)
 
-<sub>A margherita pizza (a stand-in, not this place). [Sarahinloes, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG)</sub>
+<sub>A margherita pizza (a stand-in, not this place). [Missvain, CC BY 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg)</sub>
 
 - **Why it made the list:** 4.7 from 139 TripAdvisor reviews and 4.5 from 514 on Google for Italian food in a convent courtyard
 - **May and June:** No seasonal closure found.
@@ -112,15 +112,15 @@ Italian restaurant in a former convent courtyard about 3 km from Iringa's centre
 - **Not sure of:** Whether any dish can be made without gluten; Current prices
 - **Website:** https://mamairinga.co.tz/
 - **Sources:** [restaurantguru.com](https://restaurantguru.com/Mama-Iringa-Iringa) (recent reviews, hours, position, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/208576/restaurants) (Google and TripAdvisor scores, 2026-10), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants) (setting and menu, undated)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Neema Crafts Cafe
 
 Daytime cafe at the Neema Crafts centre in Iringa, serving European and Swahili dishes, coffee and baking.
 
-![A fruit salad](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG)
+![A plate of fruit](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG)
 
-<sub>A fruit salad (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG)</sub>
+<sub>A plate of fruit (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG)</sub>
 
 - **Why it made the list:** 4.4 from more than 400 Google reviews, and an easy coffee or lunch stop in Iringa town
 - **May and June:** No seasonal closure found.
@@ -132,15 +132,15 @@ Daytime cafe at the Neema Crafts centre in Iringa, serving European and Swahili 
 - **Not sure of:** Current prices and hours; Map point is approximate
 - **Website:** https://neemacrafts.com/cafe
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208576/restaurants) (Google score, not marked closed, 2026-10), [neemacrafts.com](https://neemacrafts.com/cafe) (hours and food, undated), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/southern-highlands/restaurants) (what the cafe serves, undated)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Clock Tower Cafe
 
 Small cafe near the clock tower in central Iringa for coffee and light meals.
 
-![A cappuccino in Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)
+![A cappuccino and an iced coffee](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Cappuccino_5.jpg/960px-Cappuccino_5.jpg)
 
-<sub>A cappuccino in Dar es Salaam (a stand-in, not this place). [Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)</sub>
+<sub>A cappuccino and an iced coffee (a stand-in, not this place). [Cabstarcz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cappuccino_5.jpg)</sub>
 
 - **Why it made the list:** 4.2 from 285 Google reviews, and a handy central stop with long daily hours
 - **May and June:** No seasonal closure found.
@@ -151,7 +151,7 @@ Small cafe near the clock tower in central Iringa for coffee and light meals.
 - **Sure of:** Listed as open on Wanderlog in October 2026
 - **Not sure of:** Map point is only central Iringa; Menu and prices
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208576/restaurants) (Google score, hours, not marked closed, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ### Things to do
 
@@ -209,9 +209,9 @@ Sources: [traveldojo.com](https://www.traveldojo.com/mbeya/) (what the area offe
 
 Cafe in Mbeya, also listed as Maua Cafe and Activities.
 
-![A fruit salad](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG)
+![Breakfast with a croissant and jam](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Breakfast_at_a_cafe_with_croissant_and_jam_in_the_morning.jpg/960px-Breakfast_at_a_cafe_with_croissant_and_jam_in_the_morning.jpg)
 
-<sub>A fruit salad (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG)</sub>
+<sub>Breakfast with a croissant and jam (a stand-in, not this place). [Shixart1985, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Breakfast_at_a_cafe_with_croissant_and_jam_in_the_morning.jpg)</sub>
 
 - **Why it made the list:** Top of TripAdvisor's Mbeya restaurant list, 4.7 from 32 reviews
 - **May and June:** No seasonal closure found.
@@ -221,7 +221,7 @@ Cafe in Mbeya, also listed as Maua Cafe and Activities.
 - **Sure of:** On TripAdvisor's Mbeya list in December 2026 with no permanent closure shown
 - **Not sure of:** Date of the latest review; Map point is only central Mbeya; Menu, hours and prices
 - **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g806321-Mbeya_Mbeya_Region.html) (score and listing, 2026-12)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ### Things to do
 

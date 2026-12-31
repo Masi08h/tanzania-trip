@@ -19,9 +19,9 @@ Sources: [safiritanzania.com](https://www.safiritanzania.com/destinations/lake-w
 
 Casual Italian and American food on Bantu Street in central Mwanza.
 
-![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG)
+![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Margherita_-_Five50_Aria.jpg/960px-Margherita_-_Five50_Aria.jpg)
 
-<sub>A margherita pizza (a stand-in, not this place). [Sarahinloes, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG)</sub>
+<sub>A margherita pizza (a stand-in, not this place). [pelican, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Margherita_-_Five50_Aria.jpg)</sub>
 
 - **Why it made the list:** Scores 4.8 from 67 Tripadvisor reviews and 4.0 from 1,010 in a business directory, with nothing seen suggesting it has closed.
 - **May and June:** Nothing seen suggests a seasonal closure.
@@ -31,7 +31,7 @@ Casual Italian and American food on Bantu Street in central Mwanza.
 - **Sure of:** Listed on Tripadvisor's Mwanza restaurant page; Address on Bantu Street with a map code
 - **Not sure of:** No dated recent review was seen; Opening hours and prices
 - **Sources:** [tripadvisor.com.my](https://www.tripadvisor.com.my/Restaurants-g678707-Mwanza_Mwanza_Region.html) (score and cuisine, 2026), [synara.ar](https://synara.ar/en/business-directory/company/salma-cone-60965166) (address and second score)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Mo & Pragz Kitchen
 
@@ -49,7 +49,7 @@ Lakeside restaurant by the yacht club with a long menu including Chinese, Indian
 - **Sure of:** Listed on Tripadvisor's Mwanza restaurant page; Traveller comments place it on the lake next to a yacht club
 - **Not sure of:** The map pin marks Mwanza only, not the restaurant; No dated recent review was seen; Opening hours and prices
 - **Sources:** [tripadvisor.com.my](https://www.tripadvisor.com.my/Restaurants-g678707-Mwanza_Mwanza_Region.html) (score and cuisine, 2026), [app.ioverlander.com](https://app.ioverlander.com/places/158589-mo-pragz-kitchen) (traveller comments)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ## Rubondo Island
 

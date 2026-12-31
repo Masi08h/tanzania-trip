@@ -154,7 +154,7 @@
      "date": "2026-09"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
@@ -219,14 +219,14 @@
      "date": "2026-03"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "website": "",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg/960px-Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Swahili_restaurant_in_Mkunazini,_Mjini,_Zanzibar.jpg",
-    "shows": "A Swahili restaurant in Stone Town",
+    "shows": "Lukmaan Restaurant in Stone Town",
     "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
-    "isPlace": false
+    "isPlace": true
    }
   },
   {
@@ -277,12 +277,12 @@
     -6.162,
     39.187
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
-    "shows": "Dhows off Stone Town's seafront",
-    "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Dhow%2C_Zanzibar.jpg/960px-Dhow%2C_Zanzibar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dhow,_Zanzibar.jpg",
+    "shows": "A dhow off Zanzibar",
+    "credit": "Raf24~commonswiki, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -337,13 +337,13 @@
     -6.162,
     39.187
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "website": "http://www.6degreessouth.co.tz/",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
-    "shows": "Dhows off Stone Town's seafront",
-    "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/20260916_Minsk_Vasilki_Burger.jpg/960px-20260916_Minsk_Vasilki_Burger.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:20260916_Minsk_Vasilki_Burger.jpg",
+    "shows": "A burger and chips",
+    "credit": "Sergey A, CC BY 4.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -396,12 +396,12 @@
     -6.162688,
     39.186937
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
-    "shows": "A typical Tanzanian dinner",
-    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "shows": "Chicken biryani in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -571,13 +571,13 @@
      "date": "2026-05"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "website": "https://www.emerson-on-hurumzi.com/",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
-    "shows": "Sunset in Zanzibar",
-    "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Roofs_of_Zanzibar_stone_town_%283067337781%29.jpg/960px-Roofs_of_Zanzibar_stone_town_%283067337781%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Roofs_of_Zanzibar_stone_town_(3067337781).jpg",
+    "shows": "Stone Town's rooftops in the 1980s",
+    "credit": "mwanasimba, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -629,13 +629,13 @@
      "date": "2026-03"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "website": "https://emersonzanzibar.com/emerson-spice-hotel-stone-town/",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Restaurant_%286693734769%29.jpg/960px-Restaurant_%286693734769%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_(6693734769).jpg",
-    "shows": "A restaurant in Zanzibar",
-    "credit": "Martijn.Munneke, CC BY 2.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Stone_Town_2022_179.jpg/960px-Stone_Town_2022_179.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stone_Town_2022_179.jpg",
+    "shows": "A lane in Stone Town",
+    "credit": "Yamen, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
    },
    "websitePicture": true
@@ -683,13 +683,13 @@
      "date": "2026-11"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "website": "https://www.utengule.com/zanzibar-coffee-house",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
-    "shows": "Coffee beans from a farm in Tanzania",
-    "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Athena_Lam_2016_%28Unsplash%29.jpg/960px-Athena_Lam_2016_%28Unsplash%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Athena_Lam_2016_(Unsplash).jpg",
+    "shows": "A cup of coffee",
+    "credit": "Athena Lam thecupandtheroad, CC0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -736,12 +736,12 @@
      "date": "2025-05"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Grains_in_the_market.JPG/960px-Grains_in_the_market.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:Grains_in_the_market.JPG",
-    "shows": "Spices at a market in Stone Town",
-    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Stone_Town_2022_069.jpg/960px-Stone_Town_2022_069.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stone_Town_2022_069.jpg",
+    "shows": "A stall in Stone Town",
+    "credit": "Yamen, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -958,12 +958,12 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Kiponda_street_in_stone_town.jpg/960px-Kiponda_street_in_stone_town.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Kiponda_street_in_stone_town.jpg",
-    "shows": "Kiponda street in Stone Town",
-    "credit": "Mo son, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Jaws_corner_at_the_heart_of_Stonetown%2C_Mjini%2C_Zanzibar.jpg/960px-Jaws_corner_at_the_heart_of_Stonetown%2C_Mjini%2C_Zanzibar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jaws_corner_at_the_heart_of_Stonetown,_Mjini,_Zanzibar.jpg",
+    "shows": "Jaws Corner, in the heart of Stone Town",
+    "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
    }
   },
@@ -1004,12 +1004,12 @@
      "shows": "what it covers"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Shangani_streets.jpg/960px-Shangani_streets.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Shangani_streets.jpg",
-    "shows": "A street in Shangani, Stone Town",
-    "credit": "Mo son, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Casa_delle_Meraviglie%2C_Stone_Town%2C_Zanzibar.jpg/960px-Casa_delle_Meraviglie%2C_Stone_Town%2C_Zanzibar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_delle_Meraviglie,_Stone_Town,_Zanzibar.jpg",
+    "shows": "The House of Wonders, another royal building in Stone Town",
+    "credit": "Vito Cirielli, Public domain, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -1099,12 +1099,12 @@
      "date": "2026-06"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg",
-    "shows": "Fresh fruit juice",
-    "credit": "Amuzujoe, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Barcelona_%283391243387%29.jpg/960px-Barcelona_%283391243387%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Barcelona_(3391243387).jpg",
+    "shows": "Fresh fruit juices",
+    "credit": "Bert Kaufmann, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -1148,13 +1148,13 @@
      "date": "2026-06"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "website": "http://www.masazanzibar.com/",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg",
-    "page": "https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg",
-    "shows": "A table set in an Asian restaurant",
-    "credit": "User:PCStuff, CC BY-SA 3.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Chef_sushi.jpg/960px-Chef_sushi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chef_sushi.jpg",
+    "shows": "Sushi",
+    "credit": "Chefpsalima, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -1197,13 +1197,13 @@
      "date": "2026-06"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "website": "https://www.harbourkitchen.co.tz/",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-    "shows": "Chicken biryani in Zanzibar",
-    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Chana_masala_%285727362126%29.jpg/960px-Chana_masala_%285727362126%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg",
+    "shows": "Chana masala, spiced chickpeas",
+    "credit": "Johan Bichel Lindegaard, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
    },
    "websitePicture": true
@@ -1255,13 +1255,13 @@
      "date": "2026-07"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "website": "https://abyssinianmaritim1.wixsite.com/amer",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
-    "shows": "A typical Tanzanian dinner",
-    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ethiopian_coffee_served_in_Stone_Town%2C_Zanzibar.JPG/960px-Ethiopian_coffee_served_in_Stone_Town%2C_Zanzibar.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Ethiopian_coffee_served_in_Stone_Town,_Zanzibar.JPG",
+    "shows": "Ethiopian coffee in Stone Town",
+    "credit": "Pequod76, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -1304,12 +1304,12 @@
      "date": "2026-06"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
-    "shows": "Dhows off Stone Town's seafront",
-    "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Forodhani_Gardens_%2834023630713%29.jpg/960px-Forodhani_Gardens_%2834023630713%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Forodhani_Gardens_(34023630713).jpg",
+    "shows": "The seafront at Forodhani Gardens",
+    "credit": "David Stanley, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -1353,13 +1353,13 @@
      "date": "2026-06"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "website": "https://da-luigi-ristorante-pizzeria.mystrikingly.com/",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
-    "shows": "A margherita pizza",
-    "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/202405211953_IMG_8165.jpg/960px-202405211953_IMG_8165.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:202405211953_IMG_8165.jpg",
+    "shows": "A Neapolitan pizza",
+    "credit": "ウィ貴公子, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -1426,13 +1426,13 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "hours": "Daily, about 6 to 9 pm",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Forodhani_food_zanzibar.jpg/960px-Forodhani_food_zanzibar.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Forodhani_food_zanzibar.jpg",
-    "shows": "A food stall at Forodhani",
-    "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Food_Market%2C_Stone_Town_%2810164244853%29.jpg/960px-Food_Market%2C_Stone_Town_%2810164244853%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_Market,_Stone_Town_(10164244853).jpg",
+    "shows": "Food stalls in Forodhani Gardens at night",
+    "credit": "Rod Waddington, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": true
    }
   },
@@ -1529,11 +1529,11 @@
      "shows": "yearly closure, reopening and June wind"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Impressions_of_Chumbe_Island_%281%29.jpg/960px-Impressions_of_Chumbe_Island_%281%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Impressions_of_Chumbe_Island_%281%29.jpg",
-    "shows": "Chumbe Island",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Impressions_of_Chumbe_Island_%288%29.jpg/960px-Impressions_of_Chumbe_Island_%288%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Impressions_of_Chumbe_Island_(8).jpg",
+    "shows": "Chumbe Island and its reef from above",
     "credit": "Zenith4237, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
    }

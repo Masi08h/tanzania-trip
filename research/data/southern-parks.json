@@ -176,13 +176,13 @@
      "date": "undated"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "website": "https://mamairinga.co.tz/",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg/960px-Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg",
     "shows": "A margherita pizza",
-    "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+    "credit": "Missvain, CC BY 4.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -290,11 +290,11 @@
      "date": "undated"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG",
     "page": "https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG",
-    "shows": "A fruit salad",
+    "shows": "A plate of fruit",
     "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
    },
@@ -441,12 +441,12 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Mikumi_%283_of_29%29.jpg/960px-Mikumi_%283_of_29%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Mikumi_(3_of_29).jpg",
-    "shows": "A giraffe in Mikumi National Park",
-    "credit": "Abdallah Josephat Mallya, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/A_group_of_baobab_trees_in_the_Mikumi_National_Park%2C_Tanzania.jpg/960px-A_group_of_baobab_trees_in_the_Mikumi_National_Park%2C_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_group_of_baobab_trees_in_the_Mikumi_National_Park,_Tanzania.jpg",
+    "shows": "Baobab trees in Mikumi National Park",
+    "credit": "Prof.Chen Hualin, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": true
    }
   },
@@ -536,12 +536,12 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
-    "shows": "A cappuccino in Dar es Salaam",
-    "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Cappuccino_5.jpg/960px-Cappuccino_5.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cappuccino_5.jpg",
+    "shows": "A cappuccino and an iced coffee",
+    "credit": "Cabstarcz, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
    }
   },
@@ -583,12 +583,12 @@
      "date": "2026-12"
     }
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG",
-    "shows": "A fruit salad",
-    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Breakfast_at_a_cafe_with_croissant_and_jam_in_the_morning.jpg/960px-Breakfast_at_a_cafe_with_croissant_and_jam_in_the_morning.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Breakfast_at_a_cafe_with_croissant_and_jam_in_the_morning.jpg",
+    "shows": "Breakfast with a croissant and jam",
+    "credit": "Shixart1985, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
    }
   },

@@ -19,9 +19,9 @@ Sources: [responsibletravel.com](https://www.responsibletravel.com/holidays/safa
 
 Cheap local restaurant in Utende serving fresh seafood, grilled fish and vegetarian and chicken dishes.
 
-![Grilled meat and fish](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg)
+![Fish on the grill](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Especialidad_del_Sur.JPG/960px-Especialidad_del_Sur.JPG)
 
-<sub>Grilled meat and fish (a stand-in, not this place). [Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg)</sub>
+<sub>Fish on the grill (a stand-in, not this place). [Vania Reyes Castillo, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Especialidad_del_Sur.JPG)</sub>
 
 - **Why it made the list:** Rated 4.9 from 58 Tripadvisor reviews, reviewed into August 2026, and close to the Chole Bay boats.
 - **May and June:** No May or June closure found. A review is dated May 2025. Check locally that it is serving.
@@ -31,7 +31,7 @@ Cheap local restaurant in Utende serving fresh seafood, grilled fish and vegetar
 - **Sure of:** Open: reviewed in August 2026; Serves seafood including lobster, octopus and fish
 - **Not sure of:** Opening hours: the listing's all-day hours look unreliable; Only Tripadvisor was read
 - **Sources:** [tripadvisor.com.my](https://www.tripadvisor.com.my/Restaurant_Review-g12858825-d23590982-Reviews-Swahili_Local_Restaurants-Utende_Mafia_Island_Pwani_Region.html) (rating, reviews, dishes, position, 2026-08), [tripadvisor.com.ph](https://www.tripadvisor.com.ph/Restaurants-g317083-Mafia_Island_Pwani_Region.html) (Mafia restaurant ranking, 2025)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ### Things to do
 

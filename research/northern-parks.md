@@ -104,9 +104,9 @@ Sources: [safaribookings.com](https://safaribookings.com/ngorongoro) (ratings, s
 
 A full day game drive on the crater floor, reached by steep winding roads, taking in Lake Magadi and Lerai Forest.
 
-![Light over the Ngorongoro Crater](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg/960px-016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg)
+![Looking across the Ngorongoro Crater](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/In_the_Ngorongoro_Crater_%282405537004%29.jpg/960px-In_the_Ngorongoro_Crater_%282405537004%29.jpg)
 
-<sub>Light over the Ngorongoro Crater. [Giles Laurent, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg)</sub>
+<sub>Looking across the Ngorongoro Crater. [William Warby, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:In_the_Ngorongoro_Crater_(2405537004).jpg)</sub>
 
 - **Why it made the list:** The area is rated 4.8 out of 5 by visitors and the crater is the main reason people come.
 - **May and June:** May can still be rainy; June is in the dry season, with shorter grass.
@@ -118,7 +118,7 @@ A full day game drive on the crater floor, reached by steep winding roads, takin
 - **Sure of:** Open: visitor review dated December 2026; Picnic spot at a hippo pool on the floor; Two 2026 guides give US$70.80 adult entry and US$295 a vehicle; one says VAT is included; The crater floor allowance is 6 hours; guides say it is loosely enforced
 - **Not sure of:** Map point is approximate and not taken from a source; The visitor rating covers the whole area, and the second source is a tour company's guide rather than visitor reviews; The official Ngorongoro tariff page was empty (new site due January 2027); 2027 fees not seen; Exact gate hours come from one company's guide
 - **Sources:** [safaribookings.com](https://safaribookings.com/ngorongoro) (visitor rating and December 2026 review, 2026-12), [followalice.com](https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area) (what the drive involves, 2026-11), [dumaexplorer.com](https://www.dumaexplorer.com/blog/how-much-are-park-fees-in-tanzania) (same fees with 18% VAT; Ngorongoro entry and crater fee, 2026-03), [safaribookings.com](https://www.safaribookings.com/blog/guide-to-visiting-ngorongoro-crater-all-you-need-to-know) (fees, sunrise opening, 6-hour crater limit, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/ngorongoro-crater-safari-planning-guide) (descent gate hours and 6-hour limit, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Olduvai Gorge museum
 
@@ -214,9 +214,9 @@ Sources: [safaribookings.com](https://www.safaribookings.com/manyara) (wet and d
 
 Cafe in central Karatu, next to Exim Bank on the main road, with coffee, juices, pizza, burgers and local rice dishes.
 
-![Fresh fruit juice](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg)
+![Fresh juice](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Card%C3%A1pio_Natural.jpg/960px-Card%C3%A1pio_Natural.jpg)
 
-<sub>Fresh fruit juice (a stand-in, not this place). [Amuzujoe, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg)</sub>
+<sub>Fresh juice (a stand-in, not this place). [MMRSV, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Card%C3%A1pio_Natural.jpg)</sub>
 
 - **Why it made the list:** Rated 4.9 from 139 Tripadvisor reviews, with one from December 2026, and ranked first for restaurants in Karatu.
 - **May and June:** A town cafe, so an easy stop between the crater and Lake Manyara. Nothing found about May or June closures.
@@ -228,15 +228,15 @@ Cafe in central Karatu, next to Exim Bank on the main road, with coffee, juices,
 - **Not sure of:** How gluten-free food is prepared; Map point is only the town; Only Tripadvisor was checked
 - **Website:** http://www.lilactanzania.com/
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html) (score, gluten-free option, hours, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/293017/best-coffee-shops-and-best-cafes-in-arusha-region) (4.4 from 306 Google reviews)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Cafe Kabisa
 
 Coffee stop on the main road in Mto wa Mbu, serving espresso drinks and iced coffee and selling beans.
 
-![Coffee beans from a farm in Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)
+![A cappuccino](https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Cappuccino_in_original.jpg/960px-Cappuccino_in_original.jpg)
 
-<sub>Coffee beans from a farm in Tanzania (a stand-in, not this place). [Harald Ulver, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)</sub>
+<sub>A cappuccino (a stand-in, not this place). [Vee Satayamas, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cappuccino_in_original.jpg)</sub>
 
 - **Why it made the list:** Rated 4.9 from 91 Tripadvisor reviews and 4.5 from 162 on Google, a handy stop on the Manyara road.
 - **May and June:** A village cafe on the main road. Nothing found about May or June closures.
@@ -247,7 +247,7 @@ Coffee stop on the main road in Mto wa Mbu, serving espresso drinks and iced cof
 - **Not sure of:** No review dates seen; Hours, prices and food menu; Map point is only the village and is not from a source
 - **Website:** http://www.cafekabisa.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/293017/best-coffee-shops-and-best-cafes-in-arusha-region) (Google and Tripadvisor scores and address)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Gibbs Farm coffee tour and lunch · splurge
 
@@ -339,9 +339,9 @@ A guided walk of about 5 km return up a narrow river gorge to waterfalls, wading
 
 A site near Lake Natron with hundreds of ancient human footprints preserved in hardened volcanic ash.
 
-![Country around a camp at Lake Natron](https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Around_Lake_Natron_Camp_%281%29_%2828588319845%29.jpg/960px-Around_Lake_Natron_Camp_%281%29_%2828588319845%29.jpg)
+![Gelai volcano, seen from Lake Natron](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Gelai_from_Natron%2C_Longido_District.jpg/960px-Gelai_from_Natron%2C_Longido_District.jpg)
 
-<sub>Country around a camp at Lake Natron (a stand-in, not this place). [Richard Mortel from Riyadh, Saudi Arabia, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Around_Lake_Natron_Camp_%281%29_%2828588319845%29.jpg)</sub>
+<sub>Gelai volcano, seen from Lake Natron (a stand-in, not this place). [Halidtz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gelai_from_Natron,_Longido_District.jpg)</sub>
 
 - **Why it made the list:** A rare piece of human history beside the waterfall walk, described in a 2026 guide and scored 4.2 on Tripadvisor.
 - **May and June:** June is drier with firmer roads; early May can have heavy rain. Go early or late in the day.
@@ -351,7 +351,7 @@ A site near Lake Natron with hundreds of ancient human footprints preserved in h
 - **Sure of:** Over 400 footprints, according to a July 2026 guide; Listed on Tripadvisor at 4.2 from 16 reviews
 - **Not sure of:** Fee, guide rules and the road in May; Few reviews, with dates not seen; Map point is approximate and not from a source
 - **Sources:** [safaribookings.com](https://www.safaribookings.com/blog/guide-to-visiting-lake-natron) (footprints, roads, heat, 2026-07), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293751-Activities-Serengeti_National_Park.html) (score), [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7224389) (site just south of the lake; exposed prints are eroding)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ## Lake Eyasi
 

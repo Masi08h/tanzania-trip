@@ -19,9 +19,9 @@ Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tid
 
 Beach restaurant on Aluna Road serving seafood and cocktails with sunset views.
 
-![A beach bar in Uroa, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg)
+![Sunset at Nungwi](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Nungwi%2C_Zanzibar_%2851553982282%29.jpg/960px-Nungwi%2C_Zanzibar_%2851553982282%29.jpg)
 
-<sub>A beach bar in Uroa, Zanzibar (a stand-in, not this place). [ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg)</sub>
+<sub>Sunset at Nungwi (a stand-in, not this place). [Nina R, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nungwi,_Zanzibar_(51553982282).jpg)</sub>
 
 - **Why it made the list:** Seafood with a sunset view: 4.9 on Tripadvisor from 560 reviews and 4.6 on Google from 501.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -31,15 +31,15 @@ Beach restaurant on Aluna Road serving seafood and cocktails with sunset views.
 - **Sure of:** Not marked closed on a review list read in late 2026; Google 4.6 from 501 reviews
 - **Not sure of:** No recent review dates seen; Prices and hours not found; Map pin is only for Nungwi village
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings and open status, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Sexy Fish
 
 Beachfront seafood and sushi restaurant mixing African and European cooking.
 
-![Prawns and steak in Kendwa, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG)
+![Sushi](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Colorful_sushi_lunch.jpg/960px-Colorful_sushi_lunch.jpg)
 
-<sub>Prawns and steak in Kendwa, Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG)</sub>
+<sub>Sushi (a stand-in, not this place). [Robbie Vize, CC BY 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colorful_sushi_lunch.jpg)</sub>
 
 - **Why it made the list:** Seafood and sushi on the beach: 4.8 on Tripadvisor from 1,740 reviews, though Google is lower at 4.2 from 400.
 - **May and June:** Expect it closed in May: its hotel shut its restaurants 1 April to 31 May 2026. 2027 dates not posted. Plan on June.
@@ -51,15 +51,15 @@ Beachfront seafood and sushi restaurant mixing African and European cooking.
 - **Not sure of:** No recent review dates seen; Prices not found; 2027 closure dates, and whether non-guests can book
 - **Website:** https://www.thezhotel.com/facilities/restaurants#Sexy-Fish
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings, open status, position code, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10), [thezhotel.com](https://www.thezhotel.com/facilities/restaurants) (hours and 2026 closure, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Passion & Thyme
 
 Small casual spot near Nungwi House for local street food, coffee and sandwiches.
 
-![Fresh fruit juice](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg)
+![Fresh fruit juices](https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/13-01-15-leipzig-hauptbahnhof-by-RalfR-37.jpg/960px-13-01-15-leipzig-hauptbahnhof-by-RalfR-37.jpg)
 
-<sub>Fresh fruit juice (a stand-in, not this place). [Amuzujoe, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg)</sub>
+<sub>Fresh fruit juices (a stand-in, not this place). [Ralf Roletschek, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:13-01-15-leipzig-hauptbahnhof-by-RalfR-37.jpg)</sub>
 
 - **Why it made the list:** Street food, coffee and sandwiches: 4.8 on Google from 448 reviews and 4.9 on Tripadvisor from 107.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -69,15 +69,15 @@ Small casual spot near Nungwi House for local street food, coffee and sandwiches
 - **Sure of:** Tripadvisor 4.9 from 107 reviews; Not marked closed on a list read in late 2026
 - **Not sure of:** No recent review dates seen; Prices and hours not found; Map pin is only for Nungwi village
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings and open status, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Fisherman's Seafood & Grill
 
 Seafood and grill restaurant in Nungwi.
 
-![Grilled meat and fish](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg)
+![Prawns and steak in Kendwa](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG)
 
-<sub>Grilled meat and fish (a stand-in, not this place). [Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg)</sub>
+<sub>Prawns and steak in Kendwa (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG)</sub>
 
 - **Why it made the list:** A seafood dinner in Nungwi, scoring 4.9 on Tripadvisor from 2,885 reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -87,15 +87,15 @@ Seafood and grill restaurant in Nungwi.
 - **Sure of:** Tripadvisor 4.9 from 2,885 reviews
 - **Not sure of:** No review dates seen; Prices and hours not found; Pin is for Nungwi village
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Cinnamon And Rooftops Restaurant
 
 Rooftop restaurant in Nungwi.
 
-![Sunset in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg)
+![Nungwi beach from above](https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Nungwi%2C_Zanzibar_%2851554771606%29.jpg/960px-Nungwi%2C_Zanzibar_%2851554771606%29.jpg)
 
-<sub>Sunset in Zanzibar (a stand-in, not this place). [Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg)</sub>
+<sub>Nungwi beach from above (a stand-in, not this place). [Nina R, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nungwi,_Zanzibar_(51554771606).jpg)</sub>
 
 - **Why it made the list:** Very highly rated by nearly 1,900 people.
 - **May and June:** No May closure found. Cover from rain not checked.
@@ -105,7 +105,7 @@ Rooftop restaurant in Nungwi.
 - **Sure of:** Tripadvisor 4.7 from 1,888 reviews
 - **Not sure of:** No review dates seen; Prices and hours not found; Pin is for Nungwi village
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free mention, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ### Things to do
 
@@ -113,9 +113,9 @@ Rooftop restaurant in Nungwi.
 
 Lively north-tip beach for swimming, snorkelling and sunsets.
 
-![White sand beach at Nungwi](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/White_sandy_beach_at_Nungwi%2C_Zanzibar.jpg/960px-White_sandy_beach_at_Nungwi%2C_Zanzibar.jpg)
+![A dhow on Nungwi beach](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Nungwi_%282010-011-1318-T%29.jpg/960px-Nungwi_%282010-011-1318-T%29.jpg)
 
-<sub>White sand beach at Nungwi. [ObonyoML, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White_sandy_beach_at_Nungwi%2C_Zanzibar.jpg)</sub>
+<sub>A dhow on Nungwi beach. [Moongateclimber, CC BY 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nungwi_(2010-011-1318-T).jpg)</sub>
 
 - **Why it made the list:** You can usually swim at any tide, and it scores 4.4 on Google from 1,400 ratings.
 - **May and June:** Little tide movement and little drift seaweed. June is drier than May; no June wind report found.
@@ -125,15 +125,15 @@ Lively north-tip beach for swimming, snorkelling and sunsets.
 - **Sure of:** Tripadvisor 4.4 from 2,854 reviews
 - **Not sure of:** Pin is for Nungwi village
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tide and seaweed, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Kendwa Beach
 
 North-coast beach known for calm swimming.
 
-![A Zanzibar beach at low tide](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/2024-06-15_Indischer_Ozean_0220.JPG/960px-2024-06-15_Indischer_Ozean_0220.JPG)
+![A starfish in the shallows at Kendwa](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Carmen_fiano_kendwa_zanzibar_tanzania.jpg/960px-Carmen_fiano_kendwa_zanzibar_tanzania.jpg)
 
-<sub>A Zanzibar beach at low tide (a stand-in, not this place). [Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024-06-15_Indischer_Ozean_0220.JPG)</sub>
+<sub>A starfish in the shallows at Kendwa. [Giuseppe palumbo, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carmen_fiano_kendwa_zanzibar_tanzania.jpg)</sub>
 
 - **Why it made the list:** The easiest swimming for any time of day, rated 4.6 on Tripadvisor from 845 reviews.
 - **May and June:** Tides barely matter and seaweed is slight. June is drier than May; no June wind report found.
@@ -143,7 +143,7 @@ North-coast beach known for calm swimming.
 - **Sure of:** Google 4.5 from 212 ratings
 - **Not sure of:** No June wind report found
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tide, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ## Matemwe and Mnemba
 
@@ -161,9 +161,9 @@ Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tid
 
 Beach-side African and seafood cooking with large portions.
 
-![A Zanzibar beach at low tide](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg/960px-Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg)
+![Grilled fish](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Boaventura%2C_Madeira%2C_grilled_parrotfish.jpg/960px-Boaventura%2C_Madeira%2C_grilled_parrotfish.jpg)
 
-<sub>A Zanzibar beach at low tide (a stand-in, not this place). [Mussi Katz, Public domain, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_life_-_Zanzibar_-_Low_water_time_(33952871105).jpg)</sub>
+<sub>Grilled fish (a stand-in, not this place). [Gerda Arendt, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boaventura,_Madeira,_grilled_parrotfish.jpg)</sub>
 
 - **Why it made the list:** 4.8 on Tripadvisor from 343 reviews, the most reviewed local table found in Matemwe.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -173,15 +173,15 @@ Beach-side African and seafood cooking with large portions.
 - **Sure of:** Google 4.7 from 228 ratings
 - **Not sure of:** Pin is only for Matemwe; Prices and hours not checked
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings and open status, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (ratings and food, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Garden Bob Swahili Restaurant
 
 Swahili dishes, octopus, grilled fish and vegetarian choices.
 
-![Chapati and beans](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg)
+![Grilled octopus](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Grilled_octopus2.jpg/960px-Grilled_octopus2.jpg)
 
-<sub>Chapati and beans (a stand-in, not this place). [Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg)</sub>
+<sub>Grilled octopus (a stand-in, not this place). [Iannis Karakatsanes, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_octopus2.jpg)</sub>
 
 - **Why it made the list:** 4.7 on Google from about 300 ratings, with good choice for non-fish eaters.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -191,15 +191,15 @@ Swahili dishes, octopus, grilled fish and vegetarian choices.
 - **Sure of:** Tripadvisor 4.7 from 90 reviews
 - **Not sure of:** Prices and hours not checked
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings, map code, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (food, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Makuti Beach Restaurant
 
 Fresh seafood and curries with sea views.
 
-![Prawns and steak in Kendwa, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG)
+![Crab curry with rice](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Crab_thali.JPG/960px-Crab_thali.JPG)
 
-<sub>Prawns and steak in Kendwa, Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG)</sub>
+<sub>Crab curry with rice (a stand-in, not this place). [Jit.roy.chowdhury, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Crab_thali.JPG)</sub>
 
 - **Why it made the list:** 4.6 on Google from over 150 ratings and 4.9 on Tripadvisor.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -209,15 +209,15 @@ Fresh seafood and curries with sea views.
 - **Sure of:** Tripadvisor 4.9 from 57 reviews
 - **Not sure of:** Prices and hours not checked
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings, map code, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (food, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Furaha Local Restaurant
 
 Low-cost local food at Kinazini; no alcohol served.
 
-![A typical Tanzanian dinner](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG)
+![Bagia, a fried snack, in Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Bagia.JPG/960px-Bagia.JPG)
 
-<sub>A typical Tanzanian dinner (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG)</sub>
+<sub>Bagia, a fried snack, in Tanzania (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bagia.JPG)</sub>
 
 - **Why it made the list:** 4.8 on Tripadvisor from 144 reviews at local prices.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -227,15 +227,15 @@ Low-cost local food at Kinazini; no alcohol served.
 - **Sure of:** Google 4.6 from 178 ratings
 - **Not sure of:** Pin is only for Matemwe; Hours not checked
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings and open status, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (food and price level, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Zanzibar Sunrise
 
 Beach hotel restaurant at Matemwe, listed as Zanzibar Sunrise at Bandas.
 
-![A beach in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beach%2C_Zanzibar_%2817196898138%29.jpg/960px-Beach%2C_Zanzibar_%2817196898138%29.jpg)
+![A boat at low tide in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Boat_%2830853969935%29.jpg/960px-Boat_%2830853969935%29.jpg)
 
-<sub>A beach in Zanzibar (a stand-in, not this place). [Rod Waddington, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach,_Zanzibar_(17196898138).jpg)</sub>
+<sub>A boat at low tide in Zanzibar (a stand-in, not this place). [Marco Zanferrari, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boat_(30853969935).jpg)</sub>
 
 - **Why it made the list:** Well scored, and reviews mention live music on Tuesdays and Fridays.
 - **May and June:** May opening and music nights not confirmed; ask before going.
@@ -246,7 +246,7 @@ Beach hotel restaurant at Matemwe, listed as Zanzibar Sunrise at Bandas.
 - **Not sure of:** Music days come from one review; Whether non-guests need to book; Pin is for Matemwe village
 - **Website:** https://zanzibarsunrise.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (ratings, live music, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ### Things to do
 
@@ -254,9 +254,9 @@ Beach hotel restaurant at Matemwe, listed as Zanzibar Sunrise at Bandas.
 
 Quiet north-east beach facing Mnemba, with a wide reef flat at low tide.
 
-![Matemwe beach](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Beach_at_Matemwe%2C_Kaskazini_A%2C_Unguja_North%2C_Zanzibar.jpg/960px-Beach_at_Matemwe%2C_Kaskazini_A%2C_Unguja_North%2C_Zanzibar.jpg)
+![Matemwe beach](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Beach_at_Matemwe.jpg/960px-Beach_at_Matemwe.jpg)
 
-<sub>Matemwe beach. [Mangapwani, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_at_Matemwe%2C_Kaskazini_A%2C_Unguja_North%2C_Zanzibar.jpg)</sub>
+<sub>Matemwe beach. [Olivier Lejade, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_at_Matemwe.jpg)</sub>
 
 - **Why it made the list:** Best for a quiet base and for snorkelling and diving trips to Mnemba.
 - **May and June:** June is among the cleaner months for drift seaweed and is windier. May seas are reported rough.
@@ -266,7 +266,7 @@ Quiet north-east beach facing Mnemba, with a wide reef flat at low tide.
 - **Sure of:** Low tide uncovers coral flats
 - **Not sure of:** One guide says you can walk it even at the highest tides; swimming is best near high tide
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (rating and visitor points, 2026), [safaribookings.com](https://www.safaribookings.com/zanzibar/beaches) (what it suits, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Mnemba atoll snorkelling
 
@@ -302,9 +302,9 @@ Sources: [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tides, 2026)
 
 Restaurant at Pongwe.
 
-![A beach in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beach%2C_Zanzibar_%2817196898138%29.jpg/960px-Beach%2C_Zanzibar_%2817196898138%29.jpg)
+![An outrigger boat on a beach in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Catamaran_%2830817507846%29.jpg/960px-Catamaran_%2830817507846%29.jpg)
 
-<sub>A beach in Zanzibar (a stand-in, not this place). [Rod Waddington, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach,_Zanzibar_(17196898138).jpg)</sub>
+<sub>An outrigger boat on a beach in Zanzibar (a stand-in, not this place). [Marco Zanferrari, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catamaran_(30817507846).jpg)</sub>
 
 - **Why it made the list:** The most reviewed well-scored meal found at Pongwe: 4.8 on Tripadvisor from 504 reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -314,15 +314,15 @@ Restaurant at Pongwe.
 - **Sure of:** Tripadvisor 4.8 from 504 reviews
 - **Not sure of:** How to get there and whether booking is needed; No review dates seen; Pin is for Pongwe beach
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### La Capannina
 
 Restaurant at the Lapili residence in Kairo village, Kiwengwa.
 
-![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG)
+![Seafood pasta](https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/A_Italian_Seafood_pasta.jpg/960px-A_Italian_Seafood_pasta.jpg)
 
-<sub>A margherita pizza (a stand-in, not this place). [Sarahinloes, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG)</sub>
+<sub>Seafood pasta (a stand-in, not this place). [Peachyeung316, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Italian_Seafood_pasta.jpg)</sub>
 
 - **Why it made the list:** A Kiwengwa meal scoring 5.0 on Tripadvisor from 205 reviews and 4.9 on Google from 264.
 - **May and June:** Listed as open in late 2026; May opening not confirmed.
@@ -332,7 +332,7 @@ Restaurant at the Lapili residence in Kairo village, Kiwengwa.
 - **Sure of:** Google 4.9 from 264 reviews on the list read; Not marked closed
 - **Not sure of:** Prices and hours not found; Pin is for Kiwengwa beach
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, address, open status, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Poa Poa
 
@@ -351,7 +351,7 @@ Restaurant on Kiwengwa beach with live music on some nights.
 - **Sure of:** Tripadvisor 4.6 from 33 reviews; Its listing says it has live music on select nights
 - **Not sure of:** The music days come from one review
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, music, position code, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### MOYO Restaurant & Bar
 
@@ -370,15 +370,15 @@ Restaurant and bar in Kiwengwa.
 - **Not sure of:** Menu, prices and hours not found
 - **Website:** https://zanzibella.com/en/restaurant/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, position code, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Eciaa local restaurant
 
 Local restaurant in Kiwengwa.
 
-![Ugali with tilapia](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg)
+![A typical Tanzanian dinner](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG)
 
-<sub>Ugali with tilapia (a stand-in, not this place). [Paul Masua, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg)</sub>
+<sub>A typical Tanzanian dinner (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG)</sub>
 
 - **Why it made the list:** A local table in Kiwengwa: 4.7 on Tripadvisor from 62 reviews and 4.4 on Google from 98.
 - **May and June:** Listed as open in late 2026; May opening not confirmed.
@@ -388,7 +388,7 @@ Local restaurant in Kiwengwa.
 - **Sure of:** Google 4.4 from 98 reviews; Not marked closed
 - **Not sure of:** Menu, prices and hours not found; Pin is for Kiwengwa beach
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ### Things to do
 
@@ -414,9 +414,9 @@ East-coast beach with Italian restaurants and a very big tide.
 
 Small quiet east-coast beach.
 
-![Matemwe beach, on the same island](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Beach_at_Matemwe.jpg/960px-Beach_at_Matemwe.jpg)
+![Palms on a beach in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Beach_at_Zanzibar.jpg/960px-Beach_at_Zanzibar.jpg)
 
-<sub>Matemwe beach, on the same island (a stand-in, not this place). [Olivier Lejade from France, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_at_Matemwe.jpg)</sub>
+<sub>Palms on a beach in Zanzibar (a stand-in, not this place). [neiljs, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_at_Zanzibar.jpg)</sub>
 
 - **Why it made the list:** Best for a slow, quiet day if you time the swim for high tide.
 - **May and June:** June is among the cleaner months for drift seaweed and is windier.
@@ -426,7 +426,7 @@ Small quiet east-coast beach.
 - **Sure of:** The sea draws back at low tide
 - **Not sure of:** Only 30 ratings
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (rating, map code, visitor points, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tide, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ## Paje and Michamvi
 
@@ -445,9 +445,9 @@ Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tid
 
 Affordable beachfront cafe with local dishes and seafood; no alcohol.
 
-![A beach bar in Uroa, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg)
+![Grilled octopus with chips](https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HOBOTNICA.jpg/960px-HOBOTNICA.jpg)
 
-<sub>A beach bar in Uroa, Zanzibar (a stand-in, not this place). [ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg)</sub>
+<sub>Grilled octopus with chips (a stand-in, not this place). [August Dominus, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HOBOTNICA.jpg)</sub>
 
 - **Why it made the list:** Very highly rated by a lot of people, and a review mentions a Swahili night with live music on Thursdays.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -459,15 +459,15 @@ Affordable beachfront cafe with local dishes and seafood; no alcohol.
 - **Not sure of:** The Thursday music night comes from a single review
 - **Website:** https://hellocapitanozanzibar.com
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (ratings, live music, position code, 2026-12), [worldoflina.com](https://worldoflina.com/?p=32006) (food and breakfast buffet, 2026-02)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Mr. Kahawa
 
 Beach cafe-restaurant with breakfast, juices, seafood and plenty of vegetarian dishes.
 
-![A cappuccino in Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)
+![Two cappuccinos](https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/BC_trip_%289533284911%29.jpg/960px-BC_trip_%289533284911%29.jpg)
 
-<sub>A cappuccino in Dar es Salaam (a stand-in, not this place). [Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)</sub>
+<sub>Two cappuccinos (a stand-in, not this place). [Guillaume Blum, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BC_trip_(9533284911).jpg)</sub>
 
 - **Why it made the list:** A favourite with well over a thousand Google reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -479,15 +479,15 @@ Beach cafe-restaurant with breakfast, juices, seafood and plenty of vegetarian d
 - **Not sure of:** Full opening hours not found; Map pin is only for Paje village
 - **Website:** https://mrkahawa.com
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (ratings, 2026-12), [worldoflina.com](https://worldoflina.com/?p=32006) (menu type, 2026-02), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten-free items marked; ask about cross-contamination, 2026-03)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Bento Paje Food Court
 
 Food stalls on the road to Paje beach with seafood, Asian, Mexican and pizza.
 
-![Grilled meat and fish](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg)
+![Seafood on the grill at a night market in Thailand](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Fresh_lobster_for_dinner%3F_%288288886720%29_%282%29.jpg/960px-Fresh_lobster_for_dinner%3F_%288288886720%29_%282%29.jpg)
 
-<sub>Grilled meat and fish (a stand-in, not this place). [Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg)</sub>
+<sub>Seafood on the grill at a night market in Thailand (a stand-in, not this place). [Ian Gratton, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fresh_lobster_for_dinner%3F_(8288886720)_(2).jpg)</sub>
 
 - **Why it made the list:** Well liked, gives everyone a different choice, and has live music at weekends.
 - **May and June:** No May closure found. Cover from rain not checked.
@@ -497,15 +497,15 @@ Food stalls on the road to Paje beach with seafood, Asian, Mexican and pizza.
 - **Sure of:** Live music at weekends, per two sources; In a Paje guide updated February 2026
 - **Not sure of:** Music nights in May and June not confirmed; No Tripadvisor rating seen; Map pin is only for Paje village
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (rating and music, 2026-12), [worldoflina.com](https://worldoflina.com/?p=32006) (stalls and music, 2026-02)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### The Rock Restaurant · splurge
 
 Restaurant on a lone rock off Pingwe beach; you wade out at low tide or take a boat at high tide.
 
-![The Rock restaurant](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Rock_Restaurant%2C_Zanzibar_%2817197688480%29.jpg/960px-The_Rock_Restaurant%2C_Zanzibar_%2817197688480%29.jpg)
+![The Rock restaurant](https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/The_Rock_Restaurant%2C_Zanzibar_%2824699970210%29.jpg/960px-The_Rock_Restaurant%2C_Zanzibar_%2824699970210%29.jpg)
 
-<sub>The Rock restaurant. [Rod Waddington, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Rock_Restaurant,_Zanzibar_(17197688480).jpg)</sub>
+<sub>The Rock restaurant. [Rod Waddington, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Rock_Restaurant,_Zanzibar_(24699970210).jpg)</sub>
 
 - **Why it made the list:** The setting is the reason to go, and thousands of Google reviewers rate it well.
 - **May and June:** No May or June closure found. Book ahead, above all for sunset. Rain or rough water could spoil the crossing and view.
@@ -517,15 +517,15 @@ Restaurant on a lone rock off Pingwe beach; you wade out at low tide or take a b
 - **Not sure of:** Minimum spend; Exact closing time: listings differ
 - **Website:** http://www.therockrestaurantzanzibar.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, 2026-10), [joinpearl.co](https://joinpearl.co/restaurants/pingwe-michamvi/the-rock-restaurant-zanzibar) (price, hours, access, position, 2026-12), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g482884-d16814845-Reviews-The_Rock-Zanzibar_Island_Zanzibar_Archipelago.html) (score, hours and booking, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Ocean Restaurant
 
 Paje restaurant with live music on some Fridays.
 
-![A Zanzibar beach at low tide](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg/960px-Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg)
+![A cyclist on a beach in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Cyclist_%2830221934964%29.jpg/960px-Cyclist_%2830221934964%29.jpg)
 
-<sub>A Zanzibar beach at low tide (a stand-in, not this place). [Mussi Katz, Public domain, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_life_-_Zanzibar_-_Low_water_time_(33952871105).jpg)</sub>
+<sub>A cyclist on a beach in Zanzibar (a stand-in, not this place). [Marco Zanferrari, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cyclist_(30221934964).jpg)</sub>
 
 - **Why it made the list:** 4.5 on Tripadvisor from 561 reviews, plus a chance of Friday music.
 - **May and June:** No May closure found. Friday music in May and June not confirmed.
@@ -535,15 +535,15 @@ Paje restaurant with live music on some Fridays.
 - **Sure of:** Google 4.4 from about 400 ratings
 - **Not sure of:** Music comes from a single review
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205522/restaurants) (ratings and Friday music, and map code PGMP+9GM, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/208511/restaurants) (ratings, open status, music, 2026-11)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Matlai Restaurant
 
 Ocean-view restaurant at Michamvi Pingwe with seafood and bonfire evenings.
 
-![A Zanzibar beach at low tide](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg/960px-Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg)
+![A beach in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Beach_%2830853968645%29.jpg/960px-Beach_%2830853968645%29.jpg)
 
-<sub>A Zanzibar beach at low tide (a stand-in, not this place). [Mussi Katz, Public domain, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_life_-_Zanzibar_-_Low_water_time_(33952871105).jpg)</sub>
+<sub>A beach in Zanzibar (a stand-in, not this place). [Marco Zanferrari, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_(30853968645).jpg)</sub>
 
 - **Why it made the list:** A highly rated Michamvi meal with sea views; the prawns are recommended.
 - **May and June:** Expect it closed until mid-May: a guide says its hotel shuts mid-April to mid-May 2027. Ask whether the restaurant shuts too.
@@ -554,7 +554,7 @@ Ocean-view restaurant at Michamvi Pingwe with seafood and bonfire evenings.
 - **Not sure of:** Prices and hours not found; No review dates seen; Whether the restaurant closes with the hotel
 - **Website:** https://www.hotelmatlai.com/bar-restaurant
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, position code, description, 2026-10), [wildtosea.com](https://wildtosea.com/en/zanzibar/rainy-season/) (hotel closure for 2027, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Blue Pontile Dongwe
 
@@ -580,9 +580,9 @@ Restaurant at Dongwe, on the way up the Michamvi peninsula.
 
 Wide south-east beach with a shallow lagoon, the island's kitesurfing spot.
 
-![Cows walking on Paje beach](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Horses_Of_Paje.jpg/960px-The_Horses_Of_Paje.jpg)
+![Paje beach at low tide](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Paje_beach_at_low_tide.jpg/960px-Paje_beach_at_low_tide.jpg)
 
-<sub>Cows walking on Paje beach. [Mmuso Nare, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Horses_Of_Paje.jpg)</sub>
+<sub>Paje beach at low tide. [Matt Kieffer, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paje_beach_at_low_tide.jpg)</sub>
 
 - **Why it made the list:** Best for watching or trying kitesurfing, with 4.5 on both Google and Tripadvisor.
 - **May and June:** Trade winds from about June bring kiting and choppier water. June is among the cleaner months for drift seaweed.
@@ -592,15 +592,15 @@ Wide south-east beach with a shallow lagoon, the island's kitesurfing spot.
 - **Sure of:** Google 4.5 from 864 ratings; Seaweed is farmed here and gathered at low tide
 - **Not sure of:** Pin is for Paje village; A tour seller says east-coast seaweed shows more in May than on the north coast
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (ratings and visitor points, 2026), [travelzanzibar.io](https://travelzanzibar.io/beaches/) (tide, wind and seaweed, 2026), [bluegreenzanzibartours.com](https://bluegreenzanzibartours.com/zanzibar-may-travel-guide/) (May seaweed (a tour seller), 2026-08)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Michamvi Sunset Beach
 
 Beach on the Michamvi peninsula known for sunsets.
 
-![A beach in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Beach_%2830853968645%29.jpg/960px-Beach_%2830853968645%29.jpg)
+![Sunset over the sea in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Zanzibar_Sunset.jpg/960px-Zanzibar_Sunset.jpg)
 
-<sub>A beach in Zanzibar (a stand-in, not this place). [Marco Zanferrari from Doha, Qatar, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_%2830853968645%29.jpg)</sub>
+<sub>Sunset over the sea in Zanzibar (a stand-in, not this place). [hobbs_luton, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zanzibar_Sunset.jpg)</sub>
 
 - **Why it made the list:** The place on these eastern shores to watch the sun go down, rated 4.6 on Google.
 - **May and June:** Tide matters and varies by cove. No June wind or seaweed report for this cove.
@@ -610,15 +610,15 @@ Beach on the Michamvi peninsula known for sunsets.
 - **Sure of:** Swimming varies with which side of the point you are on
 - **Not sure of:** Pin is only for the peninsula
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1504968) (rating and visitor points, 2026), [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tides/) (tide, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Mwani Zanzibar Seaweed Centre
 
 Seaweed farm and skincare workshop on Paje's tidal flats, with tours about the women farmers' work.
 
-![A seaweed farm at Jambiani](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Jambiani_seaweed_farm.jpg/960px-Jambiani_seaweed_farm.jpg)
+![Harvesting seaweed in Jambiani](https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Harvesting_seaweed_in_Jambiani.jpg/960px-Harvesting_seaweed_in_Jambiani.jpg)
 
-<sub>A seaweed farm at Jambiani (a stand-in, not this place). [Matt Kieffer, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jambiani_seaweed_farm.jpg)</sub>
+<sub>Harvesting seaweed in Jambiani (a stand-in, not this place). [Yann Macherez, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvesting_seaweed_in_Jambiani.jpg)</sub>
 
 - **Why it made the list:** Rated 4.7 from 281 Google reviews, and shows village life and the sea farms up close.
 - **May and June:** Tours follow the tides, so the time changes daily. May running dates not confirmed: book ahead.
@@ -629,7 +629,7 @@ Seaweed farm and skincare workshop on Paje's tidal flats, with tours about the w
 - **Not sure of:** The listing copy is from October 2026; Price is from the listing; check when booking
 - **Website:** https://www.mwanizanzibar.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/place/details/1725252/mwani-zanzibar-previous-name-seaweed-center) (rating, hours, price and position, 2026-10), [zanzibar.com](https://www.zanzibar.com/?p=189) (what the tour covers)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ## Jambiani and Makunduchi
 
@@ -648,9 +648,9 @@ Sources: [tanzaniafrontier.com](https://tanzaniafrontier.com/guides/zanzibar-tid
 
 Open-air beach restaurant at Kibigija with local and international dishes and, some visitors say, musicians.
 
-![Sunset in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg)
+![A dhow at sunset off Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Sunset_on_zanzibar.jpg/960px-Sunset_on_zanzibar.jpg)
 
-<sub>Sunset in Zanzibar (a stand-in, not this place). [Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg)</sub>
+<sub>A dhow at sunset off Zanzibar (a stand-in, not this place). [Thomas Fuhrmann, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sunset_on_zanzibar.jpg)</sub>
 
 - **Why it made the list:** 4.9 on Tripadvisor from 147 reviews and 4.5 on Google from 220.
 - **May and June:** Open-air, so check in rainy May. No closure found.
@@ -661,15 +661,15 @@ Open-air beach restaurant at Kibigija with local and international dishes and, s
 - **Not sure of:** Prices, hours and music nights not checked; Pin is only for Jambiani
 - **Website:** http://www.sharazadzanzibar.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/264855) (ratings, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings, open status, music, 2026-11)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Fadhil Restaurant
 
 Local seafood spot with grilled fish, curries and chapati, a little back from the beach.
 
-![Ugali with tilapia](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg)
+![Grilled fish with lemon](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Baliklar.jpg/960px-Baliklar.jpg)
 
-<sub>Ugali with tilapia (a stand-in, not this place). [Paul Masua, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg)</sub>
+<sub>Grilled fish with lemon (a stand-in, not this place). [E4024, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baliklar.jpg)</sub>
 
 - **Why it made the list:** 4.7 on both Google and Tripadvisor, from about 500 and 290 reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -679,15 +679,15 @@ Local seafood spot with grilled fish, curries and chapati, a little back from th
 - **Sure of:** Tripadvisor 4.7 from 290 reviews
 - **Not sure of:** Pin is only for Jambiani; Prices and hours not checked
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings and open status, 2026-11), [wanderlog.com](https://wanderlog.com/explore/79503/jambiani) (food and ratings, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Lost Soles Bar and Lodge
 
 Beachfront bar and restaurant with sea views, seafood and barbecue.
 
-![A beach bar in Uroa, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg)
+![Sunset in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg)
 
-<sub>A beach bar in Uroa, Zanzibar (a stand-in, not this place). [ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg)</sub>
+<sub>Sunset in Zanzibar (a stand-in, not this place). [Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg)</sub>
 
 - **Why it made the list:** 4.8 on Tripadvisor from 380 reviews, right on the sand.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -698,15 +698,15 @@ Beachfront bar and restaurant with sea views, seafood and barbecue.
 - **Not sure of:** Pin is only for Jambiani; Prices and hours not checked
 - **Website:** http://www.lostsoleslodge.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings and open status, 2026-11), [wanderlog.com](https://wanderlog.com/explore/79503/jambiani) (food and setting, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Lustania
 
 Swahili cooking near the beach at Kikadini, with a buffet option.
 
-![A typical Tanzanian dinner](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG)
+![Samosas](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Beef_Samosas_%287558541924%29.jpg/960px-Beef_Samosas_%287558541924%29.jpg)
 
-<sub>A typical Tanzanian dinner (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG)</sub>
+<sub>Samosas (a stand-in, not this place). [Jen Arrr, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beef_Samosas_(7558541924).jpg)</sub>
 
 - **Why it made the list:** 4.6 on Tripadvisor from 269 reviews for local food.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -716,15 +716,15 @@ Swahili cooking near the beach at Kikadini, with a buffet option.
 - **Sure of:** Google 4.2 from 83 ratings
 - **Not sure of:** Prices, hours and buffet days not checked
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings, map code, 2026-11), [wanderlog.com](https://wanderlog.com/explore/79503/jambiani) (food, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Zanzi Barbar
 
 Restaurant and bar in Jambiani with a live band.
 
-![A beach bar in Uroa, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg)
+![A beach restaurant in Uroa, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Don%27t_leave_during_high_tide%21.jpg/960px-Don%27t_leave_during_high_tide%21.jpg)
 
-<sub>A beach bar in Uroa, Zanzibar (a stand-in, not this place). [ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg)</sub>
+<sub>A beach restaurant in Uroa, Zanzibar (a stand-in, not this place). [ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Don't_leave_during_high_tide!.jpg)</sub>
 
 - **Why it made the list:** A relaxed live music choice in Jambiani, reported on Saturdays.
 - **May and June:** May opening and the Saturday band not confirmed.
@@ -734,15 +734,15 @@ Restaurant and bar in Jambiani with a live band.
 - **Sure of:** Listed as a live music venue; Not marked closed in late 2026
 - **Not sure of:** Saturday music comes from a review with no date seen; Tripadvisor is lower, 4.0 from 23; Pin is for Jambiani village
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205546/restaurants) (ratings, live music, 2026-11)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Peter Pan Beach Lodge Restaurant
 
 Italian restaurant at a beach lodge in Jambiani.
 
-![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG)
+![A plate of spaghetti](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/After_morning_exercise.jpg/960px-After_morning_exercise.jpg)
 
-<sub>A margherita pizza (a stand-in, not this place). [Sarahinloes, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG)</sub>
+<sub>A plate of spaghetti (a stand-in, not this place). [ThereMazo, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:After_morning_exercise.jpg)</sub>
 
 - **Why it made the list:** Well scored from hundreds of reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -752,15 +752,15 @@ Italian restaurant at a beach lodge in Jambiani.
 - **Sure of:** Tripadvisor 4.6 from 373 reviews
 - **Not sure of:** Whether non-guests need to book; Pin is for Jambiani village
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Bahari Pizza Restaurant
 
 Pizza restaurant in Jambiani.
 
-![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG)
+![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Margherita_Pizza_of_The_Point_Pizza_and_Point.jpg/960px-Margherita_Pizza_of_The_Point_Pizza_and_Point.jpg)
 
-<sub>A margherita pizza (a stand-in, not this place). [Sarahinloes, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG)</sub>
+<sub>A margherita pizza (a stand-in, not this place). [Peachyeung316, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Margherita_Pizza_of_The_Point_Pizza_and_Point.jpg)</sub>
 
 - **Why it made the list:** Well liked, with over 500 reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
@@ -772,7 +772,7 @@ Pizza restaurant in Jambiani.
 - **Not sure of:** How gluten-free food is prepared; Pin is for Jambiani village
 - **Website:** https://www.baharibeachbungalows.com/
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ### Things to do
 
@@ -830,9 +830,9 @@ Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkelin
 
 Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunch.
 
-![Dhows off Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Dhow_Zanzibar-5.jpg/960px-Dhow_Zanzibar-5.jpg)
+![On board a dhow off Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Dhow_Zanzibar-4.jpg/960px-Dhow_Zanzibar-4.jpg)
 
-<sub>Dhows off Zanzibar (a stand-in, not this place). [Fanny Schertzer, CC BY 2.5, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dhow_Zanzibar-5.jpg)</sub>
+<sub>On board a dhow off Zanzibar (a stand-in, not this place). [Fanny Schertzer, CC BY 2.5, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dhow_Zanzibar-4.jpg)</sub>
 
 - **Why it made the list:** The classic sandbank and dhow day, rated 4.4 from about 1,200 Google ratings.
 - **May and June:** A seller runs it in April and May unless weather cancels; a guide advises against those months for rough, murky seas. June is dry but breezier. Choose June if you can.
@@ -843,7 +843,7 @@ Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunc
 - **Sure of:** Departs from Fumba; Not marked closed; One seller lists April and May trips, moved to another day if weather cancels them
 - **Not sure of:** Pin is approximate for Fumba; Lunch may include shared grills; gluten not checked; Whether every operator runs in May
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1491671/) (rating and departure point, 2026), [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide) (price, times, crowding, season, 2026-05), [jaynevytours.com](https://www.jaynevytours.com/safari-blue-tour-zanzibar.html) (a seller: price, rainy season cancellations)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ## Left out
 

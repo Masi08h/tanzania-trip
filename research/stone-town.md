@@ -19,9 +19,9 @@ Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanziba
 
 Busy local eatery where you pick Zanzibari dishes at the counter: biryani, coconut curries, fried fish and grilled skewers.
 
-![A Swahili restaurant in Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg/960px-Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg)
+![Lukmaan Restaurant in Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg/960px-Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg)
 
-<sub>A Swahili restaurant in Stone Town (a stand-in, not this place). [Mangapwani, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Swahili_restaurant_in_Mkunazini,_Mjini,_Zanzibar.jpg)</sub>
+<sub>Lukmaan Restaurant in Stone Town. [Mangapwani, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Swahili_restaurant_in_Mkunazini,_Mjini,_Zanzibar.jpg)</sub>
 
 - **Why it made the list:** Very large numbers of visitor ratings, and they are good on two review sites. Guides call it cheap and filling.
 - **May and June:** No May or June closure found. Rain seating was not checked.
@@ -32,15 +32,15 @@ Busy local eatery where you pick Zanzibari dishes at the counter: biryani, cocon
 - **Sure of:** By the Mkunazini baobab tree, New Mkunazini Road; Rated 4.2 on Google (5,753) and 4.1 on Tripadvisor (1,486), seen October 2026; Listed as operating in a guide revised May 2026
 - **Not sure of:** Hours come from one source; No prices found
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (ratings and address, 2026-10), [altezzatravel.com](https://altezzatravel.com/articles/restaurants-in-zanzibar) (food, hours, address, 2026-05), [lonelyplanet.com](https://www.lonelyplanet.com/pois/1501073) (counter service and dishes, including naan), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten-free note, 2026-03)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Beach House Zanzibar
 
 Restaurant on Shangani Street in the old town's waterfront quarter.
 
-![Dhows off Stone Town's seafront](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg)
+![A dhow off Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Dhow%2C_Zanzibar.jpg/960px-Dhow%2C_Zanzibar.jpg)
 
-<sub>Dhows off Stone Town's seafront (a stand-in, not this place). [Regiteric, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg)</sub>
+<sub>A dhow off Zanzibar (a stand-in, not this place). [Raf24~commonswiki, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dhow,_Zanzibar.jpg)</sub>
 
 - **Why it made the list:** Well rated on two review sites. A gluten-free guide reports labelled choices and trained staff; not confirmed with the kitchen.
 - **May and June:** No May or June closure found. Check how much seating is under cover.
@@ -51,15 +51,15 @@ Restaurant on Shangani Street in the old town's waterfront quarter.
 - **Sure of:** Shangani Street; Rated 4.4 on Google (1,689) and 4.5 on Tripadvisor (904), seen October 2026; Named in a gluten-free guide published March 2026
 - **Not sure of:** Gluten handling rests on one guide; Menu, prices and hours not checked; Map point marks the neighbourhood only and did not come from a source
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (ratings and address, 2026-10), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten-free options and staff training, 2026-03)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### 6 Degrees South · splurge
 
 Waterfront restaurant at Shangani serving Zanzibari dishes with a modern turn, plus burgers and steaks.
 
-![Dhows off Stone Town's seafront](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg)
+![A burger and chips](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/20260916_Minsk_Vasilki_Burger.jpg/960px-20260916_Minsk_Vasilki_Burger.jpg)
 
-<sub>Dhows off Stone Town's seafront (a stand-in, not this place). [Regiteric, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg)</sub>
+<sub>A burger and chips (a stand-in, not this place). [Sergey A, CC BY 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20260916_Minsk_Vasilki_Burger.jpg)</sub>
 
 - **Why it made the list:** Consistently well rated across a large number of reviews, in a sea-front setting.
 - **May and June:** No May or June closure found.
@@ -71,15 +71,15 @@ Waterfront restaurant at Shangani serving Zanzibari dishes with a modern turn, p
 - **Not sure of:** Hours come from one source; No prices found; Map point marks the neighbourhood only and did not come from a source
 - **Website:** http://www.6degreessouth.co.tz/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (ratings and address, 2026-10), [altezzatravel.com](https://altezzatravel.com/articles/restaurants-in-zanzibar) (menu style, hours, 2026-05)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Taarab Restaurant
 
 Zanzibari and Arabic food at the Spice Tree Hotel in Shangani, with live taarab music.
 
-![A typical Tanzanian dinner](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG)
+![Chicken biryani in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)
 
-<sub>A typical Tanzanian dinner (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG)</sub>
+<sub>Chicken biryani in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)</sub>
 
 - **Why it made the list:** Dinner and the island's own music in one sitting, with good ratings.
 - **May and June:** No May or June closure found. Ask which nights have musicians.
@@ -90,15 +90,15 @@ Zanzibari and Arabic food at the Spice Tree Hotel in Shangani, with live taarab 
 - **Sure of:** Rated 4.5 on Tripadvisor (811) and 4.2 on Google (201), seen October 2026; A guide revised May 2026 lists it with live taarab
 - **Not sure of:** Which nights and times there is music; Prices not found
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (ratings, 2026-10), [altezzatravel.com](https://altezzatravel.com/articles/restaurants-in-zanzibar) (address, hours, live music, 2026-05)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Emerson on Hurumzi Tea House · splurge
 
 Rooftop dinner in an old merchant house, with Persian, Omani and East African dishes and live Zanzibari music.
 
-![Sunset in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg)
+![Stone Town's rooftops in the 1980s](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Roofs_of_Zanzibar_stone_town_%283067337781%29.jpg/960px-Roofs_of_Zanzibar_stone_town_%283067337781%29.jpg)
 
-<sub>Sunset in Zanzibar (a stand-in, not this place). [Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg)</sub>
+<sub>Stone Town's rooftops in the 1980s (a stand-in, not this place). [mwanasimba, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roofs_of_Zanzibar_stone_town_(3067337781).jpg)</sub>
 
 - **Why it made the list:** Rooftop views and live local music over dinner, scoring 4.6 on Tripadvisor from 648 reviews.
 - **May and June:** No closure found. It is a rooftop, so ask what happens in rain.
@@ -110,15 +110,15 @@ Rooftop dinner in an old merchant house, with Persian, Omani and East African di
 - **Not sure of:** Price; Recent views on food and service are mixed; One review mentions refurbishment work
 - **Website:** https://www.emerson-on-hurumzi.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/place/details/238668) (scores, position, music, recent reviews, 2026-09), [altezzatravel.com](https://altezzatravel.com/articles/restaurants-in-zanzibar) (hours and set dinner, 2026-05)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### The Secret Garden at Emerson Spice
 
 Garden restaurant belonging to the Emerson Spice hotel.
 
-![A restaurant in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Restaurant_%286693734769%29.jpg/960px-Restaurant_%286693734769%29.jpg)
+![A lane in Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Stone_Town_2022_179.jpg/960px-Stone_Town_2022_179.jpg)
 
-<sub>A restaurant in Zanzibar (a stand-in, not this place). [Martijn.Munneke, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Restaurant_(6693734769).jpg)</sub>
+<sub>A lane in Stone Town (a stand-in, not this place). [Yamen, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stone_Town_2022_179.jpg)</sub>
 
 - **Why it made the list:** Well scored from 667 Google reviews. A gluten-free guide praises a 'Secret Garden', which may not be this one; not confirmed.
 - **May and June:** No closure found. Ask about cover if it rains.
@@ -130,15 +130,15 @@ Garden restaurant belonging to the Emerson Spice hotel.
 - **Not sure of:** Dates of recent reviews; Gluten handling rests on one guide; Price; That the guide means this Secret Garden: it does not name Emerson Spice
 - **Website:** https://emersonzanzibar.com/emerson-spice-hotel-stone-town/
 - **Sources:** [wanderlog.com](https://wanderlog.com/place/details/1296470/the-secret-garden-at-emerson-spice) (score, hours, position, 2026-11), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten handling, 2026-03)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Zanzibar Coffee House
 
 Coffee house on Mkunazini Street.
 
-![Coffee beans from a farm in Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)
+![A cup of coffee](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Athena_Lam_2016_%28Unsplash%29.jpg/960px-Athena_Lam_2016_%28Unsplash%29.jpg)
 
-<sub>Coffee beans from a farm in Tanzania (a stand-in, not this place). [Harald Ulver, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)</sub>
+<sub>A cup of coffee (a stand-in, not this place). [Athena Lam thecupandtheroad, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Athena_Lam_2016_(Unsplash).jpg)</sub>
 
 - **Why it made the list:** Among the best scored places in town: 4.6 on Google from 1,435 reviews.
 - **May and June:** No closure found.
@@ -149,15 +149,15 @@ Coffee house on Mkunazini Street.
 - **Not sure of:** Menu, hours and price; Map point marks the street area only and did not come from a source
 - **Website:** https://www.utengule.com/zanzibar-coffee-house
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (scores and address, 2026-09), [wanderlog.com](https://wanderlog.com/list/geoCategory/105772) (scores, 2026-11)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Zanzibar Spice Tour & Cooking Class
 
 Small-group spice tour and hands-on cooking class booked through Airbnb, up to 10 people.
 
-![Spices at a market in Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Grains_in_the_market.JPG/960px-Grains_in_the_market.JPG)
+![A stall in Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Stone_Town_2022_069.jpg/960px-Stone_Town_2022_069.jpg)
 
-<sub>Spices at a market in Stone Town (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grains_in_the_market.JPG)</sub>
+<sub>A stall in Stone Town (a stand-in, not this place). [Yamen, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stone_Town_2022_069.jpg)</sub>
 
 - **Why it made the list:** A cooking class rated 4.82 from 315 reviews, pairing spices with a meal you make.
 - **May and June:** No season limit found. Ask whether the spice walk runs in heavy rain.
@@ -167,15 +167,15 @@ Small-group spice tour and hands-on cooking class booked through Airbnb, up to 1
 - **Sure of:** Rated 4.82 from 315 reviews on Airbnb; Hosted in English; free cancellation up to 3 days before
 - **Not sure of:** Price, length and exact meeting place; Review dates; Map point is a Stone Town placeholder, not from a source
 - **Sources:** [airbnb.com](https://www.airbnb.com/experiences/1048613) (rating and format), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-zanzibar/) (what Zanzibar cooking classes involve, 2025-05)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Lazuli Cafe
 
 Cafe on Shangani Street in the old town.
 
-![Fresh fruit juice](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg)
+![Fresh fruit juices](https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Barcelona_%283391243387%29.jpg/960px-Barcelona_%283391243387%29.jpg)
 
-<sub>Fresh fruit juice (a stand-in, not this place). [Amuzujoe, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg)</sub>
+<sub>Fresh fruit juices (a stand-in, not this place). [Bert Kaufmann, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barcelona_(3391243387).jpg)</sub>
 
 - **Why it made the list:** Well liked on two review sites: 4.6 on Google from 286 and 4.4 on Tripadvisor from 424.
 - **May and June:** No May or June closure found.
@@ -185,15 +185,15 @@ Cafe on Shangani Street in the old town.
 - **Sure of:** Google 4.6 (286), Tripadvisor 4.4 (424); Not marked closed in a list updated June 2026
 - **Not sure of:** Hours, menu and prices
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores and map code, 2026-06)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Masa Japanese Restaurant
 
 Japanese restaurant on the first floor of the Shangani Post Office building.
 
-![A table set in an Asian restaurant](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg)
+![Sushi](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Chef_sushi.jpg/960px-Chef_sushi.jpg)
 
-<sub>A table set in an Asian restaurant (a stand-in, not this place). [User:PCStuff, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg)</sub>
+<sub>Sushi (a stand-in, not this place). [Chefpsalima, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chef_sushi.jpg)</sub>
 
 - **Why it made the list:** A change from Swahili food, scoring 4.6 on Google from 578 reviews.
 - **May and June:** No May or June closure found.
@@ -205,15 +205,15 @@ Japanese restaurant on the first floor of the Shangani Post Office building.
 - **Not sure of:** Hours and prices; Map point marks the Shangani area only
 - **Website:** http://www.masazanzibar.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores and address, 2026-06)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Harbour Indian Kitchen
 
 Indian restaurant by Chili and Lime on Soko Muhogo Street.
 
-![Chicken biryani in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)
+![Chana masala, spiced chickpeas](https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Chana_masala_%285727362126%29.jpg/960px-Chana_masala_%285727362126%29.jpg)
 
-<sub>Chicken biryani in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)</sub>
+<sub>Chana masala, spiced chickpeas (a stand-in, not this place). [Johan Bichel Lindegaard, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg)</sub>
 
 - **Why it made the list:** An Indian meal scoring 4.6 on Google from 587 reviews and 4.5 on Tripadvisor from 47.
 - **May and June:** No May or June closure found.
@@ -224,15 +224,15 @@ Indian restaurant by Chili and Lime on Soko Muhogo Street.
 - **Not sure of:** Hours and prices; Map point is approximate and not from a source
 - **Website:** https://www.harbourkitchen.co.tz/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores and address, 2026-06)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Abyssinian Maritim
 
 Ethiopian restaurant at the Vuga roundabout, next to the High Court.
 
-![A typical Tanzanian dinner](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG)
+![Ethiopian coffee in Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ethiopian_coffee_served_in_Stone_Town%2C_Zanzibar.JPG/960px-Ethiopian_coffee_served_in_Stone_Town%2C_Zanzibar.JPG)
 
-<sub>A typical Tanzanian dinner (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG)</sub>
+<sub>Ethiopian coffee in Stone Town (a stand-in, not this place). [Pequod76, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ethiopian_coffee_served_in_Stone_Town,_Zanzibar.JPG)</sub>
 
 - **Why it made the list:** Scores 4.4 on Google from 420 reviews, with five-star reviews as recent as July 2026.
 - **May and June:** No May or June closure found.
@@ -245,15 +245,15 @@ Ethiopian restaurant at the Vuga roundabout, next to the High Court.
 - **Not sure of:** What flour the injera uses; Prices; Map point is approximate and not from a source
 - **Website:** https://abyssinianmaritim1.wixsite.com/amer
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores, 2026-06), [tripadvisor.com](https://www.tripadvisor.com/Restaurant_Review-g488129-d3264221-Reviews-or15-Abyssinian_Maritim_Ethiopian_Traditional_Restaurant-Stone_Town_Zanzibar_City.html) (address, hours, recent reviews, 2026-07)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Archipelago
 
 Waterfront cafe-restaurant on Shangani Street.
 
-![Dhows off Stone Town's seafront](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg)
+![The seafront at Forodhani Gardens](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Forodhani_Gardens_%2834023630713%29.jpg/960px-Forodhani_Gardens_%2834023630713%29.jpg)
 
-<sub>Dhows off Stone Town's seafront (a stand-in, not this place). [Regiteric, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg)</sub>
+<sub>The seafront at Forodhani Gardens (a stand-in, not this place). [David Stanley, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forodhani_Gardens_(34023630713).jpg)</sub>
 
 - **Why it made the list:** By the water, scoring 4.4 on Google from 692 reviews.
 - **May and June:** No May or June closure found.
@@ -263,15 +263,15 @@ Waterfront cafe-restaurant on Shangani Street.
 - **Sure of:** Google 4.4 (692), Tripadvisor 4.0 (431); Not marked closed in a list updated June 2026
 - **Not sure of:** Hours and prices; Map point marks the Shangani area only
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores and address, 2026-06)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Da Luigi Ristorante - Pizzeria
 
 Italian restaurant and pizzeria on Benjamin Mkapa Road.
 
-![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG)
+![A Neapolitan pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/202405211953_IMG_8165.jpg/960px-202405211953_IMG_8165.jpg)
 
-<sub>A margherita pizza (a stand-in, not this place). [Sarahinloes, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG)</sub>
+<sub>A Neapolitan pizza (a stand-in, not this place). [ウィ貴公子, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:202405211953_IMG_8165.jpg)</sub>
 
 - **Why it made the list:** Scores 4.4 on Google from 972 reviews.
 - **May and June:** No May or June closure found.
@@ -283,15 +283,15 @@ Italian restaurant and pizzeria on Benjamin Mkapa Road.
 - **Not sure of:** How gluten-free food is prepared; Map point is approximate and not from a source
 - **Website:** https://da-luigi-ristorante-pizzeria.mystrikingly.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/34692/) (scores, address, gluten-free options, 2026-06)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Forodhani night market
 
 Evening food stalls on the seafront in Forodhani Gardens, with grilled seafood, Zanzibar pizza and sugarcane juice.
 
-![A food stall at Forodhani](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Forodhani_food_zanzibar.jpg/960px-Forodhani_food_zanzibar.jpg)
+![Food stalls in Forodhani Gardens at night](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Food_Market%2C_Stone_Town_%2810164244853%29.jpg/960px-Food_Market%2C_Stone_Town_%2810164244853%29.jpg)
 
-<sub>A food stall at Forodhani. [Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forodhani_food_zanzibar.jpg)</sub>
+<sub>Food stalls in Forodhani Gardens at night. [Rod Waddington, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Food_Market,_Stone_Town_(10164244853).jpg)</sub>
 
 - **Why it made the list:** The town's best-known evening, praised for cheap, lively eating in October 2026. Scores are only middling: go to see it, not as a safe meal.
 - **May and June:** Outdoor stalls: a downpour ends the evening early, so go on a dry one.
@@ -303,7 +303,7 @@ Evening food stalls on the seafront in Forodhani Gardens, with grilled seafood, 
 - **Sure of:** Tripadvisor 3.8 (1,934) for the gardens, reviews up to October 2026; A 2026 guide describes the market opening around sunset; A guide checked October 2026 says it runs daily, about 6 to 9 pm
 - **Not sure of:** Food hygiene, though no 2025 or 2026 review seen reports sickness
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g488129-d1936927-Reviews-Forodhani_Gardens-Stone_Town_Zanzibar_City_Zanzibar_Island_Zanzibar_Archipelago.html) (score, praise and complaints, 2026-10), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (what the market is, 2026), [globallysauced.com](https://globallysauced.com/gluten-free-zanzibar/) (gluten risks, 2026-03), [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (map code R5QQ+QHJ for the night food market, 2026), [wildtosea.com](https://wildtosea.com/en/zanzibar/rainy-season/) (hours and rain, 2026-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ### Things to do
 
@@ -323,7 +323,7 @@ Music school for taarab and other Indian Ocean styles that has put on evening co
 - **Sure of:** Rated 4.7 on Tripadvisor (73) and 4.6 on Google (35); Listed without a closed tag in a list updated September 2026; Address given as the Culture Musical Club building
 - **Not sure of:** Whether concerts run now, and on which nights; The newest review seen is from December 2022 and was poor; Concert price is from an older review
 - **Sources:** [wanderlog.com](https://wanderlog.com/place/details/238659) (ratings, hours, position, reviews, 2022-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/134957) (still listed, concerts around 8 pm, 2026-09)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Former slave market and Anglican Cathedral
 
@@ -367,9 +367,9 @@ The town's everyday market for fish, produce and spices.
 
 Guided walk of about three hours through the lanes and the former slave market. The rated listing is called Gos tour.
 
-![Kiponda street in Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Kiponda_street_in_stone_town.jpg/960px-Kiponda_street_in_stone_town.jpg)
+![Jaws Corner, in the heart of Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Jaws_corner_at_the_heart_of_Stonetown%2C_Mjini%2C_Zanzibar.jpg/960px-Jaws_corner_at_the_heart_of_Stonetown%2C_Mjini%2C_Zanzibar.jpg)
 
-<sub>Kiponda street in Stone Town. [Mo son, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kiponda_street_in_stone_town.jpg)</sub>
+<sub>Jaws Corner, in the heart of Stone Town. [Mangapwani, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaws_corner_at_the_heart_of_Stonetown,_Mjini,_Zanzibar.jpg)</sub>
 
 - **Why it made the list:** A guide makes sense of the maze of lanes; this tour scores 4.3 from 771 Tripadvisor reviews.
 - **May and June:** Go early; lanes can flood briefly in heavy rain.
@@ -379,15 +379,15 @@ Guided walk of about three hours through the lanes and the former slave market. 
 - **Sure of:** Listed on Mkunazini Street; Google 4.4 (540), Tripadvisor 4.3 (771)
 - **Not sure of:** Price and booking method; Map point marks the area only, not from a source
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (scores and tour, 2026-09), [dumaexplorer.com](https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do) (guided walk advice, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Princess Salme Museum
 
 Small museum about a sultan's daughter who eloped with a German merchant, shown with a guided talk.
 
-![A street in Shangani, Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Shangani_streets.jpg/960px-Shangani_streets.jpg)
+![The House of Wonders, another royal building in Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Casa_delle_Meraviglie%2C_Stone_Town%2C_Zanzibar.jpg/960px-Casa_delle_Meraviglie%2C_Stone_Town%2C_Zanzibar.jpg)
 
-<sub>A street in Shangani, Stone Town (a stand-in, not this place). [Mo son, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shangani_streets.jpg)</sub>
+<sub>The House of Wonders, another royal building in Stone Town (a stand-in, not this place). [Vito Cirielli, Public domain, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Casa_delle_Meraviglie,_Stone_Town,_Zanzibar.jpg)</sub>
 
 - **Why it made the list:** A personal story of old Zanzibar, scoring 4.7 from 63 Google reviews.
 - **May and June:** Indoors, so a good rainy-hour stop.
@@ -396,7 +396,7 @@ Small museum about a sultan's daughter who eloped with a German merchant, shown 
 - **Sure of:** 236 Hurumzi, the same address as Emerson on Hurumzi; Google 4.7 (63)
 - **Not sure of:** Hours, price and whether the curator is there
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/106173/) (score and address, 2026-09), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/zanzibar-archipelago/attractions) (what it covers)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Sunset dhow cruise
 
@@ -451,9 +451,9 @@ A white sandbank off Stone Town reached by boat.
 
 Protected coral island with a guided day trip of snorkelling, walks and lunch.
 
-![Chumbe Island](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Impressions_of_Chumbe_Island_%281%29.jpg/960px-Impressions_of_Chumbe_Island_%281%29.jpg)
+![Chumbe Island and its reef from above](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Impressions_of_Chumbe_Island_%288%29.jpg/960px-Impressions_of_Chumbe_Island_%288%29.jpg)
 
-<sub>Chumbe Island. [Zenith4237, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Impressions_of_Chumbe_Island_%281%29.jpg)</sub>
+<sub>Chumbe Island and its reef from above. [Zenith4237, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Impressions_of_Chumbe_Island_(8).jpg)</sub>
 
 - **Why it made the list:** Scores 4.8 from 79 Tripadvisor reviews, with a day visitor praising it in February 2026.
 - **May and June:** Closed in May: shut from April for upkeep, and usually reopens in early June, per its own site. June is windy, so snorkelling can suffer.
@@ -463,7 +463,7 @@ Protected coral island with a guided day trip of snorkelling, walks and lunch.
 - **Sure of:** Tripadvisor 4.8 (79), reviews up to August 2026; Day trip includes boat, lunch, snorkelling and walks; The island's own site says it closes in April and usually reopens at the start of June
 - **Not sure of:** 2027 reopening date and price; Map point is approximate, not from a source
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g482884-d8788273-Reviews-Chumbe_Island_Coral_Park-Zanzibar_Island_Zanzibar_Archipelago.html) (score, day price and recent reviews, 2026-08), [chumbeisland.com](https://chumbeisland.com/best-time-to-visit-chumbe/) (yearly closure, reopening and June wind)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Prison Island (Changuu)
 

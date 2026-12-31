@@ -19,9 +19,9 @@ Sources: [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-note
 
 Ethiopian restaurant on Ursino Street serving injera, tibs, vegetable dishes and coffee.
 
-![A typical Tanzanian dinner](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG)
+![An Ethiopian vegetarian plate](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Ethiopian_vegetarian_food_plate_at_a_restaurant%2C_Paris%2C_December_2024.jpg/960px-Ethiopian_vegetarian_food_plate_at_a_restaurant%2C_Paris%2C_December_2024.jpg)
 
-<sub>A typical Tanzanian dinner (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG)</sub>
+<sub>An Ethiopian vegetarian plate (a stand-in, not this place). [Suyash Dwivedi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ethiopian_vegetarian_food_plate_at_a_restaurant,_Paris,_December_2024.jpg)</sub>
 
 - **Why it made the list:** Scores 4.5 on Google and 4.4 on TripAdvisor, each from hundreds of reviews.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
@@ -32,15 +32,15 @@ Ethiopian restaurant on Ursino Street serving injera, tibs, vegetable dishes and
 - **Not sure of:** Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found; Whether the injera is pure teff, rice or mixed with wheat today; Sources give the street number as 17 or 35 Ursino Street; TripAdvisor shows it closed on Tuesdays
 - **Website:** http://www.addisindar.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options), [tripadvisor.com](https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html) (injera comments, gluten-free options, recent reviews, 2025-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Karambezi Cafe
 
 Cafe-restaurant at the Sea Cliff Hotel on Toure Drive in Masaki, with a broad menu.
 
-![Sunset in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg)
+![Prawns and rice](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/DSC_1086_copy.jpg/960px-DSC_1086_copy.jpg)
 
-<sub>Sunset in Zanzibar (a stand-in, not this place). [Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg)</sub>
+<sub>Prawns and rice (a stand-in, not this place). [Amal Aglan, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DSC_1086_copy.jpg)</sub>
 
 - **Why it made the list:** Scores 4.5 on Google from over 4,000 reviews and 4.3 on TripAdvisor from about 1,000.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
@@ -52,15 +52,15 @@ Cafe-restaurant at the Sea Cliff Hotel on Toure Drive in Masaki, with a broad me
 - **Not sure of:** Prices; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
 - **Website:** http://karambezicafe.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### The Waterfront
 
 Seafood restaurant by the water at the Slipway.
 
-![Prawns and steak in Kendwa, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG)
+![Grilled lobster](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Grilled_Lobster_%288558909573%29.jpg/960px-Grilled_Lobster_%288558909573%29.jpg)
 
-<sub>Prawns and steak in Kendwa, Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG)</sub>
+<sub>Grilled lobster (a stand-in, not this place). [Prayitno / Thank you for (12 millions +) view, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_Lobster_(8558909573).jpg)</sub>
 
 - **Why it made the list:** Scores 4.3 on Google and 4.0 on TripAdvisor, and sits where the Bongoyo boats leave.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
@@ -72,15 +72,15 @@ Seafood restaurant by the water at the Slipway.
 - **Not sure of:** Prices; Pin is the Slipway; Gluten-free options and kitchen handling: nothing found
 - **Website:** https://www.hotelslipway.com/waterfront/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Epi d'or
 
 Cafe and bakery on Haile Selassie Road, Masaki, serving breakfast and light meals.
 
-![A cappuccino in Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)
+![Fresh croissants](https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/APileOfCroissants2.jpg/960px-APileOfCroissants2.jpg)
 
-<sub>A cappuccino in Dar es Salaam (a stand-in, not this place). [Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)</sub>
+<sub>Fresh croissants (a stand-in, not this place). [Raysonho @ Open Grid Scheduler / Grid Engine, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:APileOfCroissants2.jpg)</sub>
 
 - **Why it made the list:** Scores 4.5 on Google from about 2,700 reviews and 4.1 on TripAdvisor.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
@@ -92,15 +92,15 @@ Cafe and bakery on Haile Selassie Road, Masaki, serving breakfast and light meal
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
 - **Website:** https://epidor.co.tz/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, bakery, not marked closed, 2026-07), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Grand Restaurant
 
 Indian and Chinese restaurant on Samora Avenue in the city centre.
 
-![Chicken biryani in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)
+![Butter chicken and beef masala](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Butter_Chicken%2C_Beef_Masala%2C_Spinach%2BPotato%2C_rice%2C_roti_-_Zam_Zam_AUD8.50_%284833724931%29.jpg/960px-Butter_Chicken%2C_Beef_Masala%2C_Spinach%2BPotato%2C_rice%2C_roti_-_Zam_Zam_AUD8.50_%284833724931%29.jpg)
 
-<sub>Chicken biryani in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)</sub>
+<sub>Butter chicken and beef masala (a stand-in, not this place). [Alpha, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Butter_Chicken,_Beef_Masala,_Spinach+Potato,_rice,_roti_-_Zam_Zam_AUD8.50_(4833724931).jpg)</sub>
 
 - **Why it made the list:** Scores 4.5 on Google from about 1,750 reviews and 4.4 on TripAdvisor, and is handy for the National Museum.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
@@ -111,15 +111,15 @@ Indian and Chinese restaurant on Samora Avenue in the city centre.
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
 - **Website:** http://www.grand.co.tz/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Chili and Lime
 
 Street-food style restaurant with local flavours on Kisutu Street in the city centre.
 
-![Prawns and steak in Kendwa, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG)
+![Chipsi mayai, an omelette with chips, in Morogoro](https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Chipsi_mayai_en_Morogoro_20251201_203826.jpg/960px-Chipsi_mayai_en_Morogoro_20251201_203826.jpg)
 
-<sub>Prawns and steak in Kendwa, Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG)</sub>
+<sub>Chipsi mayai, an omelette with chips, in Morogoro (a stand-in, not this place). [Josefito123, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chipsi_mayai_en_Morogoro_20251201_203826.jpg)</sub>
 
 - **Why it made the list:** Scores 4.5 on Google from about 300 reviews and 4.6 on TripAdvisor.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
@@ -129,15 +129,15 @@ Street-food style restaurant with local flavours on Kisutu Street in the city ce
 - **Sure of:** Listed as not closed on a list updated July 2026
 - **Not sure of:** Prices and hours; Gluten-free options and kitchen handling: nothing found; Map pin is a rough placement, not taken from a source
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Chef's Pride Restaurant
 
 Budget East African eatery on Chagga Street in the city centre, good for breakfast and brunch.
 
-![Chicken biryani in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)
+![Ugali with tilapia](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg)
 
-<sub>Chicken biryani in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)</sub>
+<sub>Ugali with tilapia (a stand-in, not this place). [Paul Masua, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg)</sub>
 
 - **Why it made the list:** A cheap central stop scoring 4.4 on Google from about 2,500 reviews, though TripAdvisor is lower at 3.8.
 - **May and June:** No seasonal closure found. Ask for an indoor table on rainy May days.
@@ -147,15 +147,15 @@ Budget East African eatery on Chagga Street in the city centre, good for breakfa
 - **Sure of:** Listed as not closed on a list updated July 2026
 - **Not sure of:** Prices and hours; Gluten-free options and kitchen handling: nothing found; Map pin is a rough placement, not taken from a source
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### 305 Karafuu Restaurant
 
 Indian restaurant on Zambia Road serving vegetarian and meat thalis.
 
-![Chicken biryani in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)
+![A vegetarian thali on a banana leaf](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Chitpavan_Brahmin_Thali.jpg/960px-Chitpavan_Brahmin_Thali.jpg)
 
-<sub>Chicken biryani in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)</sub>
+<sub>A vegetarian thali on a banana leaf (a stand-in, not this place). [Kashmira3091, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chitpavan_Brahmin_Thali.jpg)</sub>
 
 - **Why it made the list:** A strong Indian dinner choice: 4.4 on Google from about 600 reviews and 4.6 on TripAdvisor from about 340.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
@@ -166,15 +166,15 @@ Indian restaurant on Zambia Road serving vegetarian and meat thalis.
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
 - **Website:** http://www.305karafuu.co.tz/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Cape Town Fish Market
 
 Seafood restaurant by the sea on Msasani Bay with a South African style menu, suited to families.
 
-![Grilled meat and fish](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg)
+![Grilled fish with vegetables](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/CFC_Grilled_Fish.jpg/960px-CFC_Grilled_Fish.jpg)
 
-<sub>Grilled meat and fish (a stand-in, not this place). [Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg)</sub>
+<sub>Grilled fish with vegetables (a stand-in, not this place). [SDL Anurudda, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CFC_Grilled_Fish.jpg)</sub>
 
 - **Why it made the list:** Scores 4.4 on Google from about 6,800 reviews and 4.1 on TripAdvisor, and an independent guide names it.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
@@ -185,15 +185,15 @@ Seafood restaurant by the sea on Msasani Bay with a South African style menu, su
 - **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide; One list names it as Dar Fish Market (Cape Town Fish Market), so they are one place
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide naming it), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Mediterraneo Hotel and Restaurant
 
 Hotel restaurant on Tuari Road with Mediterranean food in a Swahili coast setting.
 
-![Steak and mashed potatoes in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG)
+![A salad in Greece](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Ath%C3%A8nes_-_Gr%C3%A8ce_2008_23.jpg/960px-Ath%C3%A8nes_-_Gr%C3%A8ce_2008_23.jpg)
 
-<sub>Steak and mashed potatoes in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG)</sub>
+<sub>A salad in Greece (a stand-in, not this place). [Alacoolwiki, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ath%C3%A8nes_-_Gr%C3%A8ce_2008_23.jpg)</sub>
 
 - **Why it made the list:** A coastal dinner spot scoring 4.4 on Google from about 2,600 reviews and 4.0 on TripAdvisor.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
@@ -204,15 +204,15 @@ Hotel restaurant on Tuari Road with Mediterranean food in a Swahili coast settin
 - **Not sure of:** Prices and hours; Whether it is right on the water; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
 - **Website:** http://www.mediterraneotanzania.com/
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Kind Earth Eatery
 
 Plant-leaning eatery on Kahama Road.
 
-![A fruit salad](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG)
+![Smoothie bowls with fruit](https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Acai_Smoothie_Bowls_%28Unsplash%29.jpg/960px-Acai_Smoothie_Bowls_%28Unsplash%29.jpg)
 
-<sub>A fruit salad (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG)</sub>
+<sub>Smoothie bowls with fruit (a stand-in, not this place). [Brenda Godinez cravethebenefits, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Acai_Smoothie_Bowls_(Unsplash).jpg)</sub>
 
 - **Why it made the list:** Scores very highly on TripAdvisor.
 - **May and June:** No seasonal closure seen. Check hours before going in the long rains.
@@ -223,7 +223,7 @@ Plant-leaning eatery on Kahama Road.
 - **Sure of:** 4.9 from 43 on TripAdvisor and 4.5 from 136 on Google
 - **Not sure of:** No dated recent review seen; How the kitchen handles gluten: nothing found; Prices
 - **Sources:** [wanderlog.com](https://wanderlog.com/place/details/2800853) (scores, address, hours, position), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ### Things to do
 
@@ -284,9 +284,9 @@ Open-air museum of traditional homesteads from many Tanzanian peoples, with trad
 
 Central museum covering human origins, colonial and independence history, and Tanzanian art.
 
-![At the National Museum of Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/AM11.jpg/960px-AM11.jpg)
+![An old print of Kilwa at the National Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/AM11.jpg/960px-AM11.jpg)
 
-<sub>At the National Museum of Tanzania. [O.Mustafin, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AM11.jpg)</sub>
+<sub>An old print of Kilwa at the National Museum. [O.Mustafin, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AM11.jpg)</sub>
 
 - **Why it made the list:** Scores 4.3 from about 2,000 Google reviews and was recommended in a December 2026 review. TripAdvisor is cooler at 3.3.
 - **May and June:** Mostly a good rainy-day choice.
@@ -296,15 +296,15 @@ Central museum covering human origins, colonial and independence history, and Ta
 - **Sure of:** Recommended in a December 2026 TripAdvisor review; A guide updated October 2025 gives US$6 or 16,000 shillings, cash
 - **Not sure of:** Map pin is a rough placement, not taken from a source; Fee and hours come from one guide, not the museum
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [cestee.com](https://www.cestee.com/destination/tanzania/dar-es-salaam/national-museum) (fee, cash only, hours, 2025-10)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Nafasi Art Space
 
 Contemporary art centre in Mikocheni with studios, exhibitions and concerts.
 
-![Tingatinga paintings at the Slipway, Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Tingatinga_House.jpg/960px-Tingatinga_House.jpg)
+![A Tingatinga painting of zebras](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Punda_Milia_Baba_na_Mama.jpg/960px-Punda_Milia_Baba_na_Mama.jpg)
 
-<sub>Tingatinga paintings at the Slipway, Dar es Salaam (a stand-in, not this place). [Jeremy Weate, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tingatinga_House.jpg)</sub>
+<sub>A Tingatinga painting of zebras (a stand-in, not this place). [Ingo Koll, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Punda_Milia_Baba_na_Mama.jpg)</sub>
 
 - **Why it made the list:** Scores 4.7 on Google and 4.6 on TripAdvisor, praised in November 2026, and it is a non-club place to hear music.
 - **May and June:** Check what is on before going; rain may affect outdoor events.
@@ -313,15 +313,15 @@ Contemporary art centre in Mikocheni with studios, exhibitions and concerts.
 - **Sure of:** Hosts concerts and performances; Praised in a November 2026 review
 - **Not sure of:** Concert dates in May and June 2027; Map pin is a rough placement, not taken from a source
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Mzizima (Kivukoni) Fish Market
 
 Busy waterfront fish market with daily auctions.
 
-![Kivukoni fish market](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Kivukoni_Fish_Market_Dar_es_Salaam%2C_2012.jpg/960px-Kivukoni_Fish_Market_Dar_es_Salaam%2C_2012.jpg)
+![Preparing fish at Kivukoni fish market](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/A_young_man_preparing_fish_at_Kivukoni_Fish_Market%2C_Dar_es_salaam_01.jpg/960px-A_young_man_preparing_fish_at_Kivukoni_Fish_Market%2C_Dar_es_salaam_01.jpg)
 
-<sub>Kivukoni fish market. [Development Planning Unit University College London, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kivukoni_Fish_Market_Dar_es_Salaam%2C_2012.jpg)</sub>
+<sub>Preparing fish at Kivukoni fish market. [Rwebogora, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_young_man_preparing_fish_at_Kivukoni_Fish_Market,_Dar_es_salaam_01.jpg)</sub>
 
 - **Why it made the list:** Scores 4.2 from over 1,100 Google reviews: a real working market, close to the old city centre.
 - **May and June:** Works as a short visit between showers. Wear shoes that can get wet.
@@ -331,15 +331,15 @@ Busy waterfront fish market with daily auctions.
 - **Sure of:** Daily auctions, per the listing
 - **Not sure of:** Best time of day; Pin is the nearby Ferry Fish Market listing
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Pugu Hills Forest Reserve
 
 Old coastal forest about 20 km from the city, with walks, birds, monkeys and a city viewpoint.
 
-![Forest at Amani Nature Reserve](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Amani_Forest%2C_Tanzania_%2851531020816%29.jpg/960px-Amani_Forest%2C_Tanzania_%2851531020816%29.jpg)
+![A forest path at Amani, further north](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Amani_Forest%2C_Tanzania_%2851531264333%29.jpg/960px-Amani_Forest%2C_Tanzania_%2851531264333%29.jpg)
 
-<sub>Forest at Amani Nature Reserve (a stand-in, not this place). [Nina R from Africa, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amani_Forest%2C_Tanzania_%2851531020816%29.jpg)</sub>
+<sub>A forest path at Amani, further north (a stand-in, not this place). [Nina R, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amani_Forest,_Tanzania_(51531264333).jpg)</sub>
 
 - **Why it made the list:** A guide recommends it, it scores 4.4 on Google and 4.8 on TripAdvisor, and it is a real hike near Dar.
 - **May and June:** Trails are likely muddy in May. June should be easier.
@@ -348,15 +348,15 @@ Old coastal forest about 20 km from the city, with walks, birds, monkeys and a c
 - **Sure of:** TripAdvisor reviews describe a hike ending in lunch
 - **Not sure of:** Entry fee; Trail conditions; No dated recent review seen
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Jumatano Groove at Alliance Française
 
 Weekly Wednesday evening concert with musicians from the region, held at the French cultural centre.
 
-![Someone playing music](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Behind_the_source.jpg/960px-Behind_the_source.jpg)
+![A singer with his guitar on a stage in Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Sweet_Serenade.jpg/960px-Sweet_Serenade.jpg)
 
-<sub>Someone playing music (a stand-in, not this place). [Ronyyz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Behind_the_source.jpg)</sub>
+<sub>A singer with his guitar on a stage in Tanzania (a stand-in, not this place). [Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sweet_Serenade.jpg)</sub>
 
 - **Why it made the list:** A regular, relaxed, non-club music night, still running in March 2026.
 - **May and June:** Held in the centre's garden in March 2026, so ask what happens if it rains in May.
@@ -364,15 +364,15 @@ Weekly Wednesday evening concert with musicians from the region, held at the Fre
 - **Sure of:** A music site describes it as weekly; A Wednesday concert at the centre was listed for March 2026, 7:30 to 9 pm
 - **Not sure of:** Whether it runs every week in May and June 2027; Current start time and price; Map pin is a rough placement, not taken from a source
 - **Sources:** [musicinafrica.net](https://www.musicinafrica.net/node/322146) (weekly concert and venue, 2024-04), [20mars.francophonie.org](https://20mars.francophonie.org/events/music-jumatano-groove-170-tyson-meya-drc-congolese-jazz) (Wednesday concert in 2026, 2026-03)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Level 8 Rooftop Bar
 
 Rooftop bar at the Hyatt Regency on Kivukoni Road, with live music and a harbour-side city setting.
 
-![A ship leaving the port of Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/A_ship_leaving_Dar_es_salaam_port.jpg/960px-A_ship_leaving_Dar_es_salaam_port.jpg)
+![Sunset in Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Big_sun_set.jpg/960px-Big_sun_set.jpg)
 
-<sub>A ship leaving the port of Dar es Salaam (a stand-in, not this place). [FredyVC, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_ship_leaving_Dar_es_salaam_port.jpg)</sub>
+<sub>Sunset in Dar es Salaam (a stand-in, not this place). [Mo son, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Big_sun_set.jpg)</sub>
 
 - **Why it made the list:** Scores 4.5 on Google from 122 reviews and is listed as having live music through the week.
 - **May and June:** An open rooftop, so go on a dry evening.
@@ -381,7 +381,7 @@ Rooftop bar at the Hyatt Regency on Kivukoni Road, with live music and a harbour
 - **Sure of:** Listed as not closed on a list updated September 2026
 - **Not sure of:** Which nights have live music; Age rules; Map pin is a rough placement, not taken from a source
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1710214/best-nightlife-in-dar-es-salaam) (scores, live music, not marked closed, 2026-09)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ## Bagamoyo
 
@@ -400,9 +400,9 @@ Sources: [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-note
 
 Swahili and continental food in a garden setting in Bagamoyo.
 
-![Ugali with tilapia](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg)
+![Chapati and beans](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg)
 
-<sub>Ugali with tilapia (a stand-in, not this place). [Paul Masua, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg)</sub>
+<sub>Chapati and beans (a stand-in, not this place). [Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg)</sub>
 
 - **Why it made the list:** Well scored on both Google and TripAdvisor from plenty of visitors.
 - **May and June:** No seasonal closure seen. Ask locally in the long rains, which can last into May.
@@ -412,15 +412,15 @@ Swahili and continental food in a garden setting in Bagamoyo.
 - **Sure of:** 4.5 from 317 on Google and 4.4 from 126 on TripAdvisor; Not marked closed on a list retrieved in December 2026
 - **Not sure of:** Prices and hours; Map pin is only Bagamoyo town
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208593/) (scores and open status, 2026-12)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Nashe's Café
 
 Cafe with coffee and rooftop seating in Bagamoyo.
 
-![Coffee beans from a farm in Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)
+![A cappuccino](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Cappuccino_in_cafe_shop.jpg/960px-Cappuccino_in_cafe_shop.jpg)
 
-<sub>Coffee beans from a farm in Tanzania (a stand-in, not this place). [Harald Ulver, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)</sub>
+<sub>A cappuccino (a stand-in, not this place). [Alex Chan, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cappuccino_in_cafe_shop.jpg)</sub>
 
 - **Why it made the list:** One of the best scored places to eat in town on both Google and TripAdvisor.
 - **May and June:** No seasonal closure seen. Ask locally in the long rains, which can last into May.
@@ -430,7 +430,7 @@ Cafe with coffee and rooftop seating in Bagamoyo.
 - **Sure of:** 4.6 from 231 on Google and 4.6 from 83 on TripAdvisor; Not marked closed on a list retrieved in December 2026
 - **Not sure of:** Prices and hours; Map pin is only Bagamoyo town
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208593/) (scores and open status, 2026-12)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ### Things to do
 
@@ -551,9 +551,9 @@ Working farm and lodge near the viewpoint, serving lunches built on its own chee
 
 Lushoto guiding outfit for day walks to waterfalls, forest and viewpoints, and longer village-to-village hikes towards Mambo.
 
-![The Usambara Mountains](https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Ranges_of_the_Usambara.jpg/960px-Ranges_of_the_Usambara.jpg)
+![The Usambara Mountains above the clouds](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Usambara_Mountains%2C_Tanzania_%282392821517%29.jpg/960px-Usambara_Mountains%2C_Tanzania_%282392821517%29.jpg)
 
-<sub>The Usambara Mountains. [Erasmus Kamugisha, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ranges_of_the_Usambara.jpg)</sub>
+<sub>The Usambara Mountains above the clouds. [Joachim Huber, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Usambara_Mountains,_Tanzania_(2392821517).jpg)</sub>
 
 - **Why it made the list:** Recent walkers rate it very highly and praise what the guides know about plants and birds.
 - **May and June:** May can be very muddy. June is in the dry season and a better bet.
@@ -563,15 +563,15 @@ Lushoto guiding outfit for day walks to waterfalls, forest and viewpoints, and l
 - **Sure of:** Open: reviewed in February 2026; A guide page places its office next to the Lawns Hotel
 - **Not sure of:** Current prices; Whether it can pack a gluten-free lunch; Map pin is only Lushoto town
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g1152711-d20065765-Reviews-Shambaa_Eco_Tours-Lushoto_Tanga_Region.html) (rating and recent reviews, 2026-02), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/lushoto/) (office location and guided hikes, 2026)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Irente Viewpoint walk
 
 Walk from Lushoto to a cliff edge looking far down over the Maasai plains, about 3 to 4 hours there and back.
 
-![The mountains around Lushoto](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Lushoto_and_Same_Mountains_-_Tanzania.jpg/960px-Lushoto_and_Same_Mountains_-_Tanzania.jpg)
+![Looking down from the Usambara Mountains](https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Usambara_Mountains%2C_Tanzania_%282392812729%29.jpg/960px-Usambara_Mountains%2C_Tanzania_%282392812729%29.jpg)
 
-<sub>The mountains around Lushoto (a stand-in, not this place). [Albertdea2, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lushoto_and_Same_Mountains_-_Tanzania.jpg)</sub>
+<sub>Looking down from the Usambara Mountains (a stand-in, not this place). [Joachim Huber, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Usambara_Mountains,_Tanzania_(2392812729).jpg)</sub>
 
 - **Why it made the list:** The easiest big view in the area, and all three Lushoto guides checked include it.
 - **May and June:** Go early, as cloud often hides the view later in the day. Expect mud in May.
@@ -580,15 +580,15 @@ Walk from Lushoto to a cliff edge looking far down over the Maasai plains, about
 - **Sure of:** Listed in a guide updated December 2026; About 7 km return from Lushoto, according to one guide
 - **Not sure of:** Entry fee may have changed; Map pin is Lushoto town, not the viewpoint
 - **Sources:** [safarani.co.tz](https://safarani.co.tz/guides/usambara) (distance, time and guide cost, 2026-12-30), [takeyourbackpack.com](https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-lushoto/) (entry fee and cloud timing, 2026-12), [tripadvisor.com](https://www.tripadvisor.com/Hotel_Review-g1152711-d3701228-Reviews-Irente_Farm_Lodge_Biodiversity_Reserve-Lushoto_Tanga_Region.html) (visitors calling it an easy short walk from the farm, 2025-04)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Amani Nature Forest Reserve
 
 Rainforest reserve in the East Usambaras with short forest paths, night walks, waterfalls, a botanical garden and hundreds of bird species.
 
-![Forest at Amani Nature Reserve](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Amani_Forest%2C_Tanzania_%2851530218327%29.jpg/960px-Amani_Forest%2C_Tanzania_%2851530218327%29.jpg)
+![A waterfall at Amani Nature Reserve](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Amani_Nature_Reserve_%2851542866581%29.jpg/960px-Amani_Nature_Reserve_%2851542866581%29.jpg)
 
-<sub>Forest at Amani Nature Reserve. [Nina R from Africa, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amani_Forest%2C_Tanzania_%2851530218327%29.jpg)</sub>
+<sub>A waterfall at Amani Nature Reserve. [Nina R, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amani_Nature_Reserve_(51542866581).jpg)</sub>
 
 - **Why it made the list:** Chameleons, rare plants and birds in an old forest, with visitor numbers rising in 2025 and 2026.
 - **May and June:** The East Usambaras are wet. Expect mud and slow roads in May; June should be easier.
@@ -597,7 +597,7 @@ Rainforest reserve in the East Usambaras with short forest paths, night walks, w
 - **Sure of:** Open: a national newspaper reported 2026 visitor numbers; Day and night forest walks are offered
 - **Not sure of:** Entry and guide fees; Road conditions in May; No recent individual visitor reviews were checked
 - **Sources:** [thecitizen.co.tz](https://www.thecitizen.co.tz/tanzania/news/national/amani-emerges-as-global-eco-tourism-gem-as-visitor-numbers-rise-5467770) (visitor numbers and activities, 2026), [lonelyplanet.com](https://www.lonelyplanet.com/tanzania/amani-nature-reserve/attractions/amani-nature-reserve/a/poi-sig/1497179/1331823) (short walking trails), [en.wikipedia.org](https://en.wikipedia.org/wiki/Amani_Nature_Reserve) (position)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 #### Magamba Forest Reserve
 
