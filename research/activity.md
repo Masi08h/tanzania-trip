@@ -2,6 +2,7 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 6:17 PM · **App** · Photos now load by link, with a smaller copy for lists. Next the app saves the ones for our stops, slowly, so they're there without internet
 - Wed 30 Dec, 6:13 PM · **App** · Map done: places that share a spot open as a list. It stays as quick as before with 172 places, even on a processor slowed down six times
 - Wed 30 Dec, 6:10 PM · **Photo picker** · Added photos. So each place has a preview
 - Wed 30 Dec, 6:05 PM · **Coordinator** · Photos will load straight from the free library, by link. It refuses most downloads from here, and by link the app stays small and phones still keep them for offline

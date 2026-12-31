@@ -605,3 +605,4 @@
 {"at": "2026-12-30T18:05:37-06:00", "who": "coordinator", "text": "Photos will load straight from the free library, by link", "why": "It refuses most downloads from here, and by link the app stays small and phones still keep them for offline"}
 {"at": "2026-12-30T18:10:18-06:00", "who": "photo-picker", "text": "Added photos", "why": "So each place has a preview"}
 {"at": "2026-12-30T18:13:43-06:00", "who": "app-manager", "text": "Map done: places that share a spot open as a list", "why": "It stays as quick as before with 172 places, even on a processor slowed down six times"}
+{"at": "2026-12-30T18:17:05-06:00", "who": "app-manager", "text": "Photos now load by link, with a smaller copy for lists", "why": "Next the app saves the ones for our stops, slowly, so they're there without internet"}
