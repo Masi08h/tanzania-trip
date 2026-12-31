@@ -614,3 +614,4 @@
 {"at": "2026-12-31T00:24:23-06:00", "who": "coordinator", "text": "Corrected what two photos show", "why": "The words came from the file's name, not from looking at it"}
 {"at": "2026-12-31T00:28:40-06:00", "who": "coordinator", "text": "Wrote Tripadvisor the same way everywhere", "why": "It was spelled two ways, sometimes on the same card"}
 {"at": "2026-12-31T00:31:25-06:00", "who": "coordinator", "text": "Version 1.9.0 of the app is ready in the preview, with all 172 places", "why": "Every test passes, and each photo has been looked at"}
+{"at": "2026-12-31T02:09:10-06:00", "who": "coordinator", "text": "Started a new round on gluten, prices, hours and websites", "why": "Most of the 91 restaurants had only a review-site label for gluten, and few had prices"}

@@ -7,7 +7,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 ## Who does what
 
 - **Claude** (in charge)
-  - **Places** (finished)
+  - **Places** (working)
     - **Arusha and Kilimanjaro** (finished)
     - **Northern parks** (finished)
     - **Stone Town** (finished)
@@ -19,6 +19,15 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
     - **Near misses** (finished)
     - **Area introductions** (finished)
     - **Arusha restaurants** (working)
+    - **Moshi and Karatu restaurants** (working)
+    - **Stone Town restaurants** (working)
+    - **North Zanzibar restaurants** (working)
+    - **South-east Zanzibar restaurants** (working)
+    - **Dar and coast restaurants** (working)
+    - **South and west** (working)
+    - **Northern things to do** (working)
+    - **Zanzibar things to do** (working)
+    - **Dar and coast things to do** (working)
   - **Checks** (finished)
     - **Gluten sources** (finished)
     - **Map positions** (finished)
@@ -45,10 +54,11 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Version 1.9.0 of the app is ready in the preview, with all 172 places. Every test passes, and each photo has been looked at
+**Coordinator:** Started a new round on gluten, prices, hours and websites. Most of the 91 restaurants had only a review-site label for gluten, and few had prices
 
 ## Latest activity
 
+- Thu 31 Dec, 2:09 AM · **Coordinator** · Started a new round on gluten, prices, hours and websites. Most of the 91 restaurants had only a review-site label for gluten, and few had prices
 - Thu 31 Dec, 12:31 AM · **Coordinator** · Version 1.9.0 of the app is ready in the preview, with all 172 places. Every test passes, and each photo has been looked at
 - Thu 31 Dec, 12:28 AM · **Coordinator** · Wrote Tripadvisor the same way everywhere. It was spelled two ways, sometimes on the same card
 - Thu 31 Dec, 12:24 AM · **Coordinator** · Corrected what two photos show. The words came from the file's name, not from looking at it
@@ -88,7 +98,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:40 PM · **Area introductions** · Writing area introductions. Visitors need a short guide on arrival
 - Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Flagged May closures; updated Kuza Cave. Two places to eat are likely shut in part of May
 - Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Checked May hours, fees and Eid in Stone Town. May facts matter before picking days
-- Wed 30 Dec, 5:38 PM · **Places** · Lists closed; last job is area introductions. Nine areas still need a short welcome and tips
 
 Everything since the start is in the [full activity log](activity.md).
 
