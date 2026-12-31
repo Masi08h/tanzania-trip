@@ -14,6 +14,8 @@ npm run places  # bring in the newest research
 
 Pushing to `main` puts the new version live at <https://tanzania-trip.pages.dev> in about a minute. Cloudflare Pages does this, and only if the tests pass: its build command is `npm test && npm run build`, and it serves `dist`.
 
+Every other branch gets its own address, such as <https://preview.tanzania-trip.pages.dev> for `preview`. Those show the sample trip, never the family's, so changes can be tried there first.
+
 ## Where things are
 
 | Folder | What's in it |
@@ -28,12 +30,14 @@ Pushing to `main` puts the new version live at <https://tanzania-trip.pages.dev>
 | `src/styles` | Shared styles. Start with `tokens.css` |
 | `research` | Everything we found out about each place, and where we read it |
 | `scripts` | Turns the research into the app's places |
+| `functions` | Runs on Cloudflare, not on the phone. It finds the picture a restaurant's own website offers |
 
 ## Common changes
 
 - **Add a page:** make a folder in `src/features`, then add it to `src/app/pages.ts`. Give it a `tab` name to make it a tab.
 - **Add a page's background photo:** follow the note in `src/data/photos.ts`. Stops pick up a photo by name.
-- **A place's photo** is a link to Wikimedia Commons in the research, and the app never keeps a copy of its own. If it won't load, the card looks the same as one without a photo.
+- **A place's photo** is a link to Wikimedia Commons in the research. `isPlace` is false for a photo of something similar, and the app then says so. If a photo won't load, the card looks the same as one without a photo.
+- **A restaurant's own picture:** open `/picture/<place>` to see what its website offers. If that's a real photo and not a logo, set `websitePicture` in the research. With internet, it then takes over from a photo of something similar. `usePicture.ts` decides which one to show.
 - **Add or change a place, or what an area is like:** change it in `research/data`, then run `npm run places`. It makes `src/data/suggestions.json`, so never edit that. `research/BRIEF.md` explains each part.
 - **A place got a new name:** put the old one in its `formerly` in the research. Plans saved under the old name then keep their details. A place that leaves the research is no longer suggested, but plans that have it keep its details too.
 - **Which places a stop offers:** each place goes with the closest stop on our route, up to 110 km away, and never across the sea (`src/lib/nearby.ts`). The order is in `placesFor` in `src/lib/guide.ts`.
@@ -68,5 +72,5 @@ The first visit saves the app, photos, fonts, suggestions and a plain map of Tan
 
 ## Not done yet
 
-- Real photos of each place. The ones on plans are stand-ins from `pictureFor` in `src/data/photos.ts`.
-- A photo for Arusha.
+- About two thirds of the places, mostly restaurants, only have a photo of something similar.
+- A background photo for Arusha.
