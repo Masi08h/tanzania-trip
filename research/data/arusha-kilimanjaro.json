@@ -905,6 +905,11 @@
      "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
      "shows": "what is there",
      "date": "2025-06"
+    },
+    {
+     "url": "http://www.culturalheritage.co.tz/",
+     "shows": "the centre's own site: gallery, shops, restaurant",
+     "date": "2026"
     }
    ],
    "sure": [
@@ -926,7 +931,8 @@
     "shows": "Carved masks for sale in Stone Town",
     "credit": "DjordjeMarkovic, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "http://www.culturalheritage.co.tz/"
   },
   {
    "name": "Shanga workshop",
@@ -936,7 +942,7 @@
    "what": "Craft workshop that employs people with disabilities and uses recycled materials.",
    "why": "Scores 4.6 from 179 Google reviews; you can see things being made, with a social purpose.",
    "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
-   "price": "Not found",
+   "price": "Guided tour free, donations and purchases encouraged (one listing)",
    "at": [
     -3.374313,
     36.644063
@@ -952,13 +958,20 @@
      "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
      "shows": "listed as worth a visit",
      "date": "2025-06"
+    },
+    {
+     "url": "https://airial.travel/attractions/tanzania/arusha/shanga-arusha-fhmUfU0D",
+     "shows": "hours and free tour",
+     "date": "2026"
     }
    ],
    "sure": [
-    "Listed as open"
+    "Listed as open",
+    "A listing site gives 9 am to 4:30 pm and a free guided tour"
    ],
    "unsure": [
-    "Hours and visit times"
+    "Hours and visit times",
+    "Hours and free tour come from one undated listing"
    ],
    "rating": {
     "score": 4.6,
@@ -966,14 +979,18 @@
     "where": "Google"
    },
    "website": "https://shanga.org",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg/960px-Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Kanga_and_kitenge_in_Tengeru_Market,_Arusha,_Tanzania.jpg",
     "shows": "Printed cloth at Tengeru market near Arusha",
     "credit": "Fanny Schertzer, CC BY-SA 3.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "hours": "9 am to 4:30 pm (one listing; may vary)",
+   "settled": [
+    "Hours and visit times"
+   ]
   },
   {
    "name": "National Natural History Museum",
@@ -983,7 +1000,7 @@
    "what": "Museum in the old German fort, with human origins exhibits.",
    "why": "Scores 4.2 from 284 Google reviews; the best short history stop in town.",
    "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
-   "price": "Not found",
+   "price": "National Museum rate: US$6 for foreign adults, US$3 for students (check at the door)",
    "at": [
     -3.369563,
     36.696063
@@ -999,6 +1016,11 @@
      "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
      "shows": "building and exhibits",
      "date": "2025-06"
+    },
+    {
+     "url": "https://www.nmt.go.tz/pages/nmt-fees",
+     "shows": "general entry fees for National Museum sites",
+     "date": "2026"
     }
    ],
    "sure": [
@@ -1007,21 +1029,23 @@
    ],
    "unsure": [
     "Hours and fee",
-    "Tripadvisor lists the Old Boma at only 3.8"
+    "Tripadvisor lists the Old Boma at only 3.8",
+    "The fee is the National Museum's general rate; no Arusha fee was listed"
    ],
    "rating": {
     "score": 4.2,
     "count": 284,
     "where": "Google"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Olduvai_Museum.jpg/960px-Olduvai_Museum.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Olduvai_Museum.jpg",
     "shows": "Inside the museum at Olduvai Gorge",
     "credit": "David Berkowitz, CC BY 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.nmt.go.tz/"
   },
   {
    "name": "Arusha Declaration Museum",
@@ -1031,7 +1055,7 @@
    "what": "Small museum on independence and the 1967 Arusha Declaration.",
    "why": "Scores 4.2 from 128 Google reviews; adds the modern political history of Tanzania.",
    "mayJune": "Indoors or covered for much of the visit, so it works on a wet day.",
-   "price": "Not found",
+   "price": "National Museum rate: US$6 for foreign adults, US$3 for students (check at the door)",
    "at": [
     -3.368938,
     36.687938
@@ -1047,27 +1071,34 @@
      "url": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
      "shows": "what it covers",
      "date": "2025-06"
+    },
+    {
+     "url": "https://www.nmt.go.tz/pages/nmt-fees",
+     "shows": "general entry fees for National Museum sites",
+     "date": "2026"
     }
    ],
    "sure": [
     "Covers the 1967 Arusha Declaration"
    ],
    "unsure": [
-    "Hours and fee"
+    "Hours and fee",
+    "The fee is the National Museum's general rate; no Arusha fee was listed"
    ],
    "rating": {
     "score": 4.2,
     "count": 128,
     "where": "Google"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Arusha_Declaration_Monument_by_Jaba1977_02.jpg/960px-Arusha_Declaration_Monument_by_Jaba1977_02.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Arusha_Declaration_Monument_by_Jaba1977_02.jpg",
     "shows": "The Arusha Declaration Monument",
     "credit": "Jaba1977, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "https://www.nmt.go.tz/"
   },
   {
    "name": "Arusha Central Market",

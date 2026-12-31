@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Thu 31 Dec, 2:09 AM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Thu 31 Dec, 2:11 AM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -58,6 +58,17 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Thu 31 Dec, 2:11 AM · **Northern things to do** · Added sites and prices for four Arusha places. Official pages and a listing gave them
+- Thu 31 Dec, 2:09 AM · **Moshi and Karatu restaurants** · Looking for menus and gluten news in Moshi and Karatu. Prices, hours and websites are mostly missing
+- Thu 31 Dec, 2:09 AM · **Zanzibar things to do** · Looking for official websites in Zanzibar. Prices and hours should come from whoever runs each place
+- Thu 31 Dec, 2:09 AM · **Northern things to do** · Looking up official park fees and websites. Park authority pages cover many places at once
+- Thu 31 Dec, 2:09 AM · **Dar and coast restaurants** · Checking gluten-free guides for Dar es Salaam. One guide may cover several places at once
+- Thu 31 Dec, 2:09 AM · **Dar and coast things to do** · Looking for official pages for coast and Usambara sights. Official sites give the surest prices and hours
+- Thu 31 Dec, 2:09 AM · **North Zanzibar restaurants** · Looking up north Zanzibar places to eat. Prices, hours, websites and gluten evidence are missing
+- Thu 31 Dec, 2:09 AM · **Arusha restaurants** · Reading Arusha gluten guides and listings. They cover several restaurants at once
+- Thu 31 Dec, 2:09 AM · **South and west** · Looking up places in the south and west. Filling in gluten, prices, hours and websites
+- Thu 31 Dec, 2:09 AM · **Stone Town restaurants** · Starting on Stone Town eating places. Filling gluten, price, hours and website
+- Thu 31 Dec, 2:09 AM · **South-east Zanzibar restaurants** · Reading menus for Paje and Jambiani places. Filling gluten, price, hours and websites
 - Thu 31 Dec, 2:09 AM · **Coordinator** · Started a new round on gluten, prices, hours and websites. Most of the 91 restaurants had only a review-site label for gluten, and few had prices
 - Thu 31 Dec, 12:31 AM · **Coordinator** · Version 1.9.0 of the app is ready in the preview, with all 172 places. Every test passes, and each photo has been looked at
 - Thu 31 Dec, 12:28 AM · **Coordinator** · Wrote Tripadvisor the same way everywhere. It was spelled two ways, sometimes on the same card
@@ -87,17 +98,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:44 PM · **App** · Writing the script that turns the research into the app's places. Then the research is the only place anyone types this, and the app can't drift from it
 - Wed 30 Dec, 5:43 PM · **Photo finder** · Listing free photo categories on Wikimedia Commons. Parks, Stone Town and beaches first
 - Wed 30 Dec, 5:41 PM · **Area introductions** · Finished nine area introductions. Each tip has a source behind it
-- Wed 30 Dec, 5:41 PM · **Area introductions** · Added area introductions. Visitors need them on arrival
-- Wed 30 Dec, 5:41 PM · **Checks** · Finished the last review of the saved places. May closures now lead their line, and notes about who is travelling are gone
-- Wed 30 Dec, 5:41 PM · **Checks** · Reworded one gluten caution. Keep cautions about the kitchen, not about anyone
-- Wed 30 Dec, 5:41 PM · **Checks** · Made one price line clearer. It mixed a missing entry fee with a tour price
-- Wed 30 Dec, 5:41 PM · **Checks** · Put May closures at the start of the May and June line. People read that line when choosing dates
-- Wed 30 Dec, 5:41 PM · **Checks** · Corrected the Western Corridor night fee. The US$50 is the fee for staying at a lodge or camp inside the park
-- Wed 30 Dec, 5:40 PM · **Coordinator** · Asked for fewer, better photos. The free photo library lets us ask about twice a minute, so the most visited places come first
-- Wed 30 Dec, 5:40 PM · **Checks** · Doing a last review of the saved places. May closures, private details and contradictions
-- Wed 30 Dec, 5:40 PM · **Area introductions** · Writing area introductions. Visitors need a short guide on arrival
-- Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Flagged May closures; updated Kuza Cave. Two places to eat are likely shut in part of May
-- Wed 30 Dec, 5:39 PM · **Zanzibar facts** · Checked May hours, fees and Eid in Stone Town. May facts matter before picking days
 
 Everything since the start is in the [full activity log](activity.md).
 

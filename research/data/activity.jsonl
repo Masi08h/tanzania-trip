@@ -615,3 +615,14 @@
 {"at": "2026-12-31T00:28:40-06:00", "who": "coordinator", "text": "Wrote Tripadvisor the same way everywhere", "why": "It was spelled two ways, sometimes on the same card"}
 {"at": "2026-12-31T00:31:25-06:00", "who": "coordinator", "text": "Version 1.9.0 of the app is ready in the preview, with all 172 places", "why": "Every test passes, and each photo has been looked at"}
 {"at": "2026-12-31T02:09:10-06:00", "who": "coordinator", "text": "Started a new round on gluten, prices, hours and websites", "why": "Most of the 91 restaurants had only a review-site label for gluten, and few had prices"}
+{"at": "2026-12-31T02:09:50-06:00", "who": "details-south-zanzibar", "text": "Reading menus for Paje and Jambiani places", "why": "Filling gluten, price, hours and websites"}
+{"at": "2026-12-31T02:09:50-06:00", "who": "details-stone-town", "text": "Starting on Stone Town eating places", "why": "Filling gluten, price, hours and website"}
+{"at": "2026-12-31T02:09:51-06:00", "who": "details-south-west", "text": "Looking up places in the south and west", "why": "Filling in gluten, prices, hours and websites"}
+{"at": "2026-12-31T02:09:52-06:00", "who": "details-arusha", "text": "Reading Arusha gluten guides and listings", "why": "They cover several restaurants at once"}
+{"at": "2026-12-31T02:09:53-06:00", "who": "details-north-zanzibar", "text": "Looking up north Zanzibar places to eat", "why": "Prices, hours, websites and gluten evidence are missing"}
+{"at": "2026-12-31T02:09:53-06:00", "who": "sites-dar", "text": "Looking for official pages for coast and Usambara sights", "why": "Official sites give the surest prices and hours"}
+{"at": "2026-12-31T02:09:54-06:00", "who": "details-dar", "text": "Checking gluten-free guides for Dar es Salaam", "why": "One guide may cover several places at once"}
+{"at": "2026-12-31T02:09:54-06:00", "who": "sites-north", "text": "Looking up official park fees and websites", "why": "Park authority pages cover many places at once"}
+{"at": "2026-12-31T02:09:54-06:00", "who": "sites-zanzibar", "text": "Looking for official websites in Zanzibar", "why": "Prices and hours should come from whoever runs each place"}
+{"at": "2026-12-31T02:09:54-06:00", "who": "details-moshi", "text": "Looking for menus and gluten news in Moshi and Karatu", "why": "Prices, hours and websites are mostly missing"}
+{"at": "2026-12-31T02:11:45-06:00", "who": "sites-north", "text": "Added sites and prices for four Arusha places", "why": "Official pages and a listing gave them"}

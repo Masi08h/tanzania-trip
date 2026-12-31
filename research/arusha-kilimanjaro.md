@@ -296,7 +296,8 @@ Large privately owned gallery of African art and crafts, with a cafe.
 - **Reviews:** 4.5 from 3406 on Google
 - **Sure of:** Art, carvings, paintings and beadwork
 - **Not sure of:** Hours and entry cost; Much of it is also a shop
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (scores and map code, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (what is there, 2025-06)
+- **Website:** http://www.culturalheritage.co.tz/
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (scores and map code, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (what is there, 2025-06), [culturalheritage.co.tz](http://www.culturalheritage.co.tz/) (the centre's own site: gallery, shops, restaurant, 2026)
 - **Checked:** 2026-12-31
 
 #### Shanga workshop
@@ -309,13 +310,14 @@ Craft workshop that employs people with disabilities and uses recycled materials
 
 - **Why it made the list:** Scores 4.6 from 179 Google reviews; you can see things being made, with a social purpose.
 - **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
-- **Price:** Not found
+- **Hours:** 9 am to 4:30 pm (one listing; may vary)
+- **Price:** Guided tour free, donations and purchases encouraged (one listing)
 - **Reviews:** 4.6 from 179 on Google
-- **Sure of:** Listed as open
-- **Not sure of:** Hours and visit times
+- **Sure of:** Listed as open; A listing site gives 9 am to 4:30 pm and a free guided tour
+- **Not sure of:** Hours and visit times; Hours and free tour come from one undated listing
 - **Website:** https://shanga.org
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (score, map code and description, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (listed as worth a visit, 2025-06)
-- **Checked:** 2026-12-30
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (score, map code and description, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (listed as worth a visit, 2025-06), [airial.travel](https://airial.travel/attractions/tanzania/arusha/shanga-arusha-fhmUfU0D) (hours and free tour, 2026)
+- **Checked:** 2026-12-31
 
 #### National Natural History Museum
 
@@ -327,12 +329,13 @@ Museum in the old German fort, with human origins exhibits.
 
 - **Why it made the list:** Scores 4.2 from 284 Google reviews; the best short history stop in town.
 - **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
-- **Price:** Not found
+- **Price:** National Museum rate: US$6 for foreign adults, US$3 for students (check at the door)
 - **Reviews:** 4.2 from 284 on Google
 - **Sure of:** In a former German colonial fort; Has human evolution exhibits
-- **Not sure of:** Hours and fee; Tripadvisor lists the Old Boma at only 3.8
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (score and map code, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (building and exhibits, 2025-06)
-- **Checked:** 2026-12-30
+- **Not sure of:** Hours and fee; Tripadvisor lists the Old Boma at only 3.8; The fee is the National Museum's general rate; no Arusha fee was listed
+- **Website:** https://www.nmt.go.tz/
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (score and map code, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (building and exhibits, 2025-06), [nmt.go.tz](https://www.nmt.go.tz/pages/nmt-fees) (general entry fees for National Museum sites, 2026)
+- **Checked:** 2026-12-31
 
 #### Arusha Declaration Museum
 
@@ -344,12 +347,13 @@ Small museum on independence and the 1967 Arusha Declaration.
 
 - **Why it made the list:** Scores 4.2 from 128 Google reviews; adds the modern political history of Tanzania.
 - **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
-- **Price:** Not found
+- **Price:** National Museum rate: US$6 for foreign adults, US$3 for students (check at the door)
 - **Reviews:** 4.2 from 128 on Google
 - **Sure of:** Covers the 1967 Arusha Declaration
-- **Not sure of:** Hours and fee
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (score and map code, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (what it covers, 2025-06)
-- **Checked:** 2026-12-30
+- **Not sure of:** Hours and fee; The fee is the National Museum's general rate; no Arusha fee was listed
+- **Website:** https://www.nmt.go.tz/
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (score and map code, 2026), [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-arusha/) (what it covers, 2025-06), [nmt.go.tz](https://www.nmt.go.tz/pages/nmt-fees) (general entry fees for National Museum sites, 2026)
+- **Checked:** 2026-12-31
 
 #### Arusha Central Market
 
