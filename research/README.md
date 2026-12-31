@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Thu 31 Dec, 2:13 AM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Thu 31 Dec, 2:14 AM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -54,10 +54,11 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Started a new round on gluten, prices, hours and websites. Most of the 91 restaurants had only a review-site label for gluten, and few had prices
+**Coordinator:** Made the gluten ratings consistent everywhere. Any kitchen that makes its own pizza, pasta or bread now counts as a risk
 
 ## Latest activity
 
+- Thu 31 Dec, 2:14 AM · **Coordinator** · Made the gluten ratings consistent everywhere. Any kitchen that makes its own pizza, pasta or bread now counts as a risk
 - Thu 31 Dec, 2:13 AM · **Moshi and Karatu restaurants** · Filled in the Karatu places. Cafe hours found; gluten evidence is still thin
 - Thu 31 Dec, 2:13 AM · **Moshi and Karatu restaurants** · Filled in five more Moshi places. Hours for each, and one own menu with a gluten-free option
 - Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added the gluten rating for Bin Jabir. Only a review site's label was found
@@ -97,7 +98,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Thu 31 Dec, 2:09 AM · **North Zanzibar restaurants** · Looking up north Zanzibar places to eat. Prices, hours, websites and gluten evidence are missing
 - Thu 31 Dec, 2:09 AM · **Arusha restaurants** · Reading Arusha gluten guides and listings. They cover several restaurants at once
 - Thu 31 Dec, 2:09 AM · **South and west** · Looking up places in the south and west. Filling in gluten, prices, hours and websites
-- Thu 31 Dec, 2:09 AM · **Stone Town restaurants** · Starting on Stone Town eating places. Filling gluten, price, hours and website
 
 Everything since the start is in the [full activity log](activity.md).
 

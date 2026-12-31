@@ -607,8 +607,8 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "none",
-    "degree": "nothing",
+    "level": "unsafe",
+    "degree": "risk",
     "note": "Nothing found on gluten-free food. It makes stone-baked pizza, burgers and pasta, so expect flour in the kitchen. Ask before ordering.",
     "source": "https://wearetanzania.nuxt.dev/jackfruit-cafe-moshi"
    },
@@ -681,8 +681,8 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "food",
-    "degree": "tag",
+    "level": "unsafe",
+    "degree": "risk",
     "note": "Tripadvisor lists it under gluten-free options; that is only a label. It serves Indian and Chinese food and vegetarian pizza, so expect flour in the kitchen. Nothing on fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
@@ -759,8 +759,8 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "none",
-    "degree": "nothing",
+    "level": "unsafe",
+    "degree": "risk",
     "note": "Nothing found on gluten-free food. It serves made-to-order pizza, sandwiches, cakes and pastries, so expect flour in the kitchen. Ask before ordering.",
     "source": "https://kncutanzania.com/"
    },
@@ -996,8 +996,8 @@
    },
    "website": "https://moshidelightrestaurant.com",
    "gluten": {
-    "level": "food",
-    "degree": "tag",
+    "level": "unsafe",
+    "degree": "risk",
     "note": "Its own site says it has a gluten-free menu but names no dishes and says nothing on preparation, and another line there praises bread and pasta. HappyCow also tags it gluten-free and lists a bakery. Ask before ordering.",
     "source": "https://moshidelightrestaurant.com/gluten-food-in-moshi/"
    },
@@ -1837,8 +1837,8 @@
     "where": "Google"
    },
    "gluten": {
-    "level": "food",
-    "degree": "menu",
+    "level": "unsafe",
+    "degree": "risk",
     "note": "Its own undated menu offers lunch boxes in a gluten-free option, without saying what is in it. It also serves pizza and cakes, so expect flour in the kitchen. Nothing on fryers or cross-contact. Ask before ordering.",
     "source": "https://www.courageworldwide.org/_files/ugd/309cc7_2516d32877c64d1eaa3f8983f2327e7a.pdf"
    },
@@ -1907,8 +1907,8 @@
     "where": "Tripadvisor"
    },
    "gluten": {
-    "level": "food",
-    "degree": "tag",
+    "level": "unsafe",
+    "degree": "risk",
     "note": "Tripadvisor lists it under gluten-free options; that is only a label. It serves pizza, pasta and naan, so expect flour in the kitchen. Nothing on fryers or cross-contact. Ask before ordering.",
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
