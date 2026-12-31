@@ -232,8 +232,8 @@ Cafe in central Karatu, next to Exim Bank on the main road, with coffee, juices,
 - **Hours:** Sunday to Wednesday 8 am to 7 pm, Thursday to Saturday 8 am to 10 pm
 - **Price:** Budget; one visitor put a large main and a drink at about GBP 12
 - **Reviews:** 4.9 from 139 on Tripadvisor
-- **Gluten evidence:** Only a mention
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor lists gluten-free options; that is only a label, and nothing describes them. Reviews mention pizza, burgers and chapati, so expect flour in the kitchen. Nothing on fryers. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html)
+- **Gluten evidence:** Flour risk
+- **Gluten:** **Not safe**. Tripadvisor lists gluten-free options; that is only a label, and nothing describes them. Reviews mention pizza, burgers and chapati, so expect flour in the kitchen. Nothing on fryers. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurant_Review-g790144-d12443064-Reviews-Lilac_Cafe-Karatu_Arusha_Region.html)
 - **Sure of:** Open: reviewed in December 2026; Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** How gluten-free food is prepared; Map point is only the town; Only Tripadvisor was checked; Its own website could not be opened to check it
 - **Website:** http://www.lilactanzania.com/

@@ -48,7 +48,7 @@ Lakeside restaurant by the yacht club with a long menu including Chinese, Indian
 - **Price:** Mid-range to higher priced (Tripadvisor)
 - **Reviews:** 4.9 from 54 on Tripadvisor
 - **Gluten evidence:** Flour risk
-- **Gluten:** Nothing found. A 2021 review mentions butter naan, so expect wheat flour in the kitchen. No gluten-free dishes found. [Source](https://www.tripadvisor.com/Restaurant_Review-g678707-d19975609-Reviews-Mo_Pragz_Kitchen-Mwanza_Mwanza_Region.html)
+- **Gluten:** **Not safe**. A 2021 review mentions butter naan, so expect wheat flour in the kitchen. No gluten-free dishes found. [Source](https://www.tripadvisor.com/Restaurant_Review-g678707-d19975609-Reviews-Mo_Pragz_Kitchen-Mwanza_Mwanza_Region.html)
 - **Sure of:** Listed on Tripadvisor's Mwanza restaurant page; Traveller comments place it on the lake next to a yacht club
 - **Not sure of:** The map pin marks Mwanza only, not the restaurant; Newest review seen was January 2024; Hours may be out of date; Dish prices
 - **Sources:** [tripadvisor.com.my](https://www.tripadvisor.com.my/Restaurants-g678707-Mwanza_Mwanza_Region.html) (score and cuisine, 2026), [app.ioverlander.com](https://app.ioverlander.com/places/158589-mo-pragz-kitchen) (traveller comments), [tripadvisor.com](https://www.tripadvisor.com/Restaurant_Review-g678707-d19975609-Reviews-Mo_Pragz_Kitchen-Mwanza_Mwanza_Region.html) (hours, price sign, dishes, 2024-01)

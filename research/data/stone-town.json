@@ -190,7 +190,7 @@
     "where": "Google, shown on Wanderlog"
    },
    "gluten": {
-    "level": "food",
+    "level": "unsafe",
     "degree": "risk",
     "note": "Lonely Planet lists fresh naan and fried fish, so expect flour in the kitchen. A March 2026 gluten-free guide says there are gluten-free options, with nothing on fryers or training. Ask before ordering.",
     "source": "https://www.lonelyplanet.com/pois/1501073"
@@ -259,7 +259,7 @@
     "where": "Google, shown on Wanderlog"
    },
    "gluten": {
-    "level": "food",
+    "level": "unsafe",
     "degree": "risk",
     "note": "Its menu has a gluten legend, and a March 2026 guide says choices are labelled and staff trained. It also serves pizza, focaccia and battered food; nothing on fryers or keeping flour apart. Ask before ordering.",
     "source": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/znzph/documents/BHZ_Food_Menu.pdf"
@@ -331,7 +331,7 @@
     "where": "Google, shown on Wanderlog"
    },
    "gluten": {
-    "level": "food",
+    "level": "unsafe",
     "degree": "risk",
     "note": "Its own menu has pizza, home-baked bread, chapati and flatbreads, and marks no gluten-free dishes. Tripadvisor tags it for gluten-free options. Ask before ordering.",
     "source": "https://6degreessouth.co.tz/home/wp-content/uploads/2023/05/6-ZNZ-FOOD-MENU-WEB.pdf"
@@ -719,7 +719,7 @@
     "where": "Google, shown on Wanderlog"
    },
    "gluten": {
-    "level": "none",
+    "level": "unsafe",
     "degree": "risk",
     "note": "Its own site lists cakes, muffins, wraps and mini pizzas, and says nothing about gluten-free food. Ask before ordering.",
     "source": "https://www.utengule.com/zanzibar-coffee-house"
@@ -1441,7 +1441,7 @@
     "where": "Google, shown on Wanderlog"
    },
    "gluten": {
-    "level": "food",
+    "level": "unsafe",
     "degree": "risk",
     "note": "A pizzeria. Wanderlog says it offers gluten-free options, but nothing shows how they are kept apart from wheat dough. Ask before ordering.",
     "source": "https://wanderlog.com/list/geoCategory/34692/"

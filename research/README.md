@@ -7,7 +7,7 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 ## Who does what
 
 - **Claude** (in charge)
-  - **Places** (working)
+  - **Places** (finished)
     - **Arusha and Kilimanjaro** (finished)
     - **Northern parks** (finished)
     - **Stone Town** (finished)
