@@ -19,6 +19,10 @@ Sources: [footslopestours.com](https://footslopestours.com/when-to-go/serengeti-
 
 A one hour sunrise balloon flight over the plains followed by a bush breakfast.
 
+![Fans inflating a safari balloon in the Serengeti](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg/960px-Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg)
+
+<sub>Fans inflating a safari balloon in the Serengeti. [This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg)</sub>
+
 - **Why it made the list:** Both main operators are rated 4.9 and 5.0 from thousands of Tripadvisor reviews, with reviews from late 2026. The obvious splurge of the park.
 - **May and June:** Central Serengeti flies all year; Ndutu does not fly April or May. Western Corridor start is given as mid-May or June. Long rains can run to early June; weather can cancel.
 - **Careful:** Minimum age is 6 or 7, depending on the source. Flights are at dawn and need a transfer in the dark.
@@ -33,6 +37,10 @@ A one hour sunrise balloon flight over the plains followed by a bush breakfast.
 #### Western Corridor game drive
 
 Game drives along the Grumeti River in the west of the park.
+
+![The Grumeti River in the western Serengeti](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg/960px-Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg)
+
+<sub>The Grumeti River in the western Serengeti. [Harvey Barrison from Massapequa, NY, USA, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg)</sub>
 
 - **Why it made the list:** This is where the migration usually is in June, and the Serengeti is rated 4.9 from 596 visitor reviews.
 - **May and June:** Herds arrive in May and most gather here in June, with first river crossings possible. Black soil tracks can be muddy in May.
@@ -62,6 +70,10 @@ A pool in the Serengeti where crowds of hippos can be watched from the bank on a
 
 Rocky hill at the entrance from Ngorongoro, with views over the plains, picnic tables and toilets.
 
+![Naabi Hill in the Serengeti](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Naabi_Hill_-_panoramio.jpg/960px-Naabi_Hill_-_panoramio.jpg)
+
+<sub>Naabi Hill in the Serengeti. [Banja-Frans Mulder, CC BY 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Naabi_Hill_-_panoramio.jpg)</sub>
+
 - **Why it made the list:** Scored 4.1 from 199 Tripadvisor reviews, and it is an easy stop on the way in from Ngorongoro.
 - **May and June:** No May or June information found for the hill itself.
 - **Price:** Not found
@@ -88,6 +100,10 @@ Sources: [safaribookings.com](https://safaribookings.com/ngorongoro) (ratings, s
 
 A full day game drive on the crater floor, reached by steep winding roads, taking in Lake Magadi and Lerai Forest.
 
+![Light over the Ngorongoro Crater](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg/960px-016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg)
+
+<sub>Light over the Ngorongoro Crater. [Giles Laurent, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg)</sub>
+
 - **Why it made the list:** The area is rated 4.8 out of 5 by visitors and the crater is the main reason people come.
 - **May and June:** May can still be rainy; June is in the dry season, with shorter grass.
 - **Careful:** Stay with your vehicle except at permitted stops. Birds at the picnic spot snatch food.
@@ -104,6 +120,10 @@ A full day game drive on the crater floor, reached by steep winding roads, takin
 
 A museum on the rim of the gorge with fossils and exhibits on early human finds.
 
+![The front of the Olduvai Gorge Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Olduvai_gorge_museum.jpg/960px-Olduvai_gorge_museum.jpg)
+
+<sub>The front of the Olduvai Gorge Museum. [Kufundisha, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Olduvai_gorge_museum.jpg)</sub>
+
 - **Why it made the list:** One of the key sites for human origins; two guides describe the museum as modern and very good.
 - **May and June:** We found no May or June closure. The museum is a short stop on the way between the crater and the Serengeti side.
 - **Price:** Not found
@@ -115,6 +135,10 @@ A museum on the rim of the gorge with fossils and exhibits on early human finds.
 #### Empakaai crater hike
 
 A full day outing to walk down into a smaller crater with a lake, with an armed ranger and a Maasai guide.
+
+![The view into Empakaai crater](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Empakaai_view_point%2C_Ngorongoro_District.jpg/960px-Empakaai_view_point%2C_Ngorongoro_District.jpg)
+
+<sub>The view into Empakaai crater. [Halidtz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Empakaai_view_point%2C_Ngorongoro_District.jpg)</sub>
 
 - **Why it made the list:** A real hike in the highlands that few day visitors make; guides call it scenic and good for walking.
 - **May and June:** No month-specific report found. The road in can take hours and May may still be wet, so bring boots and a rain jacket.
@@ -128,6 +152,10 @@ A full day outing to walk down into a smaller crater with a lake, with an armed 
 #### Olmoti crater walk
 
 A one to two hour walk with a Maasai guide and armed ranger, less than 20 km from the main crater.
+
+![Misty highland forest at Ngorongoro](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/2024-06-08_Ngorongoro_trees_1000354.jpg/960px-2024-06-08_Ngorongoro_trees_1000354.jpg)
+
+<sub>Misty highland forest at Ngorongoro (a stand-in, not this place). [Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024-06-08_Ngorongoro_trees_1000354.jpg)</sub>
 
 - **Why it made the list:** An easier highland walk than Empakaai that fits around a crater visit.
 - **May and June:** No month-specific report found. Expect mud if the rains run late.
@@ -152,6 +180,10 @@ Sources: [en.wikipedia.org](https://en.wikipedia.org/wiki/Tarangire_National_Par
 #### Tarangire game drive
 
 Game drives among baobab trees, known for large numbers of elephants.
+
+![A baobab in Tarangire National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg/960px-Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg)
+
+<sub>A baobab in Tarangire National Park. [Diego Delso, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg)</sub>
 
 - **Why it made the list:** Rated 4.6 from 415 visitor reviews, with many praising the elephants and baobabs.
 - **May and June:** June starts the dry season, when animals gather toward the river. May is at the end of the rains, so wildlife may be more spread out.
@@ -227,6 +259,10 @@ Working farm and lodge near Karatu where day visitors can have a buffet lunch fr
 
 Guided walk in Mto wa Mbu village, taking in banana farms, woodcarvers and the local market.
 
+![The market in Mto wa Mbu](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/L%C3%A9gumes_et_friture_Mto_Wa_Mbu.jpg/960px-L%C3%A9gumes_et_friture_Mto_Wa_Mbu.jpg)
+
+<sub>The market in Mto wa Mbu. [lecucurbitacee, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:L%C3%A9gumes_et_friture_Mto_Wa_Mbu.jpg)</sub>
+
 - **Why it made the list:** Travellers on Expert Africa rated it 90% positive from 10 reviews, and a trip report posted in December 2025 found it really interesting.
 - **May and June:** No May or June information found for this walk. The long rains often last into May.
 - **Price:** About €17 per person, from a tour company's 2025 listing
@@ -238,6 +274,10 @@ Guided walk in Mto wa Mbu village, taking in banana farms, woodcarvers and the l
 #### Lake Manyara game drive
 
 Game drive in a compact, green park beside Lake Manyara, with monkeys, baboons, elephants and many birds.
+
+![An African ebony tree at Lake Manyara](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Dalbergia_melanoxylon_%28tree%29.jpg/960px-Dalbergia_melanoxylon_%28tree%29.jpg)
+
+<sub>An African ebony tree at Lake Manyara. [Marie-Elisabeth GORGE, Public domain, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dalbergia_melanoxylon_%28tree%29.jpg)</sub>
 
 - **Why it made the list:** Praised in a 2025 trip report and a December 2026 review; SafariBookings visitors average 3.97 from 323.
 - **May and June:** SafariBookings puts March to May in the rains, with March and April very wet. June is dry, with cool early mornings.
@@ -266,6 +306,10 @@ Sources: [safaribookings.com](https://www.safaribookings.com/blog/guide-to-visit
 
 A guided walk of about 5 km return up a narrow river gorge to waterfalls, wading the river several times.
 
+![A waterfall near Lake Natron](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/IMGA12.jpg/960px-IMGA12.jpg)
+
+<sub>A waterfall near Lake Natron. [Bajcetic, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IMGA12.jpg)</sub>
+
 - **Why it made the list:** A recent trip report and a July 2026 guide both describe a rewarding walk to a natural pool below the falls.
 - **May and June:** June is drier and roads firm up. In early May the long rains can make the road hard; we found nothing on the river level.
 - **Careful:** Very hot at midday. Slippery rocks and strong flow under the upper falls. Fresh water can carry schistosomiasis. Never swim in the lake itself, which is caustic and can be scalding.
@@ -278,6 +322,10 @@ A guided walk of about 5 km return up a narrow river gorge to waterfalls, wading
 #### Engare Sero footprints
 
 A site near Lake Natron with hundreds of ancient human footprints preserved in hardened volcanic ash.
+
+![Country around a camp at Lake Natron](https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Around_Lake_Natron_Camp_%281%29_%2828588319845%29.jpg/960px-Around_Lake_Natron_Camp_%281%29_%2828588319845%29.jpg)
+
+<sub>Country around a camp at Lake Natron (a stand-in, not this place). [Richard Mortel from Riyadh, Saudi Arabia, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Around_Lake_Natron_Camp_%281%29_%2828588319845%29.jpg)</sub>
 
 - **Why it made the list:** A rare piece of human history beside the waterfall walk, described in a 2026 guide and scored 4.2 on Tripadvisor.
 - **May and June:** June is drier with firmer roads; early May can have heavy rain. Go early or late in the day.

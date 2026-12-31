@@ -202,7 +202,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "start": "05:00"
+   "start": "05:00",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg/960px-Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg",
+    "shows": "Fans inflating a safari balloon in the Serengeti",
+    "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Ngorongoro Crater floor game drive",
@@ -272,7 +279,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "hours": "Descent from 6 am, last entry 4 pm, out by 6 pm (one guide)"
+   "hours": "Descent from 6 am, last entry 4 pm, out by 6 pm (one guide)",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg/960px-016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg",
+    "shows": "Light over the Ngorongoro Crater",
+    "credit": "Giles Laurent, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Lilac Cafe",
@@ -366,7 +380,14 @@
      "shows": "position and museum site"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Olduvai_gorge_museum.jpg/960px-Olduvai_gorge_museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Olduvai_gorge_museum.jpg",
+    "shows": "The front of the Olduvai Gorge Museum",
+    "credit": "Kufundisha, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Empakaai crater hike",
@@ -412,7 +433,14 @@
     35.7871
    ],
    "rough": true,
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Empakaai_view_point%2C_Ngorongoro_District.jpg/960px-Empakaai_view_point%2C_Ngorongoro_District.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Empakaai_view_point%2C_Ngorongoro_District.jpg",
+    "shows": "The view into Empakaai crater",
+    "credit": "Halidtz, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Olmoti crater walk",
@@ -450,7 +478,14 @@
     35.65
    ],
    "rough": true,
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/2024-06-08_Ngorongoro_trees_1000354.jpg/960px-2024-06-08_Ngorongoro_trees_1000354.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-06-08_Ngorongoro_trees_1000354.jpg",
+    "shows": "Misty highland forest at Ngorongoro",
+    "credit": "Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Ngare Sero waterfall walk",
@@ -498,7 +533,14 @@
     36.0
    ],
    "rough": true,
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/IMGA12.jpg/960px-IMGA12.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IMGA12.jpg",
+    "shows": "A waterfall near Lake Natron",
+    "credit": "Bajcetic, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Western Corridor game drive",
@@ -559,7 +601,14 @@
    ],
    "rough": true,
    "checked": "2026-12-30",
-   "start": "06:30"
+   "start": "06:30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg/960px-Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg",
+    "shows": "The Grumeti River in the western Serengeti",
+    "credit": "Harvey Barrison from Massapequa, NY, USA, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Tarangire game drive",
@@ -614,7 +663,14 @@
      "date": "2026-03"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg/960px-Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg",
+    "shows": "A baobab in Tarangire National Park",
+    "credit": "Diego Delso, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Cafe Kabisa",
@@ -795,7 +851,14 @@
      "shows": "site just south of the lake; exposed prints are eroding"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Around_Lake_Natron_Camp_%281%29_%2828588319845%29.jpg/960px-Around_Lake_Natron_Camp_%281%29_%2828588319845%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Around_Lake_Natron_Camp_%281%29_%2828588319845%29.jpg",
+    "shows": "Country around a camp at Lake Natron",
+    "credit": "Richard Mortel from Riyadh, Saudi Arabia, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Mto wa Mbu village and market walk",
@@ -844,7 +907,14 @@
      "date": "2025-05"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/L%C3%A9gumes_et_friture_Mto_Wa_Mbu.jpg/960px-L%C3%A9gumes_et_friture_Mto_Wa_Mbu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:L%C3%A9gumes_et_friture_Mto_Wa_Mbu.jpg",
+    "shows": "The market in Mto wa Mbu",
+    "credit": "lecucurbitacee, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Naabi Hill viewpoint",
@@ -880,7 +950,14 @@
    "kind": "todo",
    "rough": true,
    "price": "Not found",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Naabi_Hill_-_panoramio.jpg/960px-Naabi_Hill_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Naabi_Hill_-_panoramio.jpg",
+    "shows": "Naabi Hill in the Serengeti",
+    "credit": "Banja-Frans Mulder, CC BY 3.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Lake Manyara game drive",
@@ -925,7 +1002,14 @@
    "kind": "todo",
    "rough": true,
    "price": "Not found",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Dalbergia_melanoxylon_%28tree%29.jpg/960px-Dalbergia_melanoxylon_%28tree%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dalbergia_melanoxylon_%28tree%29.jpg",
+    "shows": "An African ebony tree at Lake Manyara",
+    "credit": "Marie-Elisabeth GORGE, Public domain, Wikimedia Commons",
+    "isPlace": true
+   }
   }
  ],
  "leftOut": [

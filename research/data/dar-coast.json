@@ -310,7 +310,14 @@
      "shows": "position"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Amani_Forest%2C_Tanzania_%2851530218327%29.jpg/960px-Amani_Forest%2C_Tanzania_%2851530218327%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amani_Forest%2C_Tanzania_%2851530218327%29.jpg",
+    "shows": "Forest at Amani Nature Reserve",
+    "credit": "Nina R from Africa, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Ushongo Beach",
@@ -452,7 +459,14 @@
     "morning"
    ],
    "caution": "At low tide you may wade barefoot to the boat. Ask for life jackets. Canada warns of strong currents along the coast.",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Mbudya.jpg/960px-Mbudya.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mbudya.jpg",
+    "shows": "A beach on Mbudya Island",
+    "credit": "Robert E Mawere, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Bongoyo Island",
@@ -501,7 +515,14 @@
     "morning"
    ],
    "caution": "Ask for life jackets. Canada warns of strong currents along the coast.",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Bongoyo_3.jpg/960px-Bongoyo_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bongoyo_3.jpg",
+    "shows": "A beach on Bongoyo Island",
+    "credit": "Robert E Mawere, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Village Museum",
@@ -545,7 +566,14 @@
    "best": [
     "afternoon"
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Baraza_of_Mwera_House%2C_at_Kijiji_Cha_Makumbusho%2C_Mikocheni%2C_Kinondoni_MC%2C_Dar_es_Salaam.jpg/960px-Baraza_of_Mwera_House%2C_at_Kijiji_Cha_Makumbusho%2C_Mikocheni%2C_Kinondoni_MC%2C_Dar_es_Salaam.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Baraza_of_Mwera_House%2C_at_Kijiji_Cha_Makumbusho%2C_Mikocheni%2C_Kinondoni_MC%2C_Dar_es_Salaam.jpg",
+    "shows": "A traditional house at the Village Museum",
+    "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "National Museum and House of Culture",
@@ -595,7 +623,14 @@
     "morning"
    ],
    "checked": "2026-12-30",
-   "hours": "Daily, 9:30 am to 6 pm (one guide)"
+   "hours": "Daily, 9:30 am to 6 pm (one guide)",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/AM11.jpg/960px-AM11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:AM11.jpg",
+    "shows": "At the National Museum of Tanzania",
+    "credit": "O.Mustafin, CC0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Nafasi Art Space",
@@ -639,7 +674,14 @@
    "best": [
     "evening"
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Punda_Milia_Baba_na_Mama.jpg/960px-Punda_Milia_Baba_na_Mama.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Punda_Milia_Baba_na_Mama.jpg",
+    "shows": "A Tingatinga painting, a Tanzanian style",
+    "credit": "Ingo Koll (scan) - Rubuni Rashid Said (artist), CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Mzizima (Kivukoni) Fish Market",
@@ -683,7 +725,14 @@
     "morning"
    ],
    "caution": "Watch belongings, especially after dark. Strong smell.",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Kivukoni_Fish_Market_Dar_es_Salaam%2C_2012.jpg/960px-Kivukoni_Fish_Market_Dar_es_Salaam%2C_2012.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kivukoni_Fish_Market_Dar_es_Salaam%2C_2012.jpg",
+    "shows": "Kivukoni fish market",
+    "credit": "Development Planning Unit University College London, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Pugu Hills Forest Reserve",
@@ -731,7 +780,14 @@
    "best": [
     "morning"
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Amani_Forest%2C_Tanzania_%2851531020816%29.jpg/960px-Amani_Forest%2C_Tanzania_%2851531020816%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amani_Forest%2C_Tanzania_%2851531020816%29.jpg",
+    "shows": "Forest at Amani Nature Reserve",
+    "credit": "Nina R from Africa, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Addis in Dar",
@@ -938,7 +994,14 @@
      "date": "2026-12"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg/960px-13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg",
+    "shows": "An old grave at Kaole, Bagamoyo",
+    "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Magamba Forest Reserve",
@@ -1655,7 +1718,14 @@
      "shows": "recommends the ruins"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/13th_century_Kaole_mosque.jpg/960px-13th_century_Kaole_mosque.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:13th_century_Kaole_mosque.jpg",
+    "shows": "The 13th century mosque at Kaole",
+    "credit": "Vero.Lova, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   }
  ],
  "leftOut": [

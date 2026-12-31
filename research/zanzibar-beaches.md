@@ -93,6 +93,10 @@ Rooftop restaurant in Nungwi.
 
 Lively north-tip beach for swimming, snorkelling and sunsets.
 
+![White sand beach at Nungwi](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/White_sandy_beach_at_Nungwi%2C_Zanzibar.jpg/960px-White_sandy_beach_at_Nungwi%2C_Zanzibar.jpg)
+
+<sub>White sand beach at Nungwi. [ObonyoML, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White_sandy_beach_at_Nungwi%2C_Zanzibar.jpg)</sub>
+
 - **Why it made the list:** You can usually swim at any tide, and it scores 4.4 on Google from 1,400 ratings.
 - **May and June:** Little tide movement and little drift seaweed. June is drier than May; no June wind report found.
 - **Careful:** Sellers can be persistent. Canada advises care about petty crime here and warns of strong currents. Some visitors report seaweed.
@@ -106,6 +110,10 @@ Lively north-tip beach for swimming, snorkelling and sunsets.
 #### Kendwa Beach
 
 North-coast beach known for calm swimming.
+
+![A Zanzibar beach at low tide](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/2024-06-15_Indischer_Ozean_0220.JPG/960px-2024-06-15_Indischer_Ozean_0220.JPG)
+
+<sub>A Zanzibar beach at low tide (a stand-in, not this place). [Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024-06-15_Indischer_Ozean_0220.JPG)</sub>
 
 - **Why it made the list:** The easiest swimming for any time of day, rated 4.6 on Tripadvisor from 845 reviews.
 - **May and June:** Tides barely matter and seaweed is slight. June is drier than May; no June wind report found.
@@ -206,6 +214,10 @@ Beach hotel restaurant at Matemwe, listed as Zanzibar Sunrise at Bandas.
 
 Quiet north-east beach facing Mnemba, with a wide reef flat at low tide.
 
+![Matemwe beach](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Beach_at_Matemwe%2C_Kaskazini_A%2C_Unguja_North%2C_Zanzibar.jpg/960px-Beach_at_Matemwe%2C_Kaskazini_A%2C_Unguja_North%2C_Zanzibar.jpg)
+
+<sub>Matemwe beach. [Mangapwani, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_at_Matemwe%2C_Kaskazini_A%2C_Unguja_North%2C_Zanzibar.jpg)</sub>
+
 - **Why it made the list:** Best for a quiet base and for snorkelling and diving trips to Mnemba.
 - **May and June:** June is among the cleaner months for drift seaweed and is windier. May seas are reported rough.
 - **Careful:** Visitors mention seaweed, plastic litter, sea urchins and persistent sellers.
@@ -219,6 +231,10 @@ Quiet north-east beach facing Mnemba, with a wide reef flat at low tide.
 #### Mnemba atoll snorkelling
 
 Boat trip from the north-east coast to snorkel the reef around Mnemba island.
+
+![Diving at Mnemba Atoll](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Mnemba_Atoll_-_51861330922.jpg/960px-Mnemba_Atoll_-_51861330922.jpg)
+
+<sub>Diving at Mnemba Atoll. [I've Got It On Film!, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mnemba_Atoll_-_51861330922.jpg)</sub>
 
 - **Why it made the list:** The best-known reef off this coast, rated 4.6 from over 800 Google ratings.
 - **May and June:** Choose June over May: May is reported rough with poor visibility. June is reported calm and clear, but afternoons can be breezy, so go early.
@@ -320,6 +336,10 @@ Local restaurant in Kiwengwa.
 
 East-coast beach with Italian restaurants and a very big tide.
 
+![A palm-lined beach near Kizimkazi, Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Beach_Coconut_Kizimkazi_Zanzibar_Nov26_A7CR_17906.jpg/960px-Beach_Coconut_Kizimkazi_Zanzibar_Nov26_A7CR_17906.jpg)
+
+<sub>A palm-lined beach near Kizimkazi, Zanzibar (a stand-in, not this place). [This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_Coconut_Kizimkazi_Zanzibar_Nov26_A7CR_17906.jpg)</sub>
+
 - **Why it made the list:** Best for long low-tide walks, with 4.4 on Google from about 200 ratings.
 - **May and June:** June is among the cleaner months for drift seaweed and is windier. No closures checked.
 - **Careful:** At low tide almost 1 km of seabed can be exposed. Watch for sea urchins; vendors are persistent.
@@ -333,6 +353,10 @@ East-coast beach with Italian restaurants and a very big tide.
 #### Pongwe Beach
 
 Small quiet east-coast beach.
+
+![Matemwe beach, on the same island](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Beach_at_Matemwe.jpg/960px-Beach_at_Matemwe.jpg)
+
+<sub>Matemwe beach, on the same island (a stand-in, not this place). [Olivier Lejade from France, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_at_Matemwe.jpg)</sub>
 
 - **Why it made the list:** Best for a slow, quiet day if you time the swim for high tide.
 - **May and June:** June is among the cleaner months for drift seaweed and is windier.
@@ -468,6 +492,10 @@ Restaurant at Dongwe, on the way up the Michamvi peninsula.
 
 Wide south-east beach with a shallow lagoon, the island's kitesurfing spot.
 
+![Cows walking on Paje beach](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Horses_Of_Paje.jpg/960px-The_Horses_Of_Paje.jpg)
+
+<sub>Cows walking on Paje beach. [Mmuso Nare, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Horses_Of_Paje.jpg)</sub>
+
 - **Why it made the list:** Best for watching or trying kitesurfing, with 4.5 on both Google and Tripadvisor.
 - **May and June:** Trade winds from about June bring kiting and choppier water. June is among the cleaner months for drift seaweed.
 - **Careful:** Swim near high tide; at low tide the sea is far out. Vendors are frequent. Canada advises care about petty crime in Paje.
@@ -482,6 +510,10 @@ Wide south-east beach with a shallow lagoon, the island's kitesurfing spot.
 
 Beach on the Michamvi peninsula known for sunsets.
 
+![A beach in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Beach_%2830853968645%29.jpg/960px-Beach_%2830853968645%29.jpg)
+
+<sub>A beach in Zanzibar (a stand-in, not this place). [Marco Zanferrari from Doha, Qatar, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_%2830853968645%29.jpg)</sub>
+
 - **Why it made the list:** The place on these eastern shores to watch the sun go down, rated 4.6 on Google.
 - **May and June:** Tide matters and varies by cove. No June wind or seaweed report for this cove.
 - **Careful:** Some visitors mention sellers and new building work.
@@ -495,6 +527,10 @@ Beach on the Michamvi peninsula known for sunsets.
 #### Mwani Zanzibar Seaweed Centre
 
 Seaweed farm and skincare workshop on Paje's tidal flats, with tours about the women farmers' work.
+
+![A seaweed farm at Jambiani](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Jambiani_seaweed_farm.jpg/960px-Jambiani_seaweed_farm.jpg)
+
+<sub>A seaweed farm at Jambiani (a stand-in, not this place). [Matt Kieffer, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jambiani_seaweed_farm.jpg)</sub>
 
 - **Why it made the list:** Rated 4.7 from 281 Google reviews, and shows village life and the sea farms up close.
 - **May and June:** Tours follow the tides, so the time changes daily. May running dates not confirmed: book ahead.
@@ -628,6 +664,10 @@ Pizza restaurant in Jambiani.
 
 Long, wide and quieter village beach with seaweed farms.
 
+![Jambiani beach at low tide](https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Aquakulturen_Rotalgen_Sansibar_1.jpg/960px-Aquakulturen_Rotalgen_Sansibar_1.jpg)
+
+<sub>Jambiani beach at low tide. [Leyo, CC BY-SA 2.5 ch, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aquakulturen_Rotalgen_Sansibar_1.jpg)</sub>
+
 - **Why it made the list:** Best for a calm village stay and low-tide walks, rated 4.6 on Tripadvisor from nearly 700 reviews.
 - **May and June:** June is among the cleaner months for drift seaweed and is windier, so expect some chop.
 - **Careful:** Big tide swing: swim near high tide. Watch for sea urchins. Canada advises care about petty crime here.
@@ -669,6 +709,10 @@ Sources: [dumaexplorer.com](https://www.dumaexplorer.com/blog/zanzibar-snorkelin
 #### Safari Blue · splurge
 
 Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunch.
+
+![Dhows off Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Dhow_Zanzibar-5.jpg/960px-Dhow_Zanzibar-5.jpg)
+
+<sub>Dhows off Zanzibar (a stand-in, not this place). [Fanny Schertzer, CC BY 2.5, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dhow_Zanzibar-5.jpg)</sub>
 
 - **Why it made the list:** The classic sandbank and dhow day, rated 4.4 from about 1,200 Google ratings.
 - **May and June:** A seller runs it in April and May unless weather cancels; a guide advises against those months for rough, murky seas. June is dry but breezier. Choose June if you can.

@@ -580,7 +580,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/White_sandy_beach_at_Nungwi%2C_Zanzibar.jpg/960px-White_sandy_beach_at_Nungwi%2C_Zanzibar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:White_sandy_beach_at_Nungwi%2C_Zanzibar.jpg",
+    "shows": "White sand beach at Nungwi",
+    "credit": "ObonyoML, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Kendwa Beach",
@@ -625,7 +632,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/2024-06-15_Indischer_Ozean_0220.JPG/960px-2024-06-15_Indischer_Ozean_0220.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-06-15_Indischer_Ozean_0220.JPG",
+    "shows": "A Zanzibar beach at low tide",
+    "credit": "Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Paje Beach",
@@ -676,7 +690,14 @@
      "date": "2026-08"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Horses_Of_Paje.jpg/960px-The_Horses_Of_Paje.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Horses_Of_Paje.jpg",
+    "shows": "Cows walking on Paje beach",
+    "credit": "Mmuso Nare, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Jambiani Beach",
@@ -727,7 +748,14 @@
      "date": "2026-08"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Aquakulturen_Rotalgen_Sansibar_1.jpg/960px-Aquakulturen_Rotalgen_Sansibar_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aquakulturen_Rotalgen_Sansibar_1.jpg",
+    "shows": "Jambiani beach at low tide",
+    "credit": "Leyo, CC BY-SA 2.5 ch, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Matemwe Beach",
@@ -770,7 +798,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Beach_at_Matemwe%2C_Kaskazini_A%2C_Unguja_North%2C_Zanzibar.jpg/960px-Beach_at_Matemwe%2C_Kaskazini_A%2C_Unguja_North%2C_Zanzibar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach_at_Matemwe%2C_Kaskazini_A%2C_Unguja_North%2C_Zanzibar.jpg",
+    "shows": "Matemwe beach",
+    "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Kiwengwa Beach",
@@ -814,7 +849,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Beach_Coconut_Kizimkazi_Zanzibar_Nov26_A7CR_17906.jpg/960px-Beach_Coconut_Kizimkazi_Zanzibar_Nov26_A7CR_17906.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach_Coconut_Kizimkazi_Zanzibar_Nov26_A7CR_17906.jpg",
+    "shows": "A palm-lined beach near Kizimkazi, Zanzibar",
+    "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Pongwe Beach",
@@ -857,7 +899,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Beach_at_Matemwe.jpg/960px-Beach_at_Matemwe.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach_at_Matemwe.jpg",
+    "shows": "Matemwe beach, on the same island",
+    "credit": "Olivier Lejade from France, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Michamvi Sunset Beach",
@@ -900,7 +949,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Beach_%2830853968645%29.jpg/960px-Beach_%2830853968645%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach_%2830853968645%29.jpg",
+    "shows": "A beach in Zanzibar",
+    "credit": "Marco Zanferrari from Doha, Qatar, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Sharazad The View",
@@ -1056,7 +1112,14 @@
      "shows": "a seller: price, rainy season cancellations"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Dhow_Zanzibar-5.jpg/960px-Dhow_Zanzibar-5.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dhow_Zanzibar-5.jpg",
+    "shows": "Dhows off Zanzibar",
+    "credit": "Fanny Schertzer, CC BY 2.5, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Mnemba atoll snorkelling",
@@ -1106,7 +1169,14 @@
      "shows": "Mnemba area fee"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Mnemba_Atoll_-_51861330922.jpg/960px-Mnemba_Atoll_-_51861330922.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mnemba_Atoll_-_51861330922.jpg",
+    "shows": "Diving at Mnemba Atoll",
+    "credit": "I've Got It On Film!, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Fadhil Restaurant",
@@ -2106,7 +2176,14 @@
      "shows": "what the tour covers"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Jambiani_seaweed_farm.jpg/960px-Jambiani_seaweed_farm.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jambiani_seaweed_farm.jpg",
+    "shows": "A seaweed farm at Jambiani",
+    "credit": "Matt Kieffer, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   }
  ],
  "leftOut": [

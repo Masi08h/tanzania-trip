@@ -416,7 +416,14 @@
     -6.1629,
     39.1925
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Anglican_church_Slave_market.jpg/960px-Anglican_church_Slave_market.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Anglican_church_Slave_market.jpg",
+    "shows": "The Anglican cathedral on the old slave market site",
+    "credit": "LUCY MBUNGO, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Darajani Market",
@@ -469,7 +476,14 @@
     -6.162,
     39.193
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Darajani_Market_%28Bazaar%29_Estella_Market.jpg/960px-Darajani_Market_%28Bazaar%29_Estella_Market.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Darajani_Market_%28Bazaar%29_Estella_Market.jpg",
+    "shows": "Darajani Market in Stone Town",
+    "credit": "Luganosamwel, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Emerson on Hurumzi Tea House",
@@ -723,7 +737,14 @@
      "date": "2026-12"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_28.jpg/960px-Parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_28.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_28.jpg",
+    "shows": "Jozani Chwaka Bay National Park",
+    "credit": "Diego Delso, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Spice farm tour",
@@ -765,7 +786,14 @@
      "date": "2025-05"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Spice_Market_in_Stone_town_Zanzibar.JPG/960px-Spice_Market_in_Stone_town_Zanzibar.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Spice_Market_in_Stone_town_Zanzibar.JPG",
+    "shows": "Spices for sale in Stone Town's market",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Nakupenda sandbank",
@@ -814,7 +842,14 @@
      "date": "2026-03"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Beach_at_Chunguu_Island%2C_Mjini_DC_2.jpg/960px-Beach_at_Chunguu_Island%2C_Mjini_DC_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach_at_Chunguu_Island%2C_Mjini_DC_2.jpg",
+    "shows": "A beach on Changuu Island, near Stone Town",
+    "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Stone Town walking tour",
@@ -859,7 +894,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Kiponda_street_in_stone_town.jpg/960px-Kiponda_street_in_stone_town.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiponda_street_in_stone_town.jpg",
+    "shows": "Kiponda street in Stone Town",
+    "credit": "Mo son, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Princess Salme Museum",
@@ -898,7 +940,14 @@
      "shows": "what it covers"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Scooters_in_Public_Square.jpg/960px-Scooters_in_Public_Square.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Scooters_in_Public_Square.jpg",
+    "shows": "Scooters in a square in Stone Town",
+    "credit": "Thobani Gumede, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Mtoni Palace Ruins",
@@ -939,7 +988,14 @@
      "date": "2026-11"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Mtoni_Palace%2C_Zanzibar_2010.jpg/960px-Mtoni_Palace%2C_Zanzibar_2010.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mtoni_Palace%2C_Zanzibar_2010.jpg",
+    "shows": "Mtoni Palace in Zanzibar",
+    "credit": "Jonathan Stonehouse, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Lazuli Cafe",
@@ -1309,7 +1365,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "start": "17:00"
+   "start": "17:00",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Dhow_Sunset%2C_Zanzibar_%2810164046475%29.jpg/960px-Dhow_Sunset%2C_Zanzibar_%2810164046475%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dhow_Sunset%2C_Zanzibar_%2810164046475%29.jpg",
+    "shows": "A dhow at sunset off Zanzibar",
+    "credit": "Rod Waddington from Kergunyah, Australia, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Chumbe Island",
@@ -1352,7 +1415,14 @@
      "shows": "yearly closure, reopening and June wind"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Impressions_of_Chumbe_Island_%281%29.jpg/960px-Impressions_of_Chumbe_Island_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Impressions_of_Chumbe_Island_%281%29.jpg",
+    "shows": "Chumbe Island",
+    "credit": "Zenith4237, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Prison Island (Changuu)",
@@ -1409,7 +1479,14 @@
      "date": "2026-12"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Prisi%C3%B3n%2C_isla_Changuu%2C_Tanzania%2C_2024-05-31%2C_DD_16.jpg/960px-Prisi%C3%B3n%2C_isla_Changuu%2C_Tanzania%2C_2024-05-31%2C_DD_16.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Prisi%C3%B3n%2C_isla_Changuu%2C_Tanzania%2C_2024-05-31%2C_DD_16.jpg",
+    "shows": "The old prison on Changuu Island",
+    "credit": "Diego Delso, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   }
  ],
  "leftOut": [

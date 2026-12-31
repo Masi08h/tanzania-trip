@@ -187,6 +187,10 @@ Plant-leaning eatery on Kahama Road.
 
 Uninhabited island off Dar with sandy beaches, snorkelling and grilled seafood, about half an hour by boat.
 
+![A beach on Mbudya Island](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Mbudya.jpg/960px-Mbudya.jpg)
+
+<sub>A beach on Mbudya Island. [Robert E Mawere, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mbudya.jpg)</sub>
+
 - **Why it made the list:** Scores 4.5 on Google and 4.3 from about 500 TripAdvisor reviews: the best-reviewed easy beach day from the city.
 - **May and June:** Boats may be rough or cancelled on rainy May days. June is a better bet.
 - **Careful:** At low tide you may wade barefoot to the boat. Ask for life jackets. Canada warns of strong currents along the coast.
@@ -200,6 +204,10 @@ Uninhabited island off Dar with sandy beaches, snorkelling and grilled seafood, 
 #### Bongoyo Island
 
 Small uninhabited island with a white sand beach and clear water, reached by boat from the Slipway.
+
+![A beach on Bongoyo Island](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Bongoyo_3.jpg/960px-Bongoyo_3.jpg)
+
+<sub>A beach on Bongoyo Island. [Robert E Mawere, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bongoyo_3.jpg)</sub>
 
 - **Why it made the list:** Scores 4.5 on Google, and a guide recommends it for a simple swim and seafood lunch away from the city.
 - **May and June:** Check that boats are running on rainy May days. June is a better bet.
@@ -215,6 +223,10 @@ Small uninhabited island with a white sand beach and clear water, reached by boa
 
 Open-air museum of traditional homesteads from many Tanzanian peoples, with traditional dance.
 
+![A traditional house at the Village Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Baraza_of_Mwera_House%2C_at_Kijiji_Cha_Makumbusho%2C_Mikocheni%2C_Kinondoni_MC%2C_Dar_es_Salaam.jpg/960px-Baraza_of_Mwera_House%2C_at_Kijiji_Cha_Makumbusho%2C_Mikocheni%2C_Kinondoni_MC%2C_Dar_es_Salaam.jpg)
+
+<sub>A traditional house at the Village Museum. [Mangapwani, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baraza_of_Mwera_House%2C_at_Kijiji_Cha_Makumbusho%2C_Mikocheni%2C_Kinondoni_MC%2C_Dar_es_Salaam.jpg)</sub>
+
 - **Why it made the list:** Scores 4.4 from over 2,400 Google reviews, and gives a quick, lively view of the country's cultures.
 - **May and June:** Mostly outdoors, so bring rain cover in May.
 - **Price:** A review cites about 46,000 shillings (about US$18) with a guide
@@ -227,6 +239,10 @@ Open-air museum of traditional homesteads from many Tanzanian peoples, with trad
 #### National Museum and House of Culture
 
 Central museum covering human origins, colonial and independence history, and Tanzanian art.
+
+![At the National Museum of Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/AM11.jpg/960px-AM11.jpg)
+
+<sub>At the National Museum of Tanzania. [O.Mustafin, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AM11.jpg)</sub>
 
 - **Why it made the list:** Scores 4.3 from about 2,000 Google reviews and was recommended in a December 2026 review. TripAdvisor is cooler at 3.3.
 - **May and June:** Mostly a good rainy-day choice.
@@ -242,6 +258,10 @@ Central museum covering human origins, colonial and independence history, and Ta
 
 Contemporary art centre in Mikocheni with studios, exhibitions and concerts.
 
+![A Tingatinga painting, a Tanzanian style](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Punda_Milia_Baba_na_Mama.jpg/960px-Punda_Milia_Baba_na_Mama.jpg)
+
+<sub>A Tingatinga painting, a Tanzanian style (a stand-in, not this place). [Ingo Koll (scan) - Rubuni Rashid Said (artist), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Punda_Milia_Baba_na_Mama.jpg)</sub>
+
 - **Why it made the list:** Scores 4.7 on Google and 4.6 on TripAdvisor, praised in November 2026, and it is a non-club place to hear music.
 - **May and June:** Check what is on before going; rain may affect outdoor events.
 - **Price:** Not found
@@ -254,6 +274,10 @@ Contemporary art centre in Mikocheni with studios, exhibitions and concerts.
 #### Mzizima (Kivukoni) Fish Market
 
 Busy waterfront fish market with daily auctions.
+
+![Kivukoni fish market](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Kivukoni_Fish_Market_Dar_es_Salaam%2C_2012.jpg/960px-Kivukoni_Fish_Market_Dar_es_Salaam%2C_2012.jpg)
+
+<sub>Kivukoni fish market. [Development Planning Unit University College London, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kivukoni_Fish_Market_Dar_es_Salaam%2C_2012.jpg)</sub>
 
 - **Why it made the list:** Scores 4.2 from over 1,100 Google reviews: a real working market, close to the old city centre.
 - **May and June:** Works as a short visit between showers. Wear shoes that can get wet.
@@ -268,6 +292,10 @@ Busy waterfront fish market with daily auctions.
 #### Pugu Hills Forest Reserve
 
 Old coastal forest about 20 km from the city, with walks, birds, monkeys and a city viewpoint.
+
+![Forest at Amani Nature Reserve](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Amani_Forest%2C_Tanzania_%2851531020816%29.jpg/960px-Amani_Forest%2C_Tanzania_%2851531020816%29.jpg)
+
+<sub>Forest at Amani Nature Reserve (a stand-in, not this place). [Nina R from Africa, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amani_Forest%2C_Tanzania_%2851531020816%29.jpg)</sub>
 
 - **Why it made the list:** A guide recommends it, it scores 4.4 on Google and 4.8 on TripAdvisor, and it is a real hike near Dar.
 - **May and June:** Trails are likely muddy in May. June should be easier.
@@ -350,6 +378,10 @@ Cafe with coffee and rooftop seating in Bagamoyo.
 
 Old Swahili and German-era streets with carved doors, the Caravan Serai museum and the Catholic mission museum.
 
+![An old grave at Kaole, Bagamoyo](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg/960px-13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg)
+
+<sub>An old grave at Kaole, Bagamoyo. [Mangapwani, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg)</sub>
+
 - **Why it made the list:** Two independent guides recommend it for the history of the caravan and slave trade on this coast.
 - **May and June:** Long rains can last into May and leave lanes muddy. June is easier.
 - **Careful:** Arrange transport after dark.
@@ -362,6 +394,10 @@ Old Swahili and German-era streets with carved doors, the Caravan Serai museum a
 #### Kaole Ruins
 
 Remains of two 13th-century mosques and a group of pillar tombs near Bagamoyo, with a small museum.
+
+![The 13th century mosque at Kaole](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/13th_century_Kaole_mosque.jpg/960px-13th_century_Kaole_mosque.jpg)
+
+<sub>The 13th century mosque at Kaole. [Vero.Lova, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:13th_century_Kaole_mosque.jpg)</sub>
 
 - **Why it made the list:** Two guides recommend it, and it adds much older coastal history to a day in Bagamoyo.
 - **May and June:** Go in the morning. Expect wet ground if the long rains run into May.
@@ -469,6 +505,10 @@ Walk from Lushoto to a cliff edge looking far down over the Maasai plains, about
 #### Amani Nature Forest Reserve
 
 Rainforest reserve in the East Usambaras with short forest paths, night walks, waterfalls, a botanical garden and hundreds of bird species.
+
+![Forest at Amani Nature Reserve](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Amani_Forest%2C_Tanzania_%2851530218327%29.jpg/960px-Amani_Forest%2C_Tanzania_%2851530218327%29.jpg)
+
+<sub>Forest at Amani Nature Reserve. [Nina R from Africa, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amani_Forest%2C_Tanzania_%2851530218327%29.jpg)</sub>
 
 - **Why it made the list:** Chameleons, rare plants and birds in an old forest, with visitor numbers rising in 2025 and 2026.
 - **May and June:** The East Usambaras are wet. Expect mud and slow roads in May; June should be easier.

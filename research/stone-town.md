@@ -265,6 +265,10 @@ Music school for taarab and other Indian Ocean styles that has put on evening co
 
 The cathedral built on the old slave market site, with holding chambers below that you can visit and an exhibition.
 
+![The Anglican cathedral on the old slave market site](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Anglican_church_Slave_market.jpg/960px-Anglican_church_Slave_market.jpg)
+
+<sub>The Anglican cathedral on the old slave market site. [LUCY MBUNGO, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anglican_church_Slave_market.jpg)</sub>
+
 - **Why it made the list:** The most important history stop in town, well rated by many visitors.
 - **May and June:** A good choice for a wet day in part, though walking there is outdoors.
 - **Careful:** Dress modestly. The subject is heavy.
@@ -279,6 +283,10 @@ The cathedral built on the old slave market site, with holding chambers below th
 #### Darajani Market
 
 The town's everyday market for fish, produce and spices.
+
+![Darajani Market in Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Darajani_Market_%28Bazaar%29_Estella_Market.jpg/960px-Darajani_Market_%28Bazaar%29_Estella_Market.jpg)
+
+<sub>Darajani Market in Stone Town. [Luganosamwel, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Darajani_Market_%28Bazaar%29_Estella_Market.jpg)</sub>
 
 - **Why it made the list:** A real local market rather than a souvenir strip, with many visitor ratings.
 - **May and June:** Expect wet, muddy going after rain.
@@ -295,6 +303,10 @@ The town's everyday market for fish, produce and spices.
 
 Guided walk of about three hours through the lanes and the former slave market. The rated listing is called Gos tour.
 
+![Kiponda street in Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Kiponda_street_in_stone_town.jpg/960px-Kiponda_street_in_stone_town.jpg)
+
+<sub>Kiponda street in Stone Town. [Mo son, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kiponda_street_in_stone_town.jpg)</sub>
+
 - **Why it made the list:** A guide makes sense of the maze of lanes; this tour scores 4.3 from 771 Tripadvisor reviews.
 - **May and June:** Go early; lanes can flood briefly in heavy rain.
 - **Careful:** Dress modestly and watch bags.
@@ -309,6 +321,10 @@ Guided walk of about three hours through the lanes and the former slave market. 
 
 Small museum about a sultan's daughter who eloped with a German merchant, shown with a guided talk.
 
+![Scooters in a square in Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Scooters_in_Public_Square.jpg/960px-Scooters_in_Public_Square.jpg)
+
+<sub>Scooters in a square in Stone Town (a stand-in, not this place). [Thobani Gumede, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scooters_in_Public_Square.jpg)</sub>
+
 - **Why it made the list:** A personal story of old Zanzibar, scoring 4.7 from 63 Google reviews.
 - **May and June:** Indoors, so a good rainy-hour stop.
 - **Price:** Not found
@@ -321,6 +337,10 @@ Small museum about a sultan's daughter who eloped with a German merchant, shown 
 #### Sunset dhow cruise
 
 Sunset sail on a wooden dhow from Stone Town. The Sultan Tours runs a private trip of about two and a half hours.
+
+![A dhow at sunset off Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Dhow_Sunset%2C_Zanzibar_%2810164046475%29.jpg/960px-Dhow_Sunset%2C_Zanzibar_%2810164046475%29.jpg)
+
+<sub>A dhow at sunset off Zanzibar (a stand-in, not this place). [Rod Waddington from Kergunyah, Australia, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dhow_Sunset%2C_Zanzibar_%2810164046475%29.jpg)</sub>
 
 - **Why it made the list:** The classic evening on the water; this operator scores 4.2 from 214 Tripadvisor reviews across its trips.
 - **May and June:** Depends on wind and rain, more so in May. Agree cancellation terms.
@@ -349,6 +369,10 @@ Sources: [pongwe.com](https://pongwe.com/prison-island-changuu/) (boat trip and 
 
 A white sandbank off Stone Town reached by boat.
 
+![A beach on Changuu Island, near Stone Town](https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Beach_at_Chunguu_Island%2C_Mjini_DC_2.jpg/960px-Beach_at_Chunguu_Island%2C_Mjini_DC_2.jpg)
+
+<sub>A beach on Changuu Island, near Stone Town (a stand-in, not this place). [Mangapwani, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beach_at_Chunguu_Island%2C_Mjini_DC_2.jpg)</sub>
+
 - **Why it made the list:** Very highly scored: 4.7 on Tripadvisor from 1,464 reviews.
 - **May and June:** Above water only at low tide, so time the boat by the tide. May running not confirmed: agree cancellation terms.
 - **Careful:** Use an operator with life jackets. Expect strong sun.
@@ -363,6 +387,10 @@ A white sandbank off Stone Town reached by boat.
 
 Protected coral island with a guided day trip of snorkelling, walks and lunch.
 
+![Chumbe Island](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Impressions_of_Chumbe_Island_%281%29.jpg/960px-Impressions_of_Chumbe_Island_%281%29.jpg)
+
+<sub>Chumbe Island. [Zenith4237, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Impressions_of_Chumbe_Island_%281%29.jpg)</sub>
+
 - **Why it made the list:** Scores 4.8 from 79 Tripadvisor reviews, with a day visitor praising it in February 2026.
 - **May and June:** Closed in May: shut from April for upkeep, and usually reopens in early June, per its own site. June is windy, so snorkelling can suffer.
 - **Careful:** Day places are limited, so ask early. Ask about gluten for the lunch.
@@ -376,6 +404,10 @@ Protected coral island with a guided day trip of snorkelling, walks and lunch.
 #### Prison Island (Changuu)
 
 Small island off Stone Town, reached by dhow in about half an hour, with old quarantine-era buildings, giant tortoises and a small beach.
+
+![The old prison on Changuu Island](https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Prisi%C3%B3n%2C_isla_Changuu%2C_Tanzania%2C_2024-05-31%2C_DD_16.jpg/960px-Prisi%C3%B3n%2C_isla_Changuu%2C_Tanzania%2C_2024-05-31%2C_DD_16.jpg)
+
+<sub>The old prison on Changuu Island. [Diego Delso, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prisi%C3%B3n%2C_isla_Changuu%2C_Tanzania%2C_2024-05-31%2C_DD_16.jpg)</sub>
 
 - **Why it made the list:** An easy half day that visitors expect: 4.3 on Google from 1,460 reviews. Tripadvisor is lower at 3.9 from 4,631, partly over how tortoises are treated.
 - **May and June:** No season closure found. It is an open boat, so wait out rain or rough water, especially in May.
@@ -405,6 +437,10 @@ Sources: [altezzatravel.com](https://altezzatravel.com/articles/jozani-forest-za
 
 Guided forest and mangrove boardwalk walks to see the Zanzibar red colobus monkey, found only on Zanzibar.
 
+![Jozani Chwaka Bay National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_28.jpg/960px-Parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_28.jpg)
+
+<sub>Jozani Chwaka Bay National Park. [Diego Delso, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_28.jpg)</sub>
+
 - **Why it made the list:** The island's main wildlife walk, flat and short, with a monkey you cannot see elsewhere.
 - **May and June:** Dry season starts in June. In May, check the forecast and avoid walking while it rains.
 - **Careful:** Stay at least 3 m from the monkeys. Bring repellent, long sleeves and water.
@@ -420,6 +456,10 @@ Guided forest and mangrove boardwalk walks to see the Zanzibar red colobus monke
 
 Walk a small farm smelling and tasting spices, often with a Swahili lunch. Spice & Stone Town Tour, based at Tunguu, is one rated operator.
 
+![Spices for sale in Stone Town's market](https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Spice_Market_in_Stone_town_Zanzibar.JPG/960px-Spice_Market_in_Stone_town_Zanzibar.JPG)
+
+<sub>Spices for sale in Stone Town's market (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spice_Market_in_Stone_town_Zanzibar.JPG)</sub>
+
 - **Why it made the list:** Zanzibar's classic half day inland; this operator scores 4.4 on Google from 107 reviews.
 - **May and June:** Farm paths are likely muddy in the rains.
 - **Careful:** If lunch is included, ask ahead about gluten; nothing was found on how it is handled.
@@ -433,6 +473,10 @@ Walk a small farm smelling and tasting spices, often with a Swahili lunch. Spice
 #### Mtoni Palace Ruins
 
 Ruins of a sultan's palace of the 1830s just north of town, seen with a guide.
+
+![Mtoni Palace in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Mtoni_Palace%2C_Zanzibar_2010.jpg/960px-Mtoni_Palace%2C_Zanzibar_2010.jpg)
+
+<sub>Mtoni Palace in Zanzibar. [Jonathan Stonehouse, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mtoni_Palace%2C_Zanzibar_2010.jpg)</sub>
 
 - **Why it made the list:** A quieter history stop, scoring 4.5 from 96 Tripadvisor reviews.
 - **May and June:** Outdoor ruins; pick a dry spell.
