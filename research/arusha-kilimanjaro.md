@@ -230,6 +230,10 @@ Coffee shop on Goliondoi Avenue.
 
 Large privately owned gallery of African art and crafts, with a cafe.
 
+![A Makonde carving from Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/2942_10_Lipiko_%282785615707%29.jpg/960px-2942_10_Lipiko_%282785615707%29.jpg)
+
+<sub>A Makonde carving from Tanzania (a stand-in, not this place). [Ann Porteus from Tasmania, Australia, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2942_10_Lipiko_%282785615707%29.jpg)</sub>
+
 - **Why it made the list:** Scores 4.5 from over 3,000 Google reviews and 4.2 from 1,200 on TripAdvisor; good for an hour or two of art.
 - **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
 - **Price:** Not found
@@ -242,6 +246,10 @@ Large privately owned gallery of African art and crafts, with a cafe.
 #### Shanga workshop
 
 Craft workshop that employs people with disabilities and uses recycled materials.
+
+![Kanga and kitenge cloth at Tengeru market near Arusha](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg/960px-Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg)
+
+<sub>Kanga and kitenge cloth at Tengeru market near Arusha (a stand-in, not this place). [Fanny Schertzer, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg)</sub>
 
 - **Why it made the list:** Scores 4.6 from 179 Google reviews; you can see things being made, with a social purpose.
 - **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
@@ -257,6 +265,10 @@ Craft workshop that employs people with disabilities and uses recycled materials
 
 Museum in the old German fort, with human origins exhibits.
 
+![Inside the museum at Olduvai Gorge](https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Olduvai_Museum.jpg/960px-Olduvai_Museum.jpg)
+
+<sub>Inside the museum at Olduvai Gorge (a stand-in, not this place). [David Berkowitz, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Olduvai_Museum.jpg)</sub>
+
 - **Why it made the list:** Scores 4.2 from 284 Google reviews; the best short history stop in town.
 - **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
 - **Price:** Not found
@@ -270,6 +282,10 @@ Museum in the old German fort, with human origins exhibits.
 
 Small museum on independence and the 1967 Arusha Declaration.
 
+![The Arusha Declaration Monument](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Arusha_Declaration_Monument_by_Jaba1977_02.jpg/960px-Arusha_Declaration_Monument_by_Jaba1977_02.jpg)
+
+<sub>The Arusha Declaration Monument (a stand-in, not this place). [Jaba1977, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arusha_Declaration_Monument_by_Jaba1977_02.jpg)</sub>
+
 - **Why it made the list:** Scores 4.2 from 128 Google reviews; adds the modern political history of Tanzania.
 - **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
 - **Price:** Not found
@@ -282,6 +298,10 @@ Small museum on independence and the 1967 Arusha Declaration.
 #### Arusha Central Market
 
 Large, busy public market for produce, spices and household goods.
+
+![A busy local market in the Arusha region](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Mtaa_wa_Arusha_Sokoni.jpg/960px-Mtaa_wa_Arusha_Sokoni.jpg)
+
+<sub>A busy local market in the Arusha region (a stand-in, not this place). [Garnacite, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mtaa_wa_Arusha_Sokoni.jpg)</sub>
 
 - **Why it made the list:** A real local market rather than a souvenir one; scores 4.2 on Google and is in an independent guide.
 - **May and June:** Open-air parts can be muddy in May.
@@ -297,6 +317,10 @@ Large, busy public market for produce, spices and household goods.
 
 Paddling on a small crater lake just east of Arusha.
 
+![Lake Duluti](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Lake_Duluti_View.jpg/960px-Lake_Duluti_View.jpg)
+
+<sub>Lake Duluti. [Timz art (T.Mbilinyi), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_Duluti_View.jpg)</sub>
+
 - **Why it made the list:** A calm half day with birdlife, scoring 4.3 on TripAdvisor and listed by Rough Guides.
 - **May and June:** May can still be in the long rains: paths are slippery. June is usually drier.
 - **Careful:** Fresh water can carry schistosomiasis.
@@ -311,6 +335,10 @@ Paddling on a small crater lake just east of Arusha.
 
 Cultural cafe beside the history museum in the old German fort, with live Tanzanian music.
 
+![The Arusha Declaration Monument, in central Arusha](https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Arusha_Declaration_Monument_by_Jaba1977_05.jpg/960px-Arusha_Declaration_Monument_by_Jaba1977_05.jpg)
+
+<sub>The Arusha Declaration Monument, in central Arusha (a stand-in, not this place). [Jaba1977, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arusha_Declaration_Monument_by_Jaba1977_05.jpg)</sub>
+
 - **Why it made the list:** Two 2026 guides single it out for live music; Thursday is the main night.
 - **May and June:** No seasonal closure found. Evenings can be wet in May, so ask about covered seating.
 - **Careful:** Arrange a taxi both ways after dark.
@@ -323,6 +351,10 @@ Cultural cafe beside the history museum in the old German fort, with live Tanzan
 #### Tengeru Cultural Tourism Programme
 
 Village walk with Meru guides, coffee made from bean to cup, a hike to Songota waterfall and a local lunch.
+
+![Banana plants and rice fields at Mto wa Mbu](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Pousse_de_riz_Mto_Wa_Mbu.jpg/960px-Pousse_de_riz_Mto_Wa_Mbu.jpg)
+
+<sub>Banana plants and rice fields at Mto wa Mbu (a stand-in, not this place). [lecucurbitacee, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pousse_de_riz_Mto_Wa_Mbu.jpg)</sub>
 
 - **Why it made the list:** Scored 4.4 from 93 reviews, and combines coffee, village life and a short hike in one outing.
 - **May and June:** No May or June information found. The long rains often last into May, so paths may be muddy.
@@ -349,6 +381,10 @@ Sources: [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-aru
 #### Arusha National Park walk and canoeing · splurge
 
 Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or so from Arusha.
+
+![Mount Meru seen across Lake Duluti](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lake_Duluti_with_Meru_view%2C_Akheri.jpg/960px-Lake_Duluti_with_Meru_view%2C_Akheri.jpg)
+
+<sub>Mount Meru seen across Lake Duluti (a stand-in, not this place). [Halidtz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_Duluti_with_Meru_view%2C_Akheri.jpg)</sub>
 
 - **Why it made the list:** One of the few parks where you can walk and paddle among wildlife; Momella Lakes score 4.8 on TripAdvisor.
 - **May and June:** May can still be in the long rains: paths are slippery. June is usually drier.
@@ -508,6 +544,10 @@ Indian and Italian restaurant on Lindi Street in Moshi.
 
 Clear, warm spring pools under trees, about an hour from Moshi, also called Chemka.
 
+![Kikuletwa (Chemka) hot springs](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Chemka_Hot_Springs_01.jpg/960px-Chemka_Hot_Springs_01.jpg)
+
+<sub>Kikuletwa (Chemka) hot springs. [Snomwajay, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chemka_Hot_Springs_01.jpg)</sub>
+
 - **Why it made the list:** Scores 4.6 from 517 TripAdvisor reviews; an easy swim day.
 - **May and June:** Rain can make paths slippery, and May water may be less clear.
 - **Careful:** Current and deep spots, no lifeguards, reports of pushy sellers. Fresh water can carry schistosomiasis.
@@ -521,6 +561,10 @@ Clear, warm spring pools under trees, about an hour from Moshi, also called Chem
 #### Lake Chala
 
 Deep crater lake on the Kenya border, for rim walks and views.
+
+![Lake Chala](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Lake_Chala_2.jpg/960px-Lake_Chala_2.jpg)
+
+<sub>Lake Chala. [Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_Chala_2.jpg)</sub>
 
 - **Why it made the list:** Scores 4.4 from 196 TripAdvisor reviews and appears in an independent guide.
 - **May and June:** May can still be in the long rains: paths are slippery. June is usually drier.
@@ -563,6 +607,10 @@ Village walk on Kilimanjaro's slopes to a tall waterfall, with coffee making and
 
 Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi Crater.
 
+![Kilimanjaro seen from the Marangu route](https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg/960px-Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg)
+
+<sub>Kilimanjaro seen from the Marangu route (a stand-in, not this place). [Christoph Strässler from Oberdorf BL, Schweiz, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg)</sub>
+
 - **Why it made the list:** A real taste of Kilimanjaro in one day; day-hike tours score 5.0 from about 90 reviews.
 - **May and June:** May can still be in the long rains: paths are slippery. June is usually drier. Take a rain jacket.
 - **Careful:** Tell the guide at once if you feel unwell at height.
@@ -576,6 +624,10 @@ Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi C
 #### Ndoro waterfall
 
 A waterfall at Marangu, on the lower slopes of Kilimanjaro, that can be part of a village day.
+
+![A waterfall near Lake Natron](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/IMGA17.jpg/960px-IMGA17.jpg)
+
+<sub>A waterfall near Lake Natron (a stand-in, not this place). [Bajcetic, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IMGA17.jpg)</sub>
 
 - **Why it made the list:** Scored 4.0 from 55 Tripadvisor reviews, which just meets the bar for things to do.
 - **May and June:** No May or June information found. The long rains often last into May, so paths may be slippery.

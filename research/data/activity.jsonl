@@ -603,3 +603,4 @@
 {"at": "2026-12-30T17:59:43-06:00", "who": "app-manager", "text": "Cards show a picture and the short facts, and details have the rest", "why": "Lists of up to 44 places stay quick to read: the best eight first, then the rest on request"}
 {"at": "2026-12-30T18:02:09-06:00", "who": "photo-finder", "text": "Listed Arusha, the north and Stone Town", "why": "Beaches next; 49 shortlists ready"}
 {"at": "2026-12-30T18:05:37-06:00", "who": "coordinator", "text": "Photos will load straight from the free library, by link", "why": "It refuses most downloads from here, and by link the app stays small and phones still keep them for offline"}
+{"at": "2026-12-30T18:10:18-06:00", "who": "photo-picker", "text": "Added photos", "why": "So each place has a preview"}

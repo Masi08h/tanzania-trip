@@ -834,7 +834,14 @@
     "count": 3406,
     "where": "Google"
    },
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/2942_10_Lipiko_%282785615707%29.jpg/960px-2942_10_Lipiko_%282785615707%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2942_10_Lipiko_%282785615707%29.jpg",
+    "shows": "A Makonde carving from Tanzania",
+    "credit": "Ann Porteus from Tasmania, Australia, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Shanga workshop",
@@ -874,7 +881,14 @@
     "where": "Google"
    },
    "website": "https://shanga.org",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg/960px-Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg",
+    "shows": "Kanga and kitenge cloth at Tengeru market near Arusha",
+    "credit": "Fanny Schertzer, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "National Natural History Museum",
@@ -915,7 +929,14 @@
     "count": 284,
     "where": "Google"
    },
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Olduvai_Museum.jpg/960px-Olduvai_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Olduvai_Museum.jpg",
+    "shows": "Inside the museum at Olduvai Gorge",
+    "credit": "David Berkowitz, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Arusha Declaration Museum",
@@ -954,7 +975,14 @@
     "count": 128,
     "where": "Google"
    },
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Arusha_Declaration_Monument_by_Jaba1977_02.jpg/960px-Arusha_Declaration_Monument_by_Jaba1977_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Arusha_Declaration_Monument_by_Jaba1977_02.jpg",
+    "shows": "The Arusha Declaration Monument",
+    "credit": "Jaba1977, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Arusha Central Market",
@@ -996,7 +1024,14 @@
     "where": "Google"
    },
    "caution": "Busy and crowded: keep valuables out of sight.",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Mtaa_wa_Arusha_Sokoni.jpg/960px-Mtaa_wa_Arusha_Sokoni.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mtaa_wa_Arusha_Sokoni.jpg",
+    "shows": "A busy local market in the Arusha region",
+    "credit": "Garnacite, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Arusha National Park walk and canoeing",
@@ -1056,7 +1091,14 @@
    "checked": "2026-12-30",
    "formerly": [
     "Arusha National Park"
-   ]
+   ],
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lake_Duluti_with_Meru_view%2C_Akheri.jpg/960px-Lake_Duluti_with_Meru_view%2C_Akheri.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Duluti_with_Meru_view%2C_Akheri.jpg",
+    "shows": "Mount Meru seen across Lake Duluti",
+    "credit": "Halidtz, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Lake Duluti canoeing",
@@ -1097,7 +1139,14 @@
     "where": "TripAdvisor"
    },
    "caution": "Fresh water can carry schistosomiasis.",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Lake_Duluti_View.jpg/960px-Lake_Duluti_View.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Duluti_View.jpg",
+    "shows": "Lake Duluti",
+    "credit": "Timz art (T.Mbilinyi), CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Materuni waterfall and coffee",
@@ -1198,7 +1247,14 @@
     "where": "TripAdvisor"
    },
    "caution": "Current and deep spots, no lifeguards, reports of pushy sellers. Fresh water can carry schistosomiasis.",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Chemka_Hot_Springs_01.jpg/960px-Chemka_Hot_Springs_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chemka_Hot_Springs_01.jpg",
+    "shows": "Kikuletwa (Chemka) hot springs",
+    "credit": "Snomwajay, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Lake Chala",
@@ -1239,7 +1295,14 @@
     "where": "TripAdvisor"
    },
    "caution": "Do not swim: crocodiles may be present. Fresh water can carry schistosomiasis.",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Lake_Chala_2.jpg/960px-Lake_Chala_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Chala_2.jpg",
+    "shows": "Lake Chala",
+    "credit": "Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Mandara Hut day walk",
@@ -1288,7 +1351,14 @@
     "where": "TripAdvisor"
    },
    "caution": "Tell the guide at once if you feel unwell at height.",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg/960px-Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg",
+    "shows": "Kilimanjaro seen from the Marangu route",
+    "credit": "Christoph Strässler from Oberdorf BL, Schweiz, CC BY-SA 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Themi Living Garden",
@@ -1820,7 +1890,14 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Arusha_Declaration_Monument_by_Jaba1977_05.jpg/960px-Arusha_Declaration_Monument_by_Jaba1977_05.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Arusha_Declaration_Monument_by_Jaba1977_05.jpg",
+    "shows": "The Arusha Declaration Monument, in central Arusha",
+    "credit": "Jaba1977, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Tengeru Cultural Tourism Programme",
@@ -1859,7 +1936,14 @@
    "kind": "todo",
    "rough": true,
    "price": "Not found",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Pousse_de_riz_Mto_Wa_Mbu.jpg/960px-Pousse_de_riz_Mto_Wa_Mbu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pousse_de_riz_Mto_Wa_Mbu.jpg",
+    "shows": "Banana plants and rice fields at Mto wa Mbu",
+    "credit": "lecucurbitacee, CC BY 2.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Ndoro waterfall",
@@ -1896,7 +1980,14 @@
    "kind": "todo",
    "rough": true,
    "price": "Not found",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/IMGA17.jpg/960px-IMGA17.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IMGA17.jpg",
+    "shows": "A waterfall near Lake Natron",
+    "credit": "Bajcetic, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   }
  ],
  "leftOut": [
