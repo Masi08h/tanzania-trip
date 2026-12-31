@@ -78,6 +78,15 @@ test('a place that closes in May waits for June, and dinner is never a day trip 
   expect(placesFor(trip, zanzibar, { kind: 'dinner', time: '' }).map(({ name }) => name)).toContain('The Rock Restaurant');
 });
 
+test('a day trip leaves lunch open, because we will not be back for it', () => {
+  const days = guide(trip, NOW).map(({ stop, gaps }) => {
+    const [thing] = gaps.filter(({ entry }) => entry.kind === 'activity').flatMap(({ picks }) => picks.slice(0, 1));
+    return { isAway: thing !== undefined && kmFrom(stop, thing) > 25, hasLunch: gaps.some(({ entry }) => entry.kind === 'lunch') };
+  });
+  expect(days.some(({ isAway }) => isAway)).toBe(true);
+  for (const { isAway, hasLunch } of days) expect(hasLunch).toBe(!isAway);
+});
+
 test('food comes nearest first, and things to do best liked first, with the dear ones last', () => {
   const food = placesFor(trip, zanzibar, { kind: 'lunch', time: '' }).map((place) => Math.round(kmFrom(zanzibar, place) / 10));
   expect(food).toEqual([...food].sort((a, b) => a - b));

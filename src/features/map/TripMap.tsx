@@ -5,8 +5,8 @@ import { positionOf } from '../../data/places';
 import outline from '../../data/outlineMap.json';
 import towns from '../../data/towns.json';
 import { iconPath } from '../../components/Icon';
-import type { Person, Stop } from '../../data/types';
-import { groupNearby } from '../../lib/clusters';
+import type { Person, Position, Stop } from '../../data/types';
+import { comesApart, groupNearby } from '../../lib/clusters';
 import { colourOf, initial, type Whereabouts } from '../../lib/family';
 import type { MapPlace } from './mapPlaces';
 import { wheelZoom } from './wheelZoom';
@@ -25,6 +25,8 @@ const NAMES_FROM = 14;
 /** Smaller towns on the plain map appear from this zoom. Cities always show. */
 const TOWNS_FROM = 7.5;
 const CITY_RANK = 4;
+/** How far past the edges to draw pins, in map-widths, so there are some to drag into sight. */
+const LOOK_AHEAD = 0.5;
 /** Pins closer than this, in pixels, become one with a number on it. */
 const PIN_REACH = 38;
 /** The part of a pin you can tap, in pixels. */
@@ -143,15 +145,14 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
     routeLayer.current = L.layerGroup().addTo(view);
     ideaLayer.current = L.layerGroup().addTo(view);
     peopleLayer.current = L.layerGroup().addTo(view);
-    // Far out, ideas would pile up on top of each other, so show them in steps.
-    const showIdeas = () => {
-      box.current?.classList.toggle('hide-ideas', view.getZoom() < IDEAS_FROM);
+    // Far out, names would pile up on top of each other, so show them in steps.
+    const showNames = () => {
       box.current?.classList.toggle('hide-towns', view.getZoom() < TOWNS_FROM);
       box.current?.classList.toggle('hide-idea-names', view.getZoom() < NAMES_FROM);
     };
-    view.on('zoomend', showIdeas);
+    view.on('zoomend', showNames);
     view.on('click', ({ latlng }) => latestTap.current(latlng.lat, latlng.wrap().lng));
-    showIdeas();
+    showNames();
     view.on('zoomend resize', () => tidyTowns(view));
     map.current = view;
 
@@ -204,38 +205,56 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
   }, [stops]);
 
   // Pins, grouped afresh at every zoom. The one whose card is open always stands on its own.
+  // Only those in sight are drawn, and moving the map leaves the ones already there alone, so an old phone keeps up.
   useEffect(() => {
     const view = map.current!;
-    const layer = ideaLayer.current!;
+    const layer = ideaLayer.current!.clearLayers();
+    const drawn = new Map<string, L.Marker>();
+    let groups: MapPlace[][] = [];
+    let groupedAt = NaN;
     const open = (group: MapPlace[]) => {
-      const bounds = L.latLngBounds(group.map(({ at }) => at));
-      const isApart = view.getBoundsZoom(bounds) < APART && view.getZoom() < APART;
-      if (group.length > 1 && isApart) {
+      const spots = group.map(({ at }) => at);
+      const bounds = L.latLngBounds(spots);
+      if (group.length > 1 && comesApart(spots) && view.getBoundsZoom(bounds) < APART && view.getZoom() < APART) {
         latestOpen.current([]);
         view.flyToBounds(bounds, { ...FIT_ROOM, maxZoom: APART, duration: 0.6 });
       } else latestOpen.current(group.map(({ key }) => key));
     };
-    const draw = () => {
-      layer.clearLayers();
-      const zoom = view.getZoom();
+    const group = (zoom: number) => {
       const spots = places.map((place) => ({ place, ...pick(view.project(place.at, zoom)) }));
-      const groups = [...spots.filter(({ place }) => place.key === selected).map((spot) => [spot]), ...groupNearby(spots.filter(({ place }) => place.key !== selected), PIN_REACH)];
-      for (const members of groups) {
-        const group = members.map(({ place }) => place);
-        const [first] = group;
-        const isOne = group.length === 1;
-        const name = isOne ? first.place.name : `${group.length} places`;
-        const at = isOne ? first.at : L.latLngBounds(group.map((place) => place.at)).getCenter();
-        const marker = L.marker(at, { icon: isOne ? placeIcon(first, first.key === selected) : icon('place-pin many', String(group.length), '', '', PIN_SIZE), title: name, alt: name, interactive: !picking, zIndexOffset: first.key === selected ? 900 : isOne ? 0 : 500 });
-        marker.on('click', () => open(group)).addTo(layer);
-        // Leaflet makes it a button, but doesn't give it a name.
-        marker.getElement()?.setAttribute('aria-label', isOne ? name : `${name}: ${group.map(({ place }) => place.name).join(', ')}`);
-      }
+      const alone = spots.filter(({ place }) => place.key === selected).map((spot) => [spot]);
+      groups = [...alone, ...groupNearby(spots.filter(({ place }) => place.key !== selected), PIN_REACH)].map((members) => members.map(({ place }) => place));
+      groupedAt = zoom;
     };
-    const redraw = () => { draw(); tidyNames(view); };
-    redraw();
-    view.on('zoomend', redraw);
-    return () => void view.off('zoomend', redraw);
+    const pinFor = (members: MapPlace[], at: Position) => {
+      const [first] = members;
+      const isOne = members.length === 1;
+      const name = isOne ? first.place.name : `${members.length} places`;
+      const marker = L.marker(at, { icon: isOne ? placeIcon(first, first.key === selected) : icon('place-pin many', String(members.length), '', '', PIN_SIZE), title: name, alt: name, interactive: !picking, zIndexOffset: first.key === selected ? 900 : isOne ? 0 : 500 });
+      marker.on('click', () => open(members)).addTo(layer);
+      // Leaflet makes it a button, but doesn't give it a name.
+      marker.getElement()?.setAttribute('aria-label', isOne ? name : `${name}: ${members.map(({ place }) => place.name).join(', ')}`);
+      return marker;
+    };
+    const draw = () => {
+      const zoom = view.getZoom();
+      // A hidden map has no edges yet, so everything counts as in sight.
+      const isHidden = !view.getSize().x;
+      if (zoom !== groupedAt) group(zoom);
+      const sight = view.getBounds().pad(LOOK_AHEAD);
+      const wanted = new Map(groups.flatMap((members) => {
+        const { lat, lng } = L.latLngBounds(members.map(({ at }) => at)).getCenter();
+        const isInSight = isHidden || (zoom >= IDEAS_FROM && sight.contains([lat, lng]));
+        return isInSight ? [[members.map(({ key }) => key).join(), { members, at: [lat, lng] as Position }] as const] : [];
+      }));
+      for (const [id, marker] of drawn) if (!wanted.has(id)) { marker.remove(); drawn.delete(id); }
+      const missing = [...wanted].filter(([id]) => !drawn.has(id));
+      for (const [id, { members, at }] of missing) drawn.set(id, pinFor(members, at));
+      if (missing.length) tidyNames(view);
+    };
+    draw();
+    view.on('moveend', draw);
+    return () => void view.off('moveend', draw);
   }, [places, selected, picking]);
 
   // Keeps the open place in sight, above its card.
@@ -294,17 +313,19 @@ export function TripMap({ stops, places, selected, everyone, people, focus, onTa
 
 /** Hides place names that would run into another name or pin. The open place keeps its own. */
 function tidyNames(view: L.Map) {
-  const markers = [...view.getContainer().querySelectorAll('.marker:has(.place-pin)')].sort((a, b) => Number(Boolean(b.querySelector('.open'))) - Number(Boolean(a.querySelector('.open'))));
-  const pins = markers.map((marker) => ({ marker, box: marker.querySelector('.place-pin')!.getBoundingClientRect() }));
-  const names: DOMRect[] = [];
-  for (const marker of markers) {
-    const name = marker.querySelector('.marker-name')!;
-    name.classList.remove('hidden-name');
-    const box = name.getBoundingClientRect();
-    const isHit = names.some((other) => overlaps(box, other)) || pins.some((pin) => pin.marker !== marker && overlaps(box, pin.box));
-    if (isHit && !marker.querySelector('.open')) name.classList.add('hidden-name');
-    else names.push(box);
-  }
+  const markers = [...view.getContainer().querySelectorAll('.marker:has(.place-pin)')].map((marker) => ({
+    pin: marker.querySelector('.place-pin')!, name: marker.querySelector('.marker-name')!, isOpen: marker.querySelector('.open') !== null,
+  })).sort((a, b) => Number(b.isOpen) - Number(a.isOpen));
+  // Measures everything in one go. Going back and forth between changing and measuring is slow.
+  markers.forEach(({ name }) => name.classList.remove('hidden-name'));
+  const boxes = markers.map(({ pin, name }) => ({ pin: pin.getBoundingClientRect(), name: name.getBoundingClientRect() }));
+  const shown: DOMRect[] = [];
+  markers.forEach(({ name, isOpen }, index) => {
+    const box = boxes[index].name;
+    const isHit = shown.some((other) => overlaps(box, other)) || boxes.some(({ pin }, other) => other !== index && overlaps(box, pin));
+    if (isHit && !isOpen) name.classList.add('hidden-name');
+    else shown.push(box);
+  });
 }
 const overlaps = (a: DOMRect, b: DOMRect) => a.width > 0 && b.width > 0 && a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
 

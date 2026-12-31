@@ -3,8 +3,8 @@ import { suggestions, type Suggestion } from '../data/suggestions';
 import type { Stop } from '../data/types';
 import { kmForTheDay } from './distance';
 
-/** As far as we'd go and come back in a day, in km. */
-const DAY_TRIP = 75;
+/** As far as people go and come back in a day, in a straight line, in km. Kilimanjaro's lower slopes are about 95 from Arusha. */
+const DAY_TRIP = 110;
 /** Stops this close to each other share the places around them. */
 const SAME_TOWN = 10;
 
