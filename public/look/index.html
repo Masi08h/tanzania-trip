@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf-8><title>look</title><style>body{margin:0;background:#666}#o{display:flex;flex-wrap:wrap;gap:4px}iframe{position:fixed;left:-3000px;width:900px;height:900px}</style><p id=state>Starting</p><div id=o></div><iframe id=f src="/guide/"></iframe>
+<script type=module>
+import * as pdfjs from './pdf.min.mjs';pdfjs.GlobalWorkerOptions.workerSrc='./pdf.worker.min.mjs';
+const say=t=>state.textContent=t,wait=ms=>new Promise(r=>setTimeout(r,ms));
+const q=new URLSearchParams(location.search);const cols=+(q.get('columns')||6);
+const d=()=>f.contentDocument;let b;while(!(b=d()?.querySelector('main button'))||b.disabled)await wait(300);b.click();
+let a;while(!(a=d().querySelector('main a[href^="blob:"]'))){say(d().querySelector('main').innerText.slice(0,80));await wait(500)}
+const data=new Uint8Array(await(await f.contentWindow.fetch(a.href)).arrayBuffer());
+const doc=await pdfjs.getDocument({data}).promise;
+window.show=async(from,to)=>{o.textContent='';for(let n=from;n<=Math.min(to,doc.numPages);n++){const p=await doc.getPage(n);const s=(innerWidth/cols-6)/612;const v=p.getViewport({scale:s});const c=document.createElement('canvas');c.width=v.width;c.height=v.height;o.append(c);await p.render({canvasContext:c.getContext('2d'),viewport:v}).promise}say('Shown '+from+' to '+to)};
+let at=1;const step=cols*2;await show(at,at+step-1);
+addEventListener('keydown',async e=>{if(e.key==='n'){at+=step;await show(at,at+step-1)}});
+</script>
