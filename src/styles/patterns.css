@@ -9,6 +9,7 @@
 .row { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; }
 .name { font: 600 1.1875rem/1.25 var(--ui); overflow-wrap: break-word; }
 .sub { color: var(--muted); font-size: .875rem; }
+.sub a { color: inherit; }
 .time { font: 400 .9375rem var(--mono); }
 .centred { text-align: center; }
 .only-read { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -63,8 +64,8 @@
 .place::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
 .place-side { flex: none; align-self: flex-start; display: flex; flex-direction: column; gap: 8px; width: 96px; }
 .place-side .btn { z-index: 1; position: relative; }
-.place-thumb { display: grid; place-items: center; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--r-control); background: color-mix(in srgb, var(--accent) 12%, #fff); color: var(--accent); }
-.place-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.place-thumb { position: relative; display: grid; place-items: center; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--r-control); background: color-mix(in srgb, var(--accent) 12%, #fff); color: var(--accent); }
+.place-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 /* The start of a longer text. The details have all of it. */
 .note { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
 
@@ -96,7 +97,7 @@
 
 /* The wide picture on top of a card */
 .picture { margin: 0; }
-.picture img { display: block; width: 100%; height: var(--picture, clamp(120px, 24vh, 220px)); object-fit: cover; }
+.picture img { display: block; width: 100%; height: var(--picture, clamp(120px, 24vh, 220px)); object-fit: cover; background: color-mix(in srgb, var(--accent) 12%, #fff); }
 .picture figcaption { padding: 6px 20px 0; color: var(--muted); font-size: .8125rem; }
 
 /* A destination */

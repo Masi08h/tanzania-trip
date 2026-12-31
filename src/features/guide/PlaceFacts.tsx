@@ -10,17 +10,12 @@ export function PlaceCaution({ place }: { place: Place }) {
 
 /** What we found out about a place, for its details. Nothing for a place we added ourselves. */
 export function PlaceFacts({ place }: { place: Place }) {
-  const { why, mayJune, hours, rating, photo } = researchOn(place) ?? {};
+  const { why, mayJune, hours, rating } = researchOn(place) ?? {};
   const facts = Object.entries({
     'Why go': why,
     'May and June': mayJune,
     Hours: hours,
     Reviews: rating && `${rating.score.toFixed(1)} from ${rating.count.toLocaleString('en')} reviews on ${rating.where}`,
   }).filter(([, text]) => text);
-  return (
-    <>
-      {facts.length > 0 && <dl className="facts">{facts.map(([name, text]) => <div key={name}><dt>{name}</dt><dd>{text}</dd></div>)}</dl>}
-      {photo && <p className="sub">Photo: {photo.shows}. {photo.credit}</p>}
-    </>
-  );
+  return facts.length > 0 && <dl className="facts">{facts.map(([name, text]) => <div key={name}><dt>{name}</dt><dd>{text}</dd></div>)}</dl>;
 }

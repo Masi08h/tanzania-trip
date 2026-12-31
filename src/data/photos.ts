@@ -52,5 +52,5 @@ export function pictureFor(stopName = ''): Photo {
   return ofArea.find((photo) => photo !== photoForPlace(stopName)) ?? ofArea[0] ?? photos.sunrise;
 }
 
-/** The photos of researched places aren't part of the app itself. Each one loads when it's needed. */
-export const photoUrl = ({ file }: PlacePhoto) => `${import.meta.env.BASE_URL}places/${file}`;
+/** A researched place's picture at one of the widths Wikimedia keeps ready. No other widths work. */
+export const photoAt = ({ link }: PlacePhoto, width: 960 | 500) => link.replace('/960px-', `/${width}px-`);

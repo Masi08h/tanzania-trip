@@ -1,32 +1,40 @@
+import { useState } from 'react';
 import { Icon } from '../../components/Icon';
-import { photoUrl, pictureFor } from '../../data/photos';
-import type { Idea, Stop } from '../../data/types';
+import { LinkedPicture } from '../../components/LinkedPicture';
+import { photoAt, type Photo } from '../../data/photos';
+import type { Idea } from '../../data/types';
 import type { Place } from '../../lib/guide';
 import { researchOn } from '../../lib/suggestions';
 
-/** A small picture for a card. Until a place has one, its own sign fills the space. */
+/** A small picture for a card, over the place's own sign. Without a picture, or without internet, the sign fills the space. */
 export function PlaceThumb({ place }: { place: Place }) {
   const { photo, icon = place.kind } = researchOn(place) ?? {};
   return (
     <span className="place-thumb">
-      {photo ? <img src={photoUrl(photo)} alt="" width={96} height={72} loading="lazy" decoding="async" /> : <Icon name={icon} size={28} />}
+      <Icon name={icon} size={28} />
+      {photo && <LinkedPicture key={photo.link} sources={[photoAt(photo, 500)]} alt="" isLazy />}
     </span>
   );
 }
 
 interface PlacePictureProps {
-  /** Without one, or without a photo of it, it's a picture of the area. */
   place?: Pick<Idea, 'name' | 'from'>;
-  stop?: Stop;
+  /** Shown when the place has no picture, or it won't load. */
+  area?: Photo;
+  /** Told when its picture won't load. */
+  onGone?: () => void;
 }
 
 /** The wide picture on top of a card. One that isn't of the place itself says so. */
-export function PlacePicture({ place, stop }: PlacePictureProps) {
+export function PlacePicture({ place, area, onGone }: PlacePictureProps) {
   const { photo, kind } = (place && researchOn(place)) ?? {};
+  /** The link that wouldn't load. */
+  const [gone, setGone] = useState('');
+  if (!photo || photo.link === gone) return area ? <figure className="picture"><img src={area.large} alt="" /></figure> : null;
   return (
     <figure className="picture">
-      <img src={photo ? photoUrl(photo) : pictureFor(stop?.name).large} alt={photo?.shows ?? ''} />
-      {photo && !photo.isPlace && <figcaption>Not this {kind === 'food' ? 'restaurant' : 'place'}</figcaption>}
+      <LinkedPicture key={photo.link} sources={[photoAt(photo, 960), photoAt(photo, 500)]} alt={photo.shows} onGone={() => { setGone(photo.link); onGone?.(); }} />
+      {!photo.isPlace && <figcaption>Not this {kind === 'food' ? 'restaurant' : 'place'}</figcaption>}
     </figure>
   );
 }

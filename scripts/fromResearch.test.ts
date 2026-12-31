@@ -8,7 +8,7 @@ const place = (name: string, more: Partial<ResearchPlace> = {}): ResearchPlace =
 });
 const section = (...places: ResearchPlace[]): Section => ({ areas: [{ name: 'Town', words: ['town'], about: 'A town.' }], places });
 const nothing: Suggestions = { areas: [], retired: [] };
-const only = (item: ResearchPlace) => fromResearch([section(item)], nothing, () => undefined).areas[0].items[0];
+const only = (item: ResearchPlace) => fromResearch([section(item)], nothing).areas[0].items[0];
 
 test('a price or opening time only shows if it was found', () => {
   expect(known('Not found')).toBe('');
@@ -40,18 +40,26 @@ test('gluten and links stay strict', () => {
   expect(only(place('A', { sources: [{ url: 'https://wanderlog.com/list/1' }] })).link).toBe('');
 });
 
+test('a photo has to come from Wikimedia, with its credit, and a place can do without one', () => {
+  const photo = { link: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/A.jpg/960px-A.jpg', page: 'https://commons.wikimedia.org/wiki/File:A.jpg', shows: 'A', credit: 'Someone, CC BY 4.0', isPlace: true };
+  expect(only(place('A', { photo })).photo).toEqual(photo);
+  expect(only(place('A')).photo).toBeUndefined();
+  expect(problemsIn([section(place('A', { photo }), place('B'))])).toEqual([]);
+  expect(problemsIn([section(place('A', { photo: { ...photo, link: 'https://example.com/a.jpg' } }), place('B', { photo: { ...photo, credit: '' } }))])).toHaveLength(2);
+});
+
 test('two places with one name are refused, wherever they are', () => {
   expect(problemsIn([section(place('Poa Poa')), section(place('poa-poa'))])).toEqual(['poa-poa: two places have this name']);
   expect(problemsIn([section(place('Poa Poa'), place('Poa Poa Restaurant'))])).toEqual([]);
 });
 
 test('what the research drops is kept to one side, and a new name keeps the old one', () => {
-  const before = fromResearch([section(place('Old cafe'), place('Lost cafe'), place('Cafe'))], nothing, () => undefined);
-  const after = fromResearch([section(place('Cafe'), place('New cafe', { formerly: ['Old cafe'] }))], before, () => undefined);
+  const before = fromResearch([section(place('Old cafe'), place('Lost cafe'), place('Cafe'))], nothing);
+  const after = fromResearch([section(place('Cafe'), place('New cafe', { formerly: ['Old cafe'] }))], before);
   const names = (items: Suggestion[]) => items.map(({ name }) => name);
   expect(names(after.areas[0].items)).toEqual(['Cafe', 'New cafe']);
   expect(names(after.retired)).toEqual(['Lost cafe']);
   // It stays there the next time too, and comes back if the research has it again.
-  expect(names(fromResearch([section()], after, () => undefined).retired)).toEqual(['Cafe', 'New cafe', 'Lost cafe']);
-  expect(names(fromResearch([section(place('Lost cafe'), place('Cafe'), place('New cafe'))], after, () => undefined).retired)).toEqual([]);
+  expect(names(fromResearch([section()], after).retired)).toEqual(['Cafe', 'New cafe', 'Lost cafe']);
+  expect(names(fromResearch([section(place('Lost cafe'), place('Cafe'), place('New cafe'))], after).retired)).toEqual([]);
 });
