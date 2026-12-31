@@ -2,6 +2,8 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added the gluten rating for Bin Jabir. Only a review site's label was found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added a website for The Island at Pongwe. The lodge's own site is linked from its listing
 - Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for five Matemwe places. Little published; one price and one allergy note found
 - Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for five Kiwengwa and Pongwe places. Some hours, a website and gluten evidence found
 - Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for Fisherman's and Cinnamon in Nungwi. Hours, menu prices and gluten evidence found

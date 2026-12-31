@@ -1509,7 +1509,8 @@
    "gluten": {
     "level": "food",
     "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
+    "degree": "tag"
    },
    "sure": [
     "Google 4.7 from 228 ratings"
@@ -1922,7 +1923,8 @@
    "gluten": {
     "level": "food",
     "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
-    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html"
+    "source": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
+    "degree": "tag"
    },
    "sure": [
     "Tripadvisor 4.8 from 504 reviews"
@@ -1930,13 +1932,20 @@
    "unsure": [
     "How to get there and whether booking is needed",
     "No review dates seen",
-    "Pin is for Pongwe beach"
+    "Pin is for Pongwe beach",
+    "Whether people staying elsewhere can eat there",
+    "Prices not found"
    ],
    "sources": [
     {
      "url": "https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html",
      "shows": "rating, gluten-free list",
      "date": "2026"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/1198911/the-island-pongwe-lodge",
+     "shows": "website, access at low tide, meal requests",
+     "date": "2026-10"
     }
    ],
    "checked": "2026-12-31",
@@ -1946,7 +1955,8 @@
     "shows": "An outrigger boat on a beach in Zanzibar",
     "credit": "Marco Zanferrari, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "website": "http://theislandpongwe.com/"
   },
   {
    "name": "La Capannina",

@@ -179,6 +179,7 @@ Beach-side African and seafood cooking with large portions.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.8 from 343 on Tripadvisor
+- **Gluten evidence:** Only a mention
 - **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Google 4.7 from 228 ratings
 - **Not sure of:** Pin is only for Matemwe; Prices and hours not checked
@@ -324,10 +325,12 @@ Restaurant at Pongwe.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.8 from 504 on Tripadvisor
+- **Gluten evidence:** Only a mention
 - **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
 - **Sure of:** Tripadvisor 4.8 from 504 reviews
-- **Not sure of:** How to get there and whether booking is needed; No review dates seen; Pin is for Pongwe beach
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
+- **Not sure of:** How to get there and whether booking is needed; No review dates seen; Pin is for Pongwe beach; Whether people staying elsewhere can eat there; Prices not found
+- **Website:** http://theislandpongwe.com/
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026), [wanderlog.com](https://wanderlog.com/place/details/1198911/the-island-pongwe-lodge) (website, access at low tide, meal requests, 2026-10)
 - **Checked:** 2026-12-31
 
 #### La Capannina

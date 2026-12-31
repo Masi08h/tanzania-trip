@@ -58,6 +58,8 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 
 ## Latest activity
 
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added the gluten rating for Bin Jabir. Only a review site's label was found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added a website for The Island at Pongwe. The lodge's own site is linked from its listing
 - Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for five Matemwe places. Little published; one price and one allergy note found
 - Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for five Kiwengwa and Pongwe places. Some hours, a website and gluten evidence found
 - Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for Fisherman's and Cinnamon in Nungwi. Hours, menu prices and gluten evidence found
@@ -96,8 +98,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Thu 31 Dec, 2:09 AM · **Stone Town restaurants** · Starting on Stone Town eating places. Filling gluten, price, hours and website
 - Thu 31 Dec, 2:09 AM · **South-east Zanzibar restaurants** · Reading menus for Paje and Jambiani places. Filling gluten, price, hours and websites
 - Thu 31 Dec, 2:09 AM · **Coordinator** · Started a new round on gluten, prices, hours and websites. Most of the 91 restaurants had only a review-site label for gluten, and few had prices
-- Thu 31 Dec, 12:31 AM · **Coordinator** · Version 1.9.0 of the app is ready in the preview, with all 172 places. Every test passes, and each photo has been looked at
-- Thu 31 Dec, 12:28 AM · **Coordinator** · Wrote Tripadvisor the same way everywhere. It was spelled two ways, sometimes on the same card
 
 Everything since the start is in the [full activity log](activity.md).
 
