@@ -9,7 +9,7 @@ import type { Idea, Stop } from '../../data/types';
 import { localNow } from '../../lib/dates';
 import { whereWeShouldBe, type Expected } from '../../lib/expected';
 import { whereEveryoneIs } from '../../lib/family';
-import { keyOf, spotOf } from '../../lib/suggestions';
+import { keyOf, kmFrom, spotOf } from '../../lib/suggestions';
 import { routeOf } from '../../lib/itinerary';
 import { useNow } from '../../lib/useNow';
 import { useToast } from '../../state/ToastContext';
@@ -30,6 +30,9 @@ import { mapPlaces } from './mapPlaces';
 import { PlaceCard, PlaceChoice } from './PlaceCard';
 import { TripMap, type MapFocus } from './TripMap';
 
+/** How far around a stop the map opens on, in km. */
+const AROUND = 30;
+
 /** What the next tap on the map is for: this person's spot, or a place that isn't on the map. */
 type Picking = 'me' | { collection: 'ideas'; item: Idea } | { collection: 'stops'; item: Stop };
 
@@ -45,8 +48,9 @@ export function MapPage({ param }: PageProps) {
   const ideas = useEditor('ideas', 'Place');
 
   const [dialog, setDialog] = useState<'share' | 'going' | null>(null);
-  /** The places whose card is open over the map. More than one when they're too close together to tell apart. */
-  const [tapped, setTapped] = useState<string[]>([]);
+  /** The places under the pin that was tapped, and the one whose card is open, if there's a choice. */
+  const [{ keys: tapped, chosen }, setPin] = useState<{ keys: string[]; chosen?: string }>({ keys: [] });
+  const setTapped = (keys: string[]) => setPin({ keys });
   const [sheet, setSheet] = useState<'details' | 'suggest' | null>(null);
   const [picking, setPicking] = useState<Picking | null>(null);
   /** Where someone tapped the map, before saying what's there. */
@@ -59,7 +63,7 @@ export function MapPage({ param }: PageProps) {
     // Opens on where our plans say we are, unless someone chose to look at another place today.
     if (expected && !param && expected.stop.id === here?.id) return focusOn(expected);
     const at = here && positionOf(here);
-    return at && !param ? { at, how: 'area', fit: places.filter(({ stop }) => stop.id === here.id).map((place) => place.at) } : null;
+    return at && !param ? { at, how: 'area', fit: around(here) } : null;
   });
 
   /** True once the map shows somewhere other than where our plans say we are. */
@@ -67,11 +71,15 @@ export function MapPage({ param }: PageProps) {
 
   const everyone = useMemo(() => whereEveryoneIs(trip, now, today.date), [trip, now]);
   const near = places.filter(({ key }) => tapped.includes(key));
-  const open = near.length === 1 ? near[0] : undefined;
+  const open = near.length === 1 ? near[0] : near.find(({ key }) => key === chosen);
 
+  /** The places close to a stop, to open the map on. A day trip further away is there when you move it. */
+  function around(stop: Stop) {
+    return places.filter((item) => item.stop?.id === stop.id && kmFrom(stop, item.place) <= AROUND).map((place) => place.at);
+  }
   /** Close up for a plan, or the whole destination while nothing is on. */
   function focusOn({ at, stop, plan }: Expected): MapFocus {
-    return { at, how: 'area', fit: plan ? [at] : places.filter((place) => place.stop.id === stop.id).map((place) => place.at) };
+    return { at, how: 'area', fit: plan ? [at] : around(stop) };
   }
   const show = ({ lat, lng }: { lat?: number; lng?: number }) => { setIsAway(true); setFocus({ at: [lat!, lng!], how: 'closeUp' }); };
   function startPicking(next: Picking) {
@@ -134,8 +142,8 @@ export function MapPage({ param }: PageProps) {
               <button className="btn primary" onClick={() => addHere(spot)}>Add a place here</button>
             </MapHint>
           )}
-          {open && !picking && <PlaceCard place={open} onSuggest={() => setSheet('suggest')} onDetails={() => setSheet('details')} onClose={() => setTapped([])} />}
-          {near.length > 1 && !picking && <PlaceChoice places={near} onChoose={(key) => setTapped([key])} onClose={() => setTapped([])} />}
+          {open && !picking && <PlaceCard key={open.key} place={open} onSuggest={() => setSheet('suggest')} onDetails={() => setSheet('details')} onBack={near.length > 1 ? () => setTapped(tapped) : undefined} onClose={() => setTapped([])} />}
+          {near.length > 1 && !open && !picking && <PlaceChoice places={near} onChoose={(key) => setPin({ keys: tapped, chosen: key })} onClose={() => setTapped([])} />}
         </section>
         <div className="panels">
           {here && !positionOf(here) && (
@@ -152,7 +160,7 @@ export function MapPage({ param }: PageProps) {
       {open && sheet === 'suggest' && <AddToDayForm place={open.place} stop={open.stop} onClose={() => setSheet(null)} />}
       {open && sheet === 'details' && ('id' in open.place
         ? <IdeaSheet ideaId={open.place.id} onClose={() => setSheet(null)} onShow={() => setSheet(null)} onPlace={(item) => startPicking({ collection: 'ideas', item })} />
-        : <PlaceDetails place={open.place} stop={open.stop} suggestLabel="Suggest it for a day" onSuggest={() => setSheet('suggest')} onClose={() => setSheet(null)} />)}
+        : <PlaceDetails place={open.place} stop={open.stop} suggestLabel="Suggest it for a day" onSuggest={open.stop && (() => setSheet('suggest'))} onClose={() => setSheet(null)} />)}
       {dialog === 'share' && <ShareDialog onClose={() => setDialog(null)} onPickSpot={() => { setDialog(null); startPicking('me'); }} />}
       {dialog === 'going' && me && <OutingForm person={me} current={everyone.find(({ person }) => person.id === me.id)?.outing} onClose={() => setDialog(null)} />}
       {ideas.isOpen && <IdeaForm editor={ideas} stops={route} />}

@@ -58,6 +58,8 @@ test('a saved place keeps its details when its name changes, or when we stop sug
 });
 
 test('a stop offers what is a day trip away, but not across the sea', () => {
+  const [arusha] = sampleTrip.stops;
+  expect(offeredAt(sampleTrip, arusha)).toEqual(expect.arrayContaining(['Tarangire game drive', 'Materuni waterfall and coffee', 'Mandara Hut day walk']));
   const [karatu, stoneTown] = [stop('Karatu'), stop('Stone Town')];
   expect(offeredAt(tripWith(karatu), karatu)).toEqual(expect.arrayContaining(['Lilac Cafe', 'Ngorongoro Crater floor game drive']));
   const zanzibar = offeredAt(tripWith(stoneTown), stoneTown);

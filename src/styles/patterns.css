@@ -262,11 +262,17 @@ p.careful svg { margin-top: 2px; color: #7c3000; }
 .marker-name:empty, .marker-name.hidden-name { display: none; }
 .map .leaflet-marker-icon:focus-visible { outline: none; }
 .map .leaflet-marker-icon:focus-visible .place-pin { outline: 3px solid var(--text); outline-offset: 2px; }
-.map .hide-ideas .leaflet-marker-icon:has(.place-pin), .map .hide-idea-names .place-pin:not(.open) + .marker-name { display: none; }
+.map .hide-idea-names .place-pin:not(.open) + .marker-name { display: none; }
 
 /* The card for a tapped place, over the bottom of the map */
 .map-place { position: absolute; z-index: 1; inset: auto 12px 30px; box-sizing: border-box; max-width: 460px; max-height: calc(100% - 42px); overflow: auto; margin: 0 auto; display: flex; flex-direction: column; gap: 4px; padding: 12px 16px 16px; border-radius: calc(var(--r-panel) - 6px); background: var(--solid); box-shadow: 0 2px 12px rgba(0, 0, 0, .25); animation: rise .26s var(--settle) both; }
-.map-place .section .btn { margin-right: -12px; }
+.map-title { position: sticky; top: -12px; z-index: 1; display: flex; align-items: center; margin: -12px -16px 0; padding: 8px 4px 0 16px; background: var(--solid); }
+.map-title .name { flex: 1; min-width: 0; }
+.map-title:has(.btn + .name) { padding-left: 4px; }
+.map-place .menu-row .row { flex-wrap: nowrap; }
+.map-about { display: flex; align-items: flex-start; gap: 12px; }
+.map-about > div { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+.map-about .place-thumb { flex: none; width: 96px; }
 .map-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr)); gap: 8px; margin-top: 8px; }
 .map-actions .btn { min-height: 44px; padding: 6px; font-size: .875rem; }
 .marker-name { padding: 0 6px; border-radius: 6px; background: rgba(255, 255, 255, .9); color: var(--text); font: 600 .75rem/1.5 var(--ui); white-space: nowrap; }

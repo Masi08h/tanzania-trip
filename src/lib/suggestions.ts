@@ -12,10 +12,17 @@ const byName = new Map<string, Suggestion>([
   ...suggestions.flatMap(({ items }) => items.flatMap((place) => (place.formerly ?? []).map((name) => [slugOf(name), place] as const))),
   ...suggestions.flatMap(({ items }) => items.map((place) => [slugOf(place.name), place] as const)),
 ]);
-const areaOf = new Map(suggestions.flatMap((area) => area.items.map((place) => [place, area] as const)));
+const areas = new Map(suggestions.flatMap((area) => area.items.map((place) => [place, area] as const)));
 
+type Named = Pick<Idea, 'name' | 'from'>;
 /** The research on a place, by its name or by the suggestion it was saved from. */
-export const researchOn = ({ name, from = '' }: Pick<Idea, 'name' | 'from'>): Suggestion | undefined => byName.get(slugOf(name)) ?? byName.get(from);
+export const researchOn = ({ name, from = '' }: Named): Suggestion | undefined => byName.get(slugOf(name)) ?? byName.get(from);
+
+/** The part of the country a researched place is in. */
+export function areaOf(place: Named): Area | undefined {
+  const research = researchOn(place);
+  return research && areas.get(research);
+}
 
 /** The same for a researched place before and after one of us saves it, whatever it's called. */
 export function keyOf(place: Suggestion | Idea): string {
@@ -56,8 +63,7 @@ const CLOSE = 10;
 export function howFar(stop: Stop | undefined, place: Suggestion | Idea): string {
   const km = stop ? kmFrom(stop, place) : Infinity;
   if (!stop || km <= CLOSE || km === Infinity) return '';
-  const research = researchOn(place);
-  const area = research && areaOf.get(research);
+  const area = areaOf(place);
   const away = `about ${Math.round(km / 5) * 5} km away`;
   return area && area !== aboutPlace(stop) ? `${area.name}, ${away}` : away.replace('a', 'A');
 }
