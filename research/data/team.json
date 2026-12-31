@@ -99,6 +99,6 @@
  "photo-picker": {
   "title": "Photo picker",
   "boss": "photos-manager",
-  "state": "working"
+  "state": "finished"
  }
 }

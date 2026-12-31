@@ -608,3 +608,4 @@
 {"at": "2026-12-30T18:17:05-06:00", "who": "app-manager", "text": "Photos now load by link, with a smaller copy for lists", "why": "Next the app saves the ones for our stops, slowly, so they're there without internet"}
 {"at": "2026-12-30T18:19:08-06:00", "who": "photo-finder", "text": "Listing the south, west and food categories", "why": "74 shortlists ready for the picker"}
 {"at": "2026-12-30T23:49:06-06:00", "who": "coordinator", "text": "Chose the last photos", "why": "So every place has a picture, labelled when it shows somewhere else"}
+{"at": "2026-12-30T23:55:18-06:00", "who": "coordinator", "text": "Looking at every photo in the app itself", "why": "So far only names and descriptions were read, and a wrong picture would mislead whoever votes"}
