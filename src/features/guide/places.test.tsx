@@ -1,4 +1,4 @@
-import { render, screen, within } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { expect, test, vi } from 'vitest';
 import { suggestions, type Suggestion } from '../../data/suggestions';
@@ -15,7 +15,7 @@ function withResearch(name: string, more: Partial<Suggestion>): Suggestion {
   const place = all.find((item) => item.name === name)!;
   return Object.assign(place, more);
 }
-const photo = { file: 'grill.webp', shows: 'Grilled fish at a market', credit: 'Someone, CC BY 4.0', isPlace: false };
+const photo = { link: 'https://upload.wikimedia.org/thumb/960px-Grill.jpg', page: 'https://commons.wikimedia.org/wiki/File:Grill.jpg', shows: 'Grilled fish at a market', credit: 'Someone, CC BY 4.0', isPlace: false };
 const details = (place: Place) => render(<PlaceDetails place={place} stop={zanzibar} suggestLabel="Suggest it for a day" onSuggest={() => {}} onClose={() => {}} />);
 
 test('a card is short, and its details have the rest', async () => {
@@ -37,11 +37,27 @@ test('a card is short, and its details have the rest', async () => {
 test('a picture of something else says so, and every picture says who took it', () => {
   const { unmount } = details(withResearch('Lukmaan Restaurant', { photo }));
   expect(screen.getByText('Not this restaurant')).toBeTruthy();
-  expect(screen.getByRole('img', { name: 'Grilled fish at a market' }).getAttribute('src')).toContain('places/grill.webp');
-  expect(screen.getByText('Photo: Grilled fish at a market. Someone, CC BY 4.0')).toBeTruthy();
+  expect(screen.getByRole('img', { name: 'Grilled fish at a market' }).getAttribute('src')).toContain('960px-Grill.jpg');
+  expect(screen.getByRole('link', { name: 'Someone, CC BY 4.0' }).getAttribute('href')).toBe(photo.page);
   unmount();
   details(withResearch('Lukmaan Restaurant', { photo: { ...photo, isPlace: true } }));
   expect(screen.queryByText('Not this restaurant')).toBeNull();
+});
+
+test('without internet the details use the copy from the list, and if there is none it all looks as if there never was a picture', () => {
+  const place = withResearch('Lukmaan Restaurant', { photo });
+  details(place);
+  const picture = () => screen.queryByRole('img', { name: 'Grilled fish at a market' });
+  fireEvent.error(picture()!);
+  expect(picture()!.getAttribute('src')).toContain('500px-Grill.jpg');
+  fireEvent.error(picture()!);
+  expect([picture(), screen.queryByText('Not this restaurant'), screen.queryByText(/^Photo:/)]).toEqual([null, null, null]);
+
+  render(<ul><PlaceRow place={place} onOpen={() => {}} /></ul>);
+  const thumb = document.querySelector('.place-thumb')!;
+  expect(thumb.querySelector('img')!.getAttribute('src')).toContain('500px-Grill.jpg');
+  fireEvent.error(thumb.querySelector('img')!);
+  expect([thumb.querySelector('img'), Boolean(thumb.querySelector('svg'))]).toEqual([null, true]);
 });
 
 test('without a picture or anything known, nothing looks missing', () => {

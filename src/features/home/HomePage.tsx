@@ -1,5 +1,5 @@
 import { Screen } from '../../components/Screen';
-import { photoForPlace, photos } from '../../data/photos';
+import { photoForPlace, photos, pictureFor } from '../../data/photos';
 import { addDays, count, localNow } from '../../lib/dates';
 import { dayToPlan } from '../../lib/guide';
 import { startDay } from '../../lib/here';
@@ -50,7 +50,7 @@ export function HomePage() {
   return (
     <>
       <Screen title={stop?.name ?? 'Tanzania'} titleHref={stop && '#where'} photo={photoForPlace(stop?.name) ?? photos.sunrise} layout="split">
-        {guideFirst ? <DayGuide key={day.date} day={day} picture={<PlacePicture stop={stop} />} onOpen={calendar.openEntry} /> : <NextPlan entry={next} now={now} stop={next ? stopOn(trip, next.date) : stop} hasDates={Boolean(start)} onOpen={() => next && calendar.openEntry(next)} />}
+        {guideFirst ? <DayGuide key={day.date} day={day} picture={<PlacePicture area={pictureFor(stop?.name)} />} onOpen={calendar.openEntry} /> : <NextPlan entry={next} now={now} stop={next ? stopOn(trip, next.date) : stop} hasDates={Boolean(start)} onOpen={() => next && calendar.openEntry(next)} />}
         <div className="panels">
           {waiting.length > 0 && (
             <button className="btn primary" onClick={() => asMe(() => calendar.openEntry(waiting[0]))}>{count(waiting.length, 'thing')} {waiting.length === 1 ? 'needs' : 'need'} your vote</button>

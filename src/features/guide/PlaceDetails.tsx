@@ -1,12 +1,11 @@
-import { Dialog } from '../../components/Dialog';
 import type { Stop } from '../../data/types';
 import { checkOf } from '../../lib/gluten';
 import { bestTimes, type Place } from '../../lib/guide';
-import { howFar, researchOn } from '../../lib/suggestions';
+import { howFar } from '../../lib/suggestions';
 import { GlutenLabel } from '../gluten/GlutenLabel';
+import { PlaceDialog } from './PlaceDialog';
 import { PlaceCaution, PlaceFacts } from './PlaceFacts';
 import { PlaceLinks } from './PlaceLinks';
-import { PlacePicture } from './PlacePicture';
 
 interface PlaceDetailsProps {
   place: Place;
@@ -23,7 +22,7 @@ export function PlaceDetails({ place, stop, suggestLabel, onSuggest, onClose }: 
   const gluten = checkOf(place);
   const facts = [place.price, best && `Best in the ${best.join(' or ')}`, howFar(stop, place)].filter(Boolean).join(' · ');
   return (
-    <Dialog title={place.name} picture={researchOn(place)?.photo && <PlacePicture place={place} />} onClose={onClose}>
+    <PlaceDialog place={place} closeLabel="Back" onClose={onClose}>
       {place.note && <p>{place.note}</p>}
       {facts && <p className="sub">{facts}</p>}
       {place.kind === 'food' && (
@@ -36,7 +35,6 @@ export function PlaceDetails({ place, stop, suggestLabel, onSuggest, onClose }: 
       {onSuggest && <button className="btn primary" onClick={onSuggest}>{suggestLabel}</button>}
       <PlaceFacts place={place} />
       <PlaceLinks place={place} stop={stop} />
-      <button className="btn quiet" onClick={onClose}>Back</button>
-    </Dialog>
+    </PlaceDialog>
   );
 }

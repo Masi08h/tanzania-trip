@@ -1,6 +1,7 @@
 import { Dialog } from '../../components/Dialog';
 import { Icon } from '../../components/Icon';
 import { More } from '../../components/More';
+import { pictureFor } from '../../data/photos';
 import { itemFor } from '../../lib/calendarFile';
 import { absenceId, whoComes } from '../../lib/coming';
 import { clock, dayName, localNow } from '../../lib/dates';
@@ -49,7 +50,7 @@ export function PlanSheet({ entry, onOpenEntry, onOpenIdea, onChange, onClose }:
   });
 
   return (
-    <Dialog title={title} className="plan-sheet" picture={<PlacePicture place={idea ?? { name: title }} stop={stop} />} onClose={onClose}>
+    <Dialog title={title} className="plan-sheet" picture={<PlacePicture place={idea ?? { name: title }} area={pictureFor(stop?.name)} />} onClose={onClose}>
       <p className="sub">{[[day, clock(time)].filter(Boolean).join(', '), label !== title && label].filter(Boolean).join(' · ')}</p>
       {trip.people.length > 0 && (
         <div className="going">

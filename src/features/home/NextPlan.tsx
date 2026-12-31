@@ -1,3 +1,4 @@
+import { pictureFor } from '../../data/photos';
 import type { Stop } from '../../data/types';
 import { clock, dayName, minutesOf } from '../../lib/dates';
 import { directionsLink } from '../../lib/googleMaps';
@@ -18,7 +19,7 @@ interface NextPlanProps {
 
 /** What we're doing now or next, with its photo and the way there. Tapping anywhere else on it shows the details. */
 export function NextPlan({ entry, now, stop, hasDates, onOpen }: NextPlanProps) {
-  const picture = <PlacePicture place={entry && (entry.idea ?? { name: entry.title })} stop={stop} />;
+  const picture = <PlacePicture place={entry && (entry.idea ?? { name: entry.title })} area={pictureFor(stop?.name)} />;
 
   if (!entry) {
     return (
