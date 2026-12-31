@@ -31,14 +31,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/European_Margaretha_pizza.jpg/960px-European_Margaretha_pizza.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:European_Margaretha_pizza.jpg",
       "shows": "A margherita pizza",
-      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "credit": "The Pizza Bike, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Well rated on TripAdvisor and Google, with reviews through late 2026. A relaxed garden meal in town.",
@@ -69,14 +69,14 @@
      "gluten": {
       "level": "unsafe",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "A 2019 report of flour beside the gluten-free pizza was found in an earlier check. It stands, though nobody could open the review again. An undated Wanderlog listing mentions rice-flour pizza, and TripAdvisor tags gluten-free options."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
-      "shows": "Steak and mashed potatoes in Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Chicken_Khana.jpg/960px-Chicken_Khana.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Khana.jpg",
+      "shows": "A Nepali set meal",
+      "credit": "Gaurav Dhwaj Khadka, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Highly rated on TripAdvisor and Google, with reviews as recent as November 2026.",
@@ -88,7 +88,8 @@
      },
      "hours": "Closed Monday. Tuesday to Sunday, about 10 or 11 am to 11 pm",
      "caution": "Not safe for a strict gluten-free diet: a 2019 report put flour beside the gluten-free pizza.",
-     "website": "http://www.georges.co.tz/"
+     "website": "http://www.georges.co.tz/",
+     "websitePicture": true
     },
     {
      "kind": "food",
@@ -108,13 +109,13 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
-      "shows": "Grilled meat and fish",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Grill_time.jpg/960px-Grill_time.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grill_time.jpg",
+      "shows": "Skewers on a charcoal grill in Tanzania",
       "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
@@ -145,14 +146,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg",
-      "shows": "Chapati and beans",
-      "credit": "Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/%275%27_A_vegetarian_thali%2C_traditional_style_of_serving_a_meal_in_India.jpg/960px-%275%27_A_vegetarian_thali%2C_traditional_style_of_serving_a_meal_in_India.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:'5'_A_vegetarian_thali,_traditional_style_of_serving_a_meal_in_India.jpg",
+      "shows": "A vegetarian thali",
+      "credit": "Ankur P, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.8 from about 300 TripAdvisor reviews and 4.7 from 642 on Google, and it is cheap.",
@@ -183,14 +184,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg",
-      "page": "https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg",
-      "shows": "A table set in an Asian restaurant",
-      "credit": "User:PCStuff, CC BY-SA 3.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Fried_rice_with_seafood.jpg/960px-Fried_rice_with_seafood.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fried_rice_with_seafood.jpg",
+      "shows": "Fried rice with seafood",
+      "credit": "Geoffreyrabbit, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.8 from 710 TripAdvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.",
@@ -217,7 +218,7 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
@@ -247,10 +248,10 @@
      "price": "",
      "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/2942_10_Lipiko_%282785615707%29.jpg/960px-2942_10_Lipiko_%282785615707%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:2942_10_Lipiko_%282785615707%29.jpg",
-      "shows": "A Makonde carving from Tanzania",
-      "credit": "Ann Porteus from Tasmania, Australia, CC BY 2.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Stone_Town%2C_Zanzibar%2C_afri%C4%8Dke_maske.jpg/960px-Stone_Town%2C_Zanzibar%2C_afri%C4%8Dke_maske.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stone_Town,_Zanzibar,_afri%C4%8Dke_maske.jpg",
+      "shows": "Carved masks for sale in Stone Town",
+      "credit": "DjordjeMarkovic, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.5 from over 3,000 Google reviews and 4.2 from 1,200 on TripAdvisor; good for an hour or two of art.",
@@ -412,14 +413,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
-      "shows": "A typical Tanzanian dinner",
-      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Makande.jpg/960px-Makande.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Makande.jpg",
+      "shows": "Makande, a Tanzanian dish of maize and beans",
+      "credit": "Pare Editor, CC BY 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.5 from 232 Google reviews and 4.7 from 19 on TripAdvisor, and HappyCow tags it gluten-free.",
@@ -446,13 +447,13 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
-      "shows": "A typical Tanzanian dinner",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Cooked_bananas_with_meat_and_vegetables.JPG/960px-Cooked_bananas_with_meat_and_vegetables.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Cooked_bananas_with_meat_and_vegetables.JPG",
+      "shows": "Bananas cooked with meat and vegetables in Tanzania",
       "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
@@ -480,14 +481,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
-      "shows": "Steak and mashed potatoes in Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/A_plate_of_beef_and_chips_at_a_restaurant_in_Palapye.jpg/960px-A_plate_of_beef_and_chips_at_a_restaurant_in_Palapye.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_plate_of_beef_and_chips_at_a_restaurant_in_Palapye.jpg",
+      "shows": "Beef and chips in Botswana",
+      "credit": "Olgatladi2020, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.5 from 171 TripAdvisor reviews.",
@@ -513,14 +514,14 @@
      "gluten": {
       "level": "unsafe",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options, but that is only a tag. It is a pastry shop, so expect wheat flour in the kitchen. Nothing found on how food is kept apart."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
-      "shows": "A cappuccino in Dar es Salaam",
-      "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/A_Chocolate_Milk_and_Almond_Croissant.jpg/960px-A_Chocolate_Milk_and_Almond_Croissant.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Chocolate_Milk_and_Almond_Croissant.jpg",
+      "shows": "A croissant and hot chocolate",
+      "credit": "Peachyeung316, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.9 from 155 TripAdvisor reviews.",
@@ -547,14 +548,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
-      "shows": "A cappuccino in Dar es Salaam",
-      "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Cappuccino_and_cookie.jpg/960px-Cappuccino_and_cookie.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cappuccino_and_cookie.jpg",
+      "shows": "A cappuccino and something sweet",
+      "credit": "TricksterWildcat, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.5 from 353 TripAdvisor reviews.",
@@ -581,14 +582,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
-      "shows": "Steak and mashed potatoes in Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Award_Winning_Scallops.jpg/960px-Award_Winning_Scallops.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Award_Winning_Scallops.jpg",
+      "shows": "A plate of scallops",
+      "credit": "Fantinisapizza, CC0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.6 from 232 TripAdvisor reviews; one for a special dinner.",
@@ -614,14 +615,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "shows": "Chicken biryani in Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Authentic_tandoori_chicken.JPG/960px-Authentic_tandoori_chicken.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Authentic_tandoori_chicken.JPG",
+      "shows": "Tandoori chicken",
+      "credit": "Djdanish008, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.7 from 77 TripAdvisor reviews.",
@@ -647,14 +648,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
-      "shows": "Coffee beans from a farm in Tanzania",
-      "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/COFEE_BREAK.jpg/960px-COFEE_BREAK.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:COFEE_BREAK.jpg",
+      "shows": "A cup of coffee in Tanzania",
+      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.6 from 163 TripAdvisor reviews.",
@@ -682,10 +683,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Creating_music.jpg/960px-Creating_music.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Creating_music.jpg",
-      "shows": "Someone playing the guitar",
-      "credit": "Ronyyz, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Warrior_From_the_East.jpg/960px-Warrior_From_the_East.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Warrior_From_the_East.jpg",
+      "shows": "A saxophonist from an Arusha band",
+      "credit": "Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Two 2026 guides single it out for live music; Thursday is the main night.",
@@ -824,10 +825,10 @@
       "afternoon"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
-      "shows": "A margherita pizza",
-      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/L%27Oro_di_Napoli_-_January_2025_-_Sarah_Stierch_17.jpg/960px-L%27Oro_di_Napoli_-_January_2025_-_Sarah_Stierch_17.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:L'Oro_di_Napoli_-_January_2025_-_Sarah_Stierch_17.jpg",
+      "shows": "A Neapolitan pizza",
+      "credit": "Missvain, CC0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.9 on TripAdvisor and 4.7 from 459 on Google, one of the best liked in Moshi.",
@@ -856,14 +857,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "shows": "Chicken biryani in Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Classic_Thali.jpg/960px-Classic_Thali.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Classic_Thali.jpg",
+      "shows": "An Indian thali",
+      "credit": "Vishluck007, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.7 from over 700 TripAdvisor reviews and 4.3 on Google, at low prices.",
@@ -919,14 +920,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg",
-      "page": "https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg",
-      "shows": "A table set in an Asian restaurant",
-      "credit": "User:PCStuff, CC BY-SA 3.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Bibimbap_%40_Oh_Geul_Boh_Geul_Restaurant_%286652242149%29.jpg/960px-Bibimbap_%40_Oh_Geul_Boh_Geul_Restaurant_%286652242149%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_@_Oh_Geul_Boh_Geul_Restaurant_(6652242149).jpg",
+      "shows": "Bibimbap, a Korean rice dish",
+      "credit": "andrewarchy, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.7 from about 160 TripAdvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.",
@@ -952,14 +953,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Margherita_Originale.JPG/960px-Margherita_Originale.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Margherita_Originale.JPG",
       "shows": "A margherita pizza",
-      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "credit": "Mario56, CC BY-SA 3.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.9 on TripAdvisor and 4.6 from 268 on Google.",
@@ -983,10 +984,10 @@
      "price": "Entry about US$15 (one undated guide)",
      "link": "https://www.tripadvisor.com/Attraction_Review-g317084-d3860235-Reviews-Kikuletwa_Hotsprings-Moshi_Kilimanjaro_Region.html",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Chemka_Hot_Springs_01.jpg/960px-Chemka_Hot_Springs_01.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Chemka_Hot_Springs_01.jpg",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Kikuletwa_Hotspring.jpg/960px-Kikuletwa_Hotspring.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kikuletwa_Hotspring.jpg",
       "shows": "Kikuletwa (Chemka) hot springs",
-      "credit": "Snomwajay, CC BY-SA 4.0, Wikimedia Commons",
+      "credit": "Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "Scores 4.6 from 517 TripAdvisor reviews; an easy swim day.",
@@ -1041,14 +1042,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg",
-      "shows": "Chapati and beans",
-      "credit": "Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/10_minute_Recipe_for_a_Healthy_Garden_Salad.jpg/960px-10_minute_Recipe_for_a_Healthy_Garden_Salad.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:10_minute_Recipe_for_a_Healthy_Garden_Salad.jpg",
+      "shows": "A garden salad",
+      "credit": "FitTasteTic, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.8 from 170 TripAdvisor reviews and 4.7 from 160 on Google.",
@@ -1075,14 +1076,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
-      "shows": "Coffee beans from a farm in Tanzania",
-      "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/A_Cappuccino_at_Amante.jpg/960px-A_Cappuccino_at_Amante.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Cappuccino_at_Amante.jpg",
+      "shows": "A cappuccino",
+      "credit": "Peachyeung316, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.6 from 322 Google reviews and 4.7 from 68 on TripAdvisor.",
@@ -1108,14 +1109,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "shows": "Chicken biryani in Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Butter_chicken_curry%2C_chana_masala%2C_garlic_naan%2C_samosa_%2824532684364%29.jpg/960px-Butter_chicken_curry%2C_chana_masala%2C_garlic_naan%2C_samosa_%2824532684364%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Butter_chicken_curry,_chana_masala,_garlic_naan,_samosa_(24532684364).jpg",
+      "shows": "Butter chicken, chickpeas, naan and a samosa",
+      "credit": "T.Tseng, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.2 from 616 TripAdvisor reviews.",
@@ -1350,7 +1351,7 @@
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/AM11.jpg/960px-AM11.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:AM11.jpg",
-      "shows": "At the National Museum of Tanzania",
+      "shows": "An old print of Kilwa at the National Museum",
       "credit": "O.Mustafin, CC0, Wikimedia Commons",
       "isPlace": true
      },
@@ -1379,10 +1380,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Tingatinga_House.jpg/960px-Tingatinga_House.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Tingatinga_House.jpg",
-      "shows": "Tingatinga paintings at the Slipway, Dar es Salaam",
-      "credit": "Jeremy Weate, CC BY 2.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Punda_Milia_Baba_na_Mama.jpg/960px-Punda_Milia_Baba_na_Mama.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Punda_Milia_Baba_na_Mama.jpg",
+      "shows": "A Tingatinga painting of zebras",
+      "credit": "Ingo Koll, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.7 on Google and 4.6 on TripAdvisor, praised in November 2026, and it is a non-club place to hear music.",
@@ -1409,10 +1410,10 @@
       "morning"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Kivukoni_Fish_Market_Dar_es_Salaam%2C_2012.jpg/960px-Kivukoni_Fish_Market_Dar_es_Salaam%2C_2012.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Kivukoni_Fish_Market_Dar_es_Salaam%2C_2012.jpg",
-      "shows": "Kivukoni fish market",
-      "credit": "Development Planning Unit University College London, CC BY 2.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/A_young_man_preparing_fish_at_Kivukoni_Fish_Market%2C_Dar_es_salaam_01.jpg/960px-A_young_man_preparing_fish_at_Kivukoni_Fish_Market%2C_Dar_es_salaam_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_young_man_preparing_fish_at_Kivukoni_Fish_Market,_Dar_es_salaam_01.jpg",
+      "shows": "Preparing fish at Kivukoni fish market",
+      "credit": "Rwebogora, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "Scores 4.2 from over 1,100 Google reviews: a real working market, close to the old city centre.",
@@ -1439,10 +1440,10 @@
       "morning"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Amani_Forest%2C_Tanzania_%2851531020816%29.jpg/960px-Amani_Forest%2C_Tanzania_%2851531020816%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Amani_Forest%2C_Tanzania_%2851531020816%29.jpg",
-      "shows": "Forest at Amani Nature Reserve",
-      "credit": "Nina R from Africa, CC BY 2.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Amani_Forest%2C_Tanzania_%2851531264333%29.jpg/960px-Amani_Forest%2C_Tanzania_%2851531264333%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Amani_Forest,_Tanzania_(51531264333).jpg",
+      "shows": "A forest path at Amani, further north",
+      "credit": "Nina R, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A guide recommends it, it scores 4.4 on Google and 4.8 on TripAdvisor, and it is a real hike near Dar.",
@@ -1471,14 +1472,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Two reviewers in early 2022 said the injera was made with rice, not teff. That is old and says nothing about wheat or cross-contact. Ask what flour is used that day."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
-      "shows": "A typical Tanzanian dinner",
-      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Ethiopian_vegetarian_food_plate_at_a_restaurant%2C_Paris%2C_December_2024.jpg/960px-Ethiopian_vegetarian_food_plate_at_a_restaurant%2C_Paris%2C_December_2024.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ethiopian_vegetarian_food_plate_at_a_restaurant,_Paris,_December_2024.jpg",
+      "shows": "An Ethiopian vegetarian plate",
+      "credit": "Suyash Dwivedi, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.5 on Google and 4.4 on TripAdvisor, each from hundreds of reviews.",
@@ -1508,14 +1509,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
-      "shows": "Sunset in Zanzibar",
-      "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/DSC_1086_copy.jpg/960px-DSC_1086_copy.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:DSC_1086_copy.jpg",
+      "shows": "Prawns and rice",
+      "credit": "Amal Aglan, CC0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.5 on Google from over 4,000 reviews and 4.3 on TripAdvisor from about 1,000.",
@@ -1543,10 +1544,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
-      "shows": "Prawns and steak in Kendwa, Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Grilled_Lobster_%288558909573%29.jpg/960px-Grilled_Lobster_%288558909573%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilled_Lobster_(8558909573).jpg",
+      "shows": "Grilled lobster",
+      "credit": "Prayitno / Thank you for (12 millions +) view, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.3 on Google and 4.0 on TripAdvisor, and sits where the Bongoyo boats leave.",
@@ -1577,14 +1578,14 @@
      "gluten": {
       "level": "unsafe",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options, but that is only a tag. It is a bakery, so expect wheat flour in the same space."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
-      "shows": "A cappuccino in Dar es Salaam",
-      "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/APileOfCroissants2.jpg/960px-APileOfCroissants2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:APileOfCroissants2.jpg",
+      "shows": "Fresh croissants",
+      "credit": "Raysonho @ Open Grid Scheduler / Grid Engine, CC0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.5 on Google from about 2,700 reviews and 4.1 on TripAdvisor.",
@@ -1616,14 +1617,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "shows": "Chicken biryani in Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Butter_Chicken%2C_Beef_Masala%2C_Spinach%2BPotato%2C_rice%2C_roti_-_Zam_Zam_AUD8.50_%284833724931%29.jpg/960px-Butter_Chicken%2C_Beef_Masala%2C_Spinach%2BPotato%2C_rice%2C_roti_-_Zam_Zam_AUD8.50_%284833724931%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Butter_Chicken,_Beef_Masala,_Spinach+Potato,_rice,_roti_-_Zam_Zam_AUD8.50_(4833724931).jpg",
+      "shows": "Butter chicken and beef masala",
+      "credit": "Alpha, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.5 on Google from about 1,750 reviews and 4.4 on TripAdvisor, and is handy for the National Museum.",
@@ -1651,10 +1652,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
-      "shows": "Prawns and steak in Kendwa, Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Chipsi_mayai_en_Morogoro_20251201_203826.jpg/960px-Chipsi_mayai_en_Morogoro_20251201_203826.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chipsi_mayai_en_Morogoro_20251201_203826.jpg",
+      "shows": "Chipsi mayai, an omelette with chips, in Morogoro",
+      "credit": "Josefito123, CC0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.5 on Google from about 300 reviews and 4.6 on TripAdvisor.",
@@ -1682,10 +1683,10 @@
       "afternoon"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "shows": "Chicken biryani in Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg",
+      "shows": "Ugali with tilapia",
+      "credit": "Paul Masua, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A cheap central stop scoring 4.4 on Google from about 2,500 reviews, though TripAdvisor is lower at 3.8.",
@@ -1714,14 +1715,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "shows": "Chicken biryani in Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Chitpavan_Brahmin_Thali.jpg/960px-Chitpavan_Brahmin_Thali.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chitpavan_Brahmin_Thali.jpg",
+      "shows": "A vegetarian thali on a banana leaf",
+      "credit": "Kashmira3091, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A strong Indian dinner choice: 4.4 on Google from about 600 reviews and 4.6 on TripAdvisor from about 340.",
@@ -1751,14 +1752,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
-      "shows": "Grilled meat and fish",
-      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/CFC_Grilled_Fish.jpg/960px-CFC_Grilled_Fish.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:CFC_Grilled_Fish.jpg",
+      "shows": "Grilled fish with vegetables",
+      "credit": "SDL Anurudda, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.4 on Google from about 6,800 reviews and 4.1 on TripAdvisor, and an independent guide names it.",
@@ -1788,14 +1789,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
-      "shows": "Steak and mashed potatoes in Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Ath%C3%A8nes_-_Gr%C3%A8ce_2008_23.jpg/960px-Ath%C3%A8nes_-_Gr%C3%A8ce_2008_23.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ath%C3%A8nes_-_Gr%C3%A8ce_2008_23.jpg",
+      "shows": "A salad in Greece",
+      "credit": "Alacoolwiki, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A coastal dinner spot scoring 4.4 on Google from about 2,600 reviews and 4.0 on TripAdvisor.",
@@ -1805,7 +1806,8 @@
       "count": 2583,
       "where": "Google"
      },
-     "website": "http://www.mediterraneotanzania.com/"
+     "website": "http://www.mediterraneotanzania.com/",
+     "websitePicture": true
     },
     {
      "kind": "todo",
@@ -1823,10 +1825,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Behind_the_source.jpg/960px-Behind_the_source.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Behind_the_source.jpg",
-      "shows": "Someone playing music",
-      "credit": "Ronyyz, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Sweet_Serenade.jpg/960px-Sweet_Serenade.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sweet_Serenade.jpg",
+      "shows": "A singer with his guitar on a stage in Tanzania",
+      "credit": "Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A regular, relaxed, non-club music night, still running in March 2026.",
@@ -1848,10 +1850,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/A_ship_leaving_Dar_es_salaam_port.jpg/960px-A_ship_leaving_Dar_es_salaam_port.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:A_ship_leaving_Dar_es_salaam_port.jpg",
-      "shows": "A ship leaving the port of Dar es Salaam",
-      "credit": "FredyVC, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Big_sun_set.jpg/960px-Big_sun_set.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Big_sun_set.jpg",
+      "shows": "Sunset in Dar es Salaam",
+      "credit": "Mo son, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.5 on Google from 122 reviews and is listed as having live music through the week.",
@@ -1876,14 +1878,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG",
-      "shows": "A fruit salad",
-      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Acai_Smoothie_Bowls_%28Unsplash%29.jpg/960px-Acai_Smoothie_Bowls_%28Unsplash%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Acai_Smoothie_Bowls_(Unsplash).jpg",
+      "shows": "Smoothie bowls with fruit",
+      "credit": "Brenda Godinez cravethebenefits, CC0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores very highly on TripAdvisor.",
@@ -1947,10 +1949,10 @@
      "price": "",
      "link": "",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg",
-      "shows": "Ugali with tilapia",
-      "credit": "Paul Masua, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg",
+      "shows": "Chapati and beans",
+      "credit": "Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Well scored on both Google and TripAdvisor from plenty of visitors.",
@@ -1974,10 +1976,10 @@
      "price": "",
      "link": "",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
-      "shows": "Coffee beans from a farm in Tanzania",
-      "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Cappuccino_in_cafe_shop.jpg/960px-Cappuccino_in_cafe_shop.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cappuccino_in_cafe_shop.jpg",
+      "shows": "A cappuccino",
+      "credit": "Alex Chan, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "One of the best scored places to eat in town on both Google and TripAdvisor.",
@@ -2110,10 +2112,10 @@
       "morning"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Ranges_of_the_Usambara.jpg/960px-Ranges_of_the_Usambara.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Ranges_of_the_Usambara.jpg",
-      "shows": "The Usambara Mountains",
-      "credit": "Erasmus Kamugisha, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Usambara_Mountains%2C_Tanzania_%282392821517%29.jpg/960px-Usambara_Mountains%2C_Tanzania_%282392821517%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Usambara_Mountains,_Tanzania_(2392821517).jpg",
+      "shows": "The Usambara Mountains above the clouds",
+      "credit": "Joachim Huber, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "Recent walkers rate it very highly and praise what the guides know about plants and birds.",
@@ -2141,10 +2143,10 @@
       "morning"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Lushoto_and_Same_Mountains_-_Tanzania.jpg/960px-Lushoto_and_Same_Mountains_-_Tanzania.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Lushoto_and_Same_Mountains_-_Tanzania.jpg",
-      "shows": "The mountains around Lushoto",
-      "credit": "Albertdea2, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Usambara_Mountains%2C_Tanzania_%282392812729%29.jpg/960px-Usambara_Mountains%2C_Tanzania_%282392812729%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Usambara_Mountains,_Tanzania_(2392812729).jpg",
+      "shows": "Looking down from the Usambara Mountains",
+      "credit": "Joachim Huber, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "The easiest big view in the area, and all three Lushoto guides checked include it.",
@@ -2198,10 +2200,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Amani_Forest%2C_Tanzania_%2851530218327%29.jpg/960px-Amani_Forest%2C_Tanzania_%2851530218327%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Amani_Forest%2C_Tanzania_%2851530218327%29.jpg",
-      "shows": "Forest at Amani Nature Reserve",
-      "credit": "Nina R from Africa, CC BY 2.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Amani_Nature_Reserve_%2851542866581%29.jpg/960px-Amani_Nature_Reserve_%2851542866581%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Amani_Nature_Reserve_(51542866581).jpg",
+      "shows": "A waterfall at Amani Nature Reserve",
+      "credit": "Nina R, CC BY 2.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "Chameleons, rare plants and birds in an old forest, with visitor numbers rising in 2025 and 2026.",
@@ -2361,10 +2363,10 @@
      "price": "Cheap by reviewers' accounts",
      "link": "https://www.tripadvisor.com.my/Restaurant_Review-g12858825-d23590982-Reviews-Swahili_Local_Restaurants-Utende_Mafia_Island_Pwani_Region.html",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
-      "shows": "Grilled meat and fish",
-      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Especialidad_del_Sur.JPG/960px-Especialidad_del_Sur.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Especialidad_del_Sur.JPG",
+      "shows": "Fish on the grill",
+      "credit": "Vania Reyes Castillo, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Rated 4.9 from 58 Tripadvisor reviews, reviewed into August 2026, and close to the Chole Bay boats.",
@@ -2609,10 +2611,10 @@
       "morning"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg/960px-016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg",
-      "shows": "Light over the Ngorongoro Crater",
-      "credit": "Giles Laurent, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/In_the_Ngorongoro_Crater_%282405537004%29.jpg/960px-In_the_Ngorongoro_Crater_%282405537004%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:In_the_Ngorongoro_Crater_(2405537004).jpg",
+      "shows": "Looking across the Ngorongoro Crater",
+      "credit": "William Warby, CC BY 2.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "The area is rated 4.8 out of 5 by visitors and the crater is the main reason people come.",
@@ -2769,14 +2771,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen describes them. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg",
-      "shows": "Fresh fruit juice",
-      "credit": "Amuzujoe, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Card%C3%A1pio_Natural.jpg/960px-Card%C3%A1pio_Natural.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Card%C3%A1pio_Natural.jpg",
+      "shows": "Fresh juice",
+      "credit": "MMRSV, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Rated 4.9 from 139 Tripadvisor reviews, with one from December 2026, and ranked first for restaurants in Karatu.",
@@ -2802,10 +2804,10 @@
      "price": "",
      "link": "http://www.cafekabisa.com/",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
-      "shows": "Coffee beans from a farm in Tanzania",
-      "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Cappuccino_in_original.jpg/960px-Cappuccino_in_original.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cappuccino_in_original.jpg",
+      "shows": "A cappuccino",
+      "credit": "Vee Satayamas, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Rated 4.9 from 91 Tripadvisor reviews and 4.5 from 162 on Google, a handy stop on the Manyara road.",
@@ -2848,7 +2850,8 @@
       "where": "Tripadvisor (whole property)"
      },
      "caution": "Lunch is a buffet, so ask about shared serving spoons and flour before going.",
-     "website": "https://www.gibbsfarm.com"
+     "website": "https://www.gibbsfarm.com",
+     "websitePicture": true
     },
     {
      "kind": "todo",
@@ -2957,10 +2960,10 @@
       "afternoon"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Around_Lake_Natron_Camp_%281%29_%2828588319845%29.jpg/960px-Around_Lake_Natron_Camp_%281%29_%2828588319845%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Around_Lake_Natron_Camp_%281%29_%2828588319845%29.jpg",
-      "shows": "Country around a camp at Lake Natron",
-      "credit": "Richard Mortel from Riyadh, Saudi Arabia, CC BY 2.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Gelai_from_Natron%2C_Longido_District.jpg/960px-Gelai_from_Natron%2C_Longido_District.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gelai_from_Natron,_Longido_District.jpg",
+      "shows": "Gelai volcano, seen from Lake Natron",
+      "credit": "Halidtz, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A rare piece of human history beside the waterfall walk, described in a 2026 guide and scored 4.2 on Tripadvisor.",
@@ -3043,10 +3046,10 @@
      "price": "",
      "link": "https://www.tripadvisor.com/Attraction_Review-g608449-d4790606-Reviews-Mikumi_National_Park-Mikumi_National_Park_Morogoro_Region.html",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Mikumi_%283_of_29%29.jpg/960px-Mikumi_%283_of_29%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Mikumi_(3_of_29).jpg",
-      "shows": "A giraffe in Mikumi National Park",
-      "credit": "Abdallah Josephat Mallya, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/A_group_of_baobab_trees_in_the_Mikumi_National_Park%2C_Tanzania.jpg/960px-A_group_of_baobab_trees_in_the_Mikumi_National_Park%2C_Tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_group_of_baobab_trees_in_the_Mikumi_National_Park,_Tanzania.jpg",
+      "shows": "Baobab trees in Mikumi National Park",
+      "credit": "Prof.Chen Hualin, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "4.6 from 836 TripAdvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro",
@@ -3120,10 +3123,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg/960px-Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg",
       "shows": "A margherita pizza",
-      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "credit": "Missvain, CC BY 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "4.7 from 139 TripAdvisor reviews and 4.5 from 514 on Google for Italian food in a convent courtyard",
@@ -3178,7 +3181,7 @@
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG",
       "page": "https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG",
-      "shows": "A fruit salad",
+      "shows": "A plate of fruit",
       "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
@@ -3189,7 +3192,8 @@
       "where": "Google (shown on Wanderlog)"
      },
      "hours": "Monday to Saturday, 8 am to 6:30 pm",
-     "website": "https://neemacrafts.com/cafe"
+     "website": "https://neemacrafts.com/cafe",
+     "websitePicture": true
     },
     {
      "kind": "todo",
@@ -3236,10 +3240,10 @@
      "price": "",
      "link": "",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
-      "shows": "A cappuccino in Dar es Salaam",
-      "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Cappuccino_5.jpg/960px-Cappuccino_5.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cappuccino_5.jpg",
+      "shows": "A cappuccino and an iced coffee",
+      "credit": "Cabstarcz, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "4.2 from 285 Google reviews, and a handy central stop with long daily hours",
@@ -3305,10 +3309,10 @@
      "price": "",
      "link": "",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG",
-      "shows": "A fruit salad",
-      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Breakfast_at_a_cafe_with_croissant_and_jam_in_the_morning.jpg/960px-Breakfast_at_a_cafe_with_croissant_and_jam_in_the_morning.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Breakfast_at_a_cafe_with_croissant_and_jam_in_the_morning.jpg",
+      "shows": "Breakfast with a croissant and jam",
+      "credit": "Shixart1985, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Top of TripAdvisor's Mbeya restaurant list, 4.7 from 32 reviews",
@@ -3378,15 +3382,15 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "Only one guide vouches for it: a March 2026 gluten-free guide says there are a number of gluten-free options, with nothing on labels or training. Ask about bread: Lonely Planet was noted as listing fresh naan (not reopened). Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg/960px-Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Swahili_restaurant_in_Mkunazini,_Mjini,_Zanzibar.jpg",
-      "shows": "A Swahili restaurant in Stone Town",
+      "shows": "Lukmaan Restaurant in Stone Town",
       "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
-      "isPlace": false
+      "isPlace": true
      },
      "why": "Very large numbers of visitor ratings, and they are good on two review sites. Guides call it cheap and filling.",
      "rating": {
@@ -3411,14 +3415,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "A March 2026 gluten-free guide, which reports no visit of its own, says choices are labelled and staff are trained on cross-contamination. TripAdvisor also lists it under gluten-free options. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
-      "shows": "Dhows off Stone Town's seafront",
-      "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Dhow%2C_Zanzibar.jpg/960px-Dhow%2C_Zanzibar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dhow,_Zanzibar.jpg",
+      "shows": "A dhow off Zanzibar",
+      "credit": "Raf24~commonswiki, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Well rated on two review sites. A gluten-free guide reports labelled choices and trained staff; not confirmed with the kitchen.",
@@ -3448,14 +3452,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
-      "shows": "Dhows off Stone Town's seafront",
-      "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/20260916_Minsk_Vasilki_Burger.jpg/960px-20260916_Minsk_Vasilki_Burger.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20260916_Minsk_Vasilki_Burger.jpg",
+      "shows": "A burger and chips",
+      "credit": "Sergey A, CC BY 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Consistently well rated across a large number of reviews, in a sea-front setting.",
@@ -3484,14 +3488,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
-      "shows": "A typical Tanzanian dinner",
-      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "shows": "Chicken biryani in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Dinner and the island's own music in one sitting, with good ratings.",
@@ -3580,14 +3584,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A 2026 guide advises naming dietary needs when booking. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
-      "shows": "Sunset in Zanzibar",
-      "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Roofs_of_Zanzibar_stone_town_%283067337781%29.jpg/960px-Roofs_of_Zanzibar_stone_town_%283067337781%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Roofs_of_Zanzibar_stone_town_(3067337781).jpg",
+      "shows": "Stone Town's rooftops in the 1980s",
+      "credit": "mwanasimba, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Rooftop views and live local music over dinner, scoring 4.6 on Tripadvisor from 648 reviews.",
@@ -3614,14 +3618,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "A March 2026 gluten-free guide, which reports no visit of its own, says the menu at \"The Secret Garden\" is labelled and staff are trained on cross-contamination. It does not name Emerson Spice. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Restaurant_%286693734769%29.jpg/960px-Restaurant_%286693734769%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Restaurant_(6693734769).jpg",
-      "shows": "A restaurant in Zanzibar",
-      "credit": "Martijn.Munneke, CC BY 2.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Stone_Town_2022_179.jpg/960px-Stone_Town_2022_179.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stone_Town_2022_179.jpg",
+      "shows": "A lane in Stone Town",
+      "credit": "Yamen, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Well scored from 667 Google reviews. A gluten-free guide praises a 'Secret Garden', which may not be this one; not confirmed.",
@@ -3632,7 +3636,8 @@
       "where": "Google, shown on Wanderlog"
      },
      "hours": "Daily, noon to 10 pm",
-     "website": "https://emersonzanzibar.com/emerson-spice-hotel-stone-town/"
+     "website": "https://emersonzanzibar.com/emerson-spice-hotel-stone-town/",
+     "websitePicture": true
     },
     {
      "kind": "food",
@@ -3647,10 +3652,10 @@
      "price": "",
      "link": "https://www.utengule.com/zanzibar-coffee-house",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
-      "shows": "Coffee beans from a farm in Tanzania",
-      "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Athena_Lam_2016_%28Unsplash%29.jpg/960px-Athena_Lam_2016_%28Unsplash%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Athena_Lam_2016_(Unsplash).jpg",
+      "shows": "A cup of coffee",
+      "credit": "Athena Lam thecupandtheroad, CC0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Among the best scored places in town: 4.6 on Google from 1,435 reviews.",
@@ -3674,10 +3679,10 @@
      "price": "",
      "link": "https://www.airbnb.com/experiences/1048613",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Grains_in_the_market.JPG/960px-Grains_in_the_market.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Grains_in_the_market.JPG",
-      "shows": "Spices at a market in Stone Town",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Stone_Town_2022_069.jpg/960px-Stone_Town_2022_069.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stone_Town_2022_069.jpg",
+      "shows": "A stall in Stone Town",
+      "credit": "Yamen, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A cooking class rated 4.82 from 315 reviews, pairing spices with a meal you make.",
@@ -3704,10 +3709,10 @@
       "morning"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Kiponda_street_in_stone_town.jpg/960px-Kiponda_street_in_stone_town.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Kiponda_street_in_stone_town.jpg",
-      "shows": "Kiponda street in Stone Town",
-      "credit": "Mo son, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Jaws_corner_at_the_heart_of_Stonetown%2C_Mjini%2C_Zanzibar.jpg/960px-Jaws_corner_at_the_heart_of_Stonetown%2C_Mjini%2C_Zanzibar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jaws_corner_at_the_heart_of_Stonetown,_Mjini,_Zanzibar.jpg",
+      "shows": "Jaws Corner, in the heart of Stone Town",
+      "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "A guide makes sense of the maze of lanes; this tour scores 4.3 from 771 Tripadvisor reviews.",
@@ -3731,10 +3736,10 @@
      "price": "",
      "link": "https://www.lonelyplanet.com/tanzania/zanzibar-archipelago/attractions",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Shangani_streets.jpg/960px-Shangani_streets.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Shangani_streets.jpg",
-      "shows": "A street in Shangani, Stone Town",
-      "credit": "Mo son, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Casa_delle_Meraviglie%2C_Stone_Town%2C_Zanzibar.jpg/960px-Casa_delle_Meraviglie%2C_Stone_Town%2C_Zanzibar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Casa_delle_Meraviglie,_Stone_Town,_Zanzibar.jpg",
+      "shows": "The House of Wonders, another royal building in Stone Town",
+      "credit": "Vito Cirielli, Public domain, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A personal story of old Zanzibar, scoring 4.7 from 63 Google reviews.",
@@ -3759,14 +3764,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg",
-      "shows": "Fresh fruit juice",
-      "credit": "Amuzujoe, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Barcelona_%283391243387%29.jpg/960px-Barcelona_%283391243387%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Barcelona_(3391243387).jpg",
+      "shows": "Fresh fruit juices",
+      "credit": "Bert Kaufmann, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Well liked on two review sites: 4.6 on Google from 286 and 4.4 on Tripadvisor from 424.",
@@ -3791,14 +3796,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Soy sauce often contains wheat, and nothing was found about it here. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg",
-      "page": "https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg",
-      "shows": "A table set in an Asian restaurant",
-      "credit": "User:PCStuff, CC BY-SA 3.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Chef_sushi.jpg/960px-Chef_sushi.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chef_sushi.jpg",
+      "shows": "Sushi",
+      "credit": "Chefpsalima, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A change from Swahili food, scoring 4.6 on Google from 578 reviews.",
@@ -3825,14 +3830,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
-      "shows": "Chicken biryani in Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Chana_masala_%285727362126%29.jpg/960px-Chana_masala_%285727362126%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg",
+      "shows": "Chana masala, spiced chickpeas",
+      "credit": "Johan Bichel Lindegaard, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "An Indian meal scoring 4.6 on Google from 587 reviews and 4.5 on Tripadvisor from 47.",
@@ -3841,7 +3846,8 @@
       "count": 587,
       "where": "Google, shown on Wanderlog"
      },
-     "website": "https://www.harbourkitchen.co.tz/"
+     "website": "https://www.harbourkitchen.co.tz/",
+     "websitePicture": true
     },
     {
      "kind": "food",
@@ -3858,14 +3864,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen says whether the injera is pure teff or mixed with wheat. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
-      "shows": "A typical Tanzanian dinner",
-      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ethiopian_coffee_served_in_Stone_Town%2C_Zanzibar.JPG/960px-Ethiopian_coffee_served_in_Stone_Town%2C_Zanzibar.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Ethiopian_coffee_served_in_Stone_Town,_Zanzibar.JPG",
+      "shows": "Ethiopian coffee in Stone Town",
+      "credit": "Pequod76, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.4 on Google from 420 reviews, with five-star reviews as recent as July 2026.",
@@ -3893,14 +3899,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
-      "shows": "Dhows off Stone Town's seafront",
-      "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Forodhani_Gardens_%2834023630713%29.jpg/960px-Forodhani_Gardens_%2834023630713%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Forodhani_Gardens_(34023630713).jpg",
+      "shows": "The seafront at Forodhani Gardens",
+      "credit": "David Stanley, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "By the water, scoring 4.4 on Google from 692 reviews.",
@@ -3925,14 +3931,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "A Wanderlog listing says it offers gluten-free options. That is only a listing tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
-      "shows": "A margherita pizza",
-      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/202405211953_IMG_8165.jpg/960px-202405211953_IMG_8165.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:202405211953_IMG_8165.jpg",
+      "shows": "A Neapolitan pizza",
+      "credit": "ウィ貴公子, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.4 on Google from 972 reviews.",
@@ -3961,14 +3967,14 @@
      "gluten": {
       "level": "unsafe",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "A March 2026 gluten-free guide says the market fryers are shared, batter is almost always wheat, and Zanzibar pizza and urojo soup may contain wheat."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Forodhani_food_zanzibar.jpg/960px-Forodhani_food_zanzibar.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Forodhani_food_zanzibar.jpg",
-      "shows": "A food stall at Forodhani",
-      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Food_Market%2C_Stone_Town_%2810164244853%29.jpg/960px-Food_Market%2C_Stone_Town_%2810164244853%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Food_Market,_Stone_Town_(10164244853).jpg",
+      "shows": "Food stalls in Forodhani Gardens at night",
+      "credit": "Rod Waddington, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "The town's best-known evening, praised for cheap, lively eating in October 2026. Scores are only middling: go to see it, not as a safe meal.",
@@ -4073,9 +4079,9 @@
      "splurge": true,
      "closed": "Closed in May",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Impressions_of_Chumbe_Island_%281%29.jpg/960px-Impressions_of_Chumbe_Island_%281%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Impressions_of_Chumbe_Island_%281%29.jpg",
-      "shows": "Chumbe Island",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Impressions_of_Chumbe_Island_%288%29.jpg/960px-Impressions_of_Chumbe_Island_%288%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Impressions_of_Chumbe_Island_(8).jpg",
+      "shows": "Chumbe Island and its reef from above",
       "credit": "Zenith4237, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": true
      },
@@ -4251,10 +4257,10 @@
      "price": "Mid-range",
      "link": "https://synara.ar/en/business-directory/company/salma-cone-60965166",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Margherita_-_Five50_Aria.jpg/960px-Margherita_-_Five50_Aria.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Margherita_-_Five50_Aria.jpg",
       "shows": "A margherita pizza",
-      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "credit": "pelican, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.8 from 67 Tripadvisor reviews and 4.0 from 1,010 in a business directory, with nothing seen suggesting it has closed.",
@@ -4466,14 +4472,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An unverified coeliac map says staff help with gluten-free needs. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
-      "shows": "A beach bar in Uroa, Zanzibar",
-      "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Nungwi%2C_Zanzibar_%2851553982282%29.jpg/960px-Nungwi%2C_Zanzibar_%2851553982282%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nungwi,_Zanzibar_(51553982282).jpg",
+      "shows": "Sunset at Nungwi",
+      "credit": "Nina R, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Seafood with a sunset view: 4.9 on Tripadvisor from 560 reviews and 4.6 on Google from 501.",
@@ -4501,14 +4507,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Sushi sauces often contain wheat. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
-      "shows": "Prawns and steak in Kendwa, Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Colorful_sushi_lunch.jpg/960px-Colorful_sushi_lunch.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Colorful_sushi_lunch.jpg",
+      "shows": "Sushi",
+      "credit": "Robbie Vize, CC BY 3.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Seafood and sushi on the beach: 4.8 on Tripadvisor from 1,740 reviews, though Google is lower at 4.2 from 400.",
@@ -4540,14 +4546,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor lists it under gluten-free options, and an unverified coeliac map speaks well of it. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg",
-      "shows": "Fresh fruit juice",
-      "credit": "Amuzujoe, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/13-01-15-leipzig-hauptbahnhof-by-RalfR-37.jpg/960px-13-01-15-leipzig-hauptbahnhof-by-RalfR-37.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:13-01-15-leipzig-hauptbahnhof-by-RalfR-37.jpg",
+      "shows": "Fresh fruit juices",
+      "credit": "Ralf Roletschek, CC BY-SA 3.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Street food, coffee and sandwiches: 4.8 on Google from 448 reviews and 4.9 on Tripadvisor from 107.",
@@ -4575,10 +4581,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/White_sandy_beach_at_Nungwi%2C_Zanzibar.jpg/960px-White_sandy_beach_at_Nungwi%2C_Zanzibar.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:White_sandy_beach_at_Nungwi%2C_Zanzibar.jpg",
-      "shows": "White sand beach at Nungwi",
-      "credit": "ObonyoML, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Nungwi_%282010-011-1318-T%29.jpg/960px-Nungwi_%282010-011-1318-T%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nungwi_(2010-011-1318-T).jpg",
+      "shows": "A dhow on Nungwi beach",
+      "credit": "Moongateclimber, CC BY 3.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "You can usually swim at any tide, and it scores 4.4 on Google from 1,400 ratings.",
@@ -4607,11 +4613,11 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/2024-06-15_Indischer_Ozean_0220.JPG/960px-2024-06-15_Indischer_Ozean_0220.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:2024-06-15_Indischer_Ozean_0220.JPG",
-      "shows": "A Zanzibar beach at low tide",
-      "credit": "Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons",
-      "isPlace": false
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Carmen_fiano_kendwa_zanzibar_tanzania.jpg/960px-Carmen_fiano_kendwa_zanzibar_tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Carmen_fiano_kendwa_zanzibar_tanzania.jpg",
+      "shows": "A starfish in the shallows at Kendwa",
+      "credit": "Giuseppe palumbo, CC0, Wikimedia Commons",
+      "isPlace": true
      },
      "why": "The easiest swimming for any time of day, rated 4.6 on Tripadvisor from 845 reviews.",
      "mayJune": "Tides barely matter and seaweed is slight. June is drier than May.",
@@ -4640,14 +4646,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
-      "shows": "Grilled meat and fish",
-      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
+      "shows": "Prawns and steak in Kendwa",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A seafood dinner in Nungwi, scoring 4.9 on Tripadvisor from 2,885 reviews.",
@@ -4675,14 +4681,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "One review shown on TripAdvisor mentions gluten-free options. That is not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
-      "shows": "Sunset in Zanzibar",
-      "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Nungwi%2C_Zanzibar_%2851554771606%29.jpg/960px-Nungwi%2C_Zanzibar_%2851554771606%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nungwi,_Zanzibar_(51554771606).jpg",
+      "shows": "Nungwi beach from above",
+      "credit": "Nina R, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Very highly rated by nearly 1,900 people.",
@@ -4722,10 +4728,10 @@
       "morning"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Beach_at_Matemwe%2C_Kaskazini_A%2C_Unguja_North%2C_Zanzibar.jpg/960px-Beach_at_Matemwe%2C_Kaskazini_A%2C_Unguja_North%2C_Zanzibar.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Beach_at_Matemwe%2C_Kaskazini_A%2C_Unguja_North%2C_Zanzibar.jpg",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Beach_at_Matemwe.jpg/960px-Beach_at_Matemwe.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beach_at_Matemwe.jpg",
       "shows": "Matemwe beach",
-      "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
+      "credit": "Olivier Lejade, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "Best for a quiet base and for snorkelling and diving trips to Mnemba.",
@@ -4786,14 +4792,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg/960px-Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Beach_life_-_Zanzibar_-_Low_water_time_(33952871105).jpg",
-      "shows": "A Zanzibar beach at low tide",
-      "credit": "Mussi Katz, Public domain, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Boaventura%2C_Madeira%2C_grilled_parrotfish.jpg/960px-Boaventura%2C_Madeira%2C_grilled_parrotfish.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boaventura,_Madeira,_grilled_parrotfish.jpg",
+      "shows": "Grilled fish",
+      "credit": "Gerda Arendt, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "4.8 on Tripadvisor from 343 reviews, the most reviewed local table found in Matemwe.",
@@ -4818,10 +4824,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg",
-      "shows": "Chapati and beans",
-      "credit": "Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Grilled_octopus2.jpg/960px-Grilled_octopus2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilled_octopus2.jpg",
+      "shows": "Grilled octopus",
+      "credit": "Iannis Karakatsanes, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "4.7 on Google from about 300 ratings, with good choice for non-fish eaters.",
@@ -4847,10 +4853,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
-      "shows": "Prawns and steak in Kendwa, Zanzibar",
-      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Crab_thali.JPG/960px-Crab_thali.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Crab_thali.JPG",
+      "shows": "Crab curry with rice",
+      "credit": "Jit.roy.chowdhury, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "4.6 on Google from over 150 ratings and 4.9 on Tripadvisor.",
@@ -4877,9 +4883,9 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
-      "shows": "A typical Tanzanian dinner",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Bagia.JPG/960px-Bagia.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Bagia.JPG",
+      "shows": "Bagia, a fried snack, in Tanzania",
       "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
@@ -4906,10 +4912,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beach%2C_Zanzibar_%2817196898138%29.jpg/960px-Beach%2C_Zanzibar_%2817196898138%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Beach,_Zanzibar_(17196898138).jpg",
-      "shows": "A beach in Zanzibar",
-      "credit": "Rod Waddington, CC BY-SA 2.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Boat_%2830853969935%29.jpg/960px-Boat_%2830853969935%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boat_(30853969935).jpg",
+      "shows": "A boat at low tide in Zanzibar",
+      "credit": "Marco Zanferrari, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Well scored, and reviews mention live music on Tuesdays and Fridays.",
@@ -4919,7 +4925,8 @@
       "count": 465,
       "where": "Google"
      },
-     "website": "https://zanzibarsunrise.com/"
+     "website": "https://zanzibarsunrise.com/",
+     "websitePicture": true
     }
    ]
   },
@@ -4981,10 +4988,10 @@
       "morning"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Beach_at_Matemwe.jpg/960px-Beach_at_Matemwe.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Beach_at_Matemwe.jpg",
-      "shows": "Matemwe beach, on the same island",
-      "credit": "Olivier Lejade from France, CC BY-SA 2.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Beach_at_Zanzibar.jpg/960px-Beach_at_Zanzibar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beach_at_Zanzibar.jpg",
+      "shows": "Palms on a beach in Zanzibar",
+      "credit": "neiljs, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Best for a slow, quiet day if you time the swim for high tide.",
@@ -5015,14 +5022,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beach%2C_Zanzibar_%2817196898138%29.jpg/960px-Beach%2C_Zanzibar_%2817196898138%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Beach,_Zanzibar_(17196898138).jpg",
-      "shows": "A beach in Zanzibar",
-      "credit": "Rod Waddington, CC BY-SA 2.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Catamaran_%2830817507846%29.jpg/960px-Catamaran_%2830817507846%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Catamaran_(30817507846).jpg",
+      "shows": "An outrigger boat on a beach in Zanzibar",
+      "credit": "Marco Zanferrari, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "The most reviewed well-scored meal found at Pongwe: 4.8 on Tripadvisor from 504 reviews.",
@@ -5048,10 +5055,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
-      "shows": "A margherita pizza",
-      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/A_Italian_Seafood_pasta.jpg/960px-A_Italian_Seafood_pasta.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Italian_Seafood_pasta.jpg",
+      "shows": "Seafood pasta",
+      "credit": "Peachyeung316, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A Kiwengwa meal scoring 5.0 on Tripadvisor from 205 reviews and 4.9 on Google from 264.",
@@ -5136,10 +5143,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg",
-      "shows": "Ugali with tilapia",
-      "credit": "Paul Masua, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+      "shows": "A typical Tanzanian dinner",
+      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A local table in Kiwengwa: 4.7 on Tripadvisor from 62 reviews and 4.4 on Google from 98.",
@@ -5183,14 +5190,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A breakfast buffet brings a cross-contact risk. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
-      "shows": "A beach bar in Uroa, Zanzibar",
-      "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HOBOTNICA.jpg/960px-HOBOTNICA.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:HOBOTNICA.jpg",
+      "shows": "Grilled octopus with chips",
+      "credit": "August Dominus, CC0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Very highly rated by a lot of people, and a review mentions a Swahili night with live music on Thursdays.",
@@ -5221,14 +5228,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor lists it under gluten-free options. A March 2026 gluten-free guide says such items are marked, but to ask about cross-contamination. Not confirmed with the kitchen; nothing found on flour or fryers. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
-      "shows": "A cappuccino in Dar es Salaam",
-      "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/BC_trip_%289533284911%29.jpg/960px-BC_trip_%289533284911%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:BC_trip_(9533284911).jpg",
+      "shows": "Two cappuccinos",
+      "credit": "Guillaume Blum, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A favourite with well over a thousand Google reviews.",
@@ -5256,10 +5263,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
-      "shows": "Grilled meat and fish",
-      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Fresh_lobster_for_dinner%3F_%288288886720%29_%282%29.jpg/960px-Fresh_lobster_for_dinner%3F_%288288886720%29_%282%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fresh_lobster_for_dinner%3F_(8288886720)_(2).jpg",
+      "shows": "Seafood on the grill at a night market in Thailand",
+      "credit": "Ian Gratton, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Well liked, gives everyone a different choice, and has live music at weekends.",
@@ -5285,8 +5292,8 @@
      ],
      "splurge": true,
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Rock_Restaurant%2C_Zanzibar_%2817197688480%29.jpg/960px-The_Rock_Restaurant%2C_Zanzibar_%2817197688480%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Rock_Restaurant,_Zanzibar_(17197688480).jpg",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/The_Rock_Restaurant%2C_Zanzibar_%2824699970210%29.jpg/960px-The_Rock_Restaurant%2C_Zanzibar_%2824699970210%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Rock_Restaurant,_Zanzibar_(24699970210).jpg",
       "shows": "The Rock restaurant",
       "credit": "Rod Waddington, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": true
@@ -5318,10 +5325,10 @@
       "afternoon"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Horses_Of_Paje.jpg/960px-The_Horses_Of_Paje.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Horses_Of_Paje.jpg",
-      "shows": "Cows walking on Paje beach",
-      "credit": "Mmuso Nare, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Paje_beach_at_low_tide.jpg/960px-Paje_beach_at_low_tide.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Paje_beach_at_low_tide.jpg",
+      "shows": "Paje beach at low tide",
+      "credit": "Matt Kieffer, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "Best for watching or trying kitesurfing, with 4.5 on both Google and Tripadvisor.",
@@ -5349,10 +5356,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Beach_%2830853968645%29.jpg/960px-Beach_%2830853968645%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Beach_%2830853968645%29.jpg",
-      "shows": "A beach in Zanzibar",
-      "credit": "Marco Zanferrari from Doha, Qatar, CC BY-SA 2.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Zanzibar_Sunset.jpg/960px-Zanzibar_Sunset.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Zanzibar_Sunset.jpg",
+      "shows": "Sunset over the sea in Zanzibar",
+      "credit": "hobbs_luton, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "The place on these eastern shores to watch the sun go down, rated 4.6 on Google.",
@@ -5381,14 +5388,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg/960px-Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Beach_life_-_Zanzibar_-_Low_water_time_(33952871105).jpg",
-      "shows": "A Zanzibar beach at low tide",
-      "credit": "Mussi Katz, Public domain, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Cyclist_%2830221934964%29.jpg/960px-Cyclist_%2830221934964%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cyclist_(30221934964).jpg",
+      "shows": "A cyclist on a beach in Zanzibar",
+      "credit": "Marco Zanferrari, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "4.5 on Tripadvisor from 561 reviews, plus a chance of Friday music.",
@@ -5414,10 +5421,10 @@
      ],
      "closed": "Expect it closed until mid-May",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg/960px-Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Beach_life_-_Zanzibar_-_Low_water_time_(33952871105).jpg",
-      "shows": "A Zanzibar beach at low tide",
-      "credit": "Mussi Katz, Public domain, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Beach_%2830853968645%29.jpg/960px-Beach_%2830853968645%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beach_(30853968645).jpg",
+      "shows": "A beach in Zanzibar",
+      "credit": "Marco Zanferrari, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A highly rated Michamvi meal with sea views; the prawns are recommended.",
@@ -5427,7 +5434,8 @@
       "count": 188,
       "where": "Google"
      },
-     "website": "https://www.hotelmatlai.com/bar-restaurant"
+     "website": "https://www.hotelmatlai.com/bar-restaurant",
+     "websitePicture": true
     },
     {
      "kind": "food",
@@ -5480,10 +5488,10 @@
       "afternoon"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Jambiani_seaweed_farm.jpg/960px-Jambiani_seaweed_farm.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Jambiani_seaweed_farm.jpg",
-      "shows": "A seaweed farm at Jambiani",
-      "credit": "Matt Kieffer, CC BY-SA 2.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Harvesting_seaweed_in_Jambiani.jpg/960px-Harvesting_seaweed_in_Jambiani.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Harvesting_seaweed_in_Jambiani.jpg",
+      "shows": "Harvesting seaweed in Jambiani",
+      "credit": "Yann Macherez, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Rated 4.7 from 281 Google reviews, and shows village life and the sea farms up close.",
@@ -5557,10 +5565,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
-      "shows": "Sunset in Zanzibar",
-      "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Sunset_on_zanzibar.jpg/960px-Sunset_on_zanzibar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sunset_on_zanzibar.jpg",
+      "shows": "A dhow at sunset off Zanzibar",
+      "credit": "Thomas Fuhrmann, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "4.9 on Tripadvisor from 147 reviews and 4.5 on Google from 220.",
@@ -5570,7 +5578,8 @@
       "count": 147,
       "where": "TripAdvisor"
      },
-     "website": "http://www.sharazadzanzibar.com/"
+     "website": "http://www.sharazadzanzibar.com/",
+     "websitePicture": true
     },
     {
      "kind": "todo",
@@ -5602,7 +5611,8 @@
      },
      "hours": "Daily, 7:30 am to 8:30 pm, per its own site",
      "caution": "Fresh water in Tanzania can carry schistosomiasis. Rocks are slippery. Some visitors find the fee high for a small cave.",
-     "website": "https://www.kuzacave.com/"
+     "website": "https://www.kuzacave.com/",
+     "websitePicture": true
     },
     {
      "kind": "food",
@@ -5620,10 +5630,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg",
-      "shows": "Ugali with tilapia",
-      "credit": "Paul Masua, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Baliklar.jpg/960px-Baliklar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Baliklar.jpg",
+      "shows": "Grilled fish with lemon",
+      "credit": "E4024, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "4.7 on both Google and Tripadvisor, from about 500 and 290 reviews.",
@@ -5650,10 +5660,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
-      "shows": "A beach bar in Uroa, Zanzibar",
-      "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
+      "shows": "Sunset in Zanzibar",
+      "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "4.8 on Tripadvisor from 380 reviews, right on the sand.",
@@ -5662,7 +5672,8 @@
       "count": 380,
       "where": "TripAdvisor"
      },
-     "website": "http://www.lostsoleslodge.com/"
+     "website": "http://www.lostsoleslodge.com/",
+     "websitePicture": true
     },
     {
      "kind": "food",
@@ -5679,10 +5690,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
-      "shows": "A typical Tanzanian dinner",
-      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Beef_Samosas_%287558541924%29.jpg/960px-Beef_Samosas_%287558541924%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_Samosas_(7558541924).jpg",
+      "shows": "Samosas",
+      "credit": "Jen Arrr, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "4.6 on Tripadvisor from 269 reviews for local food.",
@@ -5708,9 +5719,9 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
-      "shows": "A beach bar in Uroa, Zanzibar",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Don%27t_leave_during_high_tide%21.jpg/960px-Don%27t_leave_during_high_tide%21.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Don't_leave_during_high_tide!.jpg",
+      "shows": "A beach restaurant in Uroa, Zanzibar",
       "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
@@ -5739,14 +5750,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An Italian kitchen may handle flour. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
-      "shows": "A margherita pizza",
-      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/After_morning_exercise.jpg/960px-After_morning_exercise.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:After_morning_exercise.jpg",
+      "shows": "A plate of spaghetti",
+      "credit": "ThereMazo, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Well scored from hundreds of reviews.",
@@ -5774,14 +5785,14 @@
      "gluten": {
       "level": "food",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. It is a pizza kitchen, so flour is likely about. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Margherita_Pizza_of_The_Point_Pizza_and_Point.jpg/960px-Margherita_Pizza_of_The_Point_Pizza_and_Point.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Margherita_Pizza_of_The_Point_Pizza_and_Point.jpg",
       "shows": "A margherita pizza",
-      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "credit": "Peachyeung316, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Well liked, with over 500 reviews.",
@@ -5824,9 +5835,9 @@
      ],
      "splurge": true,
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Dhow_Zanzibar-5.jpg/960px-Dhow_Zanzibar-5.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Dhow_Zanzibar-5.jpg",
-      "shows": "Dhows off Zanzibar",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Dhow_Zanzibar-4.jpg/960px-Dhow_Zanzibar-4.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dhow_Zanzibar-4.jpg",
+      "shows": "On board a dhow off Zanzibar",
       "credit": "Fanny Schertzer, CC BY 2.5, Wikimedia Commons",
       "isPlace": false
      },
