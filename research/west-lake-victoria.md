@@ -139,9 +139,9 @@ Sources: [safaribookings.com](https://www.safaribookings.com/katavi/user-reviews
 
 Game viewing in a large, remote and little visited national park.
 
-![A river in Katavi National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Katavi.jpg/960px-Katavi.jpg)
+![Grassland and forest in Katavi National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Katavi.jpg/960px-Katavi.jpg)
 
-<sub>A river in Katavi National Park. [Calle v H, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Katavi.jpg)</sub>
+<sub>Grassland and forest in Katavi National Park. [Calle v H, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Katavi.jpg)</sub>
 
 - **Why it made the list:** Recent visitors praised the wild, uncrowded feel, in reviews from 2025 and September 2026.
 - **May and June:** Aim for June. No recent June visit was found; older visitor reviews include June trips. May is unconfirmed.
@@ -151,7 +151,7 @@ Game viewing in a large, remote and little visited national park.
 - **Sure of:** Visited in September 2026 and April 2025 (SafariBookings) and September to October 2025 (Expert Africa); A recent visitor reports flights twice a week and three camps
 - **Not sure of:** Which camps are open in May and June 2027; Park fees and flight costs
 - **Sources:** [safaribookings.com](https://www.safaribookings.com/katavi/user-reviews) (rating, recent and June visits, 2026-09), [expertafrica.com](https://expertafrica.com/tanzania/katavi-national-park/reviews/1) (traveller reviews, 2025-10), [en.wikipedia.org](https://en.wikipedia.org/wiki/Katavi_National_Park) (park position)
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ## Bukoba
 
