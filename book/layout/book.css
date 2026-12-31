@@ -90,13 +90,13 @@ h3 { font: 600 17px/1.3 var(--ui); color: var(--accent); padding-bottom: 6px; bo
 
 /* The best of a section: a photo as wide as the page, with the words in two columns under it. */
 .entry.feature { grid-template: 'photo photo' auto 'head head' auto 'words extra' auto / 1fr 252px; column-gap: 30px; row-gap: 10px; padding-bottom: 30px; }
-.entry.feature .photo { height: calc(272px + var(--growth, 0px)); border-radius: 18px; }
+.entry.feature .photo { height: calc(224px + var(--growth, 0px)); border-radius: 18px; }
 .entry.feature h4 { font-size: 26px; line-height: 1.15; }
 .entry.feature .words { font-size: 15.4px; }
 .entry.top, .entry.flipped { column-gap: 24px; row-gap: 8px; padding-bottom: 28px; }
 .entry.top { grid-template: 'photo head' auto 'photo words' auto 'photo extra' 1fr / 326px 1fr; }
 .entry.flipped { grid-template: 'head photo' auto 'words photo' auto 'extra photo' 1fr / 1fr 326px; }
-.entry.top .photo, .entry.flipped .photo { height: calc(222px + var(--growth, 0px)); border-radius: 16px; }
+.entry.top .photo, .entry.flipped .photo { height: calc(200px + var(--growth, 0px)); border-radius: 16px; }
 .entry.top h4, .entry.flipped h4 { font-size: 20px; }
 .entry.short, .entry.wide { grid-template: 'photo head' minmax(92px, auto) 'words words' auto 'extra extra' auto / 92px 1fr; column-gap: 14px; row-gap: 7px; }
 .entry.short .photo, .entry.wide .photo { width: 92px; height: 92px; }

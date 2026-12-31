@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { paginate, type Block } from './paginate';
+import { paginate, paginateWell, type Block } from './paginate';
 
 const full = (id: string, height: number): Block => ({ id, height });
 const half = (id: string, height: number): Block => ({ id, height, half: true });
@@ -30,4 +30,10 @@ test('a heading stays with what follows it, at the end of a page and of a column
 
 test('something taller than a page is an error, so it can\'t go missing', () => {
   expect(() => paginate([full('a', 120)], 100)).toThrow('taller than a page');
+});
+
+test('photos get a little shorter when that saves a page, and no more than it takes', () => {
+  const withWords = (shorter: number) => [full('photo', 100 - shorter), full('words', 30)];
+  expect(paginateWell(withWords, 100)).toMatchObject({ shorter: 48, pages: [{ spare: 18 }] });
+  expect(paginateWell((shorter) => [full('photo', 100 - shorter)], 100).shorter).toBe(0);
 });

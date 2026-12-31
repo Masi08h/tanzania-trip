@@ -65,3 +65,16 @@ export function paginate(blocks: Block[], room: number): Page[] {
   }
   return pages;
 }
+
+/** How much shorter large photos may get, in pixels, if that saves a page. */
+export const SHORTER = [0, 24, 48, 72];
+
+/** Blocks as tall as they are with photos this much shorter. */
+export type BlocksAt = (shorter: number) => Block[];
+
+/** The fewest pages these blocks fit on, with the photos as large as that allows. */
+export function paginateWell(blocksAt: BlocksAt, room: number) {
+  const tries = SHORTER.map((shorter) => ({ shorter, pages: paginate(blocksAt(shorter), room) }));
+  const fewest = Math.min(...tries.map(({ pages }) => pages.length));
+  return tries.find(({ pages }) => pages.length === fewest)!;
+}

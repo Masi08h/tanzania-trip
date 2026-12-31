@@ -4083,7 +4083,7 @@
      "rough": true,
      "note": "Italian restaurant and pizzeria on Benjamin Mkapa Road.",
      "price": "",
-     "link": "https://da-luigi-ristorante-pizzeria.mystrikingly.com/",
+     "link": "",
      "gluten": {
       "level": "unsafe",
       "degree": "risk",
@@ -4104,8 +4104,7 @@
       "count": 972,
       "where": "Google, shown on Wanderlog"
      },
-     "caution": "A pizzeria: ask about flour in the kitchen and oven before ordering.",
-     "website": "https://da-luigi-ristorante-pizzeria.mystrikingly.com/"
+     "caution": "A pizzeria: ask about flour in the kitchen and oven before ordering."
     },
     {
      "kind": "food",

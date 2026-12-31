@@ -1,6 +1,6 @@
 import { useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { numberPages } from '../lib/numberPages';
-import type { Page } from '../lib/paginate';
+import { SHORTER, type Page } from '../lib/paginate';
 import { GlutenCard } from './BackPages';
 import { chaptersOf, type Chapter, type NumberOf } from './chapters';
 import { Contents, Cover, Marks } from './FrontPages';
@@ -9,16 +9,22 @@ import { Opener } from './Opener';
 /** The height for words on a page, in pixels. The stylesheet leaves the same between its margins. */
 const ROOM = 946;
 /** The large photos on a page share the height that's left, up to this much each. */
-const MOST_GROWTH = 110;
+const MOST_GROWTH = 140;
+
+/** How tall each piece is, for every size its photo can have. */
+type Heights = Map<number, Map<string, number>>;
 
 /** Pieces only have their real height once the browser has laid them out, so they're all drawn once, out of the way. */
-function Measure({ chapters, onDone }: { chapters: Chapter[]; onDone: (heights: Map<string, number>) => void }) {
+function Measure({ chapters, onDone }: { chapters: Chapter[]; onDone: (heights: Heights) => void }) {
   const box = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     box.current!.getBoundingClientRect(); // makes the browser start on the fonts, so there's something to wait for
     void document.fonts.ready.then(() => {
       const pieces = [...box.current!.querySelectorAll<HTMLElement>('[data-piece]')];
-      onDone(new Map(pieces.map((piece) => [piece.dataset.piece!, piece.getBoundingClientRect().height])));
+      onDone(new Map(SHORTER.map((shorter) => {
+        box.current!.style.setProperty('--growth', `${-shorter}px`);
+        return [shorter, new Map(pieces.map((piece) => [piece.dataset.piece!, piece.getBoundingClientRect().height]))];
+      })));
     });
   }, [onDone]);
   return (
@@ -37,10 +43,10 @@ function Leaf({ number, title, className = '', id, children }: { number: number;
   );
 }
 
-function Flow({ chapter, page }: { chapter: Chapter; page: Page }) {
+function Flow({ chapter, page, shorter }: { chapter: Chapter; page: Page; shorter: number }) {
   const pieceOf = new Map(chapter.pieces.map((piece) => [piece.id, piece]));
   const growing = page.rows.flat(2).filter((id) => pieceOf.get(id)!.canGrow).length;
-  const growth = growing ? Math.min(page.spare / growing, MOST_GROWTH) : 0;
+  const growth = growing ? Math.min(page.spare / growing, MOST_GROWTH) - shorter : 0;
   return (
     <div className="flow" style={{ '--growth': `${growth}px` } as CSSProperties}>
       {page.rows.map((columns) => (
@@ -57,13 +63,14 @@ const FRONT = { contents: 2, marks: 3 };
 
 /** The whole book as pages, ready to print. */
 export function Book() {
-  const [heights, setHeights] = useState<Map<string, number>>();
+  const [heights, setHeights] = useState<Heights>();
   const unnumbered = useMemo(() => chaptersOf(() => 88), []);
   if (!heights) return <Measure chapters={unnumbered} onDone={setHeights} />;
 
   const { chapters: numbered, numbers, next: last } = numberPages(
     unnumbered.map(({ id, region, pieces }) => ({
-      id, hasOpener: Boolean(region), blocks: pieces.map(({ id: piece, half, heading }) => ({ id: piece, half, heading, height: heights.get(piece)! })),
+      id, hasOpener: Boolean(region), 
+      blocks: (shorter) => pieces.map(({ id: piece, half, heading }) => ({ id: piece, half, heading, height: heights.get(shorter)!.get(piece)! })),
     })),
     ROOM,
     FRONT.marks + 1,
@@ -76,12 +83,12 @@ export function Book() {
       <Leaf number={1} className="on-photo cover"><Cover /></Leaf>
       <Leaf number={FRONT.contents} title="Tanzania" id="contents"><Contents numberOf={numberOf} /></Leaf>
       <Leaf number={FRONT.marks} title="Tanzania" id="marks"><Marks /></Leaf>
-      {numbered.map(({ id, first, pages }) => {
+      {numbered.map(({ id, first, pages, shorter }) => {
         const chapter = chapters.get(id)!;
         return [
           chapter.region && <Leaf key={id} number={first - 1} title={chapter.title} className="on-photo" id={id}><Opener region={chapter.region} numberOf={numberOf} /></Leaf>,
           ...pages.map((page, index) => (
-            <Leaf key={`${id} ${index}`} number={first + index} title={chapter.title}><Flow chapter={chapter} page={page} /></Leaf>
+            <Leaf key={`${id} ${index}`} number={first + index} title={chapter.title}><Flow chapter={chapter} page={page} shorter={shorter} /></Leaf>
           )),
         ];
       })}

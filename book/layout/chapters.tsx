@@ -48,6 +48,9 @@ function shortPieces(id: string, groups: { title: string; entries: Entry[] }[]):
   ]);
 }
 
+/** The one with the widest photo shouldn't be somewhere that's known to be bad for gluten, so those come last. */
+const risksLast = (entries: Entry[]) => entries.toSorted((a, b) => Number(detailsOf(a).glutenDegree === 'risk') - Number(detailsOf(b).glutenDegree === 'risk'));
+
 function regionChapter(region: Region): Chapter {
   const { id, title, todo, food } = region;
   /** The only place of its kind needs no heading. */
@@ -66,7 +69,7 @@ function regionChapter(region: Region): Chapter {
         id: `${id}-food`, heading: true,
         content: <Heading id={`${id}-food`} icon="food" note="Photos show similar food or views, unless the caption names the place.">Places to eat</Heading>,
       },
-      ...top('food', food.top, food.groups.length),
+      ...top('food', risksLast(food.top), food.groups.length),
       ...shortPieces(`${id} food`, food.groups.map(({ type, entries }) => ({ title: type, entries }))),
     ],
   };
