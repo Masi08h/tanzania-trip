@@ -34,6 +34,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "shows": "A margherita pizza",
+      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Well rated on TripAdvisor and Google, with reviews through late 2026. A relaxed garden meal in town.",
      "mayJune": "Ask for a covered table if it rains.",
      "rating": {
@@ -64,6 +71,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "A 2019 report of flour beside the gluten-free pizza was found in an earlier check. It stands, though nobody could open the review again. An undated Wanderlog listing mentions rice-flour pizza, and TripAdvisor tags gluten-free options."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
+      "shows": "Steak and mashed potatoes in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Highly rated on TripAdvisor and Google, with reviews as recent as November 2026.",
      "mayJune": "An indoor or covered table is worth asking for on a wet evening.",
@@ -97,6 +111,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+      "shows": "Grilled meat and fish",
+      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.6 from over 1,000 TripAdvisor reviews and 4.4 to 4.5 on Google; a lively, cheap taste of Arusha street barbecue.",
      "mayJune": "Ask for a covered table if the rains are still going.",
      "rating": {
@@ -126,6 +147,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg",
+      "shows": "Chapati and beans",
+      "credit": "Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Scores 4.8 from about 300 TripAdvisor reviews and 4.7 from 642 on Google, and it is cheap.",
      "mayJune": "Ask for a covered table if the rains are still going.",
@@ -158,6 +186,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg",
+      "page": "https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg",
+      "shows": "A table set in an Asian restaurant",
+      "credit": "User:PCStuff, CC BY-SA 3.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.8 from 710 TripAdvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.",
      "mayJune": "Ask for a covered table if the rains are still going.",
      "rating": {
@@ -184,6 +219,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+      "shows": "A cappuccino in Dar es Salaam",
+      "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Scores 4.2 from about 500 TripAdvisor reviews and 4.3 from over 800 on Google; handy near the museums.",
      "rating": {
@@ -232,8 +274,8 @@
      "link": "https://shanga.org",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg/960px-Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg",
-      "shows": "Kanga and kitenge cloth at Tengeru market near Arusha",
+      "page": "https://commons.wikimedia.org/wiki/File:Kanga_and_kitenge_in_Tengeru_Market,_Arusha,_Tanzania.jpg",
+      "shows": "Printed cloth at Tengeru market near Arusha",
       "credit": "Fanny Schertzer, CC BY-SA 3.0, Wikimedia Commons",
       "isPlace": false
      },
@@ -373,6 +415,13 @@
       "date": "2026-12-30",
       "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+      "shows": "A typical Tanzanian dinner",
+      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.5 from 232 Google reviews and 4.7 from 19 on TripAdvisor, and HappyCow tags it gluten-free.",
      "mayJune": "It is a garden spot, so expect to want cover on a wet day.",
      "rating": {
@@ -399,6 +448,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+      "shows": "A typical Tanzanian dinner",
+      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Scores 4.6 from 333 TripAdvisor reviews; a lunch stop on the way to Arusha National Park.",
      "mayJune": "Ask for a covered table if the rains are still going.",
@@ -427,6 +483,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
+      "shows": "Steak and mashed potatoes in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.5 from 171 TripAdvisor reviews.",
      "mayJune": "Ask for a covered table if the rains are still going.",
      "rating": {
@@ -452,6 +515,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options, but that is only a tag. It is a pastry shop, so expect wheat flour in the kitchen. Nothing found on how food is kept apart."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+      "shows": "A cappuccino in Dar es Salaam",
+      "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Scores 4.9 from 155 TripAdvisor reviews.",
      "mayJune": "Ask for a covered table if the rains are still going.",
@@ -480,6 +550,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+      "shows": "A cappuccino in Dar es Salaam",
+      "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.5 from 353 TripAdvisor reviews.",
      "mayJune": "Ask for a covered table if the rains are still going.",
      "rating": {
@@ -507,6 +584,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
+      "shows": "Steak and mashed potatoes in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.6 from 232 TripAdvisor reviews; one for a special dinner.",
      "mayJune": "Ask for a covered table if the rains are still going.",
      "rating": {
@@ -532,6 +616,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "shows": "Chicken biryani in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Scores 4.7 from 77 TripAdvisor reviews.",
      "mayJune": "Ask for a covered table if the rains are still going.",
@@ -559,6 +650,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+      "shows": "Coffee beans from a farm in Tanzania",
+      "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.6 from 163 TripAdvisor reviews.",
      "mayJune": "Ask for a covered table if the rains are still going.",
      "rating": {
@@ -584,10 +682,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Arusha_Declaration_Monument_by_Jaba1977_05.jpg/960px-Arusha_Declaration_Monument_by_Jaba1977_05.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Arusha_Declaration_Monument_by_Jaba1977_05.jpg",
-      "shows": "The Arusha Declaration Monument, in central Arusha",
-      "credit": "Jaba1977, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Creating_music.jpg/960px-Creating_music.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Creating_music.jpg",
+      "shows": "Someone playing the guitar",
+      "credit": "Ronyyz, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Two 2026 guides single it out for live music; Thursday is the main night.",
@@ -653,11 +751,11 @@
      "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
      "splurge": true,
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lake_Duluti_with_Meru_view%2C_Akheri.jpg/960px-Lake_Duluti_with_Meru_view%2C_Akheri.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Lake_Duluti_with_Meru_view%2C_Akheri.jpg",
-      "shows": "Mount Meru seen across Lake Duluti",
-      "credit": "Halidtz, CC BY-SA 4.0, Wikimedia Commons",
-      "isPlace": false
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arusha_National_Park_Landscape.jpg/960px-Arusha_National_Park_Landscape.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Arusha_National_Park_Landscape.jpg",
+      "shows": "Arusha National Park",
+      "credit": "Roman Boed, CC BY 2.0, Wikimedia Commons",
+      "isPlace": true
      },
      "why": "One of the few parks where you can walk and paddle among wildlife; Momella Lakes score 4.8 on TripAdvisor.",
      "mayJune": "May can still be in the long rains: paths are slippery. June is usually drier.",
@@ -696,6 +794,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
+      "shows": "Steak and mashed potatoes in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.8 from about 350 TripAdvisor reviews and 4.4 from 422 on Google.",
      "mayJune": "Ask for a covered table if the rains are still going.",
      "rating": {
@@ -718,6 +823,13 @@
      "best": [
       "afternoon"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "shows": "A margherita pizza",
+      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.9 on TripAdvisor and 4.7 from 459 on Google, one of the best liked in Moshi.",
      "mayJune": "Ask for a covered table if the rains are still going.",
      "rating": {
@@ -747,6 +859,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "shows": "Chicken biryani in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.7 from over 700 TripAdvisor reviews and 4.3 on Google, at low prices.",
      "mayJune": "Ask for a covered table if the rains are still going.",
      "rating": {
@@ -770,6 +889,13 @@
       "morning",
       "afternoon"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+      "shows": "Coffee beans from a farm in Tanzania",
+      "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.2 from about 1,500 Google and 600 TripAdvisor reviews; an easy coffee stop with a local story.",
      "mayJune": "Ask for a covered table if the rains are still going.",
      "rating": {
@@ -796,6 +922,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg",
+      "page": "https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg",
+      "shows": "A table set in an Asian restaurant",
+      "credit": "User:PCStuff, CC BY-SA 3.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.7 from about 160 TripAdvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.",
      "rating": {
       "score": 4.7,
@@ -821,6 +954,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "shows": "A margherita pizza",
+      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Scores 4.9 on TripAdvisor and 4.6 from 268 on Google.",
      "rating": {
@@ -904,6 +1044,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg",
+      "shows": "Chapati and beans",
+      "credit": "Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.8 from 170 TripAdvisor reviews and 4.7 from 160 on Google.",
      "mayJune": "Ask for a covered table if the rains are still going.",
      "rating": {
@@ -931,6 +1078,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+      "shows": "Coffee beans from a farm in Tanzania",
+      "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.6 from 322 Google reviews and 4.7 from 68 on TripAdvisor.",
      "mayJune": "Ask for a covered table if the rains are still going.",
      "rating": {
@@ -956,6 +1110,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "shows": "Chicken biryani in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Scores 4.2 from 616 TripAdvisor reviews.",
      "mayJune": "Ask for a covered table if the rains are still going.",
@@ -994,6 +1155,13 @@
      "note": "Village walk on Kilimanjaro's slopes to a tall waterfall, with coffee making and lunch.",
      "price": "Private tours from about US$85 to 130 a person",
      "link": "https://www.safaribookings.com/blog/best-10-things-to-do-in-around-moshi-tanzania",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Materuni1.jpg/960px-Materuni1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Materuni1.jpg",
+      "shows": "Materuni waterfall",
+      "credit": "Czeus25 Masele, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "Very well reviewed: a combined tour scores 5.0 from over 800 TripAdvisor reviews.",
      "mayJune": "Reviewed in May 2026. The path can be muddy, so bring hiking boots.",
      "rating": {
@@ -1211,10 +1379,10 @@
       "evening"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Punda_Milia_Baba_na_Mama.jpg/960px-Punda_Milia_Baba_na_Mama.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Punda_Milia_Baba_na_Mama.jpg",
-      "shows": "A Tingatinga painting, a Tanzanian style",
-      "credit": "Ingo Koll (scan) - Rubuni Rashid Said (artist), CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Tingatinga_House.jpg/960px-Tingatinga_House.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tingatinga_House.jpg",
+      "shows": "Tingatinga paintings at the Slipway, Dar es Salaam",
+      "credit": "Jeremy Weate, CC BY 2.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "Scores 4.7 on Google and 4.6 on TripAdvisor, praised in November 2026, and it is a non-club place to hear music.",
@@ -1306,6 +1474,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Two reviewers in early 2022 said the injera was made with rice, not teff. That is old and says nothing about wheat or cross-contact. Ask what flour is used that day."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+      "shows": "A typical Tanzanian dinner",
+      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.5 on Google and 4.4 on TripAdvisor, each from hundreds of reviews.",
      "mayJune": "Ask for a covered table on rainy May days.",
      "rating": {
@@ -1336,6 +1511,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
+      "shows": "Sunset in Zanzibar",
+      "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.5 on Google from over 4,000 reviews and 4.3 on TripAdvisor from about 1,000.",
      "mayJune": "Ask for a covered table on rainy May days.",
      "rating": {
@@ -1360,6 +1542,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
+      "shows": "Prawns and steak in Kendwa, Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.3 on Google and 4.0 on TripAdvisor, and sits where the Bongoyo boats leave.",
      "mayJune": "Ask for a covered table on rainy May days.",
      "rating": {
@@ -1390,6 +1579,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options, but that is only a tag. It is a bakery, so expect wheat flour in the same space."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+      "shows": "A cappuccino in Dar es Salaam",
+      "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Scores 4.5 on Google from about 2,700 reviews and 4.1 on TripAdvisor.",
      "mayJune": "Ask for a covered table on rainy May days.",
@@ -1423,6 +1619,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "shows": "Chicken biryani in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.5 on Google from about 1,750 reviews and 4.4 on TripAdvisor, and is handy for the National Museum.",
      "mayJune": "Ask for a covered table on rainy May days.",
      "rating": {
@@ -1447,6 +1650,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
+      "shows": "Prawns and steak in Kendwa, Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.5 on Google from about 300 reviews and 4.6 on TripAdvisor.",
      "mayJune": "Ask for a covered table on rainy May days.",
      "rating": {
@@ -1471,6 +1681,13 @@
       "morning",
       "afternoon"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "shows": "Chicken biryani in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A cheap central stop scoring 4.4 on Google from about 2,500 reviews, though TripAdvisor is lower at 3.8.",
      "mayJune": "Ask for an indoor table on rainy May days.",
      "rating": {
@@ -1499,6 +1716,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "shows": "Chicken biryani in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "A strong Indian dinner choice: 4.4 on Google from about 600 reviews and 4.6 on TripAdvisor from about 340.",
      "mayJune": "Ask for a covered table on rainy May days.",
@@ -1530,6 +1754,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+      "shows": "Grilled meat and fish",
+      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.4 on Google from about 6,800 reviews and 4.1 on TripAdvisor, and an independent guide names it.",
      "mayJune": "Ask for a covered table on rainy May days.",
      "rating": {
@@ -1560,6 +1791,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
+      "shows": "Steak and mashed potatoes in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A coastal dinner spot scoring 4.4 on Google from about 2,600 reviews and 4.0 on TripAdvisor.",
      "mayJune": "Ask for a covered table on rainy May days.",
      "rating": {
@@ -1584,6 +1822,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Behind_the_source.jpg/960px-Behind_the_source.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Behind_the_source.jpg",
+      "shows": "Someone playing music",
+      "credit": "Ronyyz, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A regular, relaxed, non-club music night, still running in March 2026.",
      "mayJune": "Held in the centre's garden in March 2026, so ask what happens if it rains in May."
     },
@@ -1602,6 +1847,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/A_ship_leaving_Dar_es_salaam_port.jpg/960px-A_ship_leaving_Dar_es_salaam_port.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_ship_leaving_Dar_es_salaam_port.jpg",
+      "shows": "A ship leaving the port of Dar es Salaam",
+      "credit": "FredyVC, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.5 on Google from 122 reviews and is listed as having live music through the week.",
      "mayJune": "An open rooftop, so go on a dry evening.",
      "rating": {
@@ -1626,6 +1878,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG",
+      "shows": "A fruit salad",
+      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Scores very highly on TripAdvisor.",
      "mayJune": "Check hours before going in the long rains.",
@@ -1665,10 +1924,10 @@
       "morning"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg/960px-13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:13th_Century_Grave_in_Kaole_Town%2C_Dunda_ward%2C_Bagamoyo_DC%2C_Pwani.jpg",
-      "shows": "An old grave at Kaole, Bagamoyo",
-      "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg/960px-Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bagamoyo_German_Boma_Exterior_View_Bagamoyo_Tanzania.jpg",
+      "shows": "The old German Boma in Bagamoyo",
+      "credit": "Janetmpurdy, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "Two independent guides recommend it for the history of the caravan and slave trade on this coast.",
@@ -1687,6 +1946,13 @@
      "note": "Swahili and continental food in a garden setting in Bagamoyo.",
      "price": "",
      "link": "",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg",
+      "shows": "Ugali with tilapia",
+      "credit": "Paul Masua, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Well scored on both Google and TripAdvisor from plenty of visitors.",
      "mayJune": "Ask locally in the long rains, which can last into May.",
      "rating": {
@@ -1707,6 +1973,13 @@
      "note": "Cafe with coffee and rooftop seating in Bagamoyo.",
      "price": "",
      "link": "",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+      "shows": "Coffee beans from a farm in Tanzania",
+      "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "One of the best scored places to eat in town on both Google and TripAdvisor.",
      "mayJune": "Ask locally in the long rains, which can last into May.",
      "rating": {
@@ -1769,6 +2042,13 @@
       "morning",
       "afternoon"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Beach_on_Funguni_Island%2C_Mwera_ward%2C_Pangani_District.jpg/960px-Beach_on_Funguni_Island%2C_Mwera_ward%2C_Pangani_District.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beach_on_Funguni_Island,_Mwera_ward,_Pangani_District.jpg",
+      "shows": "A beach near Pangani",
+      "credit": "Mnazini, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A calm beach stop, far less busy than Zanzibar's.",
      "mayJune": "May is in the long rains. June starts the dry season.",
      "caution": "Canada warns of strong currents along the coast. The last ferry leaves around 6:00 to 6:30 pm. Avoid walking alone at night."
@@ -1787,6 +2067,13 @@
      "best": [
       "morning"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Maziwi_Island_Sands.jpg/960px-Maziwi_Island_Sands.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Maziwi_Island_Sands.jpg",
+      "shows": "The sands of Maziwe Island",
+      "credit": "Halidtz, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "Clear-water snorkelling off a bare sandbank, with a chance of dolphins.",
      "mayJune": "One guide says long rains cut some boat trips in April and May. June is a better bet.",
      "caution": "Ask about life jackets. Do not let the boat chase dolphins. A bare sandbank has little shade."
@@ -1822,6 +2109,13 @@
      "best": [
       "morning"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Ranges_of_the_Usambara.jpg/960px-Ranges_of_the_Usambara.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ranges_of_the_Usambara.jpg",
+      "shows": "The Usambara Mountains",
+      "credit": "Erasmus Kamugisha, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "Recent walkers rate it very highly and praise what the guides know about plants and birds.",
      "mayJune": "May can be very muddy. June is in the dry season and a better bet.",
      "rating": {
@@ -1846,6 +2140,13 @@
      "best": [
       "morning"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Lushoto_and_Same_Mountains_-_Tanzania.jpg/960px-Lushoto_and_Same_Mountains_-_Tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lushoto_and_Same_Mountains_-_Tanzania.jpg",
+      "shows": "The mountains around Lushoto",
+      "credit": "Albertdea2, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "The easiest big view in the area, and all three Lushoto guides checked include it.",
      "mayJune": "Go early, as cloud often hides the view later in the day. Expect mud in May.",
      "caution": "There is a steep drop at the viewpoint."
@@ -1865,6 +2166,13 @@
      "best": [
       "afternoon"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Lushoto_%282012%29.JPG/960px-Lushoto_%282012%29.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Lushoto_(2012).JPG",
+      "shows": "The hills around Lushoto",
+      "credit": "Pequod76, CC BY-SA 3.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A natural lunch stop on the viewpoint walk, with good marks for the cheese. Reviews of the rest of the food are mixed.",
      "mayJune": "The walk there can be muddy in May.",
      "rating": {
@@ -1915,6 +2223,13 @@
      "best": [
       "morning"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Usambara_Mountains%2C_Tanzania_%282392824133%29.jpg/960px-Usambara_Mountains%2C_Tanzania_%282392824133%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Usambara_Mountains,_Tanzania_(2392824133).jpg",
+      "shows": "The Usambara Mountains near Magamba",
+      "credit": "Joachim Huber, CC BY-SA 2.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Two guides recommend it as the forest walk near Lushoto.",
      "mayJune": "Trails are muddy in the long rains; June is better.",
      "caution": "Take a guide: trails branch and mist comes in fast."
@@ -1945,6 +2260,13 @@
      "best": [
       "morning"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Cave_on_Bongoyo_island_%283190813396%29.jpg/960px-Cave_on_Bongoyo_island_%283190813396%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cave_on_Bongoyo_island_(3190813396).jpg",
+      "shows": "A cave on Bongoyo Island, further south",
+      "credit": "mwanasimba, CC BY-SA 2.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.4 on Google from about 400 reviews, and a guide recommends it.",
      "mayJune": "Expect mud and slippery ground after May rain; June should be easier.",
      "rating": {
@@ -1970,6 +2292,13 @@
       "morning",
       "afternoon"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Historic_Street_Pangani%2C_Pangani_District%2C_Tanga_Region.jpg/960px-Historic_Street_Pangani%2C_Pangani_District%2C_Tanga_Region.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Historic_Street_Pangani,_Pangani_District,_Tanga_Region.jpg",
+      "shows": "An old street in Pangani, the next town along",
+      "credit": "Mnazini, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Two independent guides describe it as a relaxed stop, and it has the local market the area otherwise lacks.",
      "mayJune": "Long rains can last into May. June is easier for walking."
     }
@@ -2004,6 +2333,13 @@
      "best": [
       "morning"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Mafia_Island%2C_Tanzania.jpg/960px-Mafia_Island%2C_Tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mafia_Island,_Tanzania.jpg",
+      "shows": "A beach on Mafia Island",
+      "credit": "Gill Penney, CC BY 2.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "The main reason to come to Mafia, with a fair overall rating, though recent reviews are mixed.",
      "mayJune": "Chole Bay is dived all year; outer sites are best October to March. Expect June to be better than May, when rain may cut visibility.",
      "rating": {
@@ -2024,6 +2360,13 @@
      "note": "Cheap local restaurant in Utende serving fresh seafood, grilled fish and vegetarian and chicken dishes.",
      "price": "Cheap by reviewers' accounts",
      "link": "https://www.tripadvisor.com.my/Restaurant_Review-g12858825-d23590982-Reviews-Swahili_Local_Restaurants-Utende_Mafia_Island_Pwani_Region.html",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+      "shows": "Grilled meat and fish",
+      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Rated 4.9 from 58 Tripadvisor reviews, reviewed into August 2026, and close to the Chole Bay boats.",
      "mayJune": "A review is dated May 2025. Check locally that it is serving.",
      "rating": {
@@ -2073,6 +2416,13 @@
      "best": [
       "morning"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Great_Mosque_Kilwa_Kisiwani_Tanzania.jpg/960px-Great_Mosque_Kilwa_Kisiwani_Tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Great_Mosque_Kilwa_Kisiwani_Tanzania.jpg",
+      "shows": "Inside the Great Mosque of Kilwa",
+      "credit": "Janetmpurdy, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "A UNESCO site that visitors rate very highly for its ruins, local guides and lack of crowds.",
      "mayJune": "The long rains may linger into May; it is hot, so carry water.",
      "rating": {
@@ -2130,10 +2480,10 @@
      "start": "05:00",
      "splurge": true,
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg/960px-Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Fans_Inflating_Balloon_5H-MYK_Serengeti_Nov26_A7R_07175.jpg",
-      "shows": "Fans inflating a safari balloon in the Serengeti",
-      "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Balloon_Safari_2012_06_01_3085_%287522686414%29.jpg/960px-Balloon_Safari_2012_06_01_3085_%287522686414%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Balloon_Safari_2012_06_01_3085_(7522686414).jpg",
+      "shows": "A balloon about to lift off in the Serengeti in June",
+      "credit": "Harvey Barrison, CC BY-SA 2.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "Both main operators are rated 4.9 and 5.0 from thousands of Tripadvisor reviews, with reviews from late 2026. The obvious splurge of the park.",
@@ -2186,6 +2536,13 @@
      "note": "A pool in the Serengeti where crowds of hippos can be watched from the bank on a game drive.",
      "price": "",
      "link": "",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Western_Serengeti_2012_06_03_3771_%287557809160%29.jpg/960px-Western_Serengeti_2012_06_03_3771_%287557809160%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Western_Serengeti_2012_06_03_3771_(7557809160).jpg",
+      "shows": "Hippos in the Grumeti River, further west in the Serengeti",
+      "credit": "Harvey Barrison, CC BY-SA 2.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Tripadvisor's Serengeti hippo pool listing scores 4.6 from 1,299 reviews, and a 2026-updated guide praises Retina pool.",
      "mayJune": "A stop on a game drive. Black soil tracks can be muddy in early May.",
      "rating": {
@@ -2366,10 +2723,10 @@
       "morning"
      ],
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg/960px-Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Baobab_%28Adansonia_digitata%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_21.jpg",
-      "shows": "A baobab in Tarangire National Park",
-      "credit": "Diego Delso, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/2024-06-06_Tarangire_landscape_0095.jpg/960px-2024-06-06_Tarangire_landscape_0095.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2024-06-06_Tarangire_landscape_0095.jpg",
+      "shows": "The Tarangire River in June",
+      "credit": "Bärbel Miemietz, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "Rated 4.6 from 415 visitor reviews, with many praising the elephants and baobabs.",
@@ -2415,6 +2772,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen describes them. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg",
+      "shows": "Fresh fruit juice",
+      "credit": "Amuzujoe, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Rated 4.9 from 139 Tripadvisor reviews, with one from December 2026, and ranked first for restaurants in Karatu.",
      "mayJune": "A town cafe, so an easy stop between the crater and Lake Manyara.",
      "rating": {
@@ -2437,6 +2801,13 @@
      "note": "Coffee stop on the main road in Mto wa Mbu, serving espresso drinks and iced coffee and selling beans.",
      "price": "",
      "link": "http://www.cafekabisa.com/",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+      "shows": "Coffee beans from a farm in Tanzania",
+      "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Rated 4.9 from 91 Tripadvisor reviews and 4.5 from 162 on Google, a handy stop on the Manyara road.",
      "mayJune": "A village cafe on the main road.",
      "rating": {
@@ -2462,6 +2833,13 @@
       "afternoon"
      ],
      "splurge": true,
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Coffee_Bean_Drying_Table_-_Tanzania.jpg/960px-Coffee_Bean_Drying_Table_-_Tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Coffee_Bean_Drying_Table_-_Tanzania.jpg",
+      "shows": "Coffee beans drying on a farm in Tanzania",
+      "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Rated 4.8 from 1,033 Tripadvisor reviews, and visitors in August and September 2026 who only came for the day praised the lunch and tours.",
      "mayJune": "Lodge rates cover the whole year with no closed season. Expect possible rain in early May on the farm walk.",
      "rating": {
@@ -2507,10 +2885,10 @@
      "price": "",
      "link": "https://www.safaribookings.com/manyara",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Dalbergia_melanoxylon_%28tree%29.jpg/960px-Dalbergia_melanoxylon_%28tree%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Dalbergia_melanoxylon_%28tree%29.jpg",
-      "shows": "An African ebony tree at Lake Manyara",
-      "credit": "Marie-Elisabeth GORGE, Public domain, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_%281%29_%2828581222315%29.jpg/960px-Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_%281%29_%2828581222315%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_(1)_(28581222315).jpg",
+      "shows": "Lake Manyara National Park from the escarpment",
+      "credit": "Richard Mortel, CC BY 2.0, Wikimedia Commons",
       "isPlace": true
      },
      "why": "Praised in a 2025 trip report and a December 2026 review; SafariBookings visitors average 3.97 from 323.",
@@ -2622,6 +3000,13 @@
      "link": "https://www.safaribookings.com/nyerere",
      "splurge": true,
      "closed": "Many camps are closed in May",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Along_the_Rufiji_River_in_Selous_Game_Reserve_%2816%29_%2828422571683%29.jpg/960px-Along_the_Rufiji_River_in_Selous_Game_Reserve_%2816%29_%2828422571683%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Along_the_Rufiji_River_in_Selous_Game_Reserve_(16)_(28422571683).jpg",
+      "shows": "The Rufiji River in the park",
+      "credit": "Richard Mortel, CC BY 2.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "Hippos, crocodiles and birds seen from the water; the park scores 4.6 from 105 SafariBookings reviews and June suits boating",
      "mayJune": "Many camps are closed in May: they shut from about mid-March and reopen between mid-May and June. Go in June.",
      "rating": {
@@ -2657,6 +3042,13 @@
      "note": "Savanna park near Morogoro with game drives, crossed by the main road; tour firms run visits using the new railway.",
      "price": "",
      "link": "https://www.tripadvisor.com/Attraction_Review-g608449-d4790606-Reviews-Mikumi_National_Park-Mikumi_National_Park_Morogoro_Region.html",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Mikumi_%283_of_29%29.jpg/960px-Mikumi_%283_of_29%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mikumi_(3_of_29).jpg",
+      "shows": "A giraffe in Mikumi National Park",
+      "credit": "Abdallah Josephat Mallya, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "4.6 from 836 TripAdvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro",
      "mayJune": "Reviews include a June 2026 visit with some rain.",
      "rating": {
@@ -2680,6 +3072,13 @@
      "best": [
       "morning"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Sanje_Waterfall_from_Udzungwa_Mountain.jpg/960px-Sanje_Waterfall_from_Udzungwa_Mountain.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sanje_Waterfall_from_Udzungwa_Mountain.jpg",
+      "shows": "The Sanje waterfall",
+      "credit": "Elinami John, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "Visitors score the park 4.6 from 80 reviews, and a September 2026 hiker described the falls hike and a swim",
      "mayJune": "May ends the wettest season, so expect slippery paths. June starts the better hiking months.",
      "rating": {
@@ -2720,6 +3119,13 @@
       "afternoon",
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "shows": "A margherita pizza",
+      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "4.7 from 139 TripAdvisor reviews and 4.5 from 514 on Google for Italian food in a convent courtyard",
      "rating": {
       "score": 4.7,
@@ -2743,6 +3149,13 @@
      "link": "https://www.thetanzanianguide.com/destinations/ruaha-national-park/",
      "splurge": true,
      "closed": "Mostly closed in May",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Dry_Great_Ruaha_River_and.jpg/960px-Dry_Great_Ruaha_River_and.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dry_Great_Ruaha_River_and.jpg",
+      "shows": "A giraffe by the Great Ruaha River",
+      "credit": "Paul Shaffner, Iringa, Tanzania, CC BY 2.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "Guests rate camps inside the park very highly, and in June animals gather toward the river with fairly few visitors",
      "mayJune": "Mostly closed in May: most camps shut, the river floods and some roads can be impassable. Go in June."
     },
@@ -2762,6 +3175,13 @@
       "morning",
       "afternoon"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG",
+      "shows": "A fruit salad",
+      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "4.4 from more than 400 Google reviews, and an easy coffee or lunch stop in Iringa town",
      "rating": {
       "score": 4.4,
@@ -2787,6 +3207,13 @@
       "morning",
       "afternoon"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Oldupai_Gorge_monolith.jpg/960px-Oldupai_Gorge_monolith.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Oldupai_Gorge_monolith.jpg",
+      "shows": "A rock pillar at Olduvai Gorge, further north",
+      "credit": "D. Gordon E. Robertson, CC BY-SA 3.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Human history and odd natural pillars in one short walk near Iringa, scored 4.4 from 207 Google reviews",
      "mayJune": "Reachable from Iringa.",
      "rating": {
@@ -2808,6 +3235,13 @@
      "note": "Small cafe near the clock tower in central Iringa for coffee and light meals.",
      "price": "",
      "link": "",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+      "shows": "A cappuccino in Dar es Salaam",
+      "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "4.2 from 285 Google reviews, and a handy central stop with long daily hours",
      "rating": {
       "score": 4.2,
@@ -2842,6 +3276,13 @@
      "note": "Forested crater lake in the Poroto Mountains near Tukuyu, in Mbeya Region.",
      "price": "",
      "link": "https://wanderlog.com/tp/90967/mbeya-region-trip-planner",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lake_Ngosi.jpg/960px-Lake_Ngosi.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lake_Ngosi.jpg",
+      "shows": "Lake Ngozi in its crater",
+      "credit": "Daniel Msirikale, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "One of Africa's largest crater lakes, ringed by forest and scored 4.6 from 68 Google reviews",
      "mayJune": "The long rains may still affect the access road and path in May.",
      "rating": {
@@ -2863,6 +3304,13 @@
      "note": "Cafe in Mbeya, also listed as Maua Cafe and Activities.",
      "price": "",
      "link": "",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG",
+      "shows": "A fruit salad",
+      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Top of TripAdvisor's Mbeya restaurant list, 4.7 from 32 reviews",
      "rating": {
       "score": 4.7,
@@ -2900,6 +3348,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
+      "shows": "Dhows off Stone Town's seafront",
+      "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "The chance to hear local musicians and students up close. Highly rated, though the reviews seen are old.",
      "mayJune": "Ask ahead whether concerts are running on your dates.",
      "rating": {
@@ -2926,6 +3381,13 @@
       "date": "2026-12-30",
       "note": "Only one guide vouches for it: a March 2026 gluten-free guide says there are a number of gluten-free options, with nothing on labels or training. Ask about bread: Lonely Planet was noted as listing fresh naan (not reopened). Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg/960px-Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Swahili_restaurant_in_Mkunazini,_Mjini,_Zanzibar.jpg",
+      "shows": "A Swahili restaurant in Stone Town",
+      "credit": "Mangapwani, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Very large numbers of visitor ratings, and they are good on two review sites. Guides call it cheap and filling.",
      "rating": {
       "score": 4.2,
@@ -2951,6 +3413,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "A March 2026 gluten-free guide, which reports no visit of its own, says choices are labelled and staff are trained on cross-contamination. TripAdvisor also lists it under gluten-free options. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
+      "shows": "Dhows off Stone Town's seafront",
+      "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Well rated on two review sites. A gluten-free guide reports labelled choices and trained staff; not confirmed with the kitchen.",
      "mayJune": "Check how much seating is under cover.",
@@ -2982,6 +3451,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
+      "shows": "Dhows off Stone Town's seafront",
+      "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Consistently well rated across a large number of reviews, in a sea-front setting.",
      "rating": {
       "score": 4.3,
@@ -3010,6 +3486,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+      "shows": "A typical Tanzanian dinner",
+      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Dinner and the island's own music in one sitting, with good ratings.",
      "mayJune": "Ask which nights have musicians.",
@@ -3100,6 +3583,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A 2026 guide advises naming dietary needs when booking. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
+      "shows": "Sunset in Zanzibar",
+      "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Rooftop views and live local music over dinner, scoring 4.6 on Tripadvisor from 648 reviews.",
      "mayJune": "It is a rooftop, so ask what happens in rain.",
      "rating": {
@@ -3127,6 +3617,13 @@
       "date": "2026-12-30",
       "note": "A March 2026 gluten-free guide, which reports no visit of its own, says the menu at \"The Secret Garden\" is labelled and staff are trained on cross-contamination. It does not name Emerson Spice. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Restaurant_%286693734769%29.jpg/960px-Restaurant_%286693734769%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Restaurant_(6693734769).jpg",
+      "shows": "A restaurant in Zanzibar",
+      "credit": "Martijn.Munneke, CC BY 2.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Well scored from 667 Google reviews. A gluten-free guide praises a 'Secret Garden', which may not be this one; not confirmed.",
      "mayJune": "Ask about cover if it rains.",
      "rating": {
@@ -3149,6 +3646,13 @@
      "note": "Coffee house on Mkunazini Street.",
      "price": "",
      "link": "https://www.utengule.com/zanzibar-coffee-house",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+      "shows": "Coffee beans from a farm in Tanzania",
+      "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Among the best scored places in town: 4.6 on Google from 1,435 reviews.",
      "rating": {
       "score": 4.6,
@@ -3169,6 +3673,13 @@
      "note": "Small-group spice tour and hands-on cooking class booked through Airbnb, up to 10 people.",
      "price": "",
      "link": "https://www.airbnb.com/experiences/1048613",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Grains_in_the_market.JPG/960px-Grains_in_the_market.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Grains_in_the_market.JPG",
+      "shows": "Spices at a market in Stone Town",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A cooking class rated 4.82 from 315 reviews, pairing spices with a meal you make.",
      "mayJune": "Ask whether the spice walk runs in heavy rain.",
      "rating": {
@@ -3220,10 +3731,10 @@
      "price": "",
      "link": "https://www.lonelyplanet.com/tanzania/zanzibar-archipelago/attractions",
      "photo": {
-      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Scooters_in_Public_Square.jpg/960px-Scooters_in_Public_Square.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Scooters_in_Public_Square.jpg",
-      "shows": "Scooters in a square in Stone Town",
-      "credit": "Thobani Gumede, CC BY-SA 4.0, Wikimedia Commons",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Shangani_streets.jpg/960px-Shangani_streets.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shangani_streets.jpg",
+      "shows": "A street in Shangani, Stone Town",
+      "credit": "Mo son, CC BY-SA 4.0, Wikimedia Commons",
       "isPlace": false
      },
      "why": "A personal story of old Zanzibar, scoring 4.7 from 63 Google reviews.",
@@ -3251,6 +3762,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg",
+      "shows": "Fresh fruit juice",
+      "credit": "Amuzujoe, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Well liked on two review sites: 4.6 on Google from 286 and 4.4 on Tripadvisor from 424.",
      "rating": {
       "score": 4.6,
@@ -3275,6 +3793,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Soy sauce often contains wheat, and nothing was found about it here. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg",
+      "page": "https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg",
+      "shows": "A table set in an Asian restaurant",
+      "credit": "User:PCStuff, CC BY-SA 3.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "A change from Swahili food, scoring 4.6 on Google from 578 reviews.",
      "rating": {
@@ -3303,6 +3828,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+      "shows": "Chicken biryani in Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "An Indian meal scoring 4.6 on Google from 587 reviews and 4.5 on Tripadvisor from 47.",
      "rating": {
       "score": 4.6,
@@ -3328,6 +3860,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen says whether the injera is pure teff or mixed with wheat. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+      "shows": "A typical Tanzanian dinner",
+      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Scores 4.4 on Google from 420 reviews, with five-star reviews as recent as July 2026.",
      "rating": {
@@ -3357,6 +3896,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg",
+      "shows": "Dhows off Stone Town's seafront",
+      "credit": "Regiteric, CC BY-SA 3.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "By the water, scoring 4.4 on Google from 692 reviews.",
      "rating": {
       "score": 4.4,
@@ -3381,6 +3927,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "A Wanderlog listing says it offers gluten-free options. That is only a listing tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "shows": "A margherita pizza",
+      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Scores 4.4 on Google from 972 reviews.",
      "rating": {
@@ -3410,6 +3963,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "A March 2026 gluten-free guide says the market fryers are shared, batter is almost always wheat, and Zanzibar pizza and urojo soup may contain wheat."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Forodhani_food_zanzibar.jpg/960px-Forodhani_food_zanzibar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Forodhani_food_zanzibar.jpg",
+      "shows": "A food stall at Forodhani",
+      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": true
      },
      "why": "The town's best-known evening, praised for cheap, lively eating in October 2026. Scores are only middling: go to see it, not as a safe meal.",
      "mayJune": "Outdoor stalls: a downpour ends the evening early, so go on a dry one.",
@@ -3690,6 +4250,13 @@
      "note": "Casual Italian and American food on Bantu Street in central Mwanza.",
      "price": "Mid-range",
      "link": "https://synara.ar/en/business-directory/company/salma-cone-60965166",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "shows": "A margherita pizza",
+      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.8 from 67 Tripadvisor reviews and 4.0 from 1,010 in a business directory, with nothing seen suggesting it has closed.",
      "rating": {
       "score": 4.8,
@@ -3709,6 +4276,13 @@
      "note": "Lakeside restaurant by the yacht club with a long menu including Chinese, Indian and Italian dishes.",
      "price": "Mid-range",
      "link": "https://app.ioverlander.com/places/158589-mo-pragz-kitchen",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+      "shows": "Grilled meat and fish",
+      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.9 from 54 Tripadvisor reviews, and travellers on iOverlander like the lake view and food, with mixed word on prawns.",
      "rating": {
       "score": 4.9,
@@ -3746,6 +4320,13 @@
      ],
      "splurge": true,
      "closed": "Closed in May",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Rubondo_National_Park.jpg/960px-Rubondo_National_Park.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rubondo_National_Park.jpg",
+      "shows": "Rubondo Island and Lake Victoria",
+      "credit": "Asterlegorch367, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "Guidebook writers rate the island 4, 4 and 3 out of 5, and an April 2025 visitor gave 5, though the chimps can be wary.",
      "mayJune": "Closed in May: the main camp shuts in April and May. June works.",
      "caution": "Tracking can mean pushing through dense undergrowth. The lake is fresh water, so swimming carries a schistosomiasis risk."
@@ -3794,6 +4375,13 @@
      ],
      "splurge": true,
      "closed": "Closed in May at the lodge checked",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Adult_male_chimps_in_mahale.jpg/960px-Adult_male_chimps_in_mahale.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Adult_male_chimps_in_mahale.jpg",
+      "shows": "Chimpanzees in Mahale",
+      "credit": "Caelio, CC BY-SA 3.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "Visitors in April, September and November 2025 rated it highly, with time near the chimpanzees the main draw.",
      "mayJune": "Closed in May at the lodge checked: shut March to May, opens 1 June. Plan for June.",
      "rating": {
@@ -3830,6 +4418,13 @@
      "price": "A recent visitor calls it expensive",
      "link": "https://www.safaribookings.com/katavi/user-reviews",
      "splurge": true,
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Katavi.jpg/960px-Katavi.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Katavi.jpg",
+      "shows": "A river in Katavi National Park",
+      "credit": "Calle v H, CC BY 2.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "Recent visitors praised the wild, uncrowded feel, in reviews from 2025 and September 2026.",
      "mayJune": "Aim for June. Older visitor reviews include June trips. May is unconfirmed.",
      "rating": {
@@ -3874,6 +4469,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An unverified coeliac map says staff help with gluten-free needs. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
+      "shows": "A beach bar in Uroa, Zanzibar",
+      "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Seafood with a sunset view: 4.9 on Tripadvisor from 560 reviews and 4.6 on Google from 501.",
      "rating": {
       "score": 4.9,
@@ -3901,6 +4503,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Sushi sauces often contain wheat. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
+      "shows": "Prawns and steak in Kendwa, Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Seafood and sushi on the beach: 4.8 on Tripadvisor from 1,740 reviews, though Google is lower at 4.2 from 400.",
      "mayJune": "Expect it closed in May: its hotel shut its restaurants 1 April to 31 May 2026. 2027 dates not posted. Plan on June.",
@@ -3933,6 +4542,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor lists it under gluten-free options, and an unverified coeliac map speaks well of it. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruit_Juice_01.jpg/960px-Fruit_Juice_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fruit_Juice_01.jpg",
+      "shows": "Fresh fruit juice",
+      "credit": "Amuzujoe, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Street food, coffee and sandwiches: 4.8 on Google from 448 reviews and 4.9 on Tripadvisor from 107.",
      "rating": {
@@ -4027,6 +4643,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+      "shows": "Grilled meat and fish",
+      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A seafood dinner in Nungwi, scoring 4.9 on Tripadvisor from 2,885 reviews.",
      "rating": {
       "score": 4.9,
@@ -4054,6 +4677,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "One review shown on TripAdvisor mentions gluten-free options. That is not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
+      "shows": "Sunset in Zanzibar",
+      "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Very highly rated by nearly 1,900 people.",
      "rating": {
@@ -4159,6 +4789,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg/960px-Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beach_life_-_Zanzibar_-_Low_water_time_(33952871105).jpg",
+      "shows": "A Zanzibar beach at low tide",
+      "credit": "Mussi Katz, Public domain, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "4.8 on Tripadvisor from 343 reviews, the most reviewed local table found in Matemwe.",
      "rating": {
       "score": 4.8,
@@ -4180,6 +4817,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg",
+      "shows": "Chapati and beans",
+      "credit": "Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "4.7 on Google from about 300 ratings, with good choice for non-fish eaters.",
      "rating": {
       "score": 4.7,
@@ -4202,6 +4846,13 @@
       "afternoon",
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Fries_Prawns_and_Beef_Stake.JPG",
+      "shows": "Prawns and steak in Kendwa, Zanzibar",
+      "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "4.6 on Google from over 150 ratings and 4.9 on Tripadvisor.",
      "rating": {
       "score": 4.6,
@@ -4225,6 +4876,13 @@
       "afternoon",
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+      "shows": "A typical Tanzanian dinner",
+      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "4.8 on Tripadvisor from 144 reviews at local prices.",
      "rating": {
       "score": 4.8,
@@ -4247,6 +4905,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beach%2C_Zanzibar_%2817196898138%29.jpg/960px-Beach%2C_Zanzibar_%2817196898138%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beach,_Zanzibar_(17196898138).jpg",
+      "shows": "A beach in Zanzibar",
+      "credit": "Rod Waddington, CC BY-SA 2.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Well scored, and reviews mention live music on Tuesdays and Fridays.",
      "mayJune": "Ask before going.",
      "rating": {
@@ -4353,6 +5018,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beach%2C_Zanzibar_%2817196898138%29.jpg/960px-Beach%2C_Zanzibar_%2817196898138%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beach,_Zanzibar_(17196898138).jpg",
+      "shows": "A beach in Zanzibar",
+      "credit": "Rod Waddington, CC BY-SA 2.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "The most reviewed well-scored meal found at Pongwe: 4.8 on Tripadvisor from 504 reviews.",
      "rating": {
       "score": 4.8,
@@ -4375,6 +5047,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "shows": "A margherita pizza",
+      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A Kiwengwa meal scoring 5.0 on Tripadvisor from 205 reviews and 4.9 on Google from 264.",
      "rating": {
       "score": 5,
@@ -4396,6 +5075,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
+      "shows": "A beach bar in Uroa, Zanzibar",
+      "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Well scored, and a review reports live music on Mondays and Thursdays.",
      "rating": {
       "score": 4.7,
@@ -4418,6 +5104,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Restaurant_%286693734769%29.jpg/960px-Restaurant_%286693734769%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Restaurant_(6693734769).jpg",
+      "shows": "A restaurant in Zanzibar",
+      "credit": "Martijn.Munneke, CC BY 2.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Scores 4.7 on both Google and Tripadvisor.",
      "rating": {
       "score": 4.7,
@@ -4442,6 +5135,13 @@
       "afternoon",
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg",
+      "shows": "Ugali with tilapia",
+      "credit": "Paul Masua, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A local table in Kiwengwa: 4.7 on Tripadvisor from 62 reviews and 4.4 on Google from 98.",
      "rating": {
       "score": 4.7,
@@ -4486,6 +5186,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A breakfast buffet brings a cross-contact risk. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
+      "shows": "A beach bar in Uroa, Zanzibar",
+      "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Very highly rated by a lot of people, and a review mentions a Swahili night with live music on Thursdays.",
      "rating": {
       "score": 4.8,
@@ -4517,6 +5224,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor lists it under gluten-free options. A March 2026 gluten-free guide says such items are marked, but to ask about cross-contamination. Not confirmed with the kitchen; nothing found on flour or fryers. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+      "shows": "A cappuccino in Dar es Salaam",
+      "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A favourite with well over a thousand Google reviews.",
      "rating": {
       "score": 4.4,
@@ -4541,6 +5255,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+      "shows": "Grilled meat and fish",
+      "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Well liked, gives everyone a different choice, and has live music at weekends.",
      "rating": {
       "score": 4.6,
@@ -4563,6 +5284,13 @@
       "afternoon"
      ],
      "splurge": true,
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Rock_Restaurant%2C_Zanzibar_%2817197688480%29.jpg/960px-The_Rock_Restaurant%2C_Zanzibar_%2817197688480%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Rock_Restaurant,_Zanzibar_(17197688480).jpg",
+      "shows": "The Rock restaurant",
+      "credit": "Rod Waddington, CC BY-SA 2.0, Wikimedia Commons",
+      "isPlace": true
+     },
      "why": "The setting is the reason to go, and thousands of Google reviewers rate it well.",
      "mayJune": "Book ahead, above all for sunset. Rain or rough water could spoil the crossing and view.",
      "rating": {
@@ -4656,6 +5384,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg/960px-Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beach_life_-_Zanzibar_-_Low_water_time_(33952871105).jpg",
+      "shows": "A Zanzibar beach at low tide",
+      "credit": "Mussi Katz, Public domain, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "4.5 on Tripadvisor from 561 reviews, plus a chance of Friday music.",
      "rating": {
       "score": 4.5,
@@ -4678,6 +5413,13 @@
       "evening"
      ],
      "closed": "Expect it closed until mid-May",
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg/960px-Beach_life_-_Zanzibar_-_Low_water_time_%2833952871105%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beach_life_-_Zanzibar_-_Low_water_time_(33952871105).jpg",
+      "shows": "A Zanzibar beach at low tide",
+      "credit": "Mussi Katz, Public domain, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A highly rated Michamvi meal with sea views; the prawns are recommended.",
      "mayJune": "Expect it closed until mid-May: a guide says its hotel shuts mid-April to mid-May 2027. Ask whether the restaurant shuts too.",
      "rating": {
@@ -4707,6 +5449,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Following_the_footsteps_%2843236732551%29.jpg/960px-Following_the_footsteps_%2843236732551%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Following_the_footsteps_(43236732551).jpg",
+      "shows": "The shore at Dongwe",
+      "credit": "Roberto Faccenda, CC BY-SA 2.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Scores 4.9 on Tripadvisor from over 400 reviews.",
      "rating": {
@@ -4807,6 +5556,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Amazing_Zanzibar_Sunset_%2817%29.jpg/960px-Amazing_Zanzibar_Sunset_%2817%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Amazing_Zanzibar_Sunset_(17).jpg",
+      "shows": "Sunset in Zanzibar",
+      "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "4.9 on Tripadvisor from 147 reviews and 4.5 on Google from 220.",
      "mayJune": "Open-air, so check in rainy May.",
      "rating": {
@@ -4830,6 +5586,13 @@
      "best": [
       "afternoon"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Cave_on_Bongoyo_island_%283189966893%29.jpg/960px-Cave_on_Bongoyo_island_%283189966893%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cave_on_Bongoyo_island_(3189966893).jpg",
+      "shows": "A cave on Bongoyo Island, on the mainland coast",
+      "credit": "mwanasimba, CC BY-SA 2.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A swim that does not depend on the tide, with drumming some evenings, rated 4.3 from nearly 1,300 Google ratings.",
      "mayJune": "Rocks can be slippery, more so when wet.",
      "rating": {
@@ -4856,6 +5619,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/African_Dish_Ugali_with_Tilapia.jpg/960px-African_Dish_Ugali_with_Tilapia.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg",
+      "shows": "Ugali with tilapia",
+      "credit": "Paul Masua, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "4.7 on both Google and Tripadvisor, from about 500 and 290 reviews.",
      "rating": {
       "score": 4.7,
@@ -4879,6 +5649,13 @@
       "afternoon",
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
+      "shows": "A beach bar in Uroa, Zanzibar",
+      "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "4.8 on Tripadvisor from 380 reviews, right on the sand.",
      "rating": {
       "score": 4.8,
@@ -4901,6 +5678,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+      "shows": "A typical Tanzanian dinner",
+      "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "4.6 on Tripadvisor from 269 reviews for local food.",
      "rating": {
       "score": 4.6,
@@ -4923,6 +5707,13 @@
      "best": [
       "evening"
      ],
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Rasta_meets_Rustic_in_Zanzibar.jpg/960px-Rasta_meets_Rustic_in_Zanzibar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rasta_meets_Rustic_in_Zanzibar.jpg",
+      "shows": "A beach bar in Uroa, Zanzibar",
+      "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "A relaxed live music choice in Jambiani, reported on Saturdays.",
      "rating": {
       "score": 4.6,
@@ -4951,6 +5742,13 @@
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An Italian kitchen may handle flour. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "shows": "A margherita pizza",
+      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
+     },
      "why": "Well scored from hundreds of reviews.",
      "rating": {
       "score": 4.6,
@@ -4978,6 +5776,13 @@
       "by": "",
       "date": "2026-12-30",
       "note": "TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. It is a pizza kitchen, so flour is likely about. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+     },
+     "photo": {
+      "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+      "shows": "A margherita pizza",
+      "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+      "isPlace": false
      },
      "why": "Well liked, with over 500 reviews.",
      "rating": {
