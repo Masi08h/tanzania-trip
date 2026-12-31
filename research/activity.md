@@ -2,6 +2,7 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 6:05 PM · **Coordinator** · Photos will load straight from the free library, by link. It refuses most downloads from here, and by link the app stays small and phones still keep them for offline
 - Wed 30 Dec, 6:02 PM · **Photo finder** · Listed Arusha, the north and Stone Town. Beaches next; 49 shortlists ready
 - Wed 30 Dec, 5:59 PM · **App** · Cards show a picture and the short facts, and details have the rest. Lists of up to 44 places stay quick to read: the best eight first, then the rest on request
 - Wed 30 Dec, 5:54 PM · **App** · The app now runs on all 172 places, and every test passes. Next come the cards, the details and the map, which were built for 27 places

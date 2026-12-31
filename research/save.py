@@ -13,6 +13,7 @@
 BRIEF.md explains what goes in the file. Everyone can run this at once: it takes turns by itself.
 """
 import fcntl
+import hashlib
 import json
 import re
 import subprocess
@@ -20,7 +21,7 @@ import sys
 import time
 from datetime import datetime
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import quote, unquote, urlparse
 from zoneinfo import ZoneInfo
 
 HERE = Path(__file__).resolve().parent
@@ -88,6 +89,28 @@ def is_link(value):
     return isinstance(value, str) and re.match(r'https?://[^\s]+\.[^\s]+', value) is not None
 
 
+def commons_copy(page, width=960):
+    """Where Wikimedia Commons keeps a smaller copy of the photo on a File: page."""
+    file = unquote(page.split('/wiki/File:')[-1]).replace(' ', '_')
+    digest = hashlib.md5(file.encode()).hexdigest()
+    return f'https://upload.wikimedia.org/wikipedia/commons/thumb/{digest[0]}/{digest[:2]}/{quote(file)}/{width}px-{quote(file)}'
+
+
+def photo_problems(photo):
+    """The app shows photos by link, so a wrong address or a missing credit would only show up on someone's phone."""
+    page, credit = photo.get('page') or '', photo.get('credit') or ''
+    found = []
+    if not re.match(r'https://commons\.wikimedia\.org/wiki/File:.+\.(jpe?g|png)$', page, re.I):
+        found.append('photo.page must be its File: page on commons.wikimedia.org, for a jpg or png')
+    elif unquote(photo.get('link') or '') != unquote(commons_copy(page)):
+        found.append(f'photo.link must be {commons_copy(page)}')
+    if not re.search(r'\S, (CC BY(-SA)? \d|CC0|Public domain)', credit, re.I) or re.search(r'\b(NC|ND)\b', credit):
+        found.append('photo.credit must read "Author, CC BY-SA 4.0, Wikimedia Commons", with a licence that lets us use it')
+    if not (photo.get('shows') and len(photo['shows']) <= 90) or not isinstance(photo.get('isPlace'), bool):
+        found.append('photo needs "shows" (up to 90 characters) and "isPlace" (true or false)')
+    return found
+
+
 def well_liked(place):
     """A strong score from plenty of people. Sights get a little more room than restaurants, because there is only one of each."""
     rating = place.get('rating') or {}
@@ -142,6 +165,8 @@ def problems(place, areas):
             found.append(f'{name} must be a full link')
     if place.get('picture') and re.search(r'tripadvisor|google|facebook|fbcdn|instagram|booking\.com|cdninstagram', place['picture']):
         found.append("picture has to come from the place's own website")
+    if place.get('photo'):
+        found += photo_problems(place['photo'])
     if PRIVATE.search(json.dumps(place, ensure_ascii=False)):
         found.append('leave out who is travelling: this folder is public')
     for name in ('what', 'why', 'mayJune', 'caution'):
@@ -194,7 +219,7 @@ def place_lines(place):
     photo = place.get('photo')
     if photo:
         label = '' if photo.get('isPlace') else ' (a stand-in, not this place)'
-        lines += [f'![{photo["shows"]}](photos/{photo["file"]})', '', f'<sub>{photo["shows"]}{label}. {photo["credit"]}</sub>', '']
+        lines += [f'![{photo["shows"]}]({photo["link"]})', '', f'<sub>{photo["shows"]}{label}. [{photo["credit"]}]({photo["page"]})</sub>', '']
     rating = place.get('rating')
     details = [
         ('Why it made the list', place['why']),

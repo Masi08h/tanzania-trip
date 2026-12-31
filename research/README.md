@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 6:02 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 6:05 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -44,10 +44,11 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Put version 1.8.0 of the app live. It was tested and waiting. The new places follow once the App team finishes
+**Coordinator:** Photos will load straight from the free library, by link. It refuses most downloads from here, and by link the app stays small and phones still keep them for offline
 
 ## Latest activity
 
+- Wed 30 Dec, 6:05 PM · **Coordinator** · Photos will load straight from the free library, by link. It refuses most downloads from here, and by link the app stays small and phones still keep them for offline
 - Wed 30 Dec, 6:02 PM · **Photo finder** · Listed Arusha, the north and Stone Town. Beaches next; 49 shortlists ready
 - Wed 30 Dec, 5:59 PM · **App** · Cards show a picture and the short facts, and details have the rest. Lists of up to 44 places stay quick to read: the best eight first, then the rest on request
 - Wed 30 Dec, 5:54 PM · **App** · The app now runs on all 172 places, and every test passes. Next come the cards, the details and the map, which were built for 27 places
@@ -87,7 +88,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:37 PM · **Near misses** · Soni Falls and Lushoto market still need proof. The web call limit was reached
 - Wed 30 Dec, 5:37 PM · **Near misses** · Moved Chole walk back to still checking. Recent praise for the village, none for the walk itself
 - Wed 30 Dec, 5:37 PM · **Near misses** · Added Naabi Hill and the Manyara drive. Naabi passes on score; Manyara has recent praise
-- Wed 30 Dec, 5:37 PM · **Near misses** · Added Tengeru walks and Ndoro waterfall. Both pass the new bar for things to do
 
 Everything since the start is in the [full activity log](activity.md).
 
