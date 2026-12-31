@@ -162,11 +162,10 @@ def problems(place, areas):
         found.append(f"best can only hold: {', '.join(PARTS)}")
     if place.get('start') and not re.fullmatch(r'\d\d:\d\d', place['start']):
         found.append('start must look like 06:30')
-    for name in ('website', 'picture'):
-        if place.get(name) and not is_link(place[name]):
-            found.append(f'{name} must be a full link')
-    if place.get('picture') and re.search(r'tripadvisor|google|facebook|fbcdn|instagram|booking\.com|cdninstagram', place['picture']):
-        found.append("picture has to come from the place's own website")
+    if place.get('website') and not is_link(place['website']):
+        found.append('website must be a full link')
+    if place.get('websitePicture') and not place.get('website'):
+        found.append('websitePicture needs a website')
     if place.get('photo'):
         found += photo_problems(place['photo'])
     if PRIVATE.search(json.dumps(place, ensure_ascii=False)):

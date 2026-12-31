@@ -102,7 +102,6 @@ Every part is optional, so send only what's new. A place with the same name is u
     "gluten": { "level": "food", "note": "Their menu marks gluten-free dishes.", "source": "https://example.com/menu" },
     "caution": "",
     "website": "https://example.com",
-    "picture": "https://example.com/courtyard.jpg",
     "sure": ["Open: reviewed in December 2026", "Marks gluten-free dishes on its menu"],
     "unsure": ["Prices are from 2025"],
     "sources": [
@@ -119,5 +118,5 @@ Every part is optional, so send only what's new. A place with the same name is u
 - `kind` is `food` or `todo`. `icon` is one of `food`, `coffee`, `park`, `boat`, `wildlife`, `balloon`, `shop`, `view`, `info`, `leaf`, `beach`, `walk`, `mountain` or `todo`.
 - `start` is optional, as `06:30`, for something that begins at a set time.
 - `gluten` is only for places to eat.
-- `picture` is optional: an `https` link to a photo on the place's **own** website, if you happen to see one. Never from a review site, a map or social media.
+- `websitePicture` is optional: `true` once someone has seen that the picture the place's **own** website offers for link previews is a photo of the place, and not a logo. The app then links to it.
 - `price` can be `Not found`.

@@ -40,7 +40,7 @@ Restaurant on Shangani Street in the old town's waterfront quarter.
 
 ![Dhows off Stone Town's seafront](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg)
 
-<sub>Dhows off Stone Town's seafront (a stand-in, not this place). [Regiteric, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boutres_près_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg)</sub>
+<sub>Dhows off Stone Town's seafront (a stand-in, not this place). [Regiteric, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg)</sub>
 
 - **Why it made the list:** Well rated on two review sites. A gluten-free guide reports labelled choices and trained staff; not confirmed with the kitchen.
 - **May and June:** No May or June closure found. Check how much seating is under cover.
@@ -59,7 +59,7 @@ Waterfront restaurant at Shangani serving Zanzibari dishes with a modern turn, p
 
 ![Dhows off Stone Town's seafront](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg)
 
-<sub>Dhows off Stone Town's seafront (a stand-in, not this place). [Regiteric, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boutres_près_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg)</sub>
+<sub>Dhows off Stone Town's seafront (a stand-in, not this place). [Regiteric, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg)</sub>
 
 - **Why it made the list:** Consistently well rated across a large number of reviews, in a sea-front setting.
 - **May and June:** No May or June closure found.
@@ -253,7 +253,7 @@ Waterfront cafe-restaurant on Shangani Street.
 
 ![Dhows off Stone Town's seafront](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg)
 
-<sub>Dhows off Stone Town's seafront (a stand-in, not this place). [Regiteric, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boutres_près_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg)</sub>
+<sub>Dhows off Stone Town's seafront (a stand-in, not this place). [Regiteric, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg)</sub>
 
 - **Why it made the list:** By the water, scoring 4.4 on Google from 692 reviews.
 - **May and June:** No May or June closure found.
@@ -313,7 +313,7 @@ Music school for taarab and other Indian Ocean styles that has put on evening co
 
 ![Dhows off Stone Town's seafront](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg/960px-Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town%2C_Zanzibar_-_panoramio.jpg)
 
-<sub>Dhows off Stone Town's seafront (a stand-in, not this place). [Regiteric, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boutres_près_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg)</sub>
+<sub>Dhows off Stone Town's seafront (a stand-in, not this place). [Regiteric, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boutres_pr%C3%A8s_de_la_plage_de_Stone_Town,_Zanzibar_-_panoramio.jpg)</sub>
 
 - **Why it made the list:** The chance to hear local musicians and students up close. Highly rated, though the reviews seen are old.
 - **May and June:** Ask ahead whether concerts are running on your dates.
