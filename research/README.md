@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 11:49 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 11:50 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 

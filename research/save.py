@@ -102,6 +102,8 @@ def photo_problems(photo):
     found = []
     if not re.match(r'https://commons\.wikimedia\.org/wiki/File:.+\.(jpe?g|png)$', page, re.I):
         found.append('photo.page must be its File: page on commons.wikimedia.org, for a jpg or png')
+    elif not page.isascii():
+        found.append(f'photo.page needs its accents written the way web addresses write them, like {quote(page, safe=":/()_,.-")}')
     elif unquote(photo.get('link') or '') != unquote(commons_copy(page)):
         found.append(f'photo.link must be {commons_copy(page)}')
     if not re.search(r'\S, (CC BY(-SA)? \d|CC0|Public domain)', credit, re.I) or re.search(r'\b(NC|ND)\b', credit):
