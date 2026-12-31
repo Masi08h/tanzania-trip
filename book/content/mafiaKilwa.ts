@@ -27,19 +27,21 @@ export const mafiaKilwa: Region = {
         at: 'Kilwa',
         text: 'A boat takes you to a ruined medieval port with a mosque, a palace and a fort. It\'s a UNESCO site, and visitors praise the guides and the lack of crowds. You can add Songo Mnara: both together cost about US$148 for one person or US$247 for two. It\'s hot, so carry water, and the long rains can last into May.',
         careful: 'Choose a boat in good condition with life jackets, and don\'t cross in an overloaded one.',
+        price: 'From about US$40 with guide, boat and entry',
       },
       {
         place: 'Snorkelling in Mafia Island Marine Park',
         at: 'Chole Bay, Mafia',
         text: 'Boats go to reefs and sandbanks inside the marine park. It\'s the main reason to come to Mafia, though reviews from 2025 and 2026 disagree about how good the snorkelling is. June should be better than May, when rain may cloud the water. The outer sites are best from October to March.',
         careful: 'Reviews report litter and boats anchoring on coral. Pick one that uses moorings or keeps its anchor off the reef, and check for life jackets.',
+        price: 'Park fee about US$20 to 25 a day, plus the boat',
       },
     ],
     more: [],
   },
   food: {
     top: [
-      { place: 'Swahili Local Restaurants', at: 'Utende, Mafia', text: 'Cheap fresh seafood, grilled fish, vegetarian and chicken dishes, close to the Chole Bay boats. Check locally that it\'s serving.' },
+      { place: 'Swahili Local Restaurants', at: 'Utende, Mafia', text: 'Cheap fresh seafood, grilled fish, vegetarian and chicken dishes, close to the Chole Bay boats. Check locally that it\'s serving.', price: 'Budget' },
     ],
     groups: [],
   },

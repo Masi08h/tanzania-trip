@@ -33,12 +33,14 @@ export const kilimanjaro: Region = {
         at: 'Marangu',
         text: 'A day\'s hike through forest from Marangu Gate to Maundi Crater and the first hut on Kilimanjaro. It gives you a taste of the mountain without the climb. Bring a rain jacket.',
         careful: 'Tell the guide at once if the height makes you feel unwell.',
+        price: 'Tours US$100 to 275. Park fee US$82.60, so check it\'s included',
       },
       {
         place: 'Kikuletwa hot springs',
         at: 'About an hour from Moshi',
         text: 'Clear, warm pools under trees, also called Chemka, for an easy swim day. The water may be less clear in May.',
         careful: 'There are no lifeguards, and the water has a current and deep spots. Paths are slippery after rain, and visitors report pushy sellers. Fresh water can carry schistosomiasis.',
+        price: 'Entry about US$15',
       },
     ],
     more: [
@@ -48,30 +50,30 @@ export const kilimanjaro: Region = {
   },
   food: {
     top: [
-      { place: 'Jackfruit Cafe', text: 'Italian food and pizza on Peter\'s Road, and one of the best liked places in Moshi.', gluten: 'It makes pizza, so ask whether flour reaches other dishes.' },
-      { place: 'Milan\'s', text: 'Cheap Indian food on Mawenzi Road, with pizza too.', gluten: 'It makes pizza, so expect flour in the kitchen.' },
-      { place: 'Kuonana', text: 'African and European dishes on Kibongoto Road.' },
+      { place: 'Jackfruit Cafe', text: 'Italian food and pizza on Peter\'s Road, and one of the best liked places in Moshi.', gluten: 'It makes pizza and pasta, so expect flour in the kitchen.', price: 'Mains US$6 to 10', hours: 'Daily, kitchen 11 am to 8 pm' },
+      { place: 'Milan\'s', text: 'Cheap Indian food on Mawenzi Road, with pizza too.', gluten: 'It makes pizza, so expect flour in the kitchen.', price: 'Curry about US$3', hours: 'Daily, 9 am to 9:30 pm' },
+      { place: 'Kuonana', text: 'African and European dishes on Kibongoto Road.', hours: 'Daily, 11:30 am to 10 pm' },
     ],
     groups: [
       {
         type: 'Indian and Italian',
         entries: [
-          { place: 'Moshi Delight', text: 'Both Italian and Indian dishes, on Boma Road.', gluten: 'Both kinds of cooking use wheat flour.' },
-          { place: 'Indoitaliano', text: 'Both Indian and Italian dishes, on Lindi Street.', gluten: 'Both kinds of cooking use wheat flour.' },
+          { place: 'Moshi Delight', text: 'Both Italian and Indian dishes, on Boma Road.', gluten: 'Its site mentions a gluten-free menu, but names no dishes. It also makes bread and pasta, and nothing says how they\'re kept apart.', price: 'About US$5 to 15' },
+          { place: 'Indoitaliano', text: 'Both Indian and Italian dishes, on Lindi Street.', gluten: 'It makes pizza, pasta and naan, so expect flour in the kitchen.', price: 'Mid-range' },
         ],
       },
       {
         type: 'Cafes',
         entries: [
-          { place: 'Union Coffee', text: 'A coffee house on Arusha Road. The local coffee growers\' cooperative seems to run it.' },
-          { place: 'Courage Cafe', text: 'A cafe on Lema Road.' },
+          { place: 'Union Coffee', text: 'A coffee house on Arusha Road. The local coffee growers\' cooperative seems to run it.', price: 'Budget', hours: 'Daily, 8 am to 10 pm', gluten: 'It makes pizza, cakes and pastries, so expect flour in the kitchen.' },
+          { place: 'Courage Cafe', text: 'A cafe on Lema Road.', price: 'Lunch box US$6', hours: 'Monday to Saturday, 8 am to 8 pm', gluten: 'The menu has a gluten-free lunch box, but the kitchen also makes pizza and cakes.' },
         ],
       },
       {
         type: 'Other restaurants',
         entries: [
-          { place: 'Jay\'s Kitchen', text: 'Korean and other Asian food on Boma Road, with a coffee shop.' },
-          { place: 'More Than A Drop', text: 'The restaurant of a small hotel, liked on both Tripadvisor and Google.' },
+          { place: 'Jay\'s Kitchen', text: 'Korean and other Asian food on Boma Road, with a coffee shop.', price: 'Mains US$6 to 12', hours: 'Daily, 11 am to 9 pm', gluten: 'Its online menu marks nothing gluten-free. Korean sauces often contain wheat.' },
+          { place: 'More Than A Drop', text: 'The restaurant of a small hotel, liked on both Tripadvisor and Google.', price: 'Mid-range', hours: 'Monday to Saturday 7 am to 10 pm, Sunday from 8 am' },
         ],
       },
     ],

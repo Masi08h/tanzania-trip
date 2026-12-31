@@ -22,17 +22,18 @@
      ],
      "rough": true,
      "note": "Garden restaurant known for pizza, with a small workshop and clothes boutique on site.",
-     "price": "",
+     "price": "Mid-range to higher priced (Tripadvisor)",
      "link": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html",
      "best": [
       "afternoon",
       "evening"
      ],
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Reviewers describe wood-fired pizzas, so expect wheat flour in the kitchen. Tripadvisor only tags gluten-free options. Nothing found on how food is kept apart, or on fryers."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/European_Margaretha_pizza.jpg/960px-European_Margaretha_pizza.jpg",
@@ -60,7 +61,7 @@
      ],
      "rough": true,
      "note": "Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.",
-     "price": "",
+     "price": "Sushi plates 25,000 to 30,000 TZS (US$10 to 12), kids' dishes 15,000 TZS (US$6), 2026",
      "link": "http://www.georges.co.tz/",
      "best": [
       "afternoon",
@@ -68,9 +69,10 @@
      ],
      "gluten": {
       "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "A 2019 report of flour beside the gluten-free pizza was found in an earlier check. It stands, though nobody could open the review again. An undated Wanderlog listing mentions rice-flour pizza, and Tripadvisor tags gluten-free options."
+      "note": "Its own menu offers a gluten-free pizza base. A 2019 report of flour beside that pizza was found in an earlier check; the review could not be reopened. The menu also has pitta, garlic bread and fried dishes. Nothing on fryers."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Chicken_Khana.jpg/960px-Chicken_Khana.jpg",
@@ -86,7 +88,7 @@
       "count": 799,
       "where": "Tripadvisor"
      },
-     "hours": "Closed Monday. Tuesday to Sunday, about 10 or 11 am to 11 pm",
+     "hours": "Tuesday to Sunday, 11 am to 11 pm. Closed Monday",
      "caution": "Not safe for a strict gluten-free diet: a 2019 report put flour beside the gluten-free pizza.",
      "website": "http://www.georges.co.tz/",
      "websitePicture": true
@@ -101,13 +103,14 @@
      ],
      "rough": true,
      "note": "Street barbecue on Mosque Street, a motor-parts shop by day, serving chicken, kebabs and salads in the evening.",
-     "price": "",
+     "price": "Mixed plate about 22,000 to 26,000 TZS (US$9 to 10)",
      "link": "https://khansbbq.com",
      "best": [
       "evening"
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
       "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
@@ -126,6 +129,7 @@
       "count": 1075,
       "where": "Tripadvisor"
      },
+     "hours": "Daily, 6 pm to midnight",
      "website": "https://khansbbq.com"
     },
     {
@@ -138,13 +142,14 @@
      ],
      "rough": true,
      "note": "Small vegetarian and vegan Indian eatery on Azimio Street with dosas and other street food.",
-     "price": "",
+     "price": "Budget (HappyCow)",
      "link": "https://fivechutneys.com",
      "best": [
       "afternoon"
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
       "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
@@ -176,13 +181,14 @@
      ],
      "rough": true,
      "note": "Chinese and international restaurant upstairs at Njiro Complex.",
-     "price": "",
+     "price": "Mid-range (HappyCow)",
      "link": "https://chinesewhispers.co.tz",
      "best": [
       "evening"
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
       "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
@@ -201,6 +207,7 @@
       "count": 710,
       "where": "Tripadvisor"
      },
+     "hours": "Mon to Thu 11 am to 3 pm and 6 to 10:30 pm; Fri to Sun 11 am to 11 pm",
      "website": "https://chinesewhispers.co.tz"
     },
     {
@@ -213,10 +220,11 @@
      ],
      "rough": true,
      "note": "Cafe and restaurant on Boma Road with a mixed menu.",
-     "price": "",
-     "link": "http://africafecoffee.com/",
+     "price": "Mid-range to higher priced (Tripadvisor)",
+     "link": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2333563-Reviews-Africafe-Arusha_Arusha_Region.html",
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
       "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
@@ -234,7 +242,7 @@
       "count": 521,
       "where": "Tripadvisor"
      },
-     "website": "http://africafecoffee.com/"
+     "hours": "Daily, 7 am to 9:30 pm"
     },
     {
      "kind": "todo",
@@ -246,7 +254,7 @@
      ],
      "note": "Large privately owned gallery of African art and crafts, with a cafe.",
      "price": "",
-     "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "link": "http://www.culturalheritage.co.tz/",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Stone_Town%2C_Zanzibar%2C_afri%C4%8Dke_maske.jpg/960px-Stone_Town%2C_Zanzibar%2C_afri%C4%8Dke_maske.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Stone_Town,_Zanzibar,_afri%C4%8Dke_maske.jpg",
@@ -260,7 +268,8 @@
       "score": 4.5,
       "count": 3406,
       "where": "Google"
-     }
+     },
+     "website": "http://www.culturalheritage.co.tz/"
     },
     {
      "kind": "todo",
@@ -271,7 +280,7 @@
       36.644063
      ],
      "note": "Craft workshop that employs people with disabilities and uses recycled materials.",
-     "price": "",
+     "price": "Guided tour free, donations and purchases encouraged (one listing)",
      "link": "https://shanga.org",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg/960px-Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg",
@@ -287,6 +296,7 @@
       "count": 179,
       "where": "Google"
      },
+     "hours": "9 am to 4:30 pm (one listing; may vary)",
      "website": "https://shanga.org"
     },
     {
@@ -298,8 +308,8 @@
       36.696063
      ],
      "note": "Museum in the old German fort, with human origins exhibits.",
-     "price": "",
-     "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "price": "National Museum rate: US$6 for foreign adults, US$3 for students (check at the door)",
+     "link": "https://www.nmt.go.tz/",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Olduvai_Museum.jpg/960px-Olduvai_Museum.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Olduvai_Museum.jpg",
@@ -313,7 +323,8 @@
       "score": 4.2,
       "count": 284,
       "where": "Google"
-     }
+     },
+     "website": "https://www.nmt.go.tz/"
     },
     {
      "kind": "todo",
@@ -324,8 +335,8 @@
       36.687938
      ],
      "note": "Small museum on independence and the 1967 Arusha Declaration.",
-     "price": "",
-     "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "price": "National Museum rate: US$6 for foreign adults, US$3 for students (check at the door)",
+     "link": "https://www.nmt.go.tz/",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Arusha_Declaration_Monument_by_Jaba1977_02.jpg/960px-Arusha_Declaration_Monument_by_Jaba1977_02.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Arusha_Declaration_Monument_by_Jaba1977_02.jpg",
@@ -339,7 +350,8 @@
       "score": 4.2,
       "count": 128,
       "where": "Google"
-     }
+     },
+     "website": "https://www.nmt.go.tz/"
     },
     {
      "kind": "todo",
@@ -405,13 +417,14 @@
       36.696093
      ],
      "note": "Daytime garden restaurant with an outdoor gallery on Old Moshi Road, by the Themi bridge.",
-     "price": "",
-     "link": "https://wanderlog.com/place/details/3228553/themi-living-garden",
+     "price": "Budget (HappyCow)",
+     "link": "https://www.facebook.com/themilivinggarden",
      "best": [
       "afternoon"
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
       "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
@@ -430,7 +443,8 @@
       "count": 232,
       "where": "Google"
      },
-     "hours": "Monday to Saturday about 9 am to 4 pm, closed Sunday"
+     "hours": "Monday to Saturday about 9 am to 4 pm, closed Sunday",
+     "website": "https://www.facebook.com/themilivinggarden"
     },
     {
      "kind": "food",
@@ -445,10 +459,11 @@
      "price": "",
      "link": "http://rivertrees.com/",
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Its own site says pizzas are baked in a wood-burning oven, so expect wheat flour in the kitchen. Tripadvisor only tags gluten-free options. Nothing found on how food is kept apart, or on fryers."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Cooked_bananas_with_meat_and_vegetables.JPG/960px-Cooked_bananas_with_meat_and_vegetables.JPG",
@@ -464,6 +479,7 @@
       "count": 333,
       "where": "Tripadvisor"
      },
+     "hours": "Open all day for breakfast, lunch and dinner",
      "website": "http://rivertrees.com/"
     },
     {
@@ -480,6 +496,7 @@
      "link": "https://www.atly.com/best/gluten-free/unverified-tanzania",
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
       "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
@@ -509,10 +526,11 @@
      ],
      "rough": true,
      "note": "Coffee and pastry shop in Arusha.",
-     "price": "",
-     "link": "",
+     "price": "Mid-range (HappyCow)",
+     "link": "https://www.happycow.net/africa/tanzania/arusha/print",
      "gluten": {
       "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
       "note": "Tripadvisor tags it for gluten-free options, but that is only a tag. It is a pastry shop, so expect wheat flour in the kitchen. Nothing found on how food is kept apart."
@@ -531,6 +549,7 @@
       "count": 155,
       "where": "Tripadvisor"
      },
+     "hours": "Daily, 7:30 am to 6:30 pm",
      "caution": "A pastry shop. Ask about flour before eating here on a gluten-free diet."
     },
     {
@@ -543,13 +562,14 @@
      ],
      "rough": true,
      "note": "Cafe and restaurant in Arusha.",
-     "price": "",
-     "link": "",
+     "price": "Mid-range to higher priced (Tripadvisor)",
+     "link": "https://www.tripadvisor.in/Restaurant_Review-g297913-d1752775-Reviews-Pablo_Picasso_Cafe-Arusha_Arusha_Region.html",
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Reviewers describe wood-fired, brick-oven pizza, so expect wheat flour in the kitchen. Tripadvisor only tags gluten-free options. Nothing found on how food is kept apart, or on fryers."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Cappuccino_and_cookie.jpg/960px-Cappuccino_and_cookie.jpg",
@@ -564,7 +584,8 @@
       "score": 4.5,
       "count": 353,
       "where": "Tripadvisor"
-     }
+     },
+     "hours": "Daily, 7 am to 11 pm"
     },
     {
      "kind": "food",
@@ -576,14 +597,15 @@
      ],
      "rough": true,
      "note": "Fine dining restaurant at Onsea House, Arusha.",
-     "price": "",
-     "link": "",
+     "price": "Dinner about US$65 a person (guide updated June 2026)",
+     "link": "https://www.onseahouse.com/machweo/",
      "splurge": true,
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "A guide says the house bakes its own bread, so expect flour in the kitchen. Tripadvisor only tags gluten-free options. Nothing on how food is kept apart. Ask well ahead."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Award_Winning_Scallops.jpg/960px-Award_Winning_Scallops.jpg",
@@ -598,7 +620,8 @@
       "score": 4.6,
       "count": 232,
       "where": "Tripadvisor"
-     }
+     },
+     "website": "https://www.onseahouse.com/machweo/"
     },
     {
      "kind": "food",
@@ -614,6 +637,7 @@
      "link": "",
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
       "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
@@ -643,10 +667,11 @@
      ],
      "rough": true,
      "note": "Coffee shop on Goliondoi Avenue.",
-     "price": "",
+     "price": "Mid-range (HappyCow)",
      "link": "http://www.kitamucafe.com/",
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
       "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
@@ -749,7 +774,7 @@
      "rough": true,
      "note": "Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or so from Arusha.",
      "price": "Tours US$215 to 340; park fee US$53.10 to 15 May, US$59 from 16 May",
-     "link": "https://www.roughguides.com/tanzania/things-to-do-arusha/",
+     "link": "https://www.tanzaniaparks.go.tz/",
      "splurge": true,
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arusha_National_Park_Landscape.jpg/960px-Arusha_National_Park_Landscape.jpg",
@@ -765,7 +790,8 @@
       "count": 19,
       "where": "Tripadvisor"
      },
-     "caution": "Hippos live in the lakes: canoe only with a guide."
+     "caution": "Hippos live in the lakes: canoe only with a guide.",
+     "website": "https://www.tanzaniaparks.go.tz/"
     }
    ]
   },
@@ -791,7 +817,7 @@
      "rough": true,
      "note": "African and European restaurant on Kibongoto Road.",
      "price": "",
-     "link": "",
+     "link": "https://wanderlog.com/place/details/2800651/kuonana-africa-restaurant",
      "best": [
       "evening"
      ],
@@ -808,7 +834,8 @@
       "score": 4.8,
       "count": 353,
       "where": "Tripadvisor"
-     }
+     },
+     "hours": "Daily, 11:30 am to 10 pm (Tuesday to 10:30 pm)"
     },
     {
      "kind": "food",
@@ -819,11 +846,18 @@
       37.317313
      ],
      "note": "Cafe on Peter's Road known for Italian food and pizza.",
-     "price": "",
-     "link": "https://www.happycow.net/africa/tanzania/moshi/print",
+     "price": "Mains about TZS 15,000 to 25,000 (US$6 to 10), We Are Tanzania guide, undated",
+     "link": "https://www.instagram.com/jackfruitcafetz/",
      "best": [
       "afternoon"
      ],
+     "gluten": {
+      "level": "unsafe",
+      "degree": "risk",
+      "by": "",
+      "date": "2026-12-31",
+      "note": "Nothing found on gluten-free food. It makes stone-baked pizza, burgers and pasta, so expect flour in the kitchen. Ask before ordering."
+     },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/L%27Oro_di_Napoli_-_January_2025_-_Sarah_Stierch_17.jpg/960px-L%27Oro_di_Napoli_-_January_2025_-_Sarah_Stierch_17.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:L'Oro_di_Napoli_-_January_2025_-_Sarah_Stierch_17.jpg",
@@ -837,7 +871,9 @@
       "score": 4.9,
       "count": 113,
       "where": "Tripadvisor"
-     }
+     },
+     "hours": "Daily; kitchen 11 am to 8 pm",
+     "website": "https://www.instagram.com/jackfruitcafetz/"
     },
     {
      "kind": "food",
@@ -849,16 +885,17 @@
      ],
      "rough": true,
      "note": "Cheap Indian restaurant on Mawenzi Road that also does pizza.",
-     "price": "",
-     "link": "",
+     "price": "About TZS 7,000 (US$3) for a curry, We Are Tanzania guide, undated",
+     "link": "https://wanderlog.com/place/details/2800678/milans-restaurant-indian-vegetarian-cuisine",
      "best": [
       "evening"
      ],
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Tripadvisor lists it under gluten-free options; that is only a label. It serves Indian and Chinese food and vegetarian pizza, so expect flour in the kitchen. Nothing on fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Classic_Thali.jpg/960px-Classic_Thali.jpg",
@@ -873,7 +910,8 @@
       "score": 4.7,
       "count": 765,
       "where": "Tripadvisor"
-     }
+     },
+     "hours": "Daily, 9 am to 9:30 pm"
     },
     {
      "kind": "food",
@@ -884,12 +922,19 @@
       37.339063
      ],
      "note": "Coffee house linked to the local coffee growers' cooperative, on Arusha Road.",
-     "price": "",
-     "link": "https://wanderlog.com/explore/79312/moshi",
+     "price": "Budget, going by Wanderlog's label",
+     "link": "https://kncutanzania.com/",
      "best": [
       "morning",
       "afternoon"
      ],
+     "gluten": {
+      "level": "unsafe",
+      "degree": "risk",
+      "by": "",
+      "date": "2026-12-31",
+      "note": "Nothing found on gluten-free food. It serves made-to-order pizza, sandwiches, cakes and pastries, so expect flour in the kitchen. Ask before ordering."
+     },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
@@ -903,7 +948,9 @@
       "score": 4.2,
       "count": 1485,
       "where": "Google"
-     }
+     },
+     "hours": "Daily, 8 am to 10 pm for orders (cooperative's site)",
+     "website": "https://kncutanzania.com/"
     },
     {
      "kind": "food",
@@ -915,13 +962,14 @@
      ],
      "rough": true,
      "note": "Korean and Asian food with a coffee shop, on Boma Road.",
-     "price": "",
+     "price": "Mains about TZS 15,000 to 30,000 (US$6 to 12), own online menu seen 2026",
      "link": "https://www.jaystz.com/",
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Tripadvisor lists it under gluten-free options; that is only a label. Its online menu marks nothing gluten-free and has fried chicken, noodles and dumpling-style Korean dishes; a listing also mentions cheesecake. Nothing on fryers or flour. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Bibimbap_%40_Oh_Geul_Boh_Geul_Restaurant_%286652242149%29.jpg/960px-Bibimbap_%40_Oh_Geul_Boh_Geul_Restaurant_%286652242149%29.jpg",
@@ -936,6 +984,7 @@
       "count": 161,
       "where": "Tripadvisor"
      },
+     "hours": "Daily, 11 am to 9 pm (its online ordering page)",
      "website": "https://www.jaystz.com/"
     },
     {
@@ -948,13 +997,14 @@
      ],
      "rough": true,
      "note": "Italian and Indian restaurant on Boma Road.",
-     "price": "",
+     "price": "About US$5 to 15, the range its own site gives for gluten-free food (2026)",
      "link": "https://moshidelightrestaurant.com",
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Its own site says it has a gluten-free menu but names no dishes and says nothing on preparation, and another line there praises bread and pasta. HappyCow also tags it gluten-free and lists a bakery. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Margherita_Originale.JPG/960px-Margherita_Originale.JPG",
@@ -969,6 +1019,7 @@
       "count": 268,
       "where": "Google"
      },
+     "hours": "Daily, 6 am to 10:30 pm",
      "website": "https://moshidelightrestaurant.com"
     },
     {
@@ -1037,13 +1088,14 @@
      ],
      "rough": true,
      "note": "Restaurant and small hotel in Moshi.",
-     "price": "",
+     "price": "Mid-range, going by Tripadvisor's price sign",
      "link": "http://bnb.morethanadrop.org/",
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Tripadvisor lists it under gluten-free options; that is only a label. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/10_minute_Recipe_for_a_Healthy_Garden_Salad.jpg/960px-10_minute_Recipe_for_a_Healthy_Garden_Salad.jpg",
@@ -1059,6 +1111,7 @@
       "count": 170,
       "where": "Tripadvisor"
      },
+     "hours": "Monday to Saturday 7 am to 10 pm, Sunday 8 am to 10 pm",
      "website": "http://bnb.morethanadrop.org/"
     },
     {
@@ -1071,13 +1124,14 @@
      ],
      "rough": true,
      "note": "Cafe on Lema Road in Moshi.",
-     "price": "",
-     "link": "",
+     "price": "Lunch box TZS 15,000 (US$6), kids' pizza TZS 8,000 (US$3); own menu, undated",
+     "link": "https://courageworldwide.org/courage-house/locations/tanzania/cafe-event-center/",
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Its own undated menu offers lunch boxes in a gluten-free option, without saying what is in it. It also serves pizza and cakes, so expect flour in the kitchen. Nothing on fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/A_Cappuccino_at_Amante.jpg/960px-A_Cappuccino_at_Amante.jpg",
@@ -1092,7 +1146,9 @@
       "score": 4.6,
       "count": 322,
       "where": "Google"
-     }
+     },
+     "hours": "Monday to Saturday 8 am to 8 pm, closed Sunday (its own site)",
+     "website": "https://courageworldwide.org/courage-house/locations/tanzania/cafe-event-center/"
     },
     {
      "kind": "food",
@@ -1104,13 +1160,14 @@
      ],
      "rough": true,
      "note": "Indian and Italian restaurant on Lindi Street in Moshi.",
-     "price": "",
-     "link": "",
+     "price": "Mid-range, going by Tripadvisor's price sign",
+     "link": "https://wanderlog.com/place/details/2800700/indoitaliano-restaurant-delivery-available",
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Tripadvisor lists it under gluten-free options; that is only a label. It serves pizza, pasta and naan, so expect flour in the kitchen. Nothing on fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Butter_chicken_curry%2C_chana_masala%2C_garlic_naan%2C_samosa_%2824532684364%29.jpg/960px-Butter_chicken_curry%2C_chana_masala%2C_garlic_naan%2C_samosa_%2824532684364%29.jpg",
@@ -1125,7 +1182,8 @@
       "score": 4.2,
       "count": 616,
       "where": "Tripadvisor"
-     }
+     },
+     "hours": "Daily, 7 am to 11 pm"
     }
    ]
   },
@@ -1183,7 +1241,7 @@
      "rough": true,
      "note": "Forest day hike from Marangu Gate to the first hut on Kilimanjaro, with Maundi Crater.",
      "price": "Tours about US$100 to 275; park fee US$82.60 an adult (check if included)",
-     "link": "https://www.tripadvisor.com/AttractionProductReview-g317084-d26723541-6_Hours_Kilimanjaro_Day_Hike_to_Mandara_Hut_and_Maundi_Crater-Moshi_Kilimanjaro_Re.html",
+     "link": "https://www.tanzaniaparks.go.tz/en/kilimanjaro",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg/960px-Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_seen_from_Marangu_route_%2816866692488%29.jpg",
@@ -1198,7 +1256,8 @@
       "count": 90,
       "where": "Tripadvisor"
      },
-     "caution": "Tell the guide at once if you feel unwell at height."
+     "caution": "Tell the guide at once if you feel unwell at height.",
+     "website": "https://www.tanzaniaparks.go.tz/en/kilimanjaro"
     },
     {
      "kind": "todo",
@@ -1252,7 +1311,7 @@
      ],
      "rough": true,
      "note": "Uninhabited island off Dar with sandy beaches, snorkelling and grilled seafood, about half an hour by boat.",
-     "price": "Reserve entry about US$17 (one undated guide); boat extra",
+     "price": "Entry 48,000 shillings (US$19), boat 10,000 (US$4): one visitor, 2025",
      "link": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
      "best": [
       "morning"
@@ -1271,6 +1330,7 @@
       "count": 242,
       "where": "Google"
      },
+     "hours": "No official hours; reviews say boats go from about 9:30 or 10 am, last back 6 to 7 pm",
      "caution": "At low tide you may wade barefoot to the boat. Ask for life jackets. Canada warns of strong currents along the coast."
     },
     {
@@ -1313,8 +1373,8 @@
       39.246313
      ],
      "note": "Open-air museum of traditional homesteads from many Tanzanian peoples, with traditional dance.",
-     "price": "A review cites about 46,000 shillings (about US$18) with a guide",
-     "link": "",
+     "price": "Foreign adults US$6 (official); a review cites 46,000 shillings (US$18) with a guide",
+     "link": "https://www.nmt.go.tz/pages/village-museum",
      "best": [
       "afternoon"
      ],
@@ -1331,7 +1391,9 @@
       "score": 4.4,
       "count": 2427,
       "where": "Google"
-     }
+     },
+     "hours": "Daily, 9:30 am to 6 pm (general national museum hours)",
+     "website": "https://www.nmt.go.tz/pages/village-museum"
     },
     {
      "kind": "todo",
@@ -1343,8 +1405,8 @@
      ],
      "rough": true,
      "note": "Central museum covering human origins, colonial and independence history, and Tanzanian art.",
-     "price": "Foreigners about US$6 or 16,000 shillings, cash only",
-     "link": "https://www.cestee.com/destination/tanzania/dar-es-salaam/national-museum",
+     "price": "Foreign adults US$6 (about 15,900 shillings), foreign students US$3; year not stated",
+     "link": "https://www.nmt.go.tz/",
      "best": [
       "morning"
      ],
@@ -1362,7 +1424,8 @@
       "count": 2078,
       "where": "Google"
      },
-     "hours": "Daily, 9:30 am to 6 pm (one guide)"
+     "hours": "Daily, 9:30 am to 6 pm, holidays included",
+     "website": "https://www.nmt.go.tz/"
     },
     {
      "kind": "todo",
@@ -1374,8 +1437,8 @@
      ],
      "rough": true,
      "note": "Contemporary art centre in Mikocheni with studios, exhibitions and concerts.",
-     "price": "",
-     "link": "",
+     "price": "Free entry",
+     "link": "https://www.nafasiartspace.org/",
      "best": [
       "evening"
      ],
@@ -1392,7 +1455,9 @@
       "score": 4.7,
       "count": 92,
       "where": "Google"
-     }
+     },
+     "hours": "Mon to Fri 9 am to 5 pm, Sat 10 am to 4 pm; closed Sundays and public holidays",
+     "website": "https://www.nafasiartspace.org/"
     },
     {
      "kind": "todo",
@@ -1434,7 +1499,7 @@
       39.093688
      ],
      "note": "Old coastal forest about 20 km from the city, with walks, birds, monkeys and a city viewpoint.",
-     "price": "A guided day tour is listed from US$99 per adult",
+     "price": "Forest fee about US$10 a day (general rate); day tours from US$99",
      "link": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
      "best": [
       "morning"
@@ -1464,16 +1529,17 @@
      ],
      "rough": true,
      "note": "Ethiopian restaurant on Ursino Street serving injera, tibs, vegetable dishes and coffee.",
-     "price": "",
+     "price": "Mostly TSh 15,000 to 33,000 an item (US$6 to 13), June 2026 menu",
      "link": "http://www.addisindar.com/",
      "best": [
       "evening"
      ],
      "gluten": {
       "level": "food",
+      "degree": "menu",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Two reviewers in early 2022 said the injera was made with rice, not teff. That is old and says nothing about wheat or cross-contact. Ask what flour is used that day."
+      "note": "Its own site says its food is gluten-free. Two reviewers in early 2022 said the injera was made with rice, not teff. Nothing found on cross-contact or drinks. Ask what flour is used that day."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Ethiopian_vegetarian_food_plate_at_a_restaurant%2C_Paris%2C_December_2024.jpg/960px-Ethiopian_vegetarian_food_plate_at_a_restaurant%2C_Paris%2C_December_2024.jpg",
@@ -1489,6 +1555,7 @@
       "count": 634,
       "where": "Google"
      },
+     "hours": "Dinner 6 to 10:30 pm; closed Tuesdays",
      "website": "http://www.addisindar.com/"
     },
     {
@@ -1501,16 +1568,17 @@
      ],
      "rough": true,
      "note": "Cafe-restaurant at the Sea Cliff Hotel on Toure Drive in Masaki, with a broad menu.",
-     "price": "",
+     "price": "Marked affordable on Wanderlog",
      "link": "http://karambezicafe.com/",
      "best": [
       "evening"
      ],
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Tripadvisor tags it for gluten-free options, but that is only a tag. The kitchen also makes pizzas and burgers, so expect flour about. Nothing found on fryers or cross-contact."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/DSC_1086_copy.jpg/960px-DSC_1086_copy.jpg",
@@ -1526,6 +1594,7 @@
       "count": 4240,
       "where": "Google"
      },
+     "hours": "Daily, from 6 am until late evening",
      "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
      "website": "http://karambezicafe.com/"
     },
@@ -1557,6 +1626,7 @@
       "count": 1839,
       "where": "Google"
      },
+     "hours": "Daily, 11:30 am to midnight",
      "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.",
      "website": "https://www.hotelslipway.com/waterfront/"
     },
@@ -1577,9 +1647,10 @@
      ],
      "gluten": {
       "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options, but that is only a tag. It is a bakery, so expect wheat flour in the same space."
+      "note": "A bakery that makes its own bread, pastries and cakes, so expect wheat flour in the same space. Tripadvisor tags it for gluten-free options, but that is only a tag."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/APileOfCroissants2.jpg/960px-APileOfCroissants2.jpg",
@@ -1595,6 +1666,7 @@
       "count": 2666,
       "where": "Google"
      },
+     "hours": "Tuesday to Sunday, 7:30 am to 10:30 pm; closed Monday",
      "caution": "Canada advises a high degree of caution in Masaki. Take a taxi door to door.",
      "website": "https://epidor.co.tz/"
     },
@@ -1616,9 +1688,10 @@
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Only a Tripadvisor tag for gluten-free options; the kitchen was not checked. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Butter_Chicken%2C_Beef_Masala%2C_Spinach%2BPotato%2C_rice%2C_roti_-_Zam_Zam_AUD8.50_%284833724931%29.jpg/960px-Butter_Chicken%2C_Beef_Masala%2C_Spinach%2BPotato%2C_rice%2C_roti_-_Zam_Zam_AUD8.50_%284833724931%29.jpg",
@@ -1634,6 +1707,7 @@
       "count": 1749,
       "where": "Google"
      },
+     "hours": "Open 24 hours",
      "website": "http://www.grand.co.tz/"
     },
     {
@@ -1646,8 +1720,8 @@
      ],
      "rough": true,
      "note": "Street-food style restaurant with local flavours on Kisutu Street in the city centre.",
-     "price": "",
-     "link": "",
+     "price": "Budget, going by reviews on Wanderlog",
+     "link": "https://m.facebook.com/chiliandlimeluxurystreetfood/",
      "best": [
       "evening"
      ],
@@ -1664,7 +1738,9 @@
       "score": 4.5,
       "count": 302,
       "where": "Google"
-     }
+     },
+     "hours": "Monday to Saturday, 9 am to 10 pm; Sunday, 7 am to 10 pm",
+     "website": "https://m.facebook.com/chiliandlimeluxurystreetfood/"
     },
     {
      "kind": "food",
@@ -1677,7 +1753,7 @@
      "rough": true,
      "note": "Budget East African eatery on Chagga Street in the city centre, good for breakfast and brunch.",
      "price": "Budget",
-     "link": "",
+     "link": "https://m.facebook.com/thechefpride/",
      "best": [
       "morning",
       "afternoon"
@@ -1695,7 +1771,9 @@
       "score": 4.4,
       "count": 2520,
       "where": "Google"
-     }
+     },
+     "hours": "Daily, 8 am to 11 pm",
+     "website": "https://m.facebook.com/thechefpride/"
     },
     {
      "kind": "food",
@@ -1707,16 +1785,17 @@
      ],
      "rough": true,
      "note": "Indian restaurant on Zambia Road serving vegetarian and meat thalis.",
-     "price": "",
+     "price": "Marked affordable on Wanderlog",
      "link": "http://www.305karafuu.co.tz/",
      "best": [
       "evening"
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Only a Tripadvisor tag for gluten-free options; the kitchen was not checked. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Chitpavan_Brahmin_Thali.jpg/960px-Chitpavan_Brahmin_Thali.jpg",
@@ -1744,16 +1823,17 @@
      ],
      "rough": true,
      "note": "Seafood restaurant by the sea on Msasani Bay with a South African style menu, suited to families.",
-     "price": "",
-     "link": "https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/",
+     "price": "Higher priced, by Wanderlog's price label",
+     "link": "http://www.ctfm.co.tz/",
      "best": [
       "evening"
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Only a Tripadvisor tag for gluten-free options; the kitchen was not checked. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/CFC_Grilled_Fish.jpg/960px-CFC_Grilled_Fish.jpg",
@@ -1769,7 +1849,8 @@
       "count": 6806,
       "where": "Google"
      },
-     "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay. Take a taxi door to door."
+     "caution": "Canada advises a high degree of caution in Masaki and Oyster Bay. Take a taxi door to door.",
+     "website": "http://www.ctfm.co.tz/"
     },
     {
      "kind": "food",
@@ -1787,10 +1868,11 @@
       "evening"
      ],
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Makes homemade pasta and wood-fired pizzas, so expect flour about. Tripadvisor tags it for gluten-free options, but that is only a tag. Nothing on fryers."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Ath%C3%A8nes_-_Gr%C3%A8ce_2008_23.jpg/960px-Ath%C3%A8nes_-_Gr%C3%A8ce_2008_23.jpg",
@@ -1806,6 +1888,7 @@
       "count": 2583,
       "where": "Google"
      },
+     "hours": "Daily: breakfast 7 to 10:30 am; lunch and dinner noon to 11 pm",
      "website": "http://www.mediterraneotanzania.com/",
      "websitePicture": true
     },
@@ -1820,7 +1903,7 @@
      "rough": true,
      "note": "Weekly Wednesday evening concert with musicians from the region, held at the French cultural centre.",
      "price": "Free for the March 2026 concert",
-     "link": "https://www.musicinafrica.net/node/322146",
+     "link": "https://afdar.com/",
      "best": [
       "evening"
      ],
@@ -1832,7 +1915,8 @@
       "isPlace": false
      },
      "why": "A regular, relaxed, non-club music night, still running in March 2026.",
-     "mayJune": "Held in the centre's garden in March 2026, so ask what happens if it rains in May."
+     "mayJune": "Held in the centre's garden in March 2026, so ask what happens if it rains in May.",
+     "website": "https://afdar.com/"
     },
     {
      "kind": "todo",
@@ -1845,7 +1929,7 @@
      "rough": true,
      "note": "Rooftop bar at the Hyatt Regency on Kivukoni Road, with live music and a harbour-side city setting.",
      "price": "Expect hotel prices",
-     "link": "",
+     "link": "https://www.hyattrestaurants.com/en/dar-es-salaam/bar/level-8",
      "best": [
       "evening"
      ],
@@ -1862,7 +1946,8 @@
       "score": 4.5,
       "count": 122,
       "where": "Google"
-     }
+     },
+     "website": "https://www.hyattrestaurants.com/en/dar-es-salaam/bar/level-8"
     },
     {
      "kind": "food",
@@ -1873,13 +1958,14 @@
       39.277781
      ],
      "note": "Plant-leaning eatery on Kahama Road.",
-     "price": "",
-     "link": "https://wanderlog.com/place/details/2800853",
+     "price": "Higher priced for the area, going by reviews on HappyCow",
+     "link": "https://www.facebook.com/Kind-Earth-Eatery-1602852189937282",
      "gluten": {
       "level": "food",
+      "degree": "menu",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Reviewers on HappyCow, in 2017 and 2024, describe gluten-free dishes on offer. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Acai_Smoothie_Bowls_%28Unsplash%29.jpg/960px-Acai_Smoothie_Bowls_%28Unsplash%29.jpg",
@@ -1895,7 +1981,8 @@
       "count": 43,
       "where": "Tripadvisor"
      },
-     "hours": "Monday to Saturday, 1 to 10 pm; closed Sunday"
+     "hours": "Monday to Saturday, 1 to 10 pm; closed Sunday",
+     "website": "https://www.facebook.com/Kind-Earth-Eatery-1602852189937282"
     }
    ]
   },
@@ -1920,7 +2007,7 @@
      ],
      "rough": true,
      "note": "Old Swahili and German-era streets with carved doors, the Caravan Serai museum and the Catholic mission museum.",
-     "price": "",
+     "price": "One guide: Catholic Mission museum US$5, Kaole Ruins US$5, German Boma US$3 to 5",
      "link": "https://roadtripafrica.com/en/tanzania/travel-notes/bagamoyo/",
      "best": [
       "morning"
@@ -1999,7 +2086,7 @@
       38.9468
      ],
      "note": "Remains of two 13th-century mosques and a group of pillar tombs near Bagamoyo, with a small museum.",
-     "price": "Entry about US$3 to 10 (the guide gives two ranges)",
+     "price": "About US$4 to 6 for foreign visitors",
      "link": "https://www.takeyourbackpack.com/backpacking-in-tanzania/visit-bagamoyo/",
      "best": [
       "morning"
@@ -2163,11 +2250,18 @@
      ],
      "rough": true,
      "note": "Working farm and lodge near the viewpoint, serving lunches built on its own cheese, bread, jam and juice.",
-     "price": "About US$5 to 10 a lunch",
-     "link": "https://www.tripadvisor.com/Hotel_Review-g1152711-d3701228-Reviews-Irente_Farm_Lodge_Biodiversity_Reserve-Lushoto_Tanga_Region.html",
+     "price": "Lunch about US$5 to 10; one visitor paid about TSh 12,000 (about US$5), year not shown",
+     "link": "http://www.irentefarmlodge.com",
      "best": [
       "afternoon"
      ],
+     "gluten": {
+      "level": "unsafe",
+      "degree": "risk",
+      "by": "",
+      "date": "2026-12-31",
+      "note": "The farm bakes and sells its own brown and rye bread, so expect flour about. No gluten-free information found. One reviewer found staff aware of allergies, which does not settle anything."
+     },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Lushoto_%282012%29.JPG/960px-Lushoto_%282012%29.JPG",
       "page": "https://commons.wikimedia.org/wiki/File:Lushoto_(2012).JPG",
@@ -2182,7 +2276,8 @@
       "count": 138,
       "where": "Tripadvisor"
      },
-     "hours": "Book lunch ahead, especially at weekends"
+     "hours": "Book lunch ahead, especially at weekends",
+     "website": "http://www.irentefarmlodge.com"
     },
     {
      "kind": "todo",
@@ -2193,7 +2288,7 @@
       38.667
      ],
      "note": "Rainforest reserve in the East Usambaras with short forest paths, night walks, waterfalls, a botanical garden and hundreds of bird species.",
-     "price": "",
+     "price": "Forest fee US$10 a day, ages 5 to 17 US$5; general rate, not confirmed here",
      "link": "https://www.thecitizen.co.tz/tanzania/news/national/amani-emerges-as-global-eco-tourism-gem-as-visitor-numbers-rise-5467770",
      "best": [
       "morning",
@@ -2220,7 +2315,7 @@
      ],
      "rough": true,
      "note": "Cool mountain forest near Lushoto with trails, colobus monkeys and chameleons, about half a day.",
-     "price": "A guide is about US$10 to 20, plus the reserve fee",
+     "price": "Guide US$10 to 20, plus forest fee of about US$10 a day (general rate)",
      "link": "https://roadtripafrica.com/en/tanzania/travel-notes/lushoto/",
      "best": [
       "morning"
@@ -2257,7 +2352,7 @@
      ],
      "rough": true,
      "note": "Large limestone cave system a few kilometres north of Tanga, seen on a guided torch-lit tour.",
-     "price": "",
+     "price": "About €25 (roughly US$27) for two adults and a teenager with a guide, one visitor in 2022",
      "link": "https://wanderlog.com/tp/90895/tanga-region-trip-planner",
      "best": [
       "morning"
@@ -2276,6 +2371,7 @@
       "count": 411,
       "where": "Google"
      },
+     "hours": "Daily hours not confirmed; Tripadvisor lists 8 am to 6 pm",
      "caution": "Cave floors can be slippery. Wear shoes with grip and stay with the guide."
     },
     {
@@ -2330,8 +2426,8 @@
      ],
      "rough": true,
      "note": "Boat trips to reefs and sandbanks inside the protected marine park around Chole Bay.",
-     "price": "Park fee about US$23 to 25 per person per day (2025 and 2026 reviews), plus the boat trip",
-     "link": "https://www.tripadvisor.com/Attraction_Review-g317083-d609920-Reviews-Mafia_Marine_National_Park-Mafia_Island_Pwani_Region.html",
+     "price": "Park fee US$20 a day (2021 rules; reviewers paid US$23 to 25), plus the boat",
+     "link": "https://www.marineparks.go.tz/",
      "best": [
       "morning"
      ],
@@ -2349,7 +2445,8 @@
       "count": 278,
       "where": "Tripadvisor"
      },
-     "caution": "Recent reviews report litter and boats anchoring on coral. Pick an operator that uses moorings or keeps its anchor off the reef, and check for life jackets."
+     "caution": "Recent reviews report litter and boats anchoring on coral. Pick an operator that uses moorings or keeps its anchor off the reef, and check for life jackets.",
+     "website": "https://www.marineparks.go.tz/"
     },
     {
      "kind": "food",
@@ -2475,7 +2572,7 @@
      "rough": true,
      "note": "A one hour sunrise balloon flight over the plains followed by a bush breakfast.",
      "price": "About US$599 per person in 2026; one guide says US$660 from January 2027",
-     "link": "https://www.dumaexplorer.com/blog/serengeti-balloon-safari-cost",
+     "link": "https://www.balloonsafaris.com/",
      "best": [
       "morning"
      ],
@@ -2495,7 +2592,8 @@
       "count": 3740,
       "where": "Tripadvisor (one operator listing)"
      },
-     "caution": "Minimum age is 6 or 7, depending on the source. Flights are at dawn and need a transfer in the dark."
+     "caution": "Minimum age is 6 or 7, depending on the source. Flights are at dawn and need a transfer in the dark.",
+     "website": "https://www.balloonsafaris.com/"
     },
     {
      "kind": "todo",
@@ -2508,7 +2606,7 @@
      "rough": true,
      "note": "Game drives along the Grumeti River in the west of the park.",
      "price": "Adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h; lodging fee extra",
-     "link": "https://www.safaribookings.com/serengeti/user-reviews/page/1?sd=desc",
+     "link": "https://www.tanzaniaparks.go.tz/en/serengeti",
      "start": "06:30",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg/960px-Western_Serengeti_2012_06_02_4076_%287557749822%29.jpg",
@@ -2524,7 +2622,8 @@
       "count": 596,
       "where": "SafariBookings (whole Serengeti)"
      },
-     "caution": "Tsetse flies occur in wooded western areas; avoid dark blue and black clothes."
+     "caution": "Tsetse flies occur in wooded western areas; avoid dark blue and black clothes.",
+     "website": "https://www.tanzaniaparks.go.tz/en/serengeti"
     },
     {
      "kind": "todo",
@@ -2536,8 +2635,8 @@
      ],
      "rough": true,
      "note": "A pool in the Serengeti where crowds of hippos can be watched from the bank on a game drive.",
-     "price": "",
-     "link": "",
+     "price": "Serengeti adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h",
+     "link": "https://www.tanzaniaparks.go.tz/en/serengeti",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Western_Serengeti_2012_06_03_3771_%287557809160%29.jpg/960px-Western_Serengeti_2012_06_03_3771_%287557809160%29.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Western_Serengeti_2012_06_03_3771_(7557809160).jpg",
@@ -2552,7 +2651,8 @@
       "count": 1299,
       "where": "Tripadvisor (listed as Serengeti Hippo Pool)"
      },
-     "caution": "Hippos are dangerous. Stay where your guide tells you."
+     "caution": "Hippos are dangerous. Stay where your guide tells you.",
+     "website": "https://www.tanzaniaparks.go.tz/en/serengeti"
     },
     {
      "kind": "todo",
@@ -2564,8 +2664,8 @@
      ],
      "rough": true,
      "note": "Rocky hill at the entrance from Ngorongoro, with views over the plains, picnic tables and toilets.",
-     "price": "",
-     "link": "",
+     "price": "Serengeti adult park fee US$70.80 to 15 May, US$82.60 from 16 May, per 24h",
+     "link": "https://www.tanzaniaparks.go.tz/en/serengeti",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Naabi_Hill_-_panoramio.jpg/960px-Naabi_Hill_-_panoramio.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Naabi_Hill_-_panoramio.jpg",
@@ -2578,7 +2678,8 @@
       "score": 4.1,
       "count": 199,
       "where": "Tripadvisor"
-     }
+     },
+     "website": "https://www.tanzaniaparks.go.tz/en/serengeti"
     }
    ]
   },
@@ -2606,7 +2707,7 @@
      "rough": true,
      "note": "A full day game drive on the crater floor, reached by steep winding roads, taking in Lake Magadi and Lerai Forest.",
      "price": "US$70.80 an adult, US$23.60 age 5 to 15, per 24h; US$295 a vehicle per descent",
-     "link": "https://safaribookings.com/ngorongoro",
+     "link": "https://www.ncaa.go.tz/",
      "best": [
       "morning"
      ],
@@ -2625,7 +2726,8 @@
       "where": "SafariBookings (whole Ngorongoro area)"
      },
      "hours": "Descent from 6 am, last entry 4 pm, out by 6 pm (one guide)",
-     "caution": "Stay with your vehicle except at permitted stops. Birds at the picnic spot snatch food."
+     "caution": "Stay with your vehicle except at permitted stops. Birds at the picnic spot snatch food.",
+     "website": "https://www.ncaa.go.tz/"
     },
     {
      "kind": "todo",
@@ -2637,8 +2739,8 @@
      ],
      "rough": true,
      "note": "A museum on the rim of the gorge with fossils and exhibits on early human finds.",
-     "price": "",
-     "link": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "price": "Ngorongoro entry US$70.80 an adult per 24h (2026)",
+     "link": "https://www.ncaa.go.tz/olduvai-gorge-museum/",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Olduvai_gorge_museum.jpg/960px-Olduvai_gorge_museum.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Olduvai_gorge_museum.jpg",
@@ -2647,7 +2749,8 @@
       "isPlace": true
      },
      "why": "One of the key sites for human origins; two guides describe the museum as modern and very good.",
-     "mayJune": "The museum is a short stop on the way between the crater and the Serengeti side."
+     "mayJune": "The museum is a short stop on the way between the crater and the Serengeti side.",
+     "website": "https://www.ncaa.go.tz/olduvai-gorge-museum/"
     },
     {
      "kind": "todo",
@@ -2659,8 +2762,8 @@
      ],
      "rough": true,
      "note": "A full day outing to walk down into a smaller crater with a lake, with an armed ranger and a Maasai guide.",
-     "price": "",
-     "link": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "price": "Ngorongoro entry US$70.80 an adult per 24h (2026)",
+     "link": "https://www.ncaa.go.tz/",
      "best": [
       "morning"
      ],
@@ -2673,7 +2776,8 @@
      },
      "why": "A real hike in the highlands that few day visitors make; guides call it scenic and good for walking.",
      "mayJune": "The road in can take hours and May may still be wet, so bring boots and a rain jacket.",
-     "caution": "Steep path at altitude. Wear hiking boots."
+     "caution": "Steep path at altitude. Wear hiking boots.",
+     "website": "https://www.ncaa.go.tz/"
     },
     {
      "kind": "todo",
@@ -2685,8 +2789,8 @@
      ],
      "rough": true,
      "note": "A one to two hour walk with a Maasai guide and armed ranger, less than 20 km from the main crater.",
-     "price": "",
-     "link": "https://followalice.com/adventure-trips/tanzania-safari/posts/7-best-things-to-do-in-ngorongoro-conservation-area",
+     "price": "Ngorongoro entry US$70.80 an adult per 24h (2026)",
+     "link": "https://www.ncaa.go.tz/",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/2024-06-08_Ngorongoro_trees_1000354.jpg/960px-2024-06-08_Ngorongoro_trees_1000354.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:2024-06-08_Ngorongoro_trees_1000354.jpg",
@@ -2695,7 +2799,8 @@
       "isPlace": false
      },
      "why": "An easier highland walk than Empakaai that fits around a crater visit.",
-     "mayJune": "Expect mud if the rains run late."
+     "mayJune": "Expect mud if the rains run late.",
+     "website": "https://www.ncaa.go.tz/"
     }
    ]
   },
@@ -2720,7 +2825,7 @@
      "rough": true,
      "note": "Game drives among baobab trees, known for large numbers of elephants.",
      "price": "Adult park fee US$53.10 to 15 May, US$59 from 16 May, per 24h; tour extra",
-     "link": "https://www.safaribookings.com/tarangire/user-reviews",
+     "link": "https://www.tanzaniaparks.go.tz/en/tarangire",
      "best": [
       "morning"
      ],
@@ -2737,7 +2842,8 @@
       "score": 4.6,
       "count": 415,
       "where": "SafariBookings"
-     }
+     },
+     "website": "https://www.tanzaniaparks.go.tz/en/tarangire"
     }
    ]
   },
@@ -2769,10 +2875,11 @@
       "afternoon"
      ],
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen describes them. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Tripadvisor lists gluten-free options; that is only a label, and nothing describes them. Reviews mention pizza, burgers and chapati, so expect flour in the kitchen. Nothing on fryers. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Card%C3%A1pio_Natural.jpg/960px-Card%C3%A1pio_Natural.jpg",
@@ -2801,7 +2908,7 @@
      ],
      "rough": true,
      "note": "Coffee stop on the main road in Mto wa Mbu, serving espresso drinks and iced coffee and selling beans.",
-     "price": "",
+     "price": "Budget, going by Wanderlog's label",
      "link": "http://www.cafekabisa.com/",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Cappuccino_in_original.jpg/960px-Cappuccino_in_original.jpg",
@@ -2817,6 +2924,7 @@
       "count": 91,
       "where": "Tripadvisor"
      },
+     "hours": "Daily, 8 am to 5 pm",
      "website": "http://www.cafekabisa.com/"
     },
     {
@@ -2885,8 +2993,8 @@
      ],
      "rough": true,
      "note": "Game drive in a compact, green park beside Lake Manyara, with monkeys, baboons, elephants and many birds.",
-     "price": "",
-     "link": "https://www.safaribookings.com/manyara",
+     "price": "Adult park fee US$53.10 to 15 May, US$59 from 16 May, per 24h; tour extra",
+     "link": "https://www.tanzaniaparks.go.tz/lake-manyara",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_%281%29_%2828581222315%29.jpg/960px-Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_%281%29_%2828581222315%29.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_(1)_(28581222315).jpg",
@@ -2901,7 +3009,8 @@
       "count": 323,
       "where": "SafariBookings"
      },
-     "caution": "Expect less than in bigger parks: high water removed the shore track, there are no rhinos, and it can be crowded in the afternoon."
+     "caution": "Expect less than in bigger parks: high water removed the shore track, there are no rhinos, and it can be crowded in the afternoon.",
+     "website": "https://www.tanzaniaparks.go.tz/lake-manyara"
     }
    ]
   },
@@ -2999,8 +3108,8 @@
      ],
      "rough": true,
      "note": "Wildlife viewing by boat on the Rufiji River and nearby lakes, inside Nyerere National Park.",
-     "price": "",
-     "link": "https://www.safaribookings.com/nyerere",
+     "price": "Park US$70 (US$60 to 15 May) plus US$20 boating, before 18% VAT; operator extra",
+     "link": "https://www.tanzaniaparks.go.tz/",
      "splurge": true,
      "closed": "Many camps are closed in May",
      "photo": {
@@ -3017,7 +3126,8 @@
       "count": 105,
       "where": "SafariBookings (whole park)"
      },
-     "caution": "Crocodiles and hippos live in the water. Do not swim, and keep to the boat guide's rules. Book the national park side, not the hunting reserve."
+     "caution": "Crocodiles and hippos live in the water. Do not swim, and keep to the boat guide's rules. Book the national park side, not the hunting reserve.",
+     "website": "https://www.tanzaniaparks.go.tz/"
     }
    ]
   },
@@ -3043,8 +3153,8 @@
      ],
      "rough": true,
      "note": "Savanna park near Morogoro with game drives, crossed by the main road; tour firms run visits using the new railway.",
-     "price": "",
-     "link": "https://www.tripadvisor.com/Attraction_Review-g608449-d4790606-Reviews-Mikumi_National_Park-Mikumi_National_Park_Morogoro_Region.html",
+     "price": "Park fee US$30 plus VAT (US$35.40) per adult a day, by the 2023/24 tariff",
+     "link": "https://www.tanzaniaparks.go.tz/",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/A_group_of_baobab_trees_in_the_Mikumi_National_Park%2C_Tanzania.jpg/960px-A_group_of_baobab_trees_in_the_Mikumi_National_Park%2C_Tanzania.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:A_group_of_baobab_trees_in_the_Mikumi_National_Park,_Tanzania.jpg",
@@ -3059,7 +3169,8 @@
       "count": 836,
       "where": "Tripadvisor"
      },
-     "caution": "The highway crosses the park, so drivers should watch for animals."
+     "caution": "The highway crosses the park, so drivers should watch for animals.",
+     "website": "https://www.tanzaniaparks.go.tz/"
     },
     {
      "kind": "todo",
@@ -3070,8 +3181,8 @@
       36.902412
      ],
      "note": "Guided rainforest hike to the Sanje falls in Udzungwa Mountains National Park, with pools to swim in near the top.",
-     "price": "Park fee about US$30 plus VAT per adult; guide about US$20 a day per group",
-     "link": "https://www.tripadvisor.co.uk/Attraction_Review-g806325-d7106692-Reviews-Udzungwa_Mountains_National_Park-Morogoro_Morogoro_Region.html",
+     "price": "Park US$30 plus VAT; walking fee US$20 to 25 may be added; guide about US$20",
+     "link": "https://www.tanzaniaparks.go.tz/",
      "best": [
       "morning"
      ],
@@ -3090,7 +3201,8 @@
       "where": "Tripadvisor (whole park)"
      },
      "hours": "About 4 to 5 hours return",
-     "caution": "Steep, and tiring if you are not used to long walks. The pools are fresh water, which can carry schistosomiasis; swimming is your own call."
+     "caution": "Steep, and tiring if you are not used to long walks. The pools are fresh water, which can carry schistosomiasis; swimming is your own call.",
+     "website": "https://www.tanzaniaparks.go.tz/"
     }
    ]
   },
@@ -3116,12 +3228,19 @@
       35.677036
      ],
      "note": "Italian restaurant in a former convent courtyard about 3 km from Iringa's centre.",
-     "price": "About 40,000 to 50,000 shillings a person (our estimate: roughly US$15 to 20)",
+     "price": "About 40,000 to 50,000 shillings a person (US$16 to 20; Restaurant Guru, 2026)",
      "link": "https://mamairinga.co.tz/",
      "best": [
       "afternoon",
       "evening"
      ],
+     "gluten": {
+      "level": "unsafe",
+      "degree": "risk",
+      "by": "",
+      "date": "2026-12-31",
+      "note": "A pizzeria with brick-oven pizza, so expect wheat flour about. No gluten-free dishes or separate preparation found."
+     },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg/960px-Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg",
@@ -3148,8 +3267,8 @@
      ],
      "rough": true,
      "note": "Large park along the Great Ruaha River, visited on game drives and, from some camps, on foot.",
-     "price": "Park fee about US$35 per adult per day with tax; vehicle and camp extra",
-     "link": "https://www.thetanzanianguide.com/destinations/ruaha-national-park/",
+     "price": "Park fee US$30 plus VAT (US$35.40) per adult a day; vehicle and camp extra",
+     "link": "https://www.tanzaniaparks.go.tz/",
      "splurge": true,
      "closed": "Mostly closed in May",
      "photo": {
@@ -3160,7 +3279,9 @@
       "isPlace": true
      },
      "why": "Guests rate camps inside the park very highly, and in June animals gather toward the river with fairly few visitors",
-     "mayJune": "Mostly closed in May: most camps shut, the river floods and some roads can be impassable. Go in June."
+     "mayJune": "Mostly closed in May: most camps shut, the river floods and some roads can be impassable. Go in June.",
+     "hours": "Gates 6 am to 6 pm",
+     "website": "https://www.tanzaniaparks.go.tz/"
     },
     {
      "kind": "food",
@@ -3178,6 +3299,13 @@
       "morning",
       "afternoon"
      ],
+     "gluten": {
+      "level": "unsafe",
+      "degree": "risk",
+      "by": "",
+      "date": "2026-12-31",
+      "note": "A guidebook lists cakes, cookies and cinnamon buns, so expect wheat flour about. No gluten-free dishes found."
+     },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fruit_salad%28yum_yum%29.JPG/960px-Fruit_salad%28yum_yum%29.JPG",
       "page": "https://commons.wikimedia.org/wiki/File:Fruit_salad(yum_yum).JPG",
@@ -3307,7 +3435,7 @@
      "rough": true,
      "note": "Cafe in Mbeya, also listed as Maua Cafe and Activities.",
      "price": "",
-     "link": "",
+     "link": "https://www.realjourneytravels.com/places/maua-cafe-and-activities/",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Breakfast_at_a_cafe_with_croissant_and_jam_in_the_morning.jpg/960px-Breakfast_at_a_cafe_with_croissant_and_jam_in_the_morning.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Breakfast_at_a_cafe_with_croissant_and_jam_in_the_morning.jpg",
@@ -3348,7 +3476,7 @@
      ],
      "note": "Music school for taarab and other Indian Ocean styles that has put on evening concerts.",
      "price": "About US$7 in an older review",
-     "link": "https://wanderlog.com/place/details/238659",
+     "link": "http://www.zanzibarmusic.org",
      "best": [
       "evening"
      ],
@@ -3366,7 +3494,8 @@
       "count": 73,
       "where": "Tripadvisor, shown on Wanderlog"
      },
-     "hours": "Office: Monday to Friday 9 am to 5 pm, Saturday 9 am to 3 pm. Concerts have been around 8 pm."
+     "hours": "Office: Monday to Friday 9 am to 5 pm, Saturday 9 am to 3 pm. Concerts have been around 8 pm.",
+     "website": "http://www.zanzibarmusic.org"
     },
     {
      "kind": "food",
@@ -3377,13 +3506,14 @@
       39.195188
      ],
      "note": "Busy local eatery where you pick Zanzibari dishes at the counter: biryani, coconut curries, fried fish and grilled skewers.",
-     "price": "Cheap",
+     "price": "Budget, per Wanderlog",
      "link": "https://altezzatravel.com/articles/restaurants-in-zanzibar",
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Only one guide vouches for it: a March 2026 gluten-free guide says there are a number of gluten-free options, with nothing on labels or training. Ask about bread: Lonely Planet was noted as listing fresh naan (not reopened). Ask before ordering."
+      "note": "Lonely Planet lists fresh naan and fried fish, so expect flour in the kitchen. A March 2026 gluten-free guide says there are gluten-free options, with nothing on fryers or training. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg/960px-Swahili_restaurant_in_Mkunazini%2C_Mjini%2C_Zanzibar.jpg",
@@ -3410,13 +3540,14 @@
      ],
      "rough": true,
      "note": "Restaurant on Shangani Street in the old town's waterfront quarter.",
-     "price": "",
-     "link": "https://globallysauced.com/gluten-free-zanzibar/",
+     "price": "Mains 26,000 to 140,000 TSh (about US$10 to 56), undated menu",
+     "link": "https://www.hyatt.com/park-hyatt/en-US/znzph-park-hyatt-zanzibar/dining",
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "A March 2026 gluten-free guide, which reports no visit of its own, says choices are labelled and staff are trained on cross-contamination. Tripadvisor also lists it under gluten-free options. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering."
+      "note": "Its menu has a gluten legend, and a March 2026 guide says choices are labelled and staff trained. It also serves pizza, focaccia and battered food; nothing on fryers or keeping flour apart. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Dhow%2C_Zanzibar.jpg/960px-Dhow%2C_Zanzibar.jpg",
@@ -3431,7 +3562,9 @@
       "score": 4.4,
       "count": 1689,
       "where": "Google, shown on Wanderlog"
-     }
+     },
+     "hours": "Monday to Friday and Sunday 6:30 to 11 pm; Saturday noon to 11 pm",
+     "website": "https://www.hyatt.com/park-hyatt/en-US/znzph-park-hyatt-zanzibar/dining"
     },
     {
      "kind": "food",
@@ -3443,17 +3576,18 @@
      ],
      "rough": true,
      "note": "Waterfront restaurant at Shangani serving Zanzibari dishes with a modern turn, plus burgers and steaks.",
-     "price": "Higher than local eateries",
+     "price": "Mains about 22,000 to 80,000 TSh (US$9 to 32), menu filed 2023",
      "link": "http://www.6degreessouth.co.tz/",
      "best": [
       "evening"
      ],
      "splurge": true,
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Its own menu has pizza, home-baked bread, chapati and flatbreads, and marks no gluten-free dishes. Tripadvisor tags it for gluten-free options. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/20260916_Minsk_Vasilki_Burger.jpg/960px-20260916_Minsk_Vasilki_Burger.jpg",
@@ -3468,7 +3602,7 @@
       "count": 2028,
       "where": "Google, shown on Wanderlog"
      },
-     "hours": "Noon to midnight",
+     "hours": "Daily, noon to midnight",
      "website": "http://www.6degreessouth.co.tz/"
     },
     {
@@ -3480,16 +3614,17 @@
       39.186937
      ],
      "note": "Zanzibari and Arabic food at the Spice Tree Hotel in Shangani, with live taarab music.",
-     "price": "",
-     "link": "https://altezzatravel.com/articles/restaurants-in-zanzibar",
+     "price": "Higher priced, per reviews on Wanderlog",
+     "link": "https://m.facebook.com/TaarabRestaurant",
      "best": [
       "evening"
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Only Tripadvisor's gluten-free options tag. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
@@ -3505,7 +3640,8 @@
       "count": 811,
       "where": "Tripadvisor, shown on Wanderlog"
      },
-     "hours": "7 am to 10:30 pm, per a tour company's guide"
+     "hours": "7 am to 10:30 pm, per a tour company's guide",
+     "website": "https://m.facebook.com/TaarabRestaurant"
     },
     {
      "kind": "todo",
@@ -3516,8 +3652,8 @@
       39.1925
      ],
      "note": "The cathedral built on the old slave market site, with holding chambers below that you can visit and an exhibition.",
-     "price": "",
-     "link": "https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do",
+     "price": "About US$5 a person (a guide's figure, not an official tariff)",
+     "link": "https://www.zanzibaranglican.or.tz/worship",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Anglican_church_Slave_market.jpg/960px-Anglican_church_Slave_market.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Anglican_church_Slave_market.jpg",
@@ -3532,7 +3668,9 @@
       "count": 341,
       "where": "Google (Christ Church Cathedral), shown on Wanderlog"
      },
-     "caution": "Dress modestly. The subject is heavy."
+     "hours": "Opens around 8 am",
+     "caution": "Dress modestly. The subject is heavy.",
+     "website": "https://www.zanzibaranglican.or.tz/worship"
     },
     {
      "kind": "todo",
@@ -3583,9 +3721,10 @@
      "splurge": true,
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A 2026 guide advises naming dietary needs when booking. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Only Tripadvisor's gluten-free options tag. A 2026 guide advises naming dietary needs when booking. Nothing on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Roofs_of_Zanzibar_stone_town_%283067337781%29.jpg/960px-Roofs_of_Zanzibar_stone_town_%283067337781%29.jpg",
@@ -3614,12 +3753,13 @@
      ],
      "note": "Garden restaurant belonging to the Emerson Spice hotel.",
      "price": "",
-     "link": "https://emersonzanzibar.com/emerson-spice-hotel-stone-town/",
+     "link": "https://emersonspice.com/",
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "A March 2026 gluten-free guide, which reports no visit of its own, says the menu at \"The Secret Garden\" is labelled and staff are trained on cross-contamination. It does not name Emerson Spice. Not confirmed with the kitchen; flour and fryers are not mentioned. Ask before ordering."
+      "note": "A March 2026 guide with no stated visit says a Secret Garden menu is labelled and staff trained, without naming Emerson Spice. Its own dining page says nothing on gluten. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Stone_Town_2022_179.jpg/960px-Stone_Town_2022_179.jpg",
@@ -3636,7 +3776,7 @@
       "where": "Google, shown on Wanderlog"
      },
      "hours": "Daily, noon to 10 pm",
-     "website": "https://emersonzanzibar.com/emerson-spice-hotel-stone-town/",
+     "website": "https://emersonspice.com/",
      "websitePicture": true
     },
     {
@@ -3651,6 +3791,13 @@
      "note": "Coffee house on Mkunazini Street.",
      "price": "",
      "link": "https://www.utengule.com/zanzibar-coffee-house",
+     "gluten": {
+      "level": "unsafe",
+      "degree": "risk",
+      "by": "",
+      "date": "2026-12-31",
+      "note": "Its own site lists cakes, muffins, wraps and mini pizzas, and says nothing about gluten-free food. Ask before ordering."
+     },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Athena_Lam_2016_%28Unsplash%29.jpg/960px-Athena_Lam_2016_%28Unsplash%29.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Athena_Lam_2016_(Unsplash).jpg",
@@ -3664,6 +3811,7 @@
       "count": 1435,
       "where": "Google, shown on Wanderlog"
      },
+     "hours": "Ground floor cafe daily 8:30 am to 6 pm; rooftop 11 am to 3 pm",
      "website": "https://www.utengule.com/zanzibar-coffee-house"
     },
     {
@@ -3703,7 +3851,7 @@
      ],
      "rough": true,
      "note": "Guided walk of about three hours through the lanes and the former slave market. The rated listing is called Gos tour.",
-     "price": "",
+     "price": "About US$20 a person for a private 90-minute walk (one review)",
      "link": "https://www.dumaexplorer.com/blog/stone-town-zanzibar-best-things-to-do",
      "best": [
       "morning"
@@ -3733,7 +3881,7 @@
       39.191056
      ],
      "note": "Small museum about a sultan's daughter who eloped with a German merchant, shown with a guided talk.",
-     "price": "",
+     "price": "10,000 shillings (US$4) on your own, 20,000 (US$8) guided (2025 review)",
      "link": "https://www.lonelyplanet.com/tanzania/zanzibar-archipelago/attractions",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Casa_delle_Meraviglie%2C_Stone_Town%2C_Zanzibar.jpg/960px-Casa_delle_Meraviglie%2C_Stone_Town%2C_Zanzibar.jpg",
@@ -3748,7 +3896,8 @@
       "score": 4.7,
       "count": 63,
       "where": "Google, shown on Wanderlog"
-     }
+     },
+     "hours": "Monday to Saturday, 10 am to 4 pm (2025 guide)"
     },
     {
      "kind": "food",
@@ -3759,13 +3908,14 @@
       39.187938
      ],
      "note": "Cafe on Shangani Street in the old town.",
-     "price": "",
-     "link": "",
+     "price": "Budget, per reviews on Wanderlog",
+     "link": "https://www.facebook.com/pages/Lazuli/400911843264331",
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Only Tripadvisor's gluten-free options tag. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Barcelona_%283391243387%29.jpg/960px-Barcelona_%283391243387%29.jpg",
@@ -3779,7 +3929,9 @@
       "score": 4.6,
       "count": 286,
       "where": "Google, shown on Wanderlog"
-     }
+     },
+     "hours": "Monday to Saturday, noon to 4 pm and 6 to 10 pm; closed Sunday",
+     "website": "https://www.facebook.com/pages/Lazuli/400911843264331"
     },
     {
      "kind": "food",
@@ -3795,9 +3947,10 @@
      "link": "http://www.masazanzibar.com/",
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Soy sauce often contains wheat, and nothing was found about it here. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Only Tripadvisor's gluten-free options tag. Soy sauce often contains wheat; nothing found on it, flour or fryers here. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Chef_sushi.jpg/960px-Chef_sushi.jpg",
@@ -3829,9 +3982,10 @@
      "link": "https://www.harbourkitchen.co.tz/",
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Only Tripadvisor's gluten-free options tag. Its website says nothing on gluten, breads or fryers. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Chana_masala_%285727362126%29.jpg/960px-Chana_masala_%285727362126%29.jpg",
@@ -3863,9 +4017,10 @@
      "link": "https://abyssinianmaritim1.wixsite.com/amer",
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. No review seen says whether the injera is pure teff or mixed with wheat. Ask before ordering."
+      "note": "Only Tripadvisor's gluten-free options tag. No source seen says whether the injera is pure teff or mixed with wheat. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ethiopian_coffee_served_in_Stone_Town%2C_Zanzibar.JPG/960px-Ethiopian_coffee_served_in_Stone_Town%2C_Zanzibar.JPG",
@@ -3894,13 +4049,14 @@
      ],
      "rough": true,
      "note": "Waterfront cafe-restaurant on Shangani Street.",
-     "price": "",
-     "link": "",
+     "price": "Budget, per reviews on Wanderlog",
+     "link": "https://wanderlog.com/place/details/1174190",
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Only Tripadvisor's gluten-free options tag. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Forodhani_Gardens_%2834023630713%29.jpg/960px-Forodhani_Gardens_%2834023630713%29.jpg",
@@ -3929,10 +4085,11 @@
      "price": "",
      "link": "https://da-luigi-ristorante-pizzeria.mystrikingly.com/",
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "A Wanderlog listing says it offers gluten-free options. That is only a listing tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "A pizzeria. Wanderlog says it offers gluten-free options, but nothing shows how they are kept apart from wheat dough. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/202405211953_IMG_8165.jpg/960px-202405211953_IMG_8165.jpg",
@@ -3966,9 +4123,10 @@
      ],
      "gluten": {
       "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "A March 2026 gluten-free guide says the market fryers are shared, batter is almost always wheat, and Zanzibar pizza and urojo soup may contain wheat."
+      "note": "A March 2026 gluten-free guide says market fryers are shared, batter is almost always wheat, and Zanzibar pizza is made of wheat dough."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Food_Market%2C_Stone_Town_%2810164244853%29.jpg/960px-Food_Market%2C_Stone_Town_%2810164244853%29.jpg",
@@ -4075,7 +4233,7 @@
      "rough": true,
      "note": "Protected coral island with a guided day trip of snorkelling, walks and lunch.",
      "price": "US$90 listed; a January 2026 visitor paid US$110 plus US$25 tax, plus taxi",
-     "link": "https://www.tripadvisor.com/Attraction_Review-g482884-d8788273-Reviews-Chumbe_Island_Coral_Park-Zanzibar_Island_Zanzibar_Archipelago.html",
+     "link": "https://chumbeisland.com/",
      "splurge": true,
      "closed": "Closed in May",
      "photo": {
@@ -4092,7 +4250,9 @@
       "count": 79,
       "where": "Tripadvisor"
      },
-     "caution": "Day places are limited, so ask early. Ask about gluten for the lunch."
+     "hours": "Boat leaves 10 am; check in 9:30 am at Jungle Paradise Resort",
+     "caution": "Day places are limited, so ask early. Ask about gluten for the lunch.",
+     "website": "https://chumbeisland.com/"
     },
     {
      "kind": "todo",
@@ -4211,8 +4371,8 @@
      ],
      "rough": true,
      "note": "Ruins of a sultan's palace of the 1830s just north of town, seen with a guide.",
-     "price": "About 12,000 shillings in older reviews",
-     "link": "",
+     "price": "About 12,000 shillings (US$5) an adult, 5,000 (US$2) a child, guide included",
+     "link": "https://wanderlog.com/place/details/576952/mtoni-palace-ruins",
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Mtoni_Palace%2C_Zanzibar_2010.jpg/960px-Mtoni_Palace%2C_Zanzibar_2010.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Mtoni_Palace%2C_Zanzibar_2010.jpg",
@@ -4280,8 +4440,15 @@
      ],
      "rough": true,
      "note": "Lakeside restaurant by the yacht club with a long menu including Chinese, Indian and Italian dishes.",
-     "price": "Mid-range",
+     "price": "Mid-range to higher priced (Tripadvisor)",
      "link": "https://app.ioverlander.com/places/158589-mo-pragz-kitchen",
+     "gluten": {
+      "level": "unsafe",
+      "degree": "risk",
+      "by": "",
+      "date": "2026-12-31",
+      "note": "A 2021 review mentions butter naan, so expect wheat flour in the kitchen. No gluten-free dishes found."
+     },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
@@ -4294,7 +4461,8 @@
       "score": 4.9,
       "count": 54,
       "where": "Tripadvisor"
-     }
+     },
+     "hours": "Sun to Wed 12:30 to 10:30 pm; Thu from noon; Fri and Sat 12:30 to 11 pm"
     }
    ]
   },
@@ -4320,7 +4488,7 @@
      "rough": true,
      "note": "Guided chimpanzee tracking and forest walks on a forested island in Lake Victoria, with boat safaris.",
      "price": "Camp about US$690 to 940 a person a night; permit, park fees, flights extra",
-     "link": "https://www.safaribookings.com/rubondo-island/user-reviews",
+     "link": "https://www.tanzaniaparks.go.tz/",
      "best": [
       "morning"
      ],
@@ -4335,7 +4503,8 @@
      },
      "why": "Guidebook writers rate the island 4, 4 and 3 out of 5, and an April 2025 visitor gave 5, though the chimps can be wary.",
      "mayJune": "Closed in May: the main camp shuts in April and May. June works.",
-     "caution": "Tracking can mean pushing through dense undergrowth. The lake is fresh water, so swimming carries a schistosomiasis risk."
+     "caution": "Tracking can mean pushing through dense undergrowth. The lake is fresh water, so swimming carries a schistosomiasis risk.",
+     "website": "https://www.tanzaniaparks.go.tz/"
     }
    ]
   },
@@ -4374,8 +4543,8 @@
      ],
      "rough": true,
      "note": "Guided forest treks to see wild chimpanzees in a remote mountain park on Lake Tanganyika, with boat outings on the lake.",
-     "price": "",
-     "link": "https://en.wikipedia.org/wiki/Mahale_Mountains_National_Park",
+     "price": "Park fee US$80 plus VAT per adult a day (2023/24); boat, stay and flights extra",
+     "link": "https://www.tanzaniaparks.go.tz/",
      "best": [
       "morning"
      ],
@@ -4395,7 +4564,8 @@
       "count": 13,
       "where": "SafariBookings"
      },
-     "caution": "Canada advises caution around Lake Tanganyika near the Congo border because of a kidnapping risk. Treks can be long, hot and steep. The lake is fresh water, so swimming carries a schistosomiasis risk."
+     "caution": "Canada advises caution around Lake Tanganyika near the Congo border because of a kidnapping risk. Treks can be long, hot and steep. The lake is fresh water, so swimming carries a schistosomiasis risk.",
+     "website": "https://www.tanzaniaparks.go.tz/"
     }
    ]
   },
@@ -4421,8 +4591,8 @@
      ],
      "rough": true,
      "note": "Game viewing in a large, remote and little visited national park.",
-     "price": "A recent visitor calls it expensive",
-     "link": "https://www.safaribookings.com/katavi/user-reviews",
+     "price": "Park fee US$30 plus VAT per adult a day (2023/24); camp and flights extra",
+     "link": "https://www.tanzaniaparks.go.tz/",
      "splurge": true,
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Katavi.jpg/960px-Katavi.jpg",
@@ -4438,7 +4608,8 @@
       "count": 27,
       "where": "SafariBookings"
      },
-     "caution": "One September 2026 visitor reports fewer lion sightings, which they put down to illegal fishing pushing lions into remote areas."
+     "caution": "One September 2026 visitor reports fewer lion sightings, which they put down to illegal fishing pushing lions into remote areas.",
+     "website": "https://www.tanzaniaparks.go.tz/"
     }
    ]
   },
@@ -4465,15 +4636,16 @@
      "rough": true,
      "note": "Beach restaurant on Aluna Road serving seafood and cocktails with sunset views.",
      "price": "",
-     "link": "https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi",
+     "link": "https://www.maishanungwi.com/restaurant",
      "best": [
       "evening"
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An unverified coeliac map says staff help with gluten-free needs. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "A coeliac map says staff help with gluten-free needs, and one diner staying at the hotel was catered for. It is unclear if that meal was in this restaurant. Nothing on flour or fryers. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Nungwi%2C_Zanzibar_%2851553982282%29.jpg/960px-Nungwi%2C_Zanzibar_%2851553982282%29.jpg",
@@ -4487,7 +4659,8 @@
       "score": 4.9,
       "count": 560,
       "where": "Tripadvisor"
-     }
+     },
+     "website": "https://www.maishanungwi.com/restaurant"
     },
     {
      "kind": "food",
@@ -4498,7 +4671,7 @@
       39.2915
      ],
      "note": "Beachfront seafood and sushi restaurant mixing African and European cooking.",
-     "price": "",
+     "price": "Mains US$12 to 25, seafood platter US$35, lobster US$40 (hotel lunch menu)",
      "link": "https://www.thezhotel.com/facilities/restaurants#Sexy-Fish",
      "best": [
       "evening"
@@ -4506,9 +4679,10 @@
      "closed": "Expect it closed in May",
      "gluten": {
       "level": "food",
+      "degree": "menu",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Sushi sauces often contain wheat. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Its own lunch menu marks several mains gluten-free, including catch of the day and steak. The same menu has beer-battered fish and spaghetti. Nothing on fryers or cross-contact. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Colorful_sushi_lunch.jpg/960px-Colorful_sushi_lunch.jpg",
@@ -4537,17 +4711,18 @@
      ],
      "rough": true,
      "note": "Small casual spot near Nungwi House for local street food, coffee and sandwiches.",
-     "price": "",
+     "price": "Mid-range (Luxa Terra price sign)",
      "link": "https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi",
      "best": [
       "morning",
       "afternoon"
      ],
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor lists it under gluten-free options, and an unverified coeliac map speaks well of it. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "A coeliac map reports many gluten-free choices, including a birthday cake. It also bakes its own ciabatta and has a pastry counter. Nothing shows how these are kept apart. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/13-01-15-leipzig-hauptbahnhof-by-RalfR-37.jpg/960px-13-01-15-leipzig-hauptbahnhof-by-RalfR-37.jpg",
@@ -4639,15 +4814,16 @@
      "rough": true,
      "note": "Seafood and grill restaurant in Nungwi.",
      "price": "",
-     "link": "",
+     "link": "https://www.instagram.com/fishermans_seafoodgrill",
      "best": [
       "evening"
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Tripadvisor tags it for gluten-free options, but one review on Wanderlog says there are none. Nothing on flour, fryers or cross-contact. Do not count on gluten-free food without asking."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fries_Prawns_and_Beef_Stake.JPG/960px-Fries_Prawns_and_Beef_Stake.JPG",
@@ -4661,7 +4837,9 @@
       "score": 4.9,
       "count": 2885,
       "where": "Tripadvisor"
-     }
+     },
+     "hours": "Monday to Saturday, 1 to 11 pm; Sunday, 3 to 11 pm",
+     "website": "https://www.instagram.com/fishermans_seafoodgrill"
     },
     {
      "kind": "food",
@@ -4673,16 +4851,17 @@
      ],
      "rough": true,
      "note": "Rooftop restaurant in Nungwi.",
-     "price": "",
-     "link": "",
+     "price": "Mains about US$12 to 20, seafood platter US$45 (hotel menu, 2026)",
+     "link": "https://www.thezhotel.com/facilities/restaurants",
      "best": [
       "evening"
      ],
      "gluten": {
       "level": "food",
+      "degree": "menu",
       "by": "",
       "date": "2026-12-31",
-      "note": "One review shown on Tripadvisor mentions gluten-free options. That is not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "The hotel's menu marks mains such as catch of the day, piri piri chicken and steak gluten-free. It also serves sandwiches, udon noodles and fish and chips. Nothing confirms a separate fryer. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Nungwi%2C_Zanzibar_%2851554771606%29.jpg/960px-Nungwi%2C_Zanzibar_%2851554771606%29.jpg",
@@ -4692,11 +4871,14 @@
       "isPlace": false
      },
      "why": "Very highly rated by nearly 1,900 people.",
+     "mayJune": "The hotel shut its restaurants from 1 April to 31 May in 2026. Check the 2027 dates before counting on a May visit.",
      "rating": {
       "score": 4.7,
       "count": 1888,
       "where": "Tripadvisor"
-     }
+     },
+     "hours": "Daily, 12 to 10 pm; rooftop bar 5 to 11 pm, adults only",
+     "website": "https://www.thezhotel.com/facilities/restaurants"
     }
    ]
   },
@@ -4791,6 +4973,7 @@
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
       "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
@@ -4876,7 +5059,7 @@
      ],
      "rough": true,
      "note": "Low-cost local food at Kinazini; no alcohol served.",
-     "price": "Low-cost",
+     "price": "About TSh 12,000 to 15,000 a person (US$5 to 6), from reviews seen 2026",
      "link": "",
      "best": [
       "afternoon",
@@ -5014,13 +5197,14 @@
      "rough": true,
      "note": "Restaurant at Pongwe.",
      "price": "",
-     "link": "",
+     "link": "http://theislandpongwe.com/",
      "best": [
       "afternoon",
       "evening"
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
       "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
@@ -5037,7 +5221,8 @@
       "score": 4.8,
       "count": 504,
       "where": "Tripadvisor"
-     }
+     },
+     "website": "http://theislandpongwe.com/"
     },
     {
      "kind": "food",
@@ -5050,10 +5235,17 @@
      "rough": true,
      "note": "Restaurant at the Lapili residence in Kairo village, Kiwengwa.",
      "price": "",
-     "link": "",
+     "link": "https://wanderlog.com/place/details/2803508/la-capannina-zanzibar",
      "best": [
       "evening"
      ],
+     "gluten": {
+      "level": "unsafe",
+      "degree": "risk",
+      "by": "",
+      "date": "2026-12-31",
+      "note": "An Italian kitchen serving pizza and homemade pasta. Nothing found about gluten-free food or keeping flour apart."
+     },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/A_Italian_Seafood_pasta.jpg/960px-A_Italian_Seafood_pasta.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:A_Italian_Seafood_pasta.jpg",
@@ -5066,7 +5258,8 @@
       "score": 5,
       "count": 205,
       "where": "Tripadvisor"
-     }
+     },
+     "hours": "Tuesday to Sunday, 8 am to 2 pm and 6 to 9 pm; closed Monday"
     },
     {
      "kind": "food",
@@ -5077,7 +5270,7 @@
       39.376812
      ],
      "note": "Restaurant on Kiwengwa beach with live music on some nights.",
-     "price": "",
+     "price": "About US$45 for two with drinks (one review)",
      "link": "",
      "best": [
       "evening"
@@ -5142,6 +5335,13 @@
       "afternoon",
       "evening"
      ],
+     "gluten": {
+      "level": "unsafe",
+      "degree": "risk",
+      "by": "",
+      "date": "2026-12-31",
+      "note": "No gluten-free mention. It serves vegetable chapati rolls, so there is wheat flour on the menu."
+     },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
       "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
@@ -5189,9 +5389,10 @@
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. A breakfast buffet brings a cross-contact risk. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Tripadvisor lists gluten-free options, and the text on its listing calls the smoothies and acai bowls gluten-free. Nothing on the menu pages checked, or on flour, fryers or cross-contact. A breakfast buffet brings a cross-contact risk. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HOBOTNICA.jpg/960px-HOBOTNICA.jpg",
@@ -5206,7 +5407,7 @@
       "count": 2561,
       "where": "Google"
      },
-     "hours": "Breakfast buffet 8 to 11 am",
+     "hours": "Daily, 8 am to 10 pm; breakfast buffet 8 to 11 am",
      "website": "https://hellocapitanozanzibar.com"
     },
     {
@@ -5227,9 +5428,10 @@
      ],
      "gluten": {
       "level": "food",
+      "degree": "menu",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor lists it under gluten-free options. A March 2026 gluten-free guide says such items are marked, but to ask about cross-contamination. Not confirmed with the kitchen; nothing found on flour or fryers. Ask before ordering."
+      "note": "A March 2026 gluten-free guide says gluten-free items are clearly marked on the menu, and to ask about cross-contamination. The menu itself was not seen. Nothing found on flour or fryers. Ask before ordering."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/BC_trip_%289533284911%29.jpg/960px-BC_trip_%289533284911%29.jpg",
@@ -5262,6 +5464,13 @@
      "best": [
       "evening"
      ],
+     "gluten": {
+      "level": "unsafe",
+      "degree": "risk",
+      "by": "",
+      "date": "2026-12-31",
+      "note": "Nothing found. Stalls sell pizza, crepes and pancakes, so ask about flour and shared equipment."
+     },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Fresh_lobster_for_dinner%3F_%288288886720%29_%282%29.jpg/960px-Fresh_lobster_for_dinner%3F_%288288886720%29_%282%29.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Fresh_lobster_for_dinner%3F_(8288886720)_(2).jpg",
@@ -5285,12 +5494,19 @@
       39.5194
      ],
      "note": "Restaurant on a lone rock off Pingwe beach; you wade out at low tide or take a boat at high tide.",
-     "price": "About US$30 to 50 a person",
+     "price": "Mains about US$24 to 46, mixed seafood special US$87, tax included (own menu, 2026)",
      "link": "http://www.therockrestaurantzanzibar.com/",
      "best": [
       "afternoon"
      ],
      "splurge": true,
+     "gluten": {
+      "level": "unsafe",
+      "degree": "risk",
+      "by": "",
+      "date": "2026-12-31",
+      "note": "Its own menu has homemade pasta, so expect flour in the kitchen, and marks no dish gluten-free. One guide says the grilled seafood with rice and salad is largely free of gluten by nature. Nothing on fryers or cross-contact."
+     },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/The_Rock_Restaurant%2C_Zanzibar_%2824699970210%29.jpg/960px-The_Rock_Restaurant%2C_Zanzibar_%2824699970210%29.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:The_Rock_Restaurant,_Zanzibar_(24699970210).jpg",
@@ -5380,13 +5596,14 @@
       39.536313
      ],
      "note": "Paje restaurant with live music on some Fridays.",
-     "price": "",
+     "price": "Mid-range (Tripadvisor)",
      "link": "",
      "best": [
       "evening"
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
       "date": "2026-12-31",
       "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
@@ -5434,6 +5651,7 @@
       "count": 188,
       "where": "Google"
      },
+     "hours": "Lunch and dinner from noon, last orders 9:30 pm; breakfast from 9 am for non-guests",
      "website": "https://www.hotelmatlai.com/bar-restaurant",
      "websitePicture": true
     },
@@ -5447,15 +5665,16 @@
      ],
      "rough": true,
      "note": "Restaurant at Dongwe, on the way up the Michamvi peninsula.",
-     "price": "",
+     "price": "Mid-range (Tripadvisor)",
      "link": "",
      "best": [
       "evening"
      ],
      "gluten": {
       "level": "food",
+      "degree": "tag",
       "by": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering."
      },
      "photo": {
@@ -5629,6 +5848,13 @@
      "best": [
       "evening"
      ],
+     "gluten": {
+      "level": "unsafe",
+      "degree": "risk",
+      "by": "",
+      "date": "2026-12-31",
+      "note": "It serves chapati and mandazi, so wheat flour is in the kitchen. Nothing shows gluten-free food or how it is kept apart, or anything on fryers."
+     },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Baliklar.jpg/960px-Baliklar.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Baliklar.jpg",
@@ -5684,7 +5910,7 @@
       39.551688
      ],
      "note": "Swahili cooking near the beach at Kikadini, with a buffet option.",
-     "price": "",
+     "price": "Budget (a local tour company's guide)",
      "link": "https://wanderlog.com/explore/79503/jambiani",
      "best": [
       "evening"
@@ -5742,16 +5968,17 @@
      ],
      "rough": true,
      "note": "Italian restaurant at a beach lodge in Jambiani.",
-     "price": "",
-     "link": "",
+     "price": "Mid-range (Tripadvisor)",
+     "link": "https://www.tripadvisor.com/Restaurant_Review-g635745-d8396471-Reviews-Peter_Pan_Beach_Lodge_Italian_Restaurant-Jambiani_Zanzibar_Island_Zanzibar_Archip.html",
      "best": [
       "evening"
      ],
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An Italian kitchen may handle flour. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "Reviews from 2026 describe pizza from a wood oven, and pasta is served, so expect flour in the kitchen. Tripadvisor also tags gluten-free options, but no review mentions gluten. Nothing on how food is kept apart."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/After_morning_exercise.jpg/960px-After_morning_exercise.jpg",
@@ -5765,7 +5992,8 @@
       "score": 4.6,
       "count": 373,
       "where": "Tripadvisor"
-     }
+     },
+     "hours": "Daily, 8 am to 10 pm"
     },
     {
      "kind": "food",
@@ -5777,16 +6005,17 @@
      ],
      "rough": true,
      "note": "Pizza restaurant in Jambiani.",
-     "price": "",
+     "price": "Mid-range (Tripadvisor)",
      "link": "https://www.baharibeachbungalows.com/",
      "best": [
       "evening"
      ],
      "gluten": {
-      "level": "food",
+      "level": "unsafe",
+      "degree": "risk",
       "by": "",
       "date": "2026-12-31",
-      "note": "Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. It is a pizza kitchen, so flour is likely about. Nothing found on flour, fryers or cross-contact. Ask before ordering."
+      "note": "It is a pizza restaurant, so expect flour in the kitchen. Tripadvisor tags gluten-free options, and a July 2026 review praises help with allergies without naming gluten. Nothing shows how food is kept apart."
      },
      "photo": {
       "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Margherita_Pizza_of_The_Point_Pizza_and_Point.jpg/960px-Margherita_Pizza_of_The_Point_Pizza_and_Point.jpg",
@@ -5828,8 +6057,8 @@
      ],
      "rough": true,
      "note": "Full-day dhow trip from Fumba with snorkelling, sandbank time and a seafood lunch.",
-     "price": "About US$70 to 100 a person; one seller asks US$85 with hotel transfers",
-     "link": "https://www.dumaexplorer.com/blog/zanzibar-snorkeling-best-spots-guide",
+     "price": "US$85 an adult, US$45 a child 6 to 14 (its own site)",
+     "link": "https://www.safariblue.net/",
      "best": [
       "morning"
      ],
@@ -5849,7 +6078,8 @@
       "where": "Google"
      },
      "hours": "About 9 am to 4:30 pm",
-     "caution": "Sandbanks can have 25 or more boats on busy days, and there are copycat operators. Ask how the trip behaves around dolphins."
+     "caution": "Sandbanks can have 25 or more boats on busy days, and there are copycat operators. Ask how the trip behaves around dolphins.",
+     "website": "https://www.safariblue.net/"
     }
    ]
   }

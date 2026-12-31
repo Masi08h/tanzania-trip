@@ -76,7 +76,7 @@ export const Marks = () => (
           <dt><GlutenBadge known="menu" /></dt><dd>The place offers gluten-free dishes, or guests were served them. How they're cooked isn't known.</dd>
           <dt><GlutenBadge known="tag" /></dt><dd>Only a review site's label or a passing mention.</dd>
           <dt><GlutenBadge known="nothing" /></dt><dd>Nothing was found.</dd>
-          <dt><GlutenBadge known="risk" /></dt><dd>Mostly baking or pizza, or a source describes flour or shared fryers. Leave it out if you can't have any gluten.</dd>
+          <dt><GlutenBadge known="risk" /></dt><dd>The kitchen makes pizza, pasta or bread, or a source describes flour or shared fryers. Leave it out if you can't have any gluten.</dd>
         </dl>
         <p>These come from menus, guides and reviews. No kitchen was inspected, and kitchens change, so if a trace makes you ill, always ask before you order. The <a href="#card">card on the last page</a> asks in English and Swahili.</p>
       </section>
