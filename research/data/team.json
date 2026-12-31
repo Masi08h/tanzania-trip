@@ -12,12 +12,12 @@
  "photos-manager": {
   "title": "Photos",
   "boss": "coordinator",
-  "state": "waiting"
+  "state": "finished"
  },
  "app-manager": {
   "title": "App",
   "boss": "coordinator",
-  "state": "working"
+  "state": "finished"
  },
  "arusha-kilimanjaro": {
   "title": "Arusha and Kilimanjaro",
