@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 11:58 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Thu 31 Dec, 12:20 AM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -44,10 +44,11 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Checked which websites offer a real photo. 11 do. The rest offer a logo or nothing, so those keep a free photo
+**Coordinator:** Looked at every photo and swapped the weak ones. Some were wrong or ugly, and many restaurants shared the same one
 
 ## Latest activity
 
+- Thu 31 Dec, 12:20 AM · **Coordinator** · Looked at every photo and swapped the weak ones. Some were wrong or ugly, and many restaurants shared the same one
 - Wed 30 Dec, 11:58 PM · **Coordinator** · Checked which websites offer a real photo. 11 do. The rest offer a logo or nothing, so those keep a free photo
 - Wed 30 Dec, 11:55 PM · **Coordinator** · Looking at every photo in the app itself. So far only names and descriptions were read, and a wrong picture would mislead whoever votes
 - Wed 30 Dec, 11:49 PM · **Coordinator** · Chose the last photos. So every place has a picture, labelled when it shows somewhere else
@@ -87,7 +88,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Finished checking mainland facts. Web call limit reached; 2027 fees are still not published in what I found
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Added a hot springs entry price. Price was missing; one undated guide
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Added museum and Mbudya entry prices. Both were unclear; each rests on one guide
-- Wed 30 Dec, 5:38 PM · **Mainland facts** · Checking boats, museums and day trips. Dar, Moshi and Karatu prices are thin
 
 Everything since the start is in the [full activity log](activity.md).
 

@@ -1062,7 +1062,8 @@
     "shows": "Sunset in Zanzibar",
     "credit": "Rasheed hamis, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "websitePicture": true
   },
   {
    "name": "Kuza Cave",
@@ -1122,7 +1123,8 @@
     "shows": "A cave on Bongoyo Island, on the mainland coast",
     "credit": "mwanasimba, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "websitePicture": true
   },
   {
    "name": "Safari Blue",
@@ -1351,7 +1353,8 @@
     "shows": "A beach bar in Uroa, Zanzibar",
     "credit": "ItsAllRightMa, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "websitePicture": true
   },
   {
    "name": "Lustania",
@@ -2086,7 +2089,8 @@
     "shows": "A Zanzibar beach at low tide",
     "credit": "Mussi Katz, Public domain, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "websitePicture": true
   },
   {
    "name": "Zanzibar Sunrise",
@@ -2137,7 +2141,8 @@
     "shows": "A beach in Zanzibar",
     "credit": "Rod Waddington, CC BY-SA 2.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "websitePicture": true
   },
   {
    "name": "Zanzi Barbar",

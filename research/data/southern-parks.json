@@ -297,7 +297,8 @@
     "shows": "A fruit salad",
     "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
-   }
+   },
+   "websitePicture": true
   },
   {
    "name": "Isimila Stone Age Site",

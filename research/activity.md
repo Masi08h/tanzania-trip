@@ -2,6 +2,7 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Thu 31 Dec, 12:20 AM · **Coordinator** · Looked at every photo and swapped the weak ones. Some were wrong or ugly, and many restaurants shared the same one
 - Wed 30 Dec, 11:58 PM · **Coordinator** · Checked which websites offer a real photo. 11 do. The rest offer a logo or nothing, so those keep a free photo
 - Wed 30 Dec, 11:55 PM · **Coordinator** · Looking at every photo in the app itself. So far only names and descriptions were read, and a wrong picture would mislead whoever votes
 - Wed 30 Dec, 11:49 PM · **Coordinator** · Chose the last photos. So every place has a picture, labelled when it shows somewhere else
