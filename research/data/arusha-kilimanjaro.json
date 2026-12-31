@@ -195,7 +195,14 @@
      "date": "2026-09"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+    "shows": "A margherita pizza",
+    "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "George's Tavern",
@@ -267,7 +274,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://www.georges.co.tz/"
+   "website": "http://www.georges.co.tz/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
+    "shows": "Steak and mashed potatoes in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Khan's Barbeque",
@@ -323,7 +337,14 @@
     "evening"
    ],
    "website": "https://khansbbq.com",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg",
+    "shows": "Grilled meat and fish",
+    "credit": "Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Five Chutneys",
@@ -385,7 +406,14 @@
     "afternoon"
    ],
    "website": "https://fivechutneys.com",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg",
+    "shows": "Chapati and beans",
+    "credit": "Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Chinese Whispers",
@@ -440,7 +468,14 @@
     "evening"
    ],
    "website": "https://chinesewhispers.co.tz",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg",
+    "shows": "A table set in an Asian restaurant",
+    "credit": "User:PCStuff, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Kuonana",
@@ -487,7 +522,14 @@
    "best": [
     "evening"
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
+    "shows": "Steak and mashed potatoes in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Jackfruit Cafe",
@@ -539,7 +581,14 @@
    "best": [
     "afternoon"
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+    "shows": "A margherita pizza",
+    "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Milan's",
@@ -593,7 +642,14 @@
    "best": [
     "evening"
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "shows": "Chicken biryani in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Union Coffee",
@@ -641,7 +697,14 @@
     "morning",
     "afternoon"
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "shows": "Coffee beans from a farm in Tanzania",
+    "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Africafe",
@@ -692,7 +755,14 @@
     "source": "https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html"
    },
    "checked": "2026-12-30",
-   "website": "http://africafecoffee.com/"
+   "website": "http://africafecoffee.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "shows": "A cappuccino in Dar es Salaam",
+    "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Jay's Kitchen",
@@ -743,7 +813,14 @@
     "source": "https://www.tripadvisor.co.uk/Restaurants-g317084-zfz10992-Moshi_Kilimanjaro_Region.html"
    },
    "checked": "2026-12-30",
-   "website": "https://www.jaystz.com/"
+   "website": "https://www.jaystz.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg",
+    "shows": "A table set in an Asian restaurant",
+    "credit": "User:PCStuff, CC BY-SA 3.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Moshi Delight",
@@ -794,7 +871,14 @@
     "note": "HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering.",
     "source": "https://www.happycow.net/africa/tanzania/moshi/print"
    },
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG",
+    "shows": "A margherita pizza",
+    "credit": "Sarahinloes, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Cultural Heritage Centre",
@@ -884,8 +968,8 @@
    "checked": "2026-12-30",
    "photo": {
     "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg/960px-Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg",
-    "shows": "Kanga and kitenge cloth at Tengeru market near Arusha",
+    "page": "https://commons.wikimedia.org/wiki/File:Kanga_and_kitenge_in_Tengeru_Market,_Arusha,_Tanzania.jpg",
+    "shows": "Printed cloth at Tengeru market near Arusha",
     "credit": "Fanny Schertzer, CC BY-SA 3.0, Wikimedia Commons",
     "isPlace": false
    }
@@ -1093,11 +1177,11 @@
     "Arusha National Park"
    ],
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lake_Duluti_with_Meru_view%2C_Akheri.jpg/960px-Lake_Duluti_with_Meru_view%2C_Akheri.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Lake_Duluti_with_Meru_view%2C_Akheri.jpg",
-    "shows": "Mount Meru seen across Lake Duluti",
-    "credit": "Halidtz, CC BY-SA 4.0, Wikimedia Commons",
-    "isPlace": false
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arusha_National_Park_Landscape.jpg/960px-Arusha_National_Park_Landscape.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Arusha_National_Park_Landscape.jpg",
+    "shows": "Arusha National Park",
+    "credit": "Roman Boed, CC BY 2.0, Wikimedia Commons",
+    "isPlace": true
    }
   },
   {
@@ -1199,7 +1283,14 @@
     "where": "TripAdvisor"
    },
    "caution": "Slick rocks. Fresh water can carry schistosomiasis.",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Materuni1.jpg/960px-Materuni1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Materuni1.jpg",
+    "shows": "Materuni waterfall",
+    "credit": "Czeus25 Masele, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": true
+   }
   },
   {
    "name": "Kikuletwa hot springs",
@@ -1409,7 +1500,14 @@
      "date": "2026-10"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+    "shows": "A typical Tanzanian dinner",
+    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Rivertrees Restaurant",
@@ -1452,7 +1550,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://rivertrees.com/"
+   "website": "http://rivertrees.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG",
+    "shows": "A typical Tanzanian dinner",
+    "credit": "Imaculate, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "More Than A Drop",
@@ -1499,7 +1604,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://bnb.morethanadrop.org/"
+   "website": "http://bnb.morethanadrop.org/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg",
+    "shows": "Chapati and beans",
+    "credit": "Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Courage Cafe",
@@ -1545,7 +1657,14 @@
      "date": "2026-12"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "shows": "Coffee beans from a farm in Tanzania",
+    "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Indoitaliano",
@@ -1591,7 +1710,14 @@
      "date": "2026-12"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "shows": "Chicken biryani in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "The Baobab Restaurant",
@@ -1638,7 +1764,14 @@
     }
    ],
    "splurge": false,
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
+    "shows": "Steak and mashed potatoes in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Artisan Coffee and Patissier",
@@ -1680,7 +1813,14 @@
     }
    ],
    "caution": "A pastry shop. Ask about flour before eating here on a gluten-free diet.",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "shows": "A cappuccino in Dar es Salaam",
+    "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Kitamu Picasso",
@@ -1721,7 +1861,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg",
+    "shows": "A cappuccino in Dar es Salaam",
+    "credit": "Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Machweo Fine Dining at Onsea House",
@@ -1764,7 +1911,14 @@
     }
    ],
    "splurge": true,
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG",
+    "shows": "Steak and mashed potatoes in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Tandoori Bites",
@@ -1805,7 +1959,14 @@
      "date": "2026"
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG",
+    "shows": "Chicken biryani in Zanzibar",
+    "credit": "Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Kitamu Coffee",
@@ -1848,7 +2009,14 @@
     }
    ],
    "checked": "2026-12-30",
-   "website": "http://www.kitamucafe.com/"
+   "website": "http://www.kitamucafe.com/",
+   "photo": {
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg",
+    "shows": "Coffee beans from a farm in Tanzania",
+    "credit": "Harald Ulver, CC BY-SA 4.0, Wikimedia Commons",
+    "isPlace": false
+   }
   },
   {
    "name": "Via Via Cultural Cafe",
@@ -1892,10 +2060,10 @@
    ],
    "checked": "2026-12-30",
    "photo": {
-    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Arusha_Declaration_Monument_by_Jaba1977_05.jpg/960px-Arusha_Declaration_Monument_by_Jaba1977_05.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Arusha_Declaration_Monument_by_Jaba1977_05.jpg",
-    "shows": "The Arusha Declaration Monument, in central Arusha",
-    "credit": "Jaba1977, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Creating_music.jpg/960px-Creating_music.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Creating_music.jpg",
+    "shows": "Someone playing the guitar",
+    "credit": "Ronyyz, CC BY-SA 4.0, Wikimedia Commons",
     "isPlace": false
    }
   },

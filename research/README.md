@@ -2,7 +2,7 @@
 
 Places to eat and things to do all over Tanzania in May and June, for the trip planner.
 
-**Last saved:** Wed 30 Dec, 6:19 PM (Mountain time). Refresh this page to see what has changed.
+**Last saved:** Wed 30 Dec, 11:49 PM (Mountain time). Refresh this page to see what has changed.
 
 ## Who does what
 
@@ -44,10 +44,11 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 | [The west and Lake Victoria](west-lake-victoria.md) | Finished | Closed the west | 2 | 3 | 3 | 3 | 6 of 6 |
 | **All of Tanzania** | | | **91** | **81** | **28** | **54** | |
 
-**Coordinator:** Photos will load straight from the free library, by link. It refuses most downloads from here, and by link the app stays small and phones still keep them for offline
+**Coordinator:** Chose the last photos. So every place has a picture, labelled when it shows somewhere else
 
 ## Latest activity
 
+- Wed 30 Dec, 11:49 PM · **Coordinator** · Chose the last photos. So every place has a picture, labelled when it shows somewhere else
 - Wed 30 Dec, 6:19 PM · **Photo finder** · Listing the south, west and food categories. 74 shortlists ready for the picker
 - Wed 30 Dec, 6:17 PM · **App** · Photos now load by link, with a smaller copy for lists. Next the app saves the ones for our stops, slowly, so they're there without internet
 - Wed 30 Dec, 6:13 PM · **App** · Map done: places that share a spot open as a list. It stays as quick as before with 172 places, even on a processor slowed down six times
@@ -87,7 +88,6 @@ Places to eat and things to do all over Tanzania in May and June, for the trip p
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Checking boats, museums and day trips. Dar, Moshi and Karatu prices are thin
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Added official fees for Arusha park and Mandara walk. Official 2023/24 park list and 2026 guides; early May is cheaper than June
 - Wed 30 Dec, 5:38 PM · **Mainland facts** · Checked crater, Serengeti and Tarangire fees. Official 2023/24 park list and 2026 guides; early May is cheaper than June
-- Wed 30 Dec, 5:38 PM · **Zanzibar facts** · Sexy Fish shut April and May in 2026, per its hotel. Now checking island and forest fees
 
 Everything since the start is in the [full activity log](activity.md).
 

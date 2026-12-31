@@ -2,6 +2,7 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Wed 30 Dec, 11:49 PM · **Coordinator** · Chose the last photos. So every place has a picture, labelled when it shows somewhere else
 - Wed 30 Dec, 6:19 PM · **Photo finder** · Listing the south, west and food categories. 74 shortlists ready for the picker
 - Wed 30 Dec, 6:17 PM · **App** · Photos now load by link, with a smaller copy for lists. Next the app saves the ones for our stops, slowly, so they're there without internet
 - Wed 30 Dec, 6:13 PM · **App** · Map done: places that share a spot open as a list. It stays as quick as before with 172 places, even on a processor slowed down six times

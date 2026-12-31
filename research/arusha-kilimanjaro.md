@@ -19,6 +19,10 @@ Sources: [wearetanzania.nuxt.dev](https://wearetanzania.nuxt.dev/plan/safety-pra
 
 Garden restaurant known for pizza, with a small workshop and clothes boutique on site.
 
+![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG)
+
+<sub>A margherita pizza (a stand-in, not this place). [Sarahinloes, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG)</sub>
+
 - **Why it made the list:** Well rated on TripAdvisor and Google, with reviews through late 2026. A relaxed garden meal in town.
 - **May and June:** No May or June closure found, and it was reviewed in both months of 2026. Ask for a covered table if it rains.
 - **Hours:** Sunday to Friday 10 am to 10 pm, Saturday 9 am to 10 pm
@@ -33,6 +37,10 @@ Garden restaurant known for pizza, with a small workshop and clothes boutique on
 #### George's Tavern
 
 Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.
+
+![Steak and mashed potatoes in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG)
+
+<sub>Steak and mashed potatoes in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG)</sub>
 
 - **Why it made the list:** Highly rated on TripAdvisor and Google, with reviews as recent as November 2026.
 - **May and June:** No seasonal closure found. An indoor or covered table is worth asking for on a wet evening.
@@ -51,6 +59,10 @@ Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.
 
 Street barbecue on Mosque Street, a motor-parts shop by day, serving chicken, kebabs and salads in the evening.
 
+![Grilled meat and fish](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Grilled_meat_and_fish.jpg/960px-Grilled_meat_and_fish.jpg)
+
+<sub>Grilled meat and fish (a stand-in, not this place). [Rasheedhrasheed, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_meat_and_fish.jpg)</sub>
+
 - **Why it made the list:** Scores 4.6 from over 1,000 TripAdvisor reviews and 4.4 to 4.5 on Google; a lively, cheap taste of Arusha street barbecue.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
@@ -65,6 +77,10 @@ Street barbecue on Mosque Street, a motor-parts shop by day, serving chicken, ke
 #### Five Chutneys
 
 Small vegetarian and vegan Indian eatery on Azimio Street with dosas and other street food.
+
+![Chapati and beans](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg)
+
+<sub>Chapati and beans (a stand-in, not this place). [Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg)</sub>
 
 - **Why it made the list:** Scores 4.8 from about 300 TripAdvisor reviews and 4.7 from 642 on Google, and it is cheap.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
@@ -82,6 +98,10 @@ Small vegetarian and vegan Indian eatery on Azimio Street with dosas and other s
 
 Chinese and international restaurant upstairs at Njiro Complex.
 
+![A table set in an Asian restaurant](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg)
+
+<sub>A table set in an Asian restaurant (a stand-in, not this place). [User:PCStuff, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg)</sub>
+
 - **Why it made the list:** Scores 4.8 from 710 TripAdvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
@@ -96,6 +116,10 @@ Chinese and international restaurant upstairs at Njiro Complex.
 #### Africafe
 
 Cafe and restaurant on Boma Road with a mixed menu.
+
+![A cappuccino in Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)
+
+<sub>A cappuccino in Dar es Salaam (a stand-in, not this place). [Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)</sub>
 
 - **Why it made the list:** Scores 4.2 from about 500 TripAdvisor reviews and 4.3 from over 800 on Google; handy near the museums.
 - **May and June:** No May or June closure found.
@@ -112,6 +136,10 @@ Cafe and restaurant on Boma Road with a mixed menu.
 
 Daytime garden restaurant with an outdoor gallery on Old Moshi Road, by the Themi bridge.
 
+![A typical Tanzanian dinner](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG)
+
+<sub>A typical Tanzanian dinner (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG)</sub>
+
 - **Why it made the list:** Scores 4.5 from 232 Google reviews and 4.7 from 19 on TripAdvisor, and HappyCow tags it gluten-free.
 - **May and June:** No seasonal closure found. It is a garden spot, so expect to want cover on a wet day.
 - **Hours:** Monday to Saturday about 9 am to 4 pm, closed Sunday
@@ -126,6 +154,10 @@ Daytime garden restaurant with an outdoor gallery on Old Moshi Road, by the Them
 #### Rivertrees Restaurant
 
 Restaurant at Usa River, east of Arusha.
+
+![A typical Tanzanian dinner](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/A_typical_Tanzania_dinner.JPG/960px-A_typical_Tanzania_dinner.JPG)
+
+<sub>A typical Tanzanian dinner (a stand-in, not this place). [Imaculate, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_typical_Tanzania_dinner.JPG)</sub>
 
 - **Why it made the list:** Scores 4.6 from 333 TripAdvisor reviews; a lunch stop on the way to Arusha National Park.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
@@ -142,6 +174,10 @@ Restaurant at Usa River, east of Arusha.
 
 Restaurant at the African Tulip hotel on Serengeti Road.
 
+![Steak and mashed potatoes in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG)
+
+<sub>Steak and mashed potatoes in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG)</sub>
+
 - **Why it made the list:** Scores 4.5 from 171 TripAdvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
@@ -155,6 +191,10 @@ Restaurant at the African Tulip hotel on Serengeti Road.
 #### Artisan Coffee and Patissier
 
 Coffee and pastry shop in Arusha.
+
+![A cappuccino in Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)
+
+<sub>A cappuccino in Dar es Salaam (a stand-in, not this place). [Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)</sub>
 
 - **Why it made the list:** Scores 4.9 from 155 TripAdvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
@@ -171,6 +211,10 @@ Coffee and pastry shop in Arusha.
 
 Cafe and restaurant in Arusha.
 
+![A cappuccino in Dar es Salaam](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg/960px-A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)
+
+<sub>A cappuccino in Dar es Salaam (a stand-in, not this place). [Aneth David (SLU), CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A-cup-of-cappuccino-coffee-dar-es-salaam-cafe.jpg)</sub>
+
 - **Why it made the list:** Scores 4.5 from 353 TripAdvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
@@ -184,6 +228,10 @@ Cafe and restaurant in Arusha.
 #### Machweo Fine Dining at Onsea House · splurge
 
 Fine dining restaurant at Onsea House, Arusha.
+
+![Steak and mashed potatoes in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG)
+
+<sub>Steak and mashed potatoes in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG)</sub>
 
 - **Why it made the list:** Scores 4.6 from 232 TripAdvisor reviews; one for a special dinner.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
@@ -199,6 +247,10 @@ Fine dining restaurant at Onsea House, Arusha.
 
 Indian restaurant in Arusha.
 
+![Chicken biryani in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)
+
+<sub>Chicken biryani in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)</sub>
+
 - **Why it made the list:** Scores 4.7 from 77 TripAdvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
@@ -212,6 +264,10 @@ Indian restaurant in Arusha.
 #### Kitamu Coffee
 
 Coffee shop on Goliondoi Avenue.
+
+![Coffee beans from a farm in Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)
+
+<sub>Coffee beans from a farm in Tanzania (a stand-in, not this place). [Harald Ulver, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)</sub>
 
 - **Why it made the list:** Scores 4.6 from 163 TripAdvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
@@ -247,9 +303,9 @@ Large privately owned gallery of African art and crafts, with a cafe.
 
 Craft workshop that employs people with disabilities and uses recycled materials.
 
-![Kanga and kitenge cloth at Tengeru market near Arusha](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg/960px-Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg)
+![Printed cloth at Tengeru market near Arusha](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg/960px-Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg)
 
-<sub>Kanga and kitenge cloth at Tengeru market near Arusha (a stand-in, not this place). [Fanny Schertzer, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kanga_and_kitenge_in_Tengeru_Market%2C_Arusha%2C_Tanzania.jpg)</sub>
+<sub>Printed cloth at Tengeru market near Arusha (a stand-in, not this place). [Fanny Schertzer, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kanga_and_kitenge_in_Tengeru_Market,_Arusha,_Tanzania.jpg)</sub>
 
 - **Why it made the list:** Scores 4.6 from 179 Google reviews; you can see things being made, with a social purpose.
 - **May and June:** Indoors or covered for much of the visit, so it works on a wet day.
@@ -335,9 +391,9 @@ Paddling on a small crater lake just east of Arusha.
 
 Cultural cafe beside the history museum in the old German fort, with live Tanzanian music.
 
-![The Arusha Declaration Monument, in central Arusha](https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Arusha_Declaration_Monument_by_Jaba1977_05.jpg/960px-Arusha_Declaration_Monument_by_Jaba1977_05.jpg)
+![Someone playing the guitar](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Creating_music.jpg/960px-Creating_music.jpg)
 
-<sub>The Arusha Declaration Monument, in central Arusha (a stand-in, not this place). [Jaba1977, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arusha_Declaration_Monument_by_Jaba1977_05.jpg)</sub>
+<sub>Someone playing the guitar (a stand-in, not this place). [Ronyyz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Creating_music.jpg)</sub>
 
 - **Why it made the list:** Two 2026 guides single it out for live music; Thursday is the main night.
 - **May and June:** No seasonal closure found. Evenings can be wet in May, so ask about covered seating.
@@ -382,9 +438,9 @@ Sources: [roughguides.com](https://www.roughguides.com/tanzania/things-to-do-aru
 
 Ranger-led walk, game drive and canoeing on the Momella Lakes, under an hour or so from Arusha.
 
-![Mount Meru seen across Lake Duluti](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lake_Duluti_with_Meru_view%2C_Akheri.jpg/960px-Lake_Duluti_with_Meru_view%2C_Akheri.jpg)
+![Arusha National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arusha_National_Park_Landscape.jpg/960px-Arusha_National_Park_Landscape.jpg)
 
-<sub>Mount Meru seen across Lake Duluti (a stand-in, not this place). [Halidtz, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_Duluti_with_Meru_view%2C_Akheri.jpg)</sub>
+<sub>Arusha National Park. [Roman Boed, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arusha_National_Park_Landscape.jpg)</sub>
 
 - **Why it made the list:** One of the few parks where you can walk and paddle among wildlife; Momella Lakes score 4.8 on TripAdvisor.
 - **May and June:** May can still be in the long rains: paths are slippery. June is usually drier.
@@ -413,6 +469,10 @@ Sources: [wearetanzania.nuxt.dev](https://wearetanzania.nuxt.dev/plan/safety-pra
 
 African and European restaurant on Kibongoto Road.
 
+![Steak and mashed potatoes in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Beef_steak_and_mashed_Potatoes.JPG/960px-Beef_steak_and_mashed_Potatoes.JPG)
+
+<sub>Steak and mashed potatoes in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beef_steak_and_mashed_Potatoes.JPG)</sub>
+
 - **Why it made the list:** Scores 4.8 from about 350 TripAdvisor reviews and 4.4 from 422 on Google.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
@@ -426,6 +486,10 @@ African and European restaurant on Kibongoto Road.
 #### Jackfruit Cafe
 
 Cafe on Peter's Road known for Italian food and pizza.
+
+![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG)
+
+<sub>A margherita pizza (a stand-in, not this place). [Sarahinloes, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG)</sub>
 
 - **Why it made the list:** Scores 4.9 on TripAdvisor and 4.7 from 459 on Google, one of the best liked in Moshi.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
@@ -441,6 +505,10 @@ Cafe on Peter's Road known for Italian food and pizza.
 
 Cheap Indian restaurant on Mawenzi Road that also does pizza.
 
+![Chicken biryani in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)
+
+<sub>Chicken biryani in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)</sub>
+
 - **Why it made the list:** Scores 4.7 from over 700 TripAdvisor reviews and 4.3 on Google, at low prices.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
@@ -455,6 +523,10 @@ Cheap Indian restaurant on Mawenzi Road that also does pizza.
 
 Coffee house linked to the local coffee growers' cooperative, on Arusha Road.
 
+![Coffee beans from a farm in Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)
+
+<sub>Coffee beans from a farm in Tanzania (a stand-in, not this place). [Harald Ulver, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)</sub>
+
 - **Why it made the list:** Scores 4.2 from about 1,500 Google and 600 TripAdvisor reviews; an easy coffee stop with a local story.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
@@ -468,6 +540,10 @@ Coffee house linked to the local coffee growers' cooperative, on Arusha Road.
 #### Jay's Kitchen
 
 Korean and Asian food with a coffee shop, on Boma Road.
+
+![A table set in an Asian restaurant](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Asian_restaurant_table_setting.jpeg/960px-Asian_restaurant_table_setting.jpeg)
+
+<sub>A table set in an Asian restaurant (a stand-in, not this place). [User:PCStuff, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Asian_restaurant_table_setting.jpeg)</sub>
 
 - **Why it made the list:** Scores 4.7 from about 160 TripAdvisor reviews and 4.4 from 383 on Google; a break from local and Indian food.
 - **May and June:** No May or June closure found.
@@ -484,6 +560,10 @@ Korean and Asian food with a coffee shop, on Boma Road.
 
 Italian and Indian restaurant on Boma Road.
 
+![A margherita pizza](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gemignani_Margherita_Pizza.JPG/960px-Gemignani_Margherita_Pizza.JPG)
+
+<sub>A margherita pizza (a stand-in, not this place). [Sarahinloes, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG)</sub>
+
 - **Why it made the list:** Scores 4.9 on TripAdvisor and 4.6 from 268 on Google.
 - **May and June:** No May or June closure found.
 - **Price:** Not found
@@ -498,6 +578,10 @@ Italian and Indian restaurant on Boma Road.
 #### More Than A Drop
 
 Restaurant and small hotel in Moshi.
+
+![Chapati and beans](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chapati_and_maharage.jpg/960px-Chapati_and_maharage.jpg)
+
+<sub>Chapati and beans (a stand-in, not this place). [Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg)</sub>
 
 - **Why it made the list:** Scores 4.8 from 170 TripAdvisor reviews and 4.7 from 160 on Google.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
@@ -514,6 +598,10 @@ Restaurant and small hotel in Moshi.
 
 Cafe on Lema Road in Moshi.
 
+![Coffee beans from a farm in Tanzania](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg/960px-High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)
+
+<sub>Coffee beans from a farm in Tanzania (a stand-in, not this place). [Harald Ulver, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:High_Quality_Coffee_Beans_Closeup_-_Tanzania.jpg)</sub>
+
 - **Why it made the list:** Scores 4.6 from 322 Google reviews and 4.7 from 68 on TripAdvisor.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
@@ -527,6 +615,10 @@ Cafe on Lema Road in Moshi.
 #### Indoitaliano
 
 Indian and Italian restaurant on Lindi Street in Moshi.
+
+![Chicken biryani in Zanzibar](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chicken_Biriani_with_onion_slices_and_Lettuce.JPG/960px-Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)
+
+<sub>Chicken biryani in Zanzibar (a stand-in, not this place). [Kennedy Bundi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_Biriani_with_onion_slices_and_Lettuce.JPG)</sub>
 
 - **Why it made the list:** Scores 4.2 from 616 TripAdvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
@@ -592,6 +684,10 @@ Sources: [safaribookings.com](https://www.safaribookings.com/blog/best-10-things
 #### Materuni waterfall and coffee
 
 Village walk on Kilimanjaro's slopes to a tall waterfall, with coffee making and lunch.
+
+![Materuni waterfall](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Materuni1.jpg/960px-Materuni1.jpg)
+
+<sub>Materuni waterfall. [Czeus25 Masele, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Materuni1.jpg)</sub>
 
 - **Why it made the list:** Very well reviewed: a combined tour scores 5.0 from over 800 TripAdvisor reviews.
 - **May and June:** Reviewed in May 2026. The path can be muddy, so bring hiking boots.
