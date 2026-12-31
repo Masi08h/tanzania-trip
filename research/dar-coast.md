@@ -11,7 +11,7 @@ Tanzania's biggest city, hot and busy, with markets, historic buildings, museums
 
 Sources: [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (what the city offers), [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (museums and markets, 2026), [travel.gc.ca](https://travel.gc.ca/destinations/tanzania) (taxi, walking and bag-snatching advice, 2026-10-30)
 
-*Done. Gluten notes updated from TripAdvisor's list. Kitchen handling is still unknown everywhere.*
+*Done. Gluten notes updated from Tripadvisor's list. Kitchen handling is still unknown everywhere.*
 
 ### Places to eat
 
@@ -23,15 +23,15 @@ Ethiopian restaurant on Ursino Street serving injera, tibs, vegetable dishes and
 
 <sub>An Ethiopian vegetarian plate (a stand-in, not this place). [Suyash Dwivedi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ethiopian_vegetarian_food_plate_at_a_restaurant,_Paris,_December_2024.jpg)</sub>
 
-- **Why it made the list:** Scores 4.5 on Google and 4.4 on TripAdvisor, each from hundreds of reviews.
+- **Why it made the list:** Scores 4.5 on Google and 4.4 on Tripadvisor, each from hundreds of reviews.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Price:** Not found
 - **Reviews:** 4.5 from 634 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Two reviewers in early 2022 said the injera was made with rice, not teff. That is old and says nothing about wheat or cross-contact. Ask what flour is used that day. [Source](https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Two reviewers in early 2022 said the injera was made with rice, not teff. That is old and says nothing about wheat or cross-contact. Ask what flour is used that day. [Source](https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide
-- **Not sure of:** Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found; Whether the injera is pure teff, rice or mixed with wheat today; Sources give the street number as 17 or 35 Ursino Street; TripAdvisor shows it closed on Tuesdays
+- **Not sure of:** Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found; Whether the injera is pure teff, rice or mixed with wheat today; Sources give the street number as 17 or 35 Ursino Street; Tripadvisor shows it closed on Tuesdays
 - **Website:** http://www.addisindar.com/
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options), [tripadvisor.com](https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html) (injera comments, gluten-free options, recent reviews, 2025-10)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and Tripadvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options), [tripadvisor.com](https://tripadvisor.com/Restaurant_Review-g293748-d1100180-Reviews-Addis_in_Dar-Dar_es_Salaam_Dar_Es_Salaam_Region.html) (injera comments, gluten-free options, recent reviews, 2025-10)
 - **Checked:** 2026-12-31
 
 #### Karambezi Cafe
@@ -42,16 +42,16 @@ Cafe-restaurant at the Sea Cliff Hotel on Toure Drive in Masaki, with a broad me
 
 <sub>Prawns and rice (a stand-in, not this place). [Amal Aglan, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DSC_1086_copy.jpg)</sub>
 
-- **Why it made the list:** Scores 4.5 on Google from over 4,000 reviews and 4.3 on TripAdvisor from about 1,000.
+- **Why it made the list:** Scores 4.5 on Google from over 4,000 reviews and 4.3 on Tripadvisor from about 1,000.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Careful:** Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.
 - **Price:** Not found
 - **Reviews:** 4.5 from 4240 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide
 - **Not sure of:** Prices; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
 - **Website:** http://karambezicafe.com/
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and Tripadvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
 - **Checked:** 2026-12-31
 
 #### The Waterfront
@@ -62,7 +62,7 @@ Seafood restaurant by the water at the Slipway.
 
 <sub>Grilled lobster (a stand-in, not this place). [Prayitno / Thank you for (12 millions +) view, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grilled_Lobster_(8558909573).jpg)</sub>
 
-- **Why it made the list:** Scores 4.3 on Google and 4.0 on TripAdvisor, and sits where the Bongoyo boats leave.
+- **Why it made the list:** Scores 4.3 on Google and 4.0 on Tripadvisor, and sits where the Bongoyo boats leave.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Careful:** Canada advises a high degree of caution in Masaki and Oyster Bay, especially Toure Drive. Take a taxi door to door.
 - **Price:** Not found
@@ -71,7 +71,7 @@ Seafood restaurant by the water at the Slipway.
 - **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide
 - **Not sure of:** Prices; Pin is the Slipway; Gluten-free options and kitchen handling: nothing found
 - **Website:** https://www.hotelslipway.com/waterfront/
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and TripAdvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (Google and Tripadvisor scores, address, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (recommended restaurants)
 - **Checked:** 2026-12-31
 
 #### Epi d'or
@@ -82,12 +82,12 @@ Cafe and bakery on Haile Selassie Road, Masaki, serving breakfast and light meal
 
 <sub>Fresh croissants (a stand-in, not this place). [Raysonho @ Open Grid Scheduler / Grid Engine, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:APileOfCroissants2.jpg)</sub>
 
-- **Why it made the list:** Scores 4.5 on Google from about 2,700 reviews and 4.1 on TripAdvisor.
+- **Why it made the list:** Scores 4.5 on Google from about 2,700 reviews and 4.1 on Tripadvisor.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Careful:** Canada advises a high degree of caution in Masaki. Take a taxi door to door.
 - **Price:** Not found
 - **Reviews:** 4.5 from 2666 on Google
-- **Gluten:** **Not safe**. TripAdvisor tags it for gluten-free options, but that is only a tag. It is a bakery, so expect wheat flour in the same space. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
+- **Gluten:** **Not safe**. Tripadvisor tags it for gluten-free options, but that is only a tag. It is a bakery, so expect wheat flour in the same space. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
 - **Website:** https://epidor.co.tz/
@@ -102,11 +102,11 @@ Indian and Chinese restaurant on Samora Avenue in the city centre.
 
 <sub>Butter chicken and beef masala (a stand-in, not this place). [Alpha, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Butter_Chicken,_Beef_Masala,_Spinach+Potato,_rice,_roti_-_Zam_Zam_AUD8.50_(4833724931).jpg)</sub>
 
-- **Why it made the list:** Scores 4.5 on Google from about 1,750 reviews and 4.4 on TripAdvisor, and is handy for the National Museum.
+- **Why it made the list:** Scores 4.5 on Google from about 1,750 reviews and 4.4 on Tripadvisor, and is handy for the National Museum.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Price:** Not found
 - **Reviews:** 4.5 from 1749 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
 - **Website:** http://www.grand.co.tz/
@@ -121,7 +121,7 @@ Street-food style restaurant with local flavours on Kisutu Street in the city ce
 
 <sub>Chipsi mayai, an omelette with chips, in Morogoro (a stand-in, not this place). [Josefito123, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chipsi_mayai_en_Morogoro_20251201_203826.jpg)</sub>
 
-- **Why it made the list:** Scores 4.5 on Google from about 300 reviews and 4.6 on TripAdvisor.
+- **Why it made the list:** Scores 4.5 on Google from about 300 reviews and 4.6 on Tripadvisor.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Price:** Not found
 - **Reviews:** 4.5 from 302 on Google
@@ -139,7 +139,7 @@ Budget East African eatery on Chagga Street in the city centre, good for breakfa
 
 <sub>Ugali with tilapia (a stand-in, not this place). [Paul Masua, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:African_Dish_Ugali_with_Tilapia.jpg)</sub>
 
-- **Why it made the list:** A cheap central stop scoring 4.4 on Google from about 2,500 reviews, though TripAdvisor is lower at 3.8.
+- **Why it made the list:** A cheap central stop scoring 4.4 on Google from about 2,500 reviews, though Tripadvisor is lower at 3.8.
 - **May and June:** No seasonal closure found. Ask for an indoor table on rainy May days.
 - **Price:** Budget
 - **Reviews:** 4.4 from 2520 on Google
@@ -157,11 +157,11 @@ Indian restaurant on Zambia Road serving vegetarian and meat thalis.
 
 <sub>A vegetarian thali on a banana leaf (a stand-in, not this place). [Kashmira3091, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chitpavan_Brahmin_Thali.jpg)</sub>
 
-- **Why it made the list:** A strong Indian dinner choice: 4.4 on Google from about 600 reviews and 4.6 on TripAdvisor from about 340.
+- **Why it made the list:** A strong Indian dinner choice: 4.4 on Google from about 600 reviews and 4.6 on Tripadvisor from about 340.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Price:** Not found
 - **Reviews:** 4.4 from 618 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
 - **Website:** http://www.305karafuu.co.tz/
@@ -176,12 +176,12 @@ Seafood restaurant by the sea on Msasani Bay with a South African style menu, su
 
 <sub>Grilled fish with vegetables (a stand-in, not this place). [SDL Anurudda, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CFC_Grilled_Fish.jpg)</sub>
 
-- **Why it made the list:** Scores 4.4 on Google from about 6,800 reviews and 4.1 on TripAdvisor, and an independent guide names it.
+- **Why it made the list:** Scores 4.4 on Google from about 6,800 reviews and 4.1 on Tripadvisor, and an independent guide names it.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Careful:** Canada advises a high degree of caution in Masaki and Oyster Bay. Take a taxi door to door.
 - **Price:** Not found
 - **Reviews:** 4.4 from 6806 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026; Also named by an independent guide; One list names it as Dar Fish Market (Cape Town Fish Market), so they are one place
 - **Not sure of:** Prices and hours; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205431/) (scores, address, not marked closed, 2026-07), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide naming it), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
@@ -195,11 +195,11 @@ Hotel restaurant on Tuari Road with Mediterranean food in a Swahili coast settin
 
 <sub>A salad in Greece (a stand-in, not this place). [Alacoolwiki, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ath%C3%A8nes_-_Gr%C3%A8ce_2008_23.jpg)</sub>
 
-- **Why it made the list:** A coastal dinner spot scoring 4.4 on Google from about 2,600 reviews and 4.0 on TripAdvisor.
+- **Why it made the list:** A coastal dinner spot scoring 4.4 on Google from about 2,600 reviews and 4.0 on Tripadvisor.
 - **May and June:** No seasonal closure found. Ask for a covered table on rainy May days.
 - **Price:** Not found
 - **Reviews:** 4.4 from 2583 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
 - **Sure of:** Listed as not closed on a list updated July 2026
 - **Not sure of:** Prices and hours; Whether it is right on the water; Map pin is a rough placement, not taken from a source; How the kitchen handles gluten: nothing found
 - **Website:** http://www.mediterraneotanzania.com/
@@ -214,13 +214,13 @@ Plant-leaning eatery on Kahama Road.
 
 <sub>Smoothie bowls with fruit (a stand-in, not this place). [Brenda Godinez cravethebenefits, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Acai_Smoothie_Bowls_(Unsplash).jpg)</sub>
 
-- **Why it made the list:** Scores very highly on TripAdvisor.
+- **Why it made the list:** Scores very highly on Tripadvisor.
 - **May and June:** No seasonal closure seen. Check hours before going in the long rains.
 - **Hours:** Monday to Saturday, 1 to 10 pm; closed Sunday
 - **Price:** Not found
-- **Reviews:** 4.9 from 43 on TripAdvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. TripAdvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
-- **Sure of:** 4.9 from 43 on TripAdvisor and 4.5 from 136 on Google
+- **Reviews:** 4.9 from 43 on Tripadvisor
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html)
+- **Sure of:** 4.9 from 43 on Tripadvisor and 4.5 from 136 on Google
 - **Not sure of:** No dated recent review seen; How the kitchen handles gluten: nothing found; Prices
 - **Sources:** [wanderlog.com](https://wanderlog.com/place/details/2800853) (scores, address, hours, position), [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g293748-zfz10992-Dar_es_Salaam_Dar_es_Salaam_Region.html) (listed under gluten-free options)
 - **Checked:** 2026-12-31
@@ -235,14 +235,14 @@ Uninhabited island off Dar with sandy beaches, snorkelling and grilled seafood, 
 
 <sub>A beach on Mbudya Island. [Robert E Mawere, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mbudya.jpg)</sub>
 
-- **Why it made the list:** Scores 4.5 on Google and 4.3 from about 500 TripAdvisor reviews: the best-reviewed easy beach day from the city.
+- **Why it made the list:** Scores 4.5 on Google and 4.3 from about 500 Tripadvisor reviews: the best-reviewed easy beach day from the city.
 - **May and June:** Boats may be rough or cancelled on rainy May days. June is a better bet.
 - **Careful:** At low tide you may wade barefoot to the boat. Ask for life jackets. Canada warns of strong currents along the coast.
 - **Price:** Reserve entry about US$17 (one undated guide); boat extra
 - **Reviews:** 4.5 from 242 on Google
 - **Sure of:** Recommended by a guide and listed with both scores
 - **Not sure of:** No dated recent review seen; Map pin is a rough placement, not taken from a source; The US$17 entry fee is from one undated travel site, not the reserve; Boat fare and May boat running
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide), [safarifind.com](https://safarifind.com/destinations/mbudya-island) (entry fee only; page is undated, 2026-12)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and Tripadvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (Tripadvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide), [safarifind.com](https://safarifind.com/destinations/mbudya-island) (entry fee only; page is undated, 2026-12)
 - **Checked:** 2026-12-30
 
 #### Bongoyo Island
@@ -260,7 +260,7 @@ Small uninhabited island with a white sand beach and clear water, reached by boa
 - **Reviews:** 4.5 from 96 on Google
 - **Sure of:** Boats leave from the Slipway
 - **Not sure of:** Current fares; No dated recent review seen; Map pin is a rough placement, not taken from a source
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and Tripadvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (Tripadvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide)
 - **Checked:** 2026-12-30
 
 #### Village Museum
@@ -275,9 +275,9 @@ Open-air museum of traditional homesteads from many Tanzanian peoples, with trad
 - **May and June:** Mostly outdoors, so bring rain cover in May.
 - **Price:** A review cites about 46,000 shillings (about US$18) with a guide
 - **Reviews:** 4.4 from 2427 on Google
-- **Sure of:** TripAdvisor describes dance and homestead displays
+- **Sure of:** Tripadvisor describes dance and homestead displays
 - **Not sure of:** Dance show times; Current fee; No dated recent review seen
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and Tripadvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (Tripadvisor score and comments, 2026)
 - **Checked:** 2026-12-30
 
 #### National Museum and House of Culture
@@ -288,14 +288,14 @@ Central museum covering human origins, colonial and independence history, and Ta
 
 <sub>An old print of Kilwa at the National Museum. [O.Mustafin, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AM11.jpg)</sub>
 
-- **Why it made the list:** Scores 4.3 from about 2,000 Google reviews and was recommended in a December 2026 review. TripAdvisor is cooler at 3.3.
+- **Why it made the list:** Scores 4.3 from about 2,000 Google reviews and was recommended in a December 2026 review. Tripadvisor is cooler at 3.3.
 - **May and June:** Mostly a good rainy-day choice.
 - **Hours:** Daily, 9:30 am to 6 pm (one guide)
 - **Price:** Foreigners about US$6 or 16,000 shillings, cash only
 - **Reviews:** 4.3 from 2078 on Google
-- **Sure of:** Recommended in a December 2026 TripAdvisor review; A guide updated October 2025 gives US$6 or 16,000 shillings, cash
+- **Sure of:** Recommended in a December 2026 Tripadvisor review; A guide updated October 2025 gives US$6 or 16,000 shillings, cash
 - **Not sure of:** Map pin is a rough placement, not taken from a source; Fee and hours come from one guide, not the museum
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [cestee.com](https://www.cestee.com/destination/tanzania/dar-es-salaam/national-museum) (fee, cash only, hours, 2025-10)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and Tripadvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (Tripadvisor score and comments, 2026), [cestee.com](https://www.cestee.com/destination/tanzania/dar-es-salaam/national-museum) (fee, cash only, hours, 2025-10)
 - **Checked:** 2026-12-31
 
 #### Nafasi Art Space
@@ -306,13 +306,13 @@ Contemporary art centre in Mikocheni with studios, exhibitions and concerts.
 
 <sub>A Tingatinga painting of zebras (a stand-in, not this place). [Ingo Koll, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Punda_Milia_Baba_na_Mama.jpg)</sub>
 
-- **Why it made the list:** Scores 4.7 on Google and 4.6 on TripAdvisor, praised in November 2026, and it is a non-club place to hear music.
+- **Why it made the list:** Scores 4.7 on Google and 4.6 on Tripadvisor, praised in November 2026, and it is a non-club place to hear music.
 - **May and June:** Check what is on before going; rain may affect outdoor events.
 - **Price:** Not found
 - **Reviews:** 4.7 from 92 on Google
 - **Sure of:** Hosts concerts and performances; Praised in a November 2026 review
 - **Not sure of:** Concert dates in May and June 2027; Map pin is a rough placement, not taken from a source
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and Tripadvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (Tripadvisor score and comments, 2026)
 - **Checked:** 2026-12-31
 
 #### Mzizima (Kivukoni) Fish Market
@@ -330,7 +330,7 @@ Busy waterfront fish market with daily auctions.
 - **Reviews:** 4.2 from 1144 on Google
 - **Sure of:** Daily auctions, per the listing
 - **Not sure of:** Best time of day; Pin is the nearby Ferry Fish Market listing
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and Tripadvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (Tripadvisor score and comments, 2026)
 - **Checked:** 2026-12-31
 
 #### Pugu Hills Forest Reserve
@@ -341,13 +341,13 @@ Old coastal forest about 20 km from the city, with walks, birds, monkeys and a c
 
 <sub>A forest path at Amani, further north (a stand-in, not this place). [Nina R, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amani_Forest,_Tanzania_(51531264333).jpg)</sub>
 
-- **Why it made the list:** A guide recommends it, it scores 4.4 on Google and 4.8 on TripAdvisor, and it is a real hike near Dar.
+- **Why it made the list:** A guide recommends it, it scores 4.4 on Google and 4.8 on Tripadvisor, and it is a real hike near Dar.
 - **May and June:** Trails are likely muddy in May. June should be easier.
 - **Price:** Entry fee not found; a guided day tour is listed from US$99 per adult
 - **Reviews:** 4.4 from 59 on Google
-- **Sure of:** TripAdvisor reviews describe a hike ending in lunch
+- **Sure of:** Tripadvisor reviews describe a hike ending in lunch
 - **Not sure of:** Entry fee; Trail conditions; No dated recent review seen
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and TripAdvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (TripAdvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/1593868/attractions) (Google and Tripadvisor scores, 2026), [tripadvisor.com](https://www.tripadvisor.com/Attractions-g293748.html) (Tripadvisor score and comments, 2026), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/dar-es-salaam/) (independent guide)
 - **Checked:** 2026-12-31
 
 #### Jumatano Groove at Alliance Française
@@ -404,12 +404,12 @@ Swahili and continental food in a garden setting in Bagamoyo.
 
 <sub>Chapati and beans (a stand-in, not this place). [Elle Emmanuel, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chapati_and_maharage.jpg)</sub>
 
-- **Why it made the list:** Well scored on both Google and TripAdvisor from plenty of visitors.
+- **Why it made the list:** Well scored on both Google and Tripadvisor from plenty of visitors.
 - **May and June:** No seasonal closure seen. Ask locally in the long rains, which can last into May.
 - **Price:** Not found
 - **Reviews:** 4.5 from 317 on Google
 - **Gluten:** Nothing found. Nothing found about gluten-free food or kitchen handling. [Source](https://wanderlog.com/list/geoCategory/208593/)
-- **Sure of:** 4.5 from 317 on Google and 4.4 from 126 on TripAdvisor; Not marked closed on a list retrieved in December 2026
+- **Sure of:** 4.5 from 317 on Google and 4.4 from 126 on Tripadvisor; Not marked closed on a list retrieved in December 2026
 - **Not sure of:** Prices and hours; Map pin is only Bagamoyo town
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208593/) (scores and open status, 2026-12)
 - **Checked:** 2026-12-31
@@ -422,12 +422,12 @@ Cafe with coffee and rooftop seating in Bagamoyo.
 
 <sub>A cappuccino (a stand-in, not this place). [Alex Chan, CC BY-SA 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cappuccino_in_cafe_shop.jpg)</sub>
 
-- **Why it made the list:** One of the best scored places to eat in town on both Google and TripAdvisor.
+- **Why it made the list:** One of the best scored places to eat in town on both Google and Tripadvisor.
 - **May and June:** No seasonal closure seen. Ask locally in the long rains, which can last into May.
 - **Price:** Not found
 - **Reviews:** 4.6 from 231 on Google
 - **Gluten:** Nothing found. Nothing found about gluten-free food or kitchen handling. [Source](https://wanderlog.com/list/geoCategory/208593/)
-- **Sure of:** 4.6 from 231 on Google and 4.6 from 83 on TripAdvisor; Not marked closed on a list retrieved in December 2026
+- **Sure of:** 4.6 from 231 on Google and 4.6 from 83 on Tripadvisor; Not marked closed on a list retrieved in December 2026
 - **Not sure of:** Prices and hours; Map pin is only Bagamoyo town
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/208593/) (scores and open status, 2026-12)
 - **Checked:** 2026-12-31
@@ -538,7 +538,7 @@ Working farm and lodge near the viewpoint, serving lunches built on its own chee
 - **May and June:** The walk there can be muddy in May.
 - **Hours:** Book lunch ahead, especially at weekends
 - **Price:** About US$5 to 10 a lunch
-- **Reviews:** 4.4 from 138 on TripAdvisor
+- **Reviews:** 4.4 from 138 on Tripadvisor
 - **Gluten:** Nothing found. No gluten information found. The farm is known for its own bread. One reviewer found staff aware of allergies, which does not settle anything about gluten. [Source](https://www.tripadvisor.com/Hotel_Review-g1152711-d3701228-Reviews-Irente_Farm_Lodge_Biodiversity_Reserve-Lushoto_Tanga_Region.html)
 - **Sure of:** Reviewed in April 2025 and listed in a guide updated December 2026
 - **Not sure of:** Whether lunch is served daily to people not staying; Whether there is a gluten-free option; Map pin is Lushoto town, not the farm
@@ -559,7 +559,7 @@ Lushoto guiding outfit for day walks to waterfalls, forest and viewpoints, and l
 - **May and June:** May can be very muddy. June is in the dry season and a better bet.
 - **Careful:** Some routes are steep. One 2024 review reported trouble arranging meals, so settle food before setting out, especially for a gluten-free diet.
 - **Price:** Not found
-- **Reviews:** 4.9 from 41 on TripAdvisor
+- **Reviews:** 4.9 from 41 on Tripadvisor
 - **Sure of:** Open: reviewed in February 2026; A guide page places its office next to the Lawns Hotel
 - **Not sure of:** Current prices; Whether it can pack a gluten-free lunch; Map pin is only Lushoto town
 - **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Attraction_Review-g1152711-d20065765-Reviews-Shambaa_Eco_Tours-Lushoto_Tanga_Region.html) (rating and recent reviews, 2026-02), [roadtripafrica.com](https://roadtripafrica.com/en/tanzania/travel-notes/lushoto/) (office location and guided hikes, 2026)
@@ -666,8 +666,8 @@ A quiet port city to stroll, with a local market for spices, baskets, fresh juic
 |---|---|---|
 | Lushoto to Mtae trek | Usambara Mountains | Takes three to four days |
 | Kariakoo Market | Dar es Salaam | Canada advises a high degree of caution around this market area |
-| Coco Beach | Dar es Salaam | TripAdvisor 3.5, and Canada advises a high degree of caution there |
-| Botanical Garden | Dar es Salaam | Weak scores (3.9 Google, 2.9 TripAdvisor) and described as neglected |
+| Coco Beach | Dar es Salaam | Tripadvisor 3.5, and Canada advises a high degree of caution there |
+| Botanical Garden | Dar es Salaam | Weak scores (3.9 Google, 2.9 Tripadvisor) and described as neglected |
 
 ## Still checking
 
@@ -684,7 +684,7 @@ A quiet port city to stroll, with a local market for spices, baskets, fresh juic
 | The Funky Squids Beach Bar and Grill | Bagamoyo | Beachfront seafood; one guide only, no score |
 | The Lawns Hotel restaurant | Usambara Mountains | Historic Lushoto hotel serving hearty meals; one guide only, no score |
 | Capricorn Beach Cottages | Saadani and Pangani | Pizza under baobabs near Pangani; one guide only, and unclear if non-guests can eat. Pizza means flour |
-| Moyo Kitchen & Bar | Dar es Salaam | TripAdvisor 4.8 from 152 and on its gluten-free list, but no address or open status checked |
+| Moyo Kitchen & Bar | Dar es Salaam | Tripadvisor 4.8 from 152 and on its gluten-free list, but no address or open status checked |
 
 ## Still to do
 

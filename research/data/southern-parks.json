@@ -127,7 +127,7 @@
    "kind": "food",
    "icon": "food",
    "what": "Italian restaurant in a former convent courtyard about 3 km from Iringa's centre.",
-   "why": "4.7 from 139 TripAdvisor reviews and 4.5 from 514 on Google for Italian food in a convent courtyard",
+   "why": "4.7 from 139 Tripadvisor reviews and 4.5 from 514 on Google for Italian food in a convent courtyard",
    "mayJune": "No seasonal closure found.",
    "price": "About 40,000 to 50,000 shillings a person (our estimate: roughly US$15 to 20)",
    "splurge": false,
@@ -144,7 +144,7 @@
    "rating": {
     "score": 4.7,
     "count": 139,
-    "where": "TripAdvisor (shown on Wanderlog)"
+    "where": "Tripadvisor (shown on Wanderlog)"
    },
    "gluten": {
     "level": "none",
@@ -167,7 +167,7 @@
     },
     {
      "url": "https://wanderlog.com/list/geoCategory/208576/restaurants",
-     "shows": "Google and TripAdvisor scores",
+     "shows": "Google and Tripadvisor scores",
      "date": "2026-10"
     },
     {
@@ -408,7 +408,7 @@
    "kind": "todo",
    "icon": "wildlife",
    "what": "Savanna park near Morogoro with game drives, crossed by the main road; tour firms run visits using the new railway.",
-   "why": "4.6 from 836 TripAdvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro",
+   "why": "4.6 from 836 Tripadvisor reviews, and the easiest southern park to reach from Dar es Salaam or Morogoro",
    "mayJune": "Reviews include a June 2026 visit with some rain. May conditions were not checked.",
    "price": "Not found",
    "at": [
@@ -419,7 +419,7 @@
    "rating": {
     "score": 4.6,
     "count": 836,
-    "where": "TripAdvisor"
+    "where": "Tripadvisor"
    },
    "caution": "The highway crosses the park, so drivers should watch for animals.",
    "sure": [
@@ -551,7 +551,7 @@
    "kind": "food",
    "icon": "coffee",
    "what": "Cafe in Mbeya, also listed as Maua Cafe and Activities.",
-   "why": "Top of TripAdvisor's Mbeya restaurant list, 4.7 from 32 reviews",
+   "why": "Top of Tripadvisor's Mbeya restaurant list, 4.7 from 32 reviews",
    "mayJune": "No seasonal closure found.",
    "price": "Not found",
    "at": [
@@ -562,14 +562,14 @@
    "rating": {
     "score": 4.7,
     "count": 32,
-    "where": "TripAdvisor"
+    "where": "Tripadvisor"
    },
    "gluten": {
     "level": "none",
     "note": ""
    },
    "sure": [
-    "On TripAdvisor's Mbeya list in December 2026 with no permanent closure shown"
+    "On Tripadvisor's Mbeya list in December 2026 with no permanent closure shown"
    ],
    "unsure": [
     "Date of the latest review",
@@ -610,7 +610,7 @@
    "rating": {
     "score": 4.6,
     "count": 80,
-    "where": "TripAdvisor (whole park)"
+    "where": "Tripadvisor (whole park)"
    },
    "best": [
     "morning"
