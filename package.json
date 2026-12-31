@@ -1,11 +1,7 @@
 {
   "name": "tanzania-trip",
   "private": true,
-<<<<<<< HEAD
-  "version": "1.8.0",
-=======
   "version": "1.9.0",
->>>>>>> places
   "type": "module",
   "scripts": {
     "dev": "vite",
