@@ -8,6 +8,7 @@ import { WherePage } from '../features/where/WherePage';
 import { count } from '../lib/dates';
 import { ToastProvider } from '../state/ToastContext';
 import { tabs } from './pages';
+import { useKeptPhotos } from './useKeptPhotos';
 import { usePage } from './usePage';
 
 export function App() {
@@ -33,6 +34,7 @@ function Pages() {
   const { isNew } = useHere();
   const waiting = useVotesWaiting().length;
   useUpkeep();
+  useKeptPhotos();
 
   // The first thing anyone is asked is where they are. The trip page stays open, for setting the route.
   if (isNew && page.id !== 'trip') return <WherePage param="" />;
