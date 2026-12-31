@@ -1,0 +1,4 @@
+/* The app's fonts, but each weight in its own file: a font with every weight in one can't go into a PDF as real letters. */
+@font-face { font-family: 'Source Serif 4'; font-weight: 400; src: url('@fontsource/source-serif-4/files/source-serif-4-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Source Serif 4'; font-weight: 600; src: url('@fontsource/source-serif-4/files/source-serif-4-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Cormorant Garamond'; font-weight: 600; src: url('@fontsource/cormorant-garamond/files/cormorant-garamond-latin-600-normal.woff2') format('woff2'); }

@@ -52,5 +52,5 @@ export function pictureFor(stopName = ''): Photo {
   return ofArea.find((photo) => photo !== photoForPlace(stopName)) ?? ofArea[0] ?? photos.sunrise;
 }
 
-/** A researched place's picture at one of the widths Wikimedia keeps ready. No other widths work. */
-export const photoAt = ({ link }: PlacePhoto, width: 960 | 500) => link.replace('/960px-', `/${width}px-`);
+/** A picture on Wikimedia at one of the widths it keeps ready. No other widths work. */
+export const photoAt = ({ link }: Pick<PlacePhoto, 'link'>, width: 1920 | 960 | 500) => link.replace('/960px-', `/${width}px-`);
