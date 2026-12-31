@@ -26,12 +26,13 @@ Garden restaurant known for pizza, with a small workshop and clothes boutique on
 - **Why it made the list:** Well rated on Tripadvisor and Google, with reviews through late 2026. A relaxed garden meal in town.
 - **May and June:** No May or June closure found, and it was reviewed in both months of 2026. Ask for a covered table if it rains.
 - **Hours:** Sunday to Friday 10 am to 10 pm, Saturday 9 am to 10 pm
-- **Price:** Not found
+- **Price:** Mid-range to higher priced (Tripadvisor)
 - **Reviews:** 4.3 from 486 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
-- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only); Listed with live music
-- **Not sure of:** Which nights have live music: a guide says evenings; Prices; The pin marks only Arusha town, not the restaurant
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html) (rating, hours, recent reviews, gluten-free and live music listing, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google rating, 2026-10), [thebeastofafrica.co.tz](https://thebeastofafrica.co.tz/guides/arusha-nightlife-bars/) (evening live music, 2026-09)
+- **Gluten evidence:** Flour risk
+- **Gluten:** **Not safe**. Reviewers describe wood-fired pizzas, so expect wheat flour in the kitchen. Tripadvisor only tags gluten-free options. Nothing found on how food is kept apart, or on fryers. [Source](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only); Listed with live music; Serves wood-fired pizza, going by reviews
+- **Not sure of:** Which nights have live music: a guide says evenings; The pin marks only Arusha town, not the restaurant; No price for a main dish found
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html) (rating, hours, recent reviews, gluten-free and live music listing, 2026-12), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google rating, 2026-10), [thebeastofafrica.co.tz](https://thebeastofafrica.co.tz/guides/arusha-nightlife-bars/) (evening live music, 2026-09), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2410647-Reviews-The_Blue_Heron-Arusha_Arusha_Region.html) (price band, hours, wood-fired pizza, gluten-free tag, 2026-12)
 - **Checked:** 2026-12-31
 
 #### George's Tavern
@@ -45,14 +46,15 @@ Restaurant on Haile Selassie Road serving Nepalese and Indian food, plus pizza.
 - **Why it made the list:** Highly rated on Tripadvisor and Google, with reviews as recent as November 2026.
 - **May and June:** No seasonal closure found. An indoor or covered table is worth asking for on a wet evening.
 - **Careful:** Not safe for a strict gluten-free diet: a 2019 report put flour beside the gluten-free pizza.
-- **Hours:** Closed Monday. Tuesday to Sunday, about 10 or 11 am to 11 pm
-- **Price:** Not found
+- **Hours:** Tuesday to Sunday, 11 am to 11 pm. Closed Monday
+- **Price:** Sushi plates 25,000 to 30,000 TZS (US$10 to 12), kids' dishes 15,000 TZS (US$6), 2026
 - **Reviews:** 4.7 from 799 on Tripadvisor
-- **Gluten:** **Not safe**. A 2019 report of flour beside the gluten-free pizza was found in an earlier check. It stands, though nobody could open the review again. An undated Wanderlog listing mentions rice-flour pizza, and Tripadvisor tags gluten-free options. [Source](https://wanderlog.com/list/geoCategory/557572)
-- **Sure of:** Open: reviewed in November 2026; A listing reports gluten-free options; A 2026 guide lists live bands, best on Friday and Saturday
-- **Not sure of:** Opening time: one site says 10 am, another 11 am; A smaller vegetarian site rates it only 3 out of 5; The pin marks only Arusha town, not the restaurant; A 2024 visitor account of gluten-free catering was not reopened; The 2019 flour report could not be reopened
+- **Gluten evidence:** Flour risk
+- **Gluten:** **Not safe**. Its own menu offers a gluten-free pizza base. A 2019 report of flour beside that pizza was found in an earlier check; the review could not be reopened. The menu also has pitta, garlic bread and fried dishes. Nothing on fryers. [Source](https://georges.co.tz/our-menu/)
+- **Sure of:** Open: reviewed in November 2026; A listing reports gluten-free options; A 2026 guide lists live bands, best on Friday and Saturday; Its own menu offers a gluten-free pizza base; Its own site gives the hours
+- **Not sure of:** A smaller vegetarian site rates it only 3 out of 5; The pin marks only Arusha town, not the restaurant; A 2024 visitor account of gluten-free catering was not reopened; The 2019 flour report could not be reopened; No price seen for the pizzas or other mains
 - **Website:** http://www.georges.co.tz/
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-Georges_Tavern-Arusha_Arusha_Region.html) (rating, hours, recent reviews, gluten-free listing, 2026-11), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google rating 4.5 from 1,100 and rice-flour pizza, 2026-10), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-or105-Georges_Tavern-Arusha_Arusha_Region.html) (2024 review mentioning gluten-free catering, 2024-10), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (hours and a lower rating, 2026-10), [gnadesafaris.com](https://www.gnadesafaris.com/post/nightlife-in-arusha) (live bands on Friday and Saturday, 2026-10)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-Georges_Tavern-Arusha_Arusha_Region.html) (rating, hours, recent reviews, gluten-free listing, 2026-11), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google rating 4.5 from 1,100 and rice-flour pizza, 2026-10), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d8780499-Reviews-or105-Georges_Tavern-Arusha_Arusha_Region.html) (2024 review mentioning gluten-free catering, 2024-10), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (hours and a lower rating, 2026-10), [gnadesafaris.com](https://www.gnadesafaris.com/post/nightlife-in-arusha) (live bands on Friday and Saturday, 2026-10), [georges.co.tz](https://georges.co.tz/our-menu/) (menu prices and gluten-free pizza base, 2026), [georges.co.tz](http://www.georges.co.tz/) (hours, 2026)
 - **Checked:** 2026-12-31
 
 #### Khan's Barbeque
@@ -65,13 +67,15 @@ Street barbecue on Mosque Street, a motor-parts shop by day, serving chicken, ke
 
 - **Why it made the list:** Scores 4.6 from over 1,000 Tripadvisor reviews and 4.4 to 4.5 on Google; a lively, cheap taste of Arusha street barbecue.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
-- **Price:** Not found
+- **Hours:** Daily, 6 pm to midnight
+- **Price:** Mixed plate about 22,000 to 26,000 TZS (US$9 to 10)
 - **Reviews:** 4.6 from 1075 on Tripadvisor
+- **Gluten evidence:** Only a mention
 - **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** On Mosque Street; Cheap price band
-- **Not sure of:** No date seen for the latest review; Opening time: said to start around sunset; The pin marks only the town, not the spot
+- **Not sure of:** No date seen for the latest review; The pin marks only the town, not the spot; The price comes from visitor tips with no year seen
 - **Website:** https://khansbbq.com
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (Tripadvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score, address and what it is, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (Tripadvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score, address and what it is, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026), [wanderlog.com](https://wanderlog.com/place/details/2378677) (hours and what a mixed plate costs, 2026)
 - **Checked:** 2026-12-31
 
 #### Five Chutneys
@@ -85,13 +89,14 @@ Small vegetarian and vegan Indian eatery on Azimio Street with dosas and other s
 - **Why it made the list:** Scores 4.8 from about 300 Tripadvisor reviews and 4.7 from 642 on Google, and it is cheap.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Hours:** About 8:30 am to 8:30 pm, Sunday 9 am to 5 pm
-- **Price:** Not found
+- **Price:** Budget (HappyCow)
 - **Reviews:** 4.8 from 302 on Tripadvisor
+- **Gluten evidence:** Only a mention
 - **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** Cash only; Vegetarian and vegan
 - **Not sure of:** No date seen for the latest review; Wednesday hours not listed; The pin marks only the town, not the spot
 - **Website:** https://fivechutneys.com
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (Tripadvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (hours and cash only, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (Tripadvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (hours and cash only, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (price level and hours, 2026)
 - **Checked:** 2026-12-31
 
 #### Chinese Whispers
@@ -104,13 +109,15 @@ Chinese and international restaurant upstairs at Njiro Complex.
 
 - **Why it made the list:** Scores 4.8 from 710 Tripadvisor reviews and 4.4 from 540 on Google; a change of taste with plenty of vegetarian choice.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
-- **Price:** Not found
+- **Hours:** Mon to Thu 11 am to 3 pm and 6 to 10:30 pm; Fri to Sun 11 am to 11 pm
+- **Price:** Mid-range (HappyCow)
 - **Reviews:** 4.8 from 710 on Tripadvisor
+- **Gluten evidence:** Only a mention
 - **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** Mid to upper price band; First floor of Njiro Complex, Njiro Road
-- **Not sure of:** No date seen for the latest review; The pin marks only the town, not the spot
+- **Not sure of:** No date seen for the latest review; The pin marks only the town, not the spot; HappyCow gives slightly different Monday and Friday hours
 - **Website:** https://chinesewhispers.co.tz
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (Tripadvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (Tripadvisor score and price band, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (Google score and address, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026), [wanderlog.com](https://wanderlog.com/place/details/1009303/chinese-whispers) (hours and website, 2026), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (price level and hours, 2026)
 - **Checked:** 2026-12-31
 
 #### Africafe
@@ -123,13 +130,14 @@ Cafe and restaurant on Boma Road with a mixed menu.
 
 - **Why it made the list:** Scores 4.2 from about 500 Tripadvisor reviews and 4.3 from over 800 on Google; handy near the museums.
 - **May and June:** No May or June closure found.
-- **Price:** Not found
+- **Hours:** Daily, 7 am to 9:30 pm
+- **Price:** Mid-range to higher priced (Tripadvisor)
 - **Reviews:** 4.2 from 521 on Tripadvisor
+- **Gluten evidence:** Only a mention
 - **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** On Boma Road
-- **Not sure of:** Hours and prices; The pin is approximate
-- **Website:** http://africafecoffee.com/
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (Google score and address, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026)
+- **Not sure of:** The pin is approximate; No price for a main dish found; No website of the cafe's own found: the one saved before sells packaged coffee
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-Arusha_Arusha_Region.html) (Tripadvisor score, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/1593861/top-things-to-do-and-attractions-in-arusha) (Google score and address, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (gluten-free options listing, 2026), [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d2333563-Reviews-Africafe-Arusha_Arusha_Region.html) (hours, price band, gluten-free tag, 2026-10)
 - **Checked:** 2026-12-31
 
 #### Themi Living Garden
@@ -143,12 +151,14 @@ Daytime garden restaurant with an outdoor gallery on Old Moshi Road, by the Them
 - **Why it made the list:** Scores 4.5 from 232 Google reviews and 4.7 from 19 on Tripadvisor, and HappyCow tags it gluten-free.
 - **May and June:** No seasonal closure found. It is a garden spot, so expect to want cover on a wet day.
 - **Hours:** Monday to Saturday about 9 am to 4 pm, closed Sunday
-- **Price:** Not found
+- **Price:** Budget (HappyCow)
 - **Reviews:** 4.5 from 232 on Google
+- **Gluten evidence:** Only a mention
 - **Gluten:** Has gluten-free food, kitchen not confirmed. HappyCow tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.happycow.net/africa/tanzania/arusha/print)
 - **Sure of:** Reviewed on Google in August 2026; Tagged gluten-free on HappyCow
-- **Not sure of:** Lunch may only be served about 1 to 3 pm; No live music night found; Prices
-- **Sources:** [wanderlog.com](https://wanderlog.com/place/details/3228553/themi-living-garden) (scores, hours, map position, 2026 review, 2026-08), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (gluten-free tag, 2026-10)
+- **Not sure of:** Lunch may only be served about 1 to 3 pm; No live music night found; HappyCow lists it as open Monday to Friday only; No price for a main dish found
+- **Website:** https://www.facebook.com/themilivinggarden
+- **Sources:** [wanderlog.com](https://wanderlog.com/place/details/3228553/themi-living-garden) (scores, hours, map position, 2026 review, 2026-08), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (gluten-free tag, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/557572) (its Facebook page, 2026), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (price level and hours, 2026)
 - **Checked:** 2026-12-31
 
 #### Rivertrees Restaurant
@@ -161,13 +171,15 @@ Restaurant at Usa River, east of Arusha.
 
 - **Why it made the list:** Scores 4.6 from 333 Tripadvisor reviews; a lunch stop on the way to Arusha National Park.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
+- **Hours:** Open all day for breakfast, lunch and dinner
 - **Price:** Not found
 - **Reviews:** 4.6 from 333 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
-- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
-- **Not sure of:** No date seen for the latest review; Hours and prices; The garden and riverside setting was not confirmed by a page read; The pin is approximate
+- **Gluten evidence:** Flour risk
+- **Gluten:** **Not safe**. Its own site says pizzas are baked in a wood-burning oven, so expect wheat flour in the kitchen. Tripadvisor only tags gluten-free options. Nothing found on how food is kept apart, or on fryers. [Source](https://rivertrees.com/restaurant/)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only); Its own site says it serves three meals and wood-oven pizza
+- **Not sure of:** No date seen for the latest review; The garden and riverside setting was not confirmed by a page read; The pin is approximate; Exact opening times and prices
 - **Website:** http://rivertrees.com/
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026), [rivertrees.com](https://rivertrees.com/restaurant/) (opening all day and wood-oven pizza, 2026)
 - **Checked:** 2026-12-31
 
 #### The Baobab Restaurant
@@ -182,6 +194,7 @@ Restaurant at the African Tulip hotel on Serengeti Road.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
 - **Reviews:** 4.5 from 171 on Tripadvisor
+- **Gluten evidence:** Only a mention
 - **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
@@ -199,12 +212,14 @@ Coffee and pastry shop in Arusha.
 - **Why it made the list:** Scores 4.9 from 155 Tripadvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Careful:** A pastry shop. Ask about flour before eating here on a gluten-free diet.
-- **Price:** Not found
+- **Hours:** Daily, 7:30 am to 6:30 pm
+- **Price:** Mid-range (HappyCow)
 - **Reviews:** 4.9 from 155 on Tripadvisor
+- **Gluten evidence:** Flour risk
 - **Gluten:** **Not safe**. Tripadvisor tags it for gluten-free options, but that is only a tag. It is a pastry shop, so expect wheat flour in the kitchen. Nothing found on how food is kept apart. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
-- **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026)
+- **Not sure of:** No date seen for the latest review; The pin is approximate; No price for a dish found
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (price level and hours, 2026), [travelpal.ai](https://travelpal.ai/destinations/africa/tanzania/arusha/artisan-coffee-patissier-sable-square) (hours and address, 2026)
 - **Checked:** 2026-12-31
 
 #### Kitamu Picasso
@@ -217,12 +232,14 @@ Cafe and restaurant in Arusha.
 
 - **Why it made the list:** Scores 4.5 from 353 Tripadvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
-- **Price:** Not found
+- **Hours:** Daily, 7 am to 11 pm
+- **Price:** Mid-range to higher priced (Tripadvisor)
 - **Reviews:** 4.5 from 353 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
-- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
-- **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026)
+- **Gluten evidence:** Flour risk
+- **Gluten:** **Not safe**. Reviewers describe wood-fired, brick-oven pizza, so expect wheat flour in the kitchen. Tripadvisor only tags gluten-free options. Nothing found on how food is kept apart, or on fryers. [Source](https://www.tripadvisor.in/Restaurant_Review-g297913-d1752775-Reviews-Pablo_Picasso_Cafe-Arusha_Arusha_Region.html)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only); Serves wood-oven pizza, going by reviews
+- **Not sure of:** No date seen for the latest review; The pin is approximate; No price for a main dish found
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026), [tripadvisor.in](https://www.tripadvisor.in/Restaurant_Review-g297913-d1752775-Reviews-Pablo_Picasso_Cafe-Arusha_Arusha_Region.html) (hours, price band, pizza, gluten-free tag, 2026)
 - **Checked:** 2026-12-31
 
 #### Machweo Fine Dining at Onsea House · splurge
@@ -235,12 +252,14 @@ Fine dining restaurant at Onsea House, Arusha.
 
 - **Why it made the list:** Scores 4.6 from 232 Tripadvisor reviews; one for a special dinner.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
-- **Price:** Not found
+- **Price:** Dinner about US$65 a person (guide updated June 2026)
 - **Reviews:** 4.6 from 232 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
-- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
-- **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate; Whether diners not staying there need to book
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026)
+- **Gluten evidence:** Flour risk
+- **Gluten:** **Not safe**. A guide says the house bakes its own bread, so expect flour in the kitchen. Tripadvisor only tags gluten-free options. Nothing on how food is kept apart. Ask well ahead. [Source](https://independenttravelcats.com/fine-european-gourmet-dining-arusha-tanzania/)
+- **Sure of:** Tripadvisor tags it for gluten-free options (a tag only); Non-guests can book dinner, by calling ahead
+- **Not sure of:** No date seen for the latest review; The pin is approximate; Dinner hours; The price may be older than the guide's 2026 update
+- **Website:** https://www.onseahouse.com/machweo/
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026), [independenttravelcats.com](https://independenttravelcats.com/fine-european-gourmet-dining-arusha-tanzania/) (dinner price, booking and homemade bread, 2026-06), [onseahouse.com](https://www.onseahouse.com/machweo/) (set dinner and booking, 2026)
 - **Checked:** 2026-12-31
 
 #### Tandoori Bites
@@ -255,6 +274,7 @@ Indian restaurant in Arusha.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
 - **Price:** Not found
 - **Reviews:** 4.7 from 77 on Tripadvisor
+- **Gluten evidence:** Only a mention
 - **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
 - **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate
@@ -271,13 +291,14 @@ Coffee shop on Goliondoi Avenue.
 
 - **Why it made the list:** Scores 4.6 from 163 Tripadvisor reviews.
 - **May and June:** No May or June closure found. Ask for a covered table if the rains are still going.
-- **Price:** Not found
+- **Price:** Mid-range (HappyCow)
 - **Reviews:** 4.6 from 163 on Tripadvisor
+- **Gluten evidence:** Only a mention
 - **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html)
 - **Sure of:** Tripadvisor tags it for gluten-free options (a tag only)
-- **Not sure of:** No date seen for the latest review; Hours and prices; The pin is approximate; HappyCow rates it only 3 out of 5
+- **Not sure of:** No date seen for the latest review; The pin is approximate; HappyCow rates it only 3 out of 5; Hours: the one listing seen gives times that make no sense; No price for a dish found
 - **Website:** http://www.kitamucafe.com/
-- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026)
+- **Sources:** [tripadvisor.co.uk](https://www.tripadvisor.co.uk/Restaurants-g297913-zfz10992-Arusha_Arusha_Region.html) (score and gluten-free options listing, 2026), [happycow.net](https://www.happycow.net/africa/tanzania/arusha/print) (price level and hours, 2026)
 - **Checked:** 2026-12-31
 
 ### Things to do

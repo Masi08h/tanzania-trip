@@ -27,10 +27,12 @@ Beach restaurant on Aluna Road serving seafood and cocktails with sunset views.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.9 from 560 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. An unverified coeliac map says staff help with gluten-free needs. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Gluten evidence:** Only a mention
+- **Gluten:** Has gluten-free food, kitchen not confirmed. A coeliac map says staff help with gluten-free needs, and one diner staying at the hotel was catered for. It is unclear if that meal was in this restaurant. Nothing on flour or fryers. Ask before ordering. [Source](https://www.atly.com/gluten-free/location/MaishaBeachRestaurant)
 - **Sure of:** Not marked closed on a review list read in late 2026; Google 4.6 from 501 reviews
-- **Not sure of:** No recent review dates seen; Prices and hours not found; Map pin is only for Nungwi village
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings and open status, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10)
+- **Not sure of:** No recent review dates seen; Prices and hours not found; Map pin is only for Nungwi village; Its own website would not open when checked
+- **Website:** https://www.maishanungwi.com/restaurant
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings and open status, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10), [atly.com](https://www.atly.com/gluten-free/location/MaishaBeachRestaurant) (gluten-free mention and website link, 2026), [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (website link, 2026-10)
 - **Checked:** 2026-12-31
 
 #### Sexy Fish
@@ -44,13 +46,14 @@ Beachfront seafood and sushi restaurant mixing African and European cooking.
 - **Why it made the list:** Seafood and sushi on the beach: 4.8 on Tripadvisor from 1,740 reviews, though Google is lower at 4.2 from 400.
 - **May and June:** Expect it closed in May: its hotel shut its restaurants 1 April to 31 May 2026. 2027 dates not posted. Plan on June.
 - **Hours:** Daily, 12 to 3 pm and 6:30 to 10:30 pm, when not closed for the rains
-- **Price:** Not found
+- **Price:** Mains US$12 to 25, seafood platter US$35, lobster US$40 (hotel lunch menu)
 - **Reviews:** 4.8 from 1740 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Sushi sauces often contain wheat. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
-- **Sure of:** Google 4.2 from 400 reviews; Not marked closed on a list read in late 2026; The Z Hotel's own site: its restaurants closed 1 April to 31 May 2026; Hotel lists daily lunch and dinner; booking advised
-- **Not sure of:** No recent review dates seen; Prices not found; 2027 closure dates, and whether non-guests can book
+- **Gluten evidence:** Gluten-free menu
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Its own lunch menu marks several mains gluten-free, including catch of the day and steak. The same menu has beer-battered fish and spaghetti. Nothing on fryers or cross-contact. Ask before ordering. [Source](https://cdn.prod.website-files.com/55b78a87c546b3a07fb2c763/67f39a9310ada2f58ff73fe9_SEXY%20FISH%20-%20Lunch%20Menu.pdf)
+- **Sure of:** Google 4.2 from 400 reviews; Not marked closed on a list read in late 2026; The Z Hotel's own site: its restaurants closed 1 April to 31 May 2026; Hotel lists daily lunch and dinner; booking advised; Its lunch menu marks gluten-free dishes and gives prices
+- **Not sure of:** No recent review dates seen; 2027 closure dates, and whether non-guests can book; The menu prints a $ sign without naming US dollars, and may be from 2025
 - **Website:** https://www.thezhotel.com/facilities/restaurants#Sexy-Fish
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings, open status, position code, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10), [thezhotel.com](https://www.thezhotel.com/facilities/restaurants) (hours and 2026 closure, 2026)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings, open status, position code, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10), [thezhotel.com](https://www.thezhotel.com/facilities/restaurants) (hours and 2026 closure, 2026), [cdn.prod.website-files.com](https://cdn.prod.website-files.com/55b78a87c546b3a07fb2c763/67f39a9310ada2f58ff73fe9_SEXY%20FISH%20-%20Lunch%20Menu.pdf) (lunch menu, prices and gluten-free marks, 2025)
 - **Checked:** 2026-12-31
 
 #### Passion & Thyme
@@ -63,12 +66,13 @@ Small casual spot near Nungwi House for local street food, coffee and sandwiches
 
 - **Why it made the list:** Street food, coffee and sandwiches: 4.8 on Google from 448 reviews and 4.9 on Tripadvisor from 107.
 - **May and June:** No May closure found, but not confirmed open through the rains.
-- **Price:** Not found
+- **Price:** Mid-range (Luxa Terra price sign)
 - **Reviews:** 4.8 from 448 on Google
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor lists it under gluten-free options, and an unverified coeliac map speaks well of it. Neither is a check of the kitchen. It serves sandwiches, so ask about shared surfaces. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.atly.com/best/gluten-free/unverified-tanzania)
+- **Gluten evidence:** Flour risk
+- **Gluten:** Has gluten-free food, kitchen not confirmed. A coeliac map reports many gluten-free choices, including a birthday cake. It also bakes its own ciabatta and has a pastry counter. Nothing shows how these are kept apart. Ask before ordering. [Source](https://luxaterra.com/passion-and-thyme/)
 - **Sure of:** Tripadvisor 4.9 from 107 reviews; Not marked closed on a list read in late 2026
-- **Not sure of:** No recent review dates seen; Prices and hours not found; Map pin is only for Nungwi village
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings and open status, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10)
+- **Not sure of:** No recent review dates seen; Map pin is only for Nungwi village; Hours not found
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (ratings and open status, 2026-10), [atly.com](https://www.atly.com/best/gluten-free/unverified-tanzania-unguja-north-region-nungwi) (gluten-free tag, 2026-10), [atly.com](https://www.atly.com/gluten-free/location/Passion-Thyme) (gluten-free dishes described by diners, 2026), [luxaterra.com](https://luxaterra.com/passion-and-thyme/) (homemade bread, pastry counter, price sign, 2026)
 - **Checked:** 2026-12-31
 
 #### Fisherman's Seafood & Grill
@@ -81,12 +85,15 @@ Seafood and grill restaurant in Nungwi.
 
 - **Why it made the list:** A seafood dinner in Nungwi, scoring 4.9 on Tripadvisor from 2,885 reviews.
 - **May and June:** No May closure found, but not confirmed open through the rains.
+- **Hours:** Monday to Saturday, 1 to 11 pm; Sunday, 3 to 11 pm
 - **Price:** Not found
 - **Reviews:** 4.9 from 2885 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options. That is only a tag, not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
+- **Gluten evidence:** Only a mention
+- **Gluten:** Has gluten-free food, kitchen not confirmed. Tripadvisor tags it for gluten-free options, but one review on Wanderlog says there are none. Nothing on flour, fryers or cross-contact. Do not count on gluten-free food without asking. [Source](https://wanderlog.com/list/geoCategory/557648)
 - **Sure of:** Tripadvisor 4.9 from 2,885 reviews
-- **Not sure of:** No review dates seen; Prices and hours not found; Pin is for Nungwi village
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026)
+- **Not sure of:** No review dates seen; Pin is for Nungwi village; Prices not found
+- **Website:** https://www.instagram.com/fishermans_seafoodgrill
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free list, 2026), [wanderlog.com](https://wanderlog.com/place/details/1467695/fishermans-seafood--grill) (hours and Instagram link, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/557648) (a review saying no gluten-free options, 2026-10)
 - **Checked:** 2026-12-31
 
 #### Cinnamon And Rooftops Restaurant
@@ -98,13 +105,16 @@ Rooftop restaurant in Nungwi.
 <sub>Nungwi beach from above (a stand-in, not this place). [Nina R, CC BY 2.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nungwi,_Zanzibar_(51554771606).jpg)</sub>
 
 - **Why it made the list:** Very highly rated by nearly 1,900 people.
-- **May and June:** No May closure found. Cover from rain not checked.
-- **Price:** Not found
+- **May and June:** The hotel shut its restaurants from 1 April to 31 May in 2026. Check the 2027 dates before counting on a May visit.
+- **Hours:** Daily, 12 to 10 pm; rooftop bar 5 to 11 pm, adults only
+- **Price:** Mains about US$12 to 20, seafood platter US$45 (hotel menu, 2026)
 - **Reviews:** 4.7 from 1888 on Tripadvisor
-- **Gluten:** Has gluten-free food, kitchen not confirmed. One review shown on Tripadvisor mentions gluten-free options. That is not a check of the kitchen. Nothing found on flour, fryers or cross-contact. Ask before ordering. [Source](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html)
-- **Sure of:** Tripadvisor 4.7 from 1,888 reviews
-- **Not sure of:** No review dates seen; Prices and hours not found; Pin is for Nungwi village
-- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free mention, 2026)
+- **Gluten evidence:** Gluten-free menu
+- **Gluten:** Has gluten-free food, kitchen not confirmed. The hotel's menu marks mains such as catch of the day, piri piri chicken and steak gluten-free. It also serves sandwiches, udon noodles and fish and chips. Nothing confirms a separate fryer. Ask before ordering. [Source](https://cdn.prod.website-files.com/55b78a87c546b3a07fb2c763/6a738982dc8affce90b8b685_Z%20Hotel%20Cinnamon%20Menu%20Outdoor.pdf)
+- **Sure of:** Tripadvisor 4.7 from 1,888 reviews; Its menu marks gluten-free dishes
+- **Not sure of:** No review dates seen; Pin is for Nungwi village; 2027 closure dates; The menu prints a $ sign without naming US dollars
+- **Website:** https://www.thezhotel.com/facilities/restaurants
+- **Sources:** [tripadvisor.com](https://www.tripadvisor.com/Restaurants-g482884-zfz10992-Zanzibar_Island_Zanzibar_Archipelago.html) (rating, gluten-free mention, 2026), [cdn.prod.website-files.com](https://cdn.prod.website-files.com/55b78a87c546b3a07fb2c763/6a738982dc8affce90b8b685_Z%20Hotel%20Cinnamon%20Menu%20Outdoor.pdf) (menu, prices and gluten-free marks, 2026), [thezhotel.com](https://www.thezhotel.com/facilities/restaurants) (hours and 2026 closure, 2026)
 - **Checked:** 2026-12-31
 
 ### Things to do
@@ -187,7 +197,8 @@ Swahili dishes, octopus, grilled fish and vegetarian choices.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.7 from 306 on Google
-- **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/list/geoCategory/205636/restaurants)
+- **Gluten evidence:** Nothing found
+- **Gluten:** Nothing found
 - **Sure of:** Tripadvisor 4.7 from 90 reviews
 - **Not sure of:** Prices and hours not checked
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings, map code, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (food, 2026-10)
@@ -205,7 +216,8 @@ Fresh seafood and curries with sea views.
 - **May and June:** No May closure found, but not confirmed open through the rains.
 - **Price:** Not found
 - **Reviews:** 4.6 from 158 on Google
-- **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/list/geoCategory/205636/restaurants)
+- **Gluten evidence:** Nothing found
+- **Gluten:** Nothing found
 - **Sure of:** Tripadvisor 4.9 from 57 reviews
 - **Not sure of:** Prices and hours not checked
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings, map code, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (food, 2026-10)
@@ -221,12 +233,13 @@ Low-cost local food at Kinazini; no alcohol served.
 
 - **Why it made the list:** 4.8 on Tripadvisor from 144 reviews at local prices.
 - **May and June:** No May closure found, but not confirmed open through the rains.
-- **Price:** Low-cost
+- **Price:** About TSh 12,000 to 15,000 a person (US$5 to 6), from reviews seen 2026
 - **Reviews:** 4.8 from 144 on Tripadvisor
-- **Gluten:** Nothing found. Nothing found. [Source](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe)
+- **Gluten evidence:** Nothing found
+- **Gluten:** Nothing found
 - **Sure of:** Google 4.6 from 178 ratings
 - **Not sure of:** Pin is only for Matemwe; Hours not checked
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings and open status, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (food and price level, 2026-10)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205636/restaurants) (ratings and open status, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (food and price level, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (price per person in reviews, 2026-10)
 - **Checked:** 2026-12-31
 
 #### Zanzibar Sunrise
@@ -241,11 +254,12 @@ Beach hotel restaurant at Matemwe, listed as Zanzibar Sunrise at Bandas.
 - **May and June:** May opening and music nights not confirmed; ask before going.
 - **Price:** Not found
 - **Reviews:** 4.6 from 465 on Google
-- **Gluten:** Nothing found
-- **Sure of:** Tripadvisor 4.5 from 163 reviews; Has a beachfront restaurant
-- **Not sure of:** Music days come from one review; Whether non-guests need to book; Pin is for Matemwe village
+- **Gluten evidence:** Nothing found
+- **Gluten:** Nothing found. Its site says the kitchen can handle allergy needs if told ahead. Gluten is not mentioned. [Source](https://zanzibarsunrise.com/restaurant)
+- **Sure of:** Tripadvisor 4.5 from 163 reviews; Has a beachfront restaurant; Its site welcomes outside guests and advises booking
+- **Not sure of:** Music days come from one review; Pin is for Matemwe village
 - **Website:** https://zanzibarsunrise.com/
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (ratings, live music, 2026-10)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/374668/best-restaurants-to-have-dinner-in-matemwe) (ratings, live music, 2026-10), [zanzibarsunrise.com](https://zanzibarsunrise.com/restaurant) (outside guests and allergy requests, 2026)
 - **Checked:** 2026-12-31
 
 ### Things to do
@@ -326,12 +340,14 @@ Restaurant at the Lapili residence in Kairo village, Kiwengwa.
 
 - **Why it made the list:** A Kiwengwa meal scoring 5.0 on Tripadvisor from 205 reviews and 4.9 on Google from 264.
 - **May and June:** Listed as open in late 2026; May opening not confirmed.
+- **Hours:** Tuesday to Sunday, 8 am to 2 pm and 6 to 9 pm; closed Monday
 - **Price:** Not found
 - **Reviews:** 5.0 from 205 on Tripadvisor
-- **Gluten:** Nothing found
+- **Gluten evidence:** Flour risk
+- **Gluten:** Nothing found. An Italian kitchen serving pizza and homemade pasta. Nothing found about gluten-free food or keeping flour apart. [Source](https://wanderlog.com/place/details/2803508/la-capannina-zanzibar)
 - **Sure of:** Google 4.9 from 264 reviews on the list read; Not marked closed
-- **Not sure of:** Prices and hours not found; Pin is for Kiwengwa beach
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, address, open status, 2026-10)
+- **Not sure of:** Pin is for Kiwengwa beach; Prices not found
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, address, open status, 2026-10), [wanderlog.com](https://wanderlog.com/place/details/2803508/la-capannina-zanzibar) (hours, pizza and pasta, 2026-12)
 - **Checked:** 2026-12-31
 
 #### Poa Poa
@@ -345,12 +361,13 @@ Restaurant on Kiwengwa beach with live music on some nights.
 - **Why it made the list:** Well scored, and a review reports live music on Mondays and Thursdays.
 - **May and June:** Music and opening in May and June not confirmed.
 - **Hours:** Music reported Mondays and Thursdays, 7:30 pm
-- **Price:** Not found
+- **Price:** About US$45 for two with drinks (one review)
 - **Reviews:** 4.7 from 52 on Google
+- **Gluten evidence:** Nothing found
 - **Gluten:** Nothing found
 - **Sure of:** Tripadvisor 4.6 from 33 reviews; Its listing says it has live music on select nights
-- **Not sure of:** The music days come from one review
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, music, position code, 2026-10)
+- **Not sure of:** The music days come from one review; The price comes from one review of unknown date
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, music, position code, 2026-10), [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (a diner's bill, 2026-10)
 - **Checked:** 2026-12-31
 
 #### MOYO Restaurant & Bar
@@ -365,11 +382,12 @@ Restaurant and bar in Kiwengwa.
 - **May and June:** Listed as open in late 2026; May opening not confirmed.
 - **Price:** Not found
 - **Reviews:** 4.7 from 132 on Google
+- **Gluten evidence:** Nothing found
 - **Gluten:** Nothing found
 - **Sure of:** Tripadvisor 4.7 from 48 reviews; Not marked closed
 - **Not sure of:** Menu, prices and hours not found
 - **Website:** https://zanzibella.com/en/restaurant/
-- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, position code, 2026-10)
+- **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, position code, 2026-10), [zanzibella.com](https://zanzibella.com/en/restaurant/) (the hotel's restaurant page, no menu or hours, 2026)
 - **Checked:** 2026-12-31
 
 #### Eciaa local restaurant
@@ -384,7 +402,8 @@ Local restaurant in Kiwengwa.
 - **May and June:** Listed as open in late 2026; May opening not confirmed.
 - **Price:** Not found
 - **Reviews:** 4.7 from 62 on Tripadvisor
-- **Gluten:** Nothing found
+- **Gluten evidence:** Nothing found
+- **Gluten:** Nothing found. No gluten-free mention. It serves vegetable chapati rolls, so there is wheat flour on the menu. [Source](https://wanderlog.com/list/geoCategory/205596)
 - **Sure of:** Google 4.4 from 98 reviews; Not marked closed
 - **Not sure of:** Menu, prices and hours not found; Pin is for Kiwengwa beach
 - **Sources:** [wanderlog.com](https://wanderlog.com/list/geoCategory/205596) (ratings, 2026-10)

@@ -2,6 +2,12 @@
 
 Newest first, in Mountain time. Back to [live progress](README.md).
 
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for five Matemwe places. Little published; one price and one allergy note found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for five Kiwengwa and Pongwe places. Some hours, a website and gluten evidence found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for Fisherman's and Cinnamon in Nungwi. Hours, menu prices and gluten evidence found
+- Thu 31 Dec, 2:13 AM · **North Zanzibar restaurants** · Added details for Maisha Beach, Sexy Fish and Passion & Thyme. Menus and gluten evidence found
+- Thu 31 Dec, 2:12 AM · **Arusha restaurants** · Filled in details for 4 Arusha restaurants. Gluten evidence, prices and hours help people choose
+- Thu 31 Dec, 2:12 AM · **Arusha restaurants** · Filled in details for 5 Arusha restaurants. Gluten evidence, prices and hours help people choose
 - Thu 31 Dec, 2:12 AM · **South-east Zanzibar restaurants** · Added gluten, price and hours details. Readers need these at the top of each place
 - Thu 31 Dec, 2:12 AM · **South and west** · Added western park fees, websites and hours. From park tariffs and listings
 - Thu 31 Dec, 2:12 AM · **South and west** · Added Mafia park fee and website. From park tariffs and listings
